@@ -1,6 +1,70 @@
 {
  "items": [
   {
+   "id": "a-947cf526ad49",
+   "date": "2026-11-28",
+   "crops": [
+    "wheat"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "2.5 mln tons",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOENvcHhweFpLVHdjS1BpeVdRTEtUc0ktVzBnM3JNb29pMTYwcGIyZEdVbE5TMWpKdVl1QlI3M0hJaUNCTnFzXzNuaDI1TzZVaXJrdDNFUVR0aktOSWQwZkt3aDJUd1Rhdk83aElzZHFBem5Dd3Z3SVNMZFdmRm5YSXRBUzdhTEt2UnFsRU8xREk?oc=5",
+   "source_name": "УкрАгроКонсалт",
+   "headline": "Pakistan may increase wheat imports to 2.5 mln tons - УкрАгроКонсалт",
+   "hi": {
+    "title": "पाकिस्तान 2.5 मिलियन टन गेहूं का आयात बढ़ा सकता है",
+    "what": "पाकिस्तान गेहूं का आयात 2.5 मिलियन टन तक बढ़ा सकता है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "भारतीय किसानों के लिए गेहूं का भाव गिर सकता है क्योंकि पाकिस्तान के आयात बढ़ने से दुनिया में गेहूं की मांग बढ़ेगी और भारतीय गेहूं की कीमतें प्रभावित हो सकती हैं।"
+   },
+   "mr": {
+    "title": "पाकिस्तान २.५ मिलियन टन गहू आयात वाढवू शकतो",
+    "what": "पाकिस्तानने गहू आयात २.५ मिलियन टनपर्यंत वाढवू शकतो.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "भारतीय शेतकऱ्यांसाठी गहू दर कमी होऊ शकतो कारण पाकिस्तानच्या आयात वाढल्याने जगभरात गहू मागणी वाढेल आणि भारतीय गहू दर प्रभावित होऊ शकतो."
+   },
+   "auto": true,
+   "addedAt": "2026-11-28T19:21:58.548Z"
+  },
+  {
+   "id": "a-b27e0b3b1bf3",
+   "date": "2026-11-28",
+   "crops": [
+    "wheat",
+    "other",
+    "cotton"
+   ],
+   "type": "intl",
+   "dir": "pos",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbXJ0S3p6S1ZGYWFQN0VBeDhwbEFNMlhVaW9iSHJzWTZzSkVFOGdHQ0VJcXVRTldvTFVYOWxjOU1DYXctVlAtMzd6S29sTmZ2bkp3NVVhVlg0cGdSR3BXaU9NMHoxXzdUMm1Db0x4enJJTnpKNF93ajEySFJ6MW9TTjBEekp6aXdTYWMyUENCOWphcGxEMkpfdlRSNDA?oc=5",
+   "source_name": "IndexBox",
+   "headline": "USDA Weekly Export Sales: Wheat, Corn, Cotton Up; Soybeans, Sorghum, Beef Down - News and Statistics - IndexBox",
+   "hi": {
+    "title": "USDA साप्ताहिक निर्यात बिक्री: गेहूं, मक्का, कपास में वृद्धि; सोयाबीन, सोरघम, बीफ में गिरावट",
+    "what": "USDA की साप्ताहिक निर्यात बिक्री रिपोर्ट के अनुसार, गेहूं, मक्का और कपास की बिक्री में वृद्धि हुई है, जबकि सोयाबीन, सोरघम और बीफ की बिक्री में गिरावट आई है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "दुनिया में गेहूं, मक्का और कपास की मांग बढ़ने से भारतीय किसानों को भी इसका फायदा हो सकता है, जबकि सोयाबीन, सोरघम और बीफ की मांग कम होने से उन्हें नुकसान हो सकता है।"
+   },
+   "mr": {
+    "title": "यूएसडीए साप्ताहिक निर्यात विक्री: गव्हा, मका आणि कापूस वाढले; सोयाबीन, सोरघम आणि गोवंस निर्यात कमी",
+    "what": "यूएसडीएच्या साप्ताहिक निर्यात विक्री अहवालानुसार, गव्हा, मका आणि कापूसची विक्री वाढली आहे, तर सोयाबीन, सोरघम आणि गोवंसची निर्यात कमी झाली आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "जगात गव्हा, मका आणि कापूसची मागणी वाढल्याने भारतीय शेतकऱ्यांना फायदा होऊ शकतो, तर सोयाबीन, सोरघम आणि गोवंसची मागणी कमी होण्याने त्यांना नुकसान होऊ शकतो."
+   },
+   "auto": true,
+   "addedAt": "2026-11-28T19:21:48.627Z"
+  },
+  {
    "id": "a-424686fcdfd2",
    "date": "2026-11-28",
    "crops": [
@@ -124,6 +188,38 @@
    },
    "auto": true,
    "addedAt": "2026-11-28T07:41:08.316Z"
+  },
+  {
+   "id": "a-687d2e600b39",
+   "date": "2026-11-27",
+   "crops": [
+    "soybean",
+    "other"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZFg3bHh4YjJMOTJjbEFUYTFQWlhSVC1OUFpsRTB2ODAwUmFDWGZ2UFVKTWV1WjhIVm9DdTM0SndlNnVDeEQzamh4R3RLTG0ybFRHR2xFa0doazZZcXNCbFM4ZXptSUNuR21sT2Exc0pfNnZOc0lXeXFQUzRPQmFicnVNWXRCejRETnhIQ3huSE4tNEVrQkx2dGluZlYtX3pNd3RHdg?oc=5",
+   "source_name": "УкрАгроКонсалт",
+   "headline": "Brazil significantly increased soybean and corn exports to Tunisia - УкрАгроКонсалт",
+   "hi": {
+    "title": "ब्राजील ने ट्यूनीशिया को सोयाबीन और मक्का का निर्यात बढ़ाया",
+    "what": "ब्राजील ने ट्यूनीशिया को सोयाबीन और मक्का का निर्यात बढ़ाया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "दुनिया में सोयाबीन और मक्का की अधिक आपूर्ति के कारण भारतीय किसानों को कम दाम मिल सकते हैं।"
+   },
+   "mr": {
+    "title": "ब्राझीलने ट्युनिशियाला सोयाबीन आणि मका निर्यात वाढवला",
+    "what": "ब्राझीलने ट्युनिशियाला सोयाबीन आणि मका निर्यात वाढवला आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "जगात सोयाबीन आणि मक्याच्या पुरवठ्यात वाढ झाल्याने भारतीय शेतकऱ्यांना कमी दर मिळू शकतो."
+   },
+   "auto": true,
+   "addedAt": "2026-11-28T19:22:07.425Z"
   },
   {
    "id": "a-f217bf2f6b3f",
@@ -4573,99 +4669,6 @@
    },
    "auto": true,
    "addedAt": "2026-11-23T08:00:38.651Z"
-  },
-  {
-   "id": "a-afa88c9a4b73",
-   "date": "2026-11-21",
-   "crops": [
-    "maize"
-   ],
-   "type": "export",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "341 times",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZWJXck5ZbVp1TFNVclJ3TmlYbUFBS0VMOXl5SFpqOUU4eWxaMmhUeFdNOElFVDRpOG50RWRNNy1wS0hYamhkYnJjU1poMEl1dVFFaEtzdnZ3NUw4ME5LcnJ5X0VsQ3lCelhNcFl2STd3UlVidUp5VGtmMEJIQ2FuMi04Xzd0RVpDdWptYTdqUlI2R28weTRSOGtrNXFfdExXRzRBSFFyNEZxX2VnWTBrMXJkX3diMUXSAb8BQVVfeXFMTXZMOGhOQWozc000dEc1VFdEa2FtcVN6dVY5dVNLNFJJb1hTYVRmQnVDNHVmUTZhSVpkSm5ZOE9kN1hDVkc5V0lDWjN3STF5WUMwalZjX3FyOF9fNnYyYWNZYl9YQjZZZkgwREZKaXl0UDFFOGZsbl9PNVBuT2FfSDVsVldRWG5hYWpXandzMkFyS2RCZDlXZHlReUlvcHQzbW5aX0hxTUtMRkdnWU4tZkV1UE5nbVY4QmhIMnhzLUE?oc=5",
-   "source_name": "NDTV",
-   "headline": "India's Maize Exports To Vietnam Surge 341 Times On Record Domestic Supplies - NDTV",
-   "hi": {
-    "title": "भारत का मक्का निर्यात वियतनाम में 341 गुना बढ़ा",
-    "what": "भारत का मक्का निर्यात वियतनाम में 341 गुना बढ़ गया है। यह रिकॉर्ड घरेलू आपूर्ति के कारण हुआ है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "मक्का किसानों को इसका फायदा होगा क्योंकि निर्यात बढ़ने से मक्का का भाव बढ़ेगा"
-   },
-   "mr": {
-    "title": "भारताच्या मक्याच्या निर्यातीत ३४१ पटीने वाढ",
-    "what": "भारताच्या मक्याच्या निर्यातीत व्हिएतनाममध्ये ३४१ पटीने वाढ झाली आहे. हे रेकॉर्ड घरगुती पुरवठ्यामुळे झाले आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "मक्याच्या शेतकऱ्यांना याचा फायदा होईल कारण निर्यात वाढल्यामुळे मक्याच्या किमती वाढतील"
-   },
-   "auto": true,
-   "addedAt": "2026-11-23T01:45:07.737Z"
-  },
-  {
-   "id": "a-bacfab73ef8d",
-   "date": "2026-11-21",
-   "crops": [
-    "sugar"
-   ],
-   "type": "export",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "416,000",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYW50c3otRWpnZ1dySlpHNk8wOUgyNnBVeGR0LXM3YXpCbHN4WHM5cFdiQkxCQkl4bWZaWkllV2dSVDhBR3MyQS1fYWdwOG5DcFVwd1ZXWHBhZmxWUE16UDhxcjFYZXdXV3ZvdVdnWDhOVjZERU1ZazIyZEFIUVJ4cl9CbWRSTk5sa0E?oc=5",
-   "source_name": "The Daily CPEC",
-   "headline": "Pakistan Approves Another 416,000 Tonnes of Sugar Exports - The Daily CPEC",
-   "hi": {
-    "title": "पाकिस्तान ने 416,000 टन चीनी निर्यात को मंजूरी दी",
-    "what": "पाकिस्तान ने 416,000 टन चीनी निर्यात को मंजूरी दी है। यह निर्णय पाकिस्तान के चीनी उद्योग के लिए एक महत्वपूर्ण विकास है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चीनी की कीमतें गिर सकती हैं क्योंकि पाकिस्तान की चीनी निर्यात बढ़ने से दुनिया में चीनी की आपूर्ति बढ़ेगी।"
-   },
-   "mr": {
-    "title": "पाकिस्तानने ४१६,००० टन साखर निर्यातला मान्यता दिली",
-    "what": "पाकिस्तानने ४१६,००० टन साखर निर्यातला मान्यता दिली आहे. हा निर्णय पाकिस्तानच्या साखर उद्योगासाठी एक महत्त्वाचा विकास आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "साखरच्या किमती कमी होऊ शकतात कारण पाकिस्तानच्या साखर निर्यात वाढल्याने जगभरात साखरचा पुरवठा वाढेल."
-   },
-   "auto": true,
-   "addedAt": "2026-11-22T13:24:58.011Z"
-  },
-  {
-   "id": "a-ddf511c40b5c",
-   "date": "2026-11-21",
-   "crops": [
-    "wheat"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOS055NVh6Wlg1OXhVU2hzZzBwbDl4VjZaSU9XZjVNZDkzbzBUeVNHd0JkcW1nYlpBY21YNEJyeWJkOHozN0xuWjhUTzZfczJKM1VHOWt3RktOM01KcTZXejYzeHB5VFBEV3pfWDVzU2E3bHNTWEtKQVduY0NuNE1jM1lnT1VnakEtUGtHN3FSdXR4WXZRdEZEWk9CZmbSAVZBVV95cUxPYnMyMDVIZFlsdHZOQjF4ZTR5TGtYRm1nVW0xdTI1TEJ6b3N1aXBKMmYxc3FiRmdNZmJhNzZCeXBKaXVqNS03SHJaYmZtTGtpTWRyRDBqUQ?oc=5",
-   "source_name": "Business Recorder",
-   "headline": "EU wheat pauses after four-week high as exports assessed - Business Recorder",
-   "hi": {
-    "title": "EU में गेहूं की कीमतें चार हफ्ते के उच्चतम स्तर पर रुक गईं",
-    "what": "EU में गेहूं की कीमतें चार हफ्ते के उच्चतम स्तर पर रुक गईं क्योंकि निर्यात का आकलन किया जा रहा है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "यूरोपीय संघ में गेहूं की कीमतें गिर सकती हैं क्योंकि निर्यात की मांग कम होने से देश में गेहूं की अधिकता हो सकती है।"
-   },
-   "mr": {
-    "title": "युए में गव्हाच्या किमती चार आठवड्यांच्या उच्चतम स्तरावर थांबल्या",
-    "what": "युए में गव्हाच्या किमती चार आठवड्यांच्या उच्चतम स्तरावर थांबल्या कारण निर्यातीचा आढावा घेतला जात आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "युरोपीयन संघातील गव्हाच्या किमती कमी होऊ शकतात कारण निर्यातीची मागणी कमी होण्याने देशात गव्हाचे प्रमाण वाढू शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-11-22T13:24:39.854Z"
   }
  ],
  "seen": [
@@ -4914,8 +4917,11 @@
   "a-b9e5fd69803e",
   "a-424686fcdfd2",
   "a-da91234539de",
-  "a-057612fc5ba4"
+  "a-057612fc5ba4",
+  "a-b27e0b3b1bf3",
+  "a-947cf526ad49",
+  "a-687d2e600b39"
  ],
- "updated": "2026-11-28T13:28:55.250Z",
+ "updated": "2026-11-28T19:22:11.431Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
