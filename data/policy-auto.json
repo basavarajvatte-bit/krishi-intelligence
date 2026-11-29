@@ -1,6 +1,37 @@
 {
  "items": [
   {
+   "id": "a-9ff7e1922711",
+   "date": "2026-11-28",
+   "crops": [
+    "wheat"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "high",
+   "qty": "416,000 tonn",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbm1WZERvaGpFTVEyODRnbVUxU2ZkR1g2YnM4M3YwZFBkdzZhOENVRHBxUUh4QzdsRWtWdVNlS2hKbmpUZGNfZGhLcjZfUDBJQmtBYm1xZVpRbHJ1M2pOSEY2dGtsVjNqUEpkNHVaYUx4MzNKZG5ENGpIWkxuSWhBbGFVRkQwRTBaTXNBLVNoNHdsTExtSDJ6Wld5dHhwbU5qOW84WmVBUTZUSGEzeU1OcnZKS1NZZ0h0OHFlYjFZUF9CWExV?oc=5",
+   "source_name": "Pakistan Today",
+   "headline": "Dar orders immediate wheat imports, fast-tracks 416,000 tonn - Pakistan Today",
+   "hi": {
+    "title": "पाकिस्तान में गेहूं के आयात का आदेश",
+    "what": "पाकिस्तान के वित्त मंत्री ने गेहूं के आयात का आदेश दिया है और 416,000 टन गेहूं के आयात को तेजी से आगे बढ़ाया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "गेहूं के आयात से भारतीय किसानों को नुकसान हो सकता है क्योंकि दुनिया में गेहूं की अधिक आपूर्ति होगी जिससे गेहूं के दाम गिर सकते हैं।"
+   },
+   "mr": {
+    "title": "पाकिस्तानात गहू आयाताचा आदेश",
+    "what": "पाकिस्तानचे अर्थमंत्री यांनी गहू आयाताचा आदेश दिला आहे आणि ४१६,००० टन गहू आयातीला वेग दिला आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "गहू आयातामुळे भारतीय शेतकऱ्यांना नुकसान होऊ शकते कारण जगात गहू ची अधिक पुरवठा होईल ज्यामुळे गहू चे भाव खाली येऊ शकतात."
+   },
+   "auto": true,
+   "addedAt": "2026-11-29T01:42:38.138Z"
+  },
+  {
    "id": "a-947cf526ad49",
    "date": "2026-11-28",
    "crops": [
@@ -188,6 +219,37 @@
    },
    "auto": true,
    "addedAt": "2026-11-28T07:41:08.316Z"
+  },
+  {
+   "id": "a-86b2e7db07c1",
+   "date": "2026-11-27",
+   "crops": [
+    "rice"
+   ],
+   "type": "policy",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVE5DU250TF82aDUxTTlCQ2dZbXBJbTlsQlFSSFF2Nmp4T0FzOEM5dWZ5U04xMEpBUHEtSk5ETmpYZjhTalhCZkVmbTVMS2NQbHdYVllwem5MbGkwdDFmcnBNUFllVE10ZHB0M29GNzZ1VHc1Wlk4anNtSlVyX3BDY0ludnRmdnAyTXNES3pRejBFbnlhU21sUmVFbTdJZ9IBVkFVX3lxTFBEZXAwZ0pFSFVBY21DWXBfWG10Q0pqcXRqV0FIVmxHNG9TMFBDV05fM2t6Y3NLTUZXYU02OFFkb1hUUFlyZ20yQUo2aWhYbGFZMnRrbGVR?oc=5",
+   "source_name": "Business Recorder",
+   "headline": "India’s summer-sown rice output forecast to fall in 2026/27 - Business Recorder",
+   "hi": {
+    "title": "भारत में गर्मियों में बोई गई धान का उत्पादन 2026/27 में गिरने का अनुमान",
+    "what": "भारत में गर्मियों में बोई गई धान का उत्पादन 2026/27 में गिरने का अनुमान है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "धान का उत्पादन कम होने से कीमतें बढ़ सकती हैं क्योंकि देश में धान की कमी होगी"
+   },
+   "mr": {
+    "title": "भारतातील उन्हाळ्यात पेरलेल्या भाताचे उत्पादन २०२६/२७ मध्ये कमी होण्याचा अंदाज",
+    "what": "भारतातील उन्हाळ्यात पेरलेल्या भाताचे उत्पादन २०२६/२७ मध्ये कमी होण्याचा अंदाज आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "भाताचे उत्पादन कमी होण्यामुळे किंमती वाढू शकतात कारण देशात भाताची कमी असेल"
+   },
+   "auto": true,
+   "addedAt": "2026-11-29T01:42:56.260Z"
   },
   {
    "id": "a-687d2e600b39",
@@ -935,6 +997,37 @@
    },
    "auto": true,
    "addedAt": "2026-11-27T01:47:41.119Z"
+  },
+  {
+   "id": "a-25c83f320f3d",
+   "date": "2026-11-26",
+   "crops": [
+    "rice"
+   ],
+   "type": "export",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "$7.5m",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPN2p6WG5neElIVGV6VXotXzQxVVpvc2tKZzg3UXhtTGFKT0pyUmpRa09jZUxxcmlyVF9hbzVZQXBtakltMnN0WWx3YmtLQWFuYU5SYTAzdlJIckdxTF9YcF9MNXJkMVJkdzBJanliN3E5R28wQjRsVlFuU2tyVXlZZkh1anVwQTkxOGdWWmVYOEM5ZzZ1TzNzeDZ0eUpDb21tcHQ2T1pLNHRTcmU2OUdtNUVUc2llU0RvMHpya19xYmIzeWhwNm1lNjNSUQ?oc=5",
+   "source_name": "Profit by Pakistan Today",
+   "headline": "Pakistan’s RB International secures $7.5m rice export deal - Profit by Pakistan Today",
+   "hi": {
+    "title": "पाकिस्तान की आरबी इंटरनेशनल ने 7.5 मिलियन डॉलर का चावल निर्यात सौदा हासिल किया",
+    "what": "पाकिस्तान की आरबी इंटरनेशनल ने 7.5 मिलियन डॉलर का चावल निर्यात सौदा हासिल किया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "भारतीय किसानों के लिए चावल का भाव गिर सकता है क्योंकि पाकिस्तान से चावल का निर्यात बढ़ रहा है।"
+   },
+   "mr": {
+    "title": "पाकिस्तानच्या आरबी इंटरनेशनलने ७.५ मिलियन डॉलरचा भात निर्यात करार मिळवला",
+    "what": "पाकिस्तानच्या आरबी इंटरनेशनलने ७.५ मिलियन डॉलरचा भात निर्यात करार मिळवला आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "भारतीय शेतकऱ्यांसाठी भाताची किंमत कमी होऊ शकते कारण पाकिस्तानमधून भाताचा निर्यात वाढत आहे."
+   },
+   "auto": true,
+   "addedAt": "2026-11-29T01:43:05.399Z"
   },
   {
    "id": "a-057612fc5ba4",
@@ -4576,99 +4669,6 @@
    },
    "auto": true,
    "addedAt": "2026-11-22T13:24:28.933Z"
-  },
-  {
-   "id": "a-acead9fe63be",
-   "date": "2026-11-22",
-   "crops": [
-    "wheat"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "high",
-   "qty": "800,000-ton",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRnlwRWx5VlVFSk85Nm96TDJhWC1jZnRobXRlREZpelhBUnE3enBMOHU0azZzbEZTZENHM0tCVkx3MlB5LVAxNWNHcy03TmNpX0czaW5MUlRfQjloZy1OT1YzZ0NpYTl2YXRRbXJ4ZnhTckJvOExtaDlyNzZqN01sWUF5aGY2U3ltZ1hLQUh3NUxzNk9fZ0lzNVJ3?oc=5",
-   "source_name": "Bol News",
-   "headline": "Pakistan plans to import 800,000-ton wheat to stabilize prices - Bol News",
-   "hi": {
-    "title": "पाकिस्तान ८००,००० टन गेहूं आयात करने की योजना बना रहा है",
-    "what": "पाकिस्तान गेहूं की कीमतों को स्थिर करने के लिए ८००,००० टन गेहूं आयात करने की योजना बना रहा है।",
-    "why": "कीमतों को स्थिर करने के लिए",
-    "effect": "भारतीय किसानों के लिए गेहूं की कीमतें गिर सकती हैं क्योंकि पाकिस्तान की आयात से दुनिया में गेहूं की उपलब्धता बढ़ जाएगी।"
-   },
-   "mr": {
-    "title": "पाकिस्तानने ८००,००० टन गव्हाचा आयात करण्याची योजना केली आहे",
-    "what": "पाकिस्तानने गव्हाच्या किमती स्थिर करण्यासाठी ८००,००० टन गव्हाचा आयात करण्याची योजना केली आहे.",
-    "why": "किमती स्थिर करण्यासाठी",
-    "effect": "भारतीय शेतकऱ्यांसाठी गव्हाच्या किमती कमी होऊ शकतात कारण पाकिस्तानच्या आयातमुळे जगभरात गव्हाची उपलब्धता वाढेल।"
-   },
-   "auto": true,
-   "addedAt": "2026-11-22T13:24:06.674Z"
-  },
-  {
-   "id": "a-c11954b62027",
-   "date": "2026-11-21",
-   "crops": [
-    "maize"
-   ],
-   "type": "export",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZXdYVHdUdGJVNVRSVjJGN2JaTWticFNfNVJxbjZscTJ5SGhpazNySE5uLWtDUXRMMGdaNkJnR21jUmdfYVMzYWhnY0R0a3lwb29HaUJ3QmpTbmgzdlJkbzNYQ0hsMlhnbF9ET25ybEZyWklmWTdQUkNUcy11Vlhma0Jac0JubGl4cEFyYms0ZjNRZ1pkQV9aVURENDZ0YmZPMkhqdGQyTQ?oc=5",
-   "source_name": "NDTV",
-   "headline": "India's Corn Exports to Vietnam: Export Boom, Earnings Fall - NDTV",
-   "hi": {
-    "title": "भारत के मक्का निर्यात में वृद्धि",
-    "what": "भारत के मक्का निर्यात में वृद्धि हुई है, लेकिन आय में गिरावट आई है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "भारतीय किसानों को मक्का का दाम गिरने की संभावना है क्योंकि निर्यात में वृद्धि के बावजूद आय में गिरावट आई है।"
-   },
-   "mr": {
-    "title": "भारताच्या मक्याच्या निर्यातीत वाढ",
-    "what": "भारताच्या मक्याच्या निर्यातीत वाढ झाली आहे, परंतु उत्पन्नात घट झाली आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "भारतीय शेतकऱ्यांना मक्याची किंमत कमी होण्याची शक्यता आहे कारण निर्यातीत वाढ झाली आहे तरीही उत्पन्नात घट झाली आहे."
-   },
-   "auto": true,
-   "addedAt": "2026-11-23T19:27:28.342Z"
-  },
-  {
-   "id": "a-8f14c73044bf",
-   "date": "2026-11-21",
-   "crops": [
-    "other"
-   ],
-   "type": "export",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYjFnNUNUNkNLZlQ5dTBuX3E3a3ZxVWZHdkc5N1V1WV9FUEt4NFYzUW5XazZJSW1mWno3RGtJSWRWUXVaNzZ6cFh6MzU1b2tpUnVTcU5DOGJ3ZmVLMEVEbjdzNzRneXlfT1Q0ZmhmeGRRbE1SVDM2WWszbXN6VXgyWXY2RUFmSDdjNVl0OTBlck16RExWdmw2ZlJ5Y09jU3M5Rjl2bnF4UVRKUF9ma2JhNmxHcC1aZVlOVllKa0hHRWpSUQ?oc=5",
-   "source_name": "Jharkhand State News",
-   "headline": "Basmati rice exports increased across West Asian markets and the U.S. - Jharkhand State News",
-   "hi": {
-    "title": "बासमती चावल का निर्यात बढ़ा",
-    "what": "पश्चिम एशियाई बाजारों और अमेरिका में बासमती चावल का निर्यात बढ़ा है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "भाव बढ़ने की संभावना है क्योंकि देश से बासमती चावल का निर्यात बढ़ा है।"
-   },
-   "mr": {
-    "title": "बासमती तांदूळ निर्यात वाढला",
-    "what": "पश्चिम एशियाई बाजार आणि अमेरिकेत बासमती तांदूळ निर्यात वाढला आहे.",
-    "why": "बातमीत कारण नाही सांगितले",
-    "effect": "किंमत वाढण्याची शक्यता आहे कारण देशातून बासमती तांदूळ निर्यात वाढला आहे."
-   },
-   "auto": true,
-   "addedAt": "2026-11-23T08:00:38.651Z"
   }
  ],
  "seen": [
@@ -4920,8 +4920,13 @@
   "a-057612fc5ba4",
   "a-b27e0b3b1bf3",
   "a-947cf526ad49",
-  "a-687d2e600b39"
+  "a-687d2e600b39",
+  "a-2e4beba162ae",
+  "a-9ff7e1922711",
+  "a-d4a348aa0150",
+  "a-86b2e7db07c1",
+  "a-25c83f320f3d"
  ],
- "updated": "2026-11-28T19:22:11.431Z",
+ "updated": "2026-11-29T01:43:09.409Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
