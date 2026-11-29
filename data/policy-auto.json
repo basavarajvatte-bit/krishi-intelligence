@@ -1,6 +1,130 @@
 {
  "items": [
   {
+   "id": "a-cc81c92a1843",
+   "date": "2026-11-29",
+   "crops": [
+    "wheat"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "high",
+   "qty": "2.5m tonnes",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUjFyQWJjT3haMWkzdkNQSnJjVGZQeUlhcTBSRlFseW1SODZTbG5SUEJGQk5CTDRpZWo5UGZZZFE3X2NfT1F4WUI3R3M5TDltMFAtVEFWNVpMbXhXZG9RQmZxOExpR2Fxc240Y1N3S011V0xVMTk2TDR1S3JYR2x3ZWR2eGtuRE9mYTE2RUR0ZGF2bjRSak4xaERtZGlnZERGUndRM2tXRXJ6VWNLZGk0?oc=5",
+   "source_name": "Investify",
+   "headline": "ECC approves in principle wheat import ceiling of up to 2.5m tonnes - Investify",
+   "hi": {
+    "title": "ECC ने 2.5 मिलियन टन गेहूं के आयात की सीमा को सिद्धांत रूप से मंजूरी दी",
+    "what": "पाकिस्तान के आर्थिक समन्वय समिति (ECC) ने 2.5 मिलियन टन गेहूं के आयात की सीमा को मंजूरी दी है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "गेहूं के आयात से देश में गेहूं की अधिकता होगी, जिससे किसानों को गेहूं का दाम कम मिलेगा।"
+   },
+   "mr": {
+    "title": "ईसीसी ने २.५ मिलियन टन गव्हाच्या आयातीची मर्यादा सिद्धांताने मंजूर केली",
+    "what": "पाकिस्तानच्या आर्थिक समन्वय समितीने (ईसीसी) २.५ मिलियन टन गव्हाच्या आयातीची मर्यादा मंजूर केली आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "गव्हाच्या आयातीमुळे देशात गव्हाचे प्रमाण वाढेल, ज्यामुळे शेतकऱ्यांना गव्हाचे भाव कमी मिळतील."
+   },
+   "auto": true,
+   "addedAt": "2026-11-29T07:42:31.783Z"
+  },
+  {
+   "id": "a-1f52a7286d57",
+   "date": "2026-11-29",
+   "crops": [
+    "wheat"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "high",
+   "qty": "2.5m tonnes",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQN0FwWXprcWxSb3I4aEktZDZ6S3lrUlpMWHlZWlQ5VlJ5ZjZQQk8ydWI2TDRmczlWVklGaFg5Yjg5RC04dEFJRmx5cmdnSDM2Y1l5REkyOHVLNk5KZGJmMFJnUDZSb0NSbVhBd054cmhJV2VjOGxYWjliRUl4MHdHam9lX0h4TjdIRVhmdHo1SkJFT0FxTVZXeXhwWHFvYTA?oc=5",
+   "source_name": "Investify",
+   "headline": "ECC raises wheat import ceiling to 2.5m tonnes for FY27 - Investify",
+   "hi": {
+    "title": "FY27 के लिए गेहूं का आयात सीमा 2.5 मिलियन टन तक बढ़ाया गया",
+    "what": "आर्थिक समन्वय समिति (ECC) ने FY27 के लिए गेहूं का आयात सीमा 2.5 मिलियन टन तक बढ़ा दिया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "गेहूं का आयात बढ़ने से देश में गेहूं की अधिकता हो सकती है, जिससे किसानों को गेहूं का दाम गिर सकता है।"
+   },
+   "mr": {
+    "title": "FY27 साठी गव्हाची आयात मर्यादा 2.5 मिलियन टन पर्यंत वाढवली",
+    "what": "आर्थिक समन्वय समिती (ECC) ने FY27 साठी गव्हाची आयात मर्यादा 2.5 मिलियन टन पर्यंत वाढवली आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "गव्हाची आयात वाढल्याने देशात गव्हाची अधिकता होऊ शकते, ज्यामुळे शेतकऱ्यांना गव्हाचा भाव खाली येऊ शकतो."
+   },
+   "auto": true,
+   "addedAt": "2026-11-29T07:42:17.642Z"
+  },
+  {
+   "id": "a-c268e270e43d",
+   "date": "2026-11-28",
+   "crops": [
+    "other"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPT0VxanN3R3hwVmdRTzlxc3pidHJTWkEzTUpFVG1GRXdzU3pjbmEzUnlHOXFybkxteWlFVVlXR2lEdzRHT295OFo1WE9raVNhQzJsZTJSSngxSmN2RUo5SVRhMGY2WlQ2RGVkOG8zdU02WmhPT0dMS3dzTF95a0RTWU1zazBGSnk1MXhXLUJJUXMyY0ZKYUR1LUlpWVVvZjdLNDE0My1US1hZb3pvQkp2UmJKNkQyeTJncDJTakZIMk1Ndl8tdzRveUZvOHlXSXlqcEZiV3c0eXJrR1hzU3paYnN1LW5OZw?oc=5",
+   "source_name": "Vietnam.vn",
+   "headline": "Coffee prices surged unexpectedly today, November 28th; pepper prices continued their sharp decline; and what is the progress of Vietnam's tariff negotiations with the United States? - Vietnam.vn",
+   "hi": {
+    "title": "वियतनाम में कॉफी की कीमतें अचानक बढ़ गईं, काली मिर्च की कीमतें गिरती रहीं",
+    "what": "वियतनाम में कॉफी की कीमतें 28 नवंबर को अचानक बढ़ गईं। काली मिर्च की कीमतें गिरती रहीं। वियतनाम और अमेरिका के बीच टैरिफ वार्ता में क्या प्रगति हुई?",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "वियतनाम में कॉफी की कीमतें बढ़ने से भारतीय कॉफी किसानों को नुकसान हो सकता है, क्योंकि वियतनाम दुनिया में कॉफी का एक बड़ा उत्पादक है और इसकी कीमतें दुनिया भर में कॉफी की कीमतों को प्रभावित कर सकती हैं।"
+   },
+   "mr": {
+    "title": "व्हिएतनाममध्ये कॉफीच्या किमती अचानक वाढल्या आहेत, मिरचीच्या किमती खाली येत आहेत",
+    "what": "व्हिएतनाममध्ये कॉफीच्या किमती २८ नोव्हेंबर रोजी अचानक वाढल्या आहेत. मिरचीच्या किमती खाली येत आहेत. व्हिएतनाम आणि अमेरिका दरम्यान टॅरिफच्या चर्चा मध्ये काय प्रगती झाली आहे?",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "व्हिएतनाममध्ये कॉफीच्या किमती वाढल्यामुळे भारतीय कॉफी उत्पादकांना नुकसान होऊ शकते, कारण व्हिएतनाम जगातील एक मोठा कॉफी उत्पादक आहे आणि त्याच्या किमती जगभरातील कॉफी किमतींवर परिणाम करू शकतात"
+   },
+   "auto": true,
+   "addedAt": "2026-11-29T07:43:06.276Z"
+  },
+  {
+   "id": "a-1601839178f2",
+   "date": "2026-11-28",
+   "crops": [
+    "cotton"
+   ],
+   "type": "import",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "$7.82b",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNE5zdEZ3WTFEbFppOWdLbll1NEFJT3NuMVNWRTZWZzRfb0NuSzYxaThoclh5TDdfRE5UWDRKUG42RTFzVEllTEdCcEJTTjBlTWNvOVAzZ3RLSUhOZURBTVJIbDRFQWV1LVYxc3lNZllpQVZvbHhyaUtIclNEdVNMbTBfRTZHT01Mdm8yaHh6Ml9rWDlPQnBXMQ?oc=5",
+   "source_name": "The Financial Express",
+   "headline": "Cotton import payments fall by 9.6 pc to $7.82b in FY 26 - The Financial Express",
+   "hi": {
+    "title": "कपास के आयात भुगतान में 9.6 प्रतिशत की गिरावट",
+    "what": "वित्त वर्ष 26 में कपास के आयात भुगतान में 9.6 प्रतिशत की गिरावट दर्ज की गई है, जो $7.82 बिलियन है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "कपास के आयात में कमी से घरेलू कपास की मांग बढ़ सकती है, जिससे किसानों को बेहतर मूल्य मिल सकता है।"
+   },
+   "mr": {
+    "title": "कापूस आयात भुगतानात ९.६ टक्क्यांनी घट",
+    "what": "आर्थिक वर्ष २६ मध्ये कापूस आयात भुगतानात ९.६ टक्क्यांनी घट झाली आहे, जी $७.८२ अब्ज आहे.",
+    "why": "बातमीत कारण नाही सांगितले",
+    "effect": "कापूस आयातात घट येत असल्याने देशांतर्गत कापूस मागणी वाढू शकते, ज्यामुळे शेतकऱ्यांना चांगले मूल्य मिळू शकते."
+   },
+   "auto": true,
+   "addedAt": "2026-11-29T07:42:02.055Z"
+  },
+  {
    "id": "a-9ff7e1922711",
    "date": "2026-11-28",
    "crops": [
@@ -997,6 +1121,37 @@
    },
    "auto": true,
    "addedAt": "2026-11-27T01:47:41.119Z"
+  },
+  {
+   "id": "a-a0d8a35ef937",
+   "date": "2026-11-26",
+   "crops": [
+    "rice"
+   ],
+   "type": "policy",
+   "dir": "pos",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQYnBuaGQ0UFl5bXBTWXQzeFhaNF94S1lxb3A3NnVPYnFUbGJieC1uQ051TUVGN0M4WjVKcEVlbUpnNEswZnotQTV5YzVmck1QSkZxWlYwV1o0aGU2ejVzemxMeUQ3TEl2TGtyQXFYQjV0UFo2ZUxDOFdheGFqSE90bEpIWld2NHBoX3c5SXRtLVFfTWJrVFhHYlp3VjFtX283SzBPQW9xX0NxMEtueDJKVFNiU0tVSDlGeXlmbXBCNmlXVjQwV2gtLTA0UW05Q1RSbVFkeVRGbEE2Tlk1MHBtMEd6cldrbDjSAecBQVVfeXFMUGJwbmhkNFBZeW1wU1l0M3hYWjRfeEtZcW9wNzZ1T2JxVGxiYngtbkNOdU1FRjdDOFo1SnBFZW1KZzRLMGZ6LUE1eWM1ZnJNUEpGcVpWMFdaNGhlNno1c3psTHlEN0xJdkxrckFxWEI1dFBaNmVMQzhXYXhhakhPdGxKSFpXdjRwaF93OUl0bS1RX01ia1RYR2Jad1YxbV9vN0swT0FvcV9DcTBLbngySlRTYlNLVUg5Rnl5Zm1wQjZpV1Y0MFdoLS0wNFFtOUNUUm1RZHlURmxBNk5ZNTBwbTBHenJXa2w4?oc=5",
+   "source_name": "BusinessLine",
+   "headline": "Why rice prices are rising in India despite record government stocks - BusinessLine",
+   "hi": {
+    "title": "क्यों बढ़ रहे हैं चावल के दाम",
+    "what": "भारत में चावल की कीमतें रिकॉर्ड सरकारी स्टॉक के बावजूद बढ़ रही हैं",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "चावल की कीमतें बढ़ सकती हैं क्योंकि सरकारी स्टॉक के बावजूद मांग और आपूर्ति की स्थिति के कारण कीमतें बढ़ रही हैं"
+   },
+   "mr": {
+    "title": "चावलाच्या किमती वाढत आहेत",
+    "what": "भारतात चावलाच्या किमती रेकॉर्ड सरकारी साठ्याच्या विरुद्ध वाढत आहेत",
+    "why": "बातमीत कारण नाही सांगितले",
+    "effect": "चावलाच्या किमती वाढू शकतात कारण सरकारी साठ्याच्या विरुद्ध मागणी आणि पुरवठ्याच्या परिस्थितीमुळे किमती वाढत आहेत"
+   },
+   "auto": true,
+   "addedAt": "2026-11-29T07:42:52.531Z"
   },
   {
    "id": "a-25c83f320f3d",
@@ -4514,161 +4669,6 @@
    },
    "auto": true,
    "addedAt": "2026-11-22T19:16:40.551Z"
-  },
-  {
-   "id": "a-3c126e8cdf8e",
-   "date": "2026-11-22",
-   "crops": [
-    "other"
-   ],
-   "type": "export",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "high",
-   "qty": "25.4 percent, 12 fold",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOa3lPOF8zTll0cnk4YXIzR1ZTX3Y1by1CendvQkNSckI1T2JnVmJxWElqSHVobmYxekdvc2ZvYUUxYnUtUFRMbW5CWl9tdGQzZWdJc3plMVZwWktCZThsYV9EdzdhSWNsdkJqcm5rMXR0TGFQMjNycGxfdWhKczBlMVprUzNNWWxuMlV1YThDdjVadjg2TFV5cEJEWXB5NDhCN255V0RhZjRpenNHanltU0R2enZGVVByM05mc1B4czBPZmE5LXhFRW5TLVFWLVotZUFGenR2NWxhc0nSAeABQVVfeXFMTjRmb1BqdHVPRk1uc0ZCb1RHNEZlX3QzWkVlazZZdnJxYnJ5TkVXUkxFdnlnekk2QXpwZEVrSm5uMktyM2ZPSG93aUN3VW9ZSXM2b2NsczM0Z0FSY251OWc3UW1kZVlDNlp2eU9uSk5uVDYtNW9uNE5GUHV4MkFjdFphckNtR05aeU82c2M3d0Qzb0ZYb1ozanE2ZHIzWWpXZEdtSENMX0lqM2hvS2hyMkRQZTEyTEJxOVV0R19MR1JzMFRyNlpYd0QwOGZaR1JjNE9MN3dkV0ItT3JDdmYwOE0?oc=5",
-   "source_name": "Organiser",
-   "headline": "India agricultural exports surge in FY27: Basmati rice up 25.4 percent, corn exports jump 12 fold - Organiser",
-   "hi": {
-    "title": "भारत के कृषि निर्यात में वृद्धि",
-    "what": "भारत के कृषि निर्यात में वृद्धि हुई है, जिसमें बासमती चावल के निर्यात में 25.4 प्रतिशत और मक्का के निर्यात में 12 गुना वृद्धि हुई है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "किसानों को बासमती चावल और मक्का के दाम बढ़ सकते हैं क्योंकि निर्यात में वृद्धि से घरेलू बाजार में इनकी मांग बढ़ सकती है।"
-   },
-   "mr": {
-    "title": "भारताच्या कृषी निर्यातात वाढ",
-    "what": "भारताच्या कृषी निर्यातात वाढ झाली आहे, ज्यामध्ये बासमती तांदूळ निर्यात 25.4 टक्क्यांनी व मक्याच्या निर्यातात 12 पटीने वाढ झाली आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "शेतकऱ्यांना बासमती तांदूळ आणि मक्याच्या भावात वाढ होऊ शकते कारण निर्यात वाढल्याने घरगुती बाजारपेठेत त्यांची मागणी वाढू शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-11-22T19:16:29.979Z"
-  },
-  {
-   "id": "a-590660a4a79c",
-   "date": "2026-11-22",
-   "crops": [
-    "rice"
-   ],
-   "type": "policy",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "high",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZXZPb0J3WFBya2c1MFVTWDFsWE1uXzQwUGl3YzlaZHRiS1d4bFlFTzM5eGY3NkMwNUdSUHQzSGVraVlMQVU3a1hCQnQzQjh6b19fQVkxcXdsbDRNN2Q5d1NMNzh1eDJ3R09VdUpJY2dzYjhEM1FuU2FSNVlMdXhVYTc0Rk5IaXlTaW4ybnlBZmItbFY0WTdLdUkxdXVxVlhvZXB0cDN3ZzVTZFRibHNJaTI1SkZDVXpWLUtZN29QREtkYjQ3TDVlQUJXMjEtbndBbmVqWjVTZmR3SWNFbkNvRtIB5wFBVV95cUxNU1RlZnpmYWg5SzdpZ0lQMHRMOFA1TFE1WDZvUlI4ZW1nNVhIVWpNeTBucXFjM2MxT1hkdEtsXzVBbzBHVXhrZHZLUElJQ1lqczlVTTl5QTZ2M0JYcHM1a096N1NXQjlNSF9OMkJFRDhJR0EteVYwWG5kUDhPb1h6dFZINFZHR0VYNjF2NzhDX21yTjZyaTB3Vk9JSU5HUEVIUFBlTzZKUkU4czJJdHZiSVpTY2pGMkFfRGYtNmN6am40eEJUeGJuRGlScVZMQXdoVnNoVk1LSFRQcmRsbGJXNVBud1k5VjQ?oc=5",
-   "source_name": "BusinessLine",
-   "headline": "India weighs curbs on non-Basmati rice exports to cool domestic prices - BusinessLine",
-   "hi": {
-    "title": "भारत चावल के निर्यात पर प्रतिबंध लगाने पर विचार कर रहा है",
-    "what": "भारत चावल के निर्यात पर प्रतिबंध लगाने पर विचार कर रहा है ताकि घरेलू कीमतों को नियंत्रित किया जा सके।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चावल की कीमतें गिर सकती हैं क्योंकि देश में चावल की अधिक मात्रा होगी"
-   },
-   "mr": {
-    "title": "भारतात नॉन-बासमती तांदूळ निर्यातवर निर्बंध लागू करण्याचा विचार केला जात आहे",
-    "what": "भारतात नॉन-बासमती तांदूळ निर्यातवर निर्बंध लागू करण्याचा विचार केला जात आहे जेणेकरून देशातील किंमतींवर नियंत्रण ठेवता येईल.",
-    "why": "बातमीत कारण नाही",
-    "effect": "तांदूळाच्या किमती कमी होऊ शकतात कारण देशात तांदूळाचे प्रमाण जास्त असेल"
-   },
-   "auto": true,
-   "addedAt": "2026-11-22T19:16:07.640Z"
-  },
-  {
-   "id": "a-78f3bc77385f",
-   "date": "2026-11-22",
-   "crops": [
-    "cotton"
-   ],
-   "type": "policy",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVVJSNWppcHdrbGVwZ3l6X0JrZmdXb2liWkRrNmRnV3d5SzY1Tk8yczJSR193aDVMUl9lZDhzOUVQS2NZRWRwQkd5VFpscjBxWGVtcnYwTzhacElaVTlzMkxldTdILUxGOVJUSG4xRnAxZjA2QnhCZXZHVkZ0VFY5ZzFMNU1zX0dtRXBZM2Q5RW9xcVFZd05zQU1EVzVvTGd2alVhUVNYeXFpb010Ujg3RHFQdm9hbWZ5NUFFU2hHWXg4SWRLTkR0clp30gHOAUFVX3lxTE5iaDJRTS0xOXVkRXJJMnZrMjRRcUV0d292UXBCVG4zUEdQYzdqbFVady1vN01QOWpZZF9EbUtid20tazlDTEY4b0pTVDJEWVA2ejZ2WlptS1ljQlpnS1hfdHRVaHZkS3c5SS1zMlEzMWRld3lPenNZdzhUZEhxaUg3dE1IQXRmSHRSY0x6TUNBbzBFWUFZNDhLWnBvYzdhMWs0Z09JMkF1R0hvSzFhWmZYUmVLZmFqdFU5dTZvalAzRkJqMmRZWWgzM0RQWkFn?oc=5",
-   "source_name": "The Tribune",
-   "headline": "Cotton import allowances are in place until December, says Union Minister Giriraj Singh - The Tribune",
-   "hi": {
-    "title": "कपास आयात की अनुमति दिसंबर तक",
-    "what": "केंद्रीय मंत्री गिरिराज सिंह ने कहा कि कपास आयात की अनुमति दिसंबर तक जारी रहेगी।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "कपास आयात की अनुमति से देश में कपास की उपलब्धता बढ़ेगी, जिससे किसानों को कम दाम मिल सकते हैं।"
-   },
-   "mr": {
-    "title": "कापूस आयात परवानगी डिसेंबरपर्यंत राहील",
-    "what": "",
-    "why": "",
-    "effect": ""
-   },
-   "auto": true,
-   "addedAt": "2026-11-22T19:15:57.417Z"
-  },
-  {
-   "id": "a-bdd9901f29bd",
-   "date": "2026-11-22",
-   "crops": [
-    "soybean"
-   ],
-   "type": "policy",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWWR5UF9wSjVsV1U5TFo1QnItX2VRTzhCZnJ1RnhMZVF2WHZjXzRtQ08wMGV0V296cG1HZGFyTUVELXFOVENXbUpmeHJzM2tuUlVYWDlHMWZGZnR3akRXZjN5OVNxcURPbkp6blJpRF9zWnl2T2U3YmtOTjJBMlpsSTZ5WFk4Y2xNR1V4eFZzOXN0dXcwVzlGM0dJbW5kVkkzSTFDakpjT2J0NUZLUVctM1dpRkRHMnRDV0pheHNOTFhoeUc3VVE?oc=5",
-   "source_name": "AgroLatam",
-   "headline": "Indonesia Plans New Soybean Import Controls as U.S. Exporters Face Greater Trade Uncertainty - AgroLatam",
-   "hi": {
-    "title": "इंडोनेशिया में नए सोयाबीन आयात नियंत्रण की योजना",
-    "what": "इंडोनेशिया सोयाबीन आयात पर नए नियंत्रण लागू करने की योजना बना रहा है। अमेरिकी निर्यातकों को अधिक व्यापार अनिश्चितता का सामना करना पड़ रहा है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "इंडोनेशिया में सोयाबीन आयात पर नियंत्रण बढ़ने से भाव गिर सकता है, क्योंकि आयात कम हो सकती है।"
-   },
-   "mr": {
-    "title": "इंडोनेशियामध्ये नवीन सोयाबीन आयात नियंत्रणाची योजना",
-    "what": "इंडोनेशिया सोयाबीन आयात वर नवीन नियंत्रण लागू करण्याची योजना बनवत आहे. अमेरिकन निर्यातदारांना अधिक व्यापार अनिश्चिततेचा सामना करावा लागत आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "इंडोनेशियामध्ये सोयाबीन आयात वर नियंत्रण वाढल्याने किंमत कमी होऊ शकते, कारण आयात कमी होऊ शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-11-22T19:15:38.035Z"
-  },
-  {
-   "id": "a-192014c99e23",
-   "date": "2026-11-22",
-   "crops": [
-    "wheat"
-   ],
-   "type": "policy",
-   "dir": "pos",
-   "when": "short",
-   "conf": "medium",
-   "priority": "high",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVjRhMkJMN1FkRDdJeTFmbElVWjJHZE0wYmxBdTFoUGl6ZGMtMDNqRGo4NU11bFE0VlN4ZHR4bzBzQlcxS0VDcm02OFkwa2l3Y09HQmMtV0VlVV80R0pTVmFxUGlZcGZWNnBoOUU3aFJ1WDZtOGJkWUJiMmhfWVN2bU1adVdjakg4Ym5kZNIBkgFBVV95cUxORzJncjNXRXR6WkJNbFVBR3VkQ2tZdFNHZEF1ZEVMSGFKTUk2R3liaDVINVNpQThaZG8tamd4aHBKMEpMRElMNC1ncGtUWGswVFQxakdDMGlSUWNWRU1XUmZtX0FXNVZRT2N0UTF3Ukp6NVVIbWtuU0ZxYU1iVFFQMFo5LWV2dE1HN0xLNEV2clRaUQ?oc=5",
-   "source_name": "ProPakistani",
-   "headline": "Govt Launches New Anti-Wheat Crisis Measures - ProPakistani",
-   "hi": {
-    "title": "सरकार ने गेहूं संकट के लिए नए उपाय शुरू किए",
-    "what": "पाकिस्तान सरकार ने गेहूं संकट के लिए नए उपाय शुरू किए हैं।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "गेहूं की कीमतें बढ़ सकती हैं क्योंकि सरकार ने गेहूं संकट के लिए नए उपाय शुरू किए हैं।"
-   },
-   "mr": {
-    "title": "सरकारने गव्हाच्या संकटावर नियंत्रण म्हणून नवे उपाय सुरू केले",
-    "what": "पाकिस्तान सरकारने गव्हाच्या संकटावर नियंत्रण म्हणून नवे उपाय सुरू केले आहेत.",
-    "why": "बातमीत कारण नाही",
-    "effect": "गव्हाची किंमत वाढू शकते कारण सरकारने गव्हाच्या संकटावर नियंत्रण म्हणून नवे उपाय सुरू केले आहेत."
-   },
-   "auto": true,
-   "addedAt": "2026-11-22T13:24:28.933Z"
   }
  ],
  "seen": [
@@ -4925,8 +4925,14 @@
   "a-9ff7e1922711",
   "a-d4a348aa0150",
   "a-86b2e7db07c1",
-  "a-25c83f320f3d"
+  "a-25c83f320f3d",
+  "a-1601839178f2",
+  "a-1f52a7286d57",
+  "a-cc81c92a1843",
+  "a-0b7cae38fcd4",
+  "a-a0d8a35ef937",
+  "a-c268e270e43d"
  ],
- "updated": "2026-11-29T01:43:09.409Z",
+ "updated": "2026-11-29T07:43:10.286Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
