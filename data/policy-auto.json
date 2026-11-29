@@ -1,6 +1,37 @@
 {
  "items": [
   {
+   "id": "a-eaf88f4769c5",
+   "date": "2026-11-29",
+   "crops": [
+    "wheat"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "4.40 lakh tonnes",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYWRtaFFCVURWZFVFVDNDYlRxcVRGZG92b1hOUWUtd1VHaFFZcFNFeERnVVR3UjRZWGtfLVB6ZDBZbHZxcHJGMWtERTMwbWltaVZFS0p2TGozcDI0NHNNLVVQTVJndmNSdnNQVXE5UUg2ODYtY0hVdnZXcGxFTk1QcXJFS2VjX1piRkpLSzhpNWZXQzdVLWxVWVJjc0F5QXd5TV8tUVR1RUdna1RPNmZVR1JOMVN0UDBKYl9samZUMThPc29aRTFHZ2Fqamd4eGVnNXZ1ZA?oc=5",
+   "source_name": "The Daily Star",
+   "headline": "Govt approves tariffs for Payra, Rampal power plants, clears 4.40 lakh tonnes of US wheat imports - The Daily Star",
+   "hi": {
+    "title": "सरकार ने पायरा और रामपाल पावर प्लांट के लिए टैरिफ को मंजूरी दी, 4.40 लाख टन अमेरिकी गेहूं के आयात को स्वीकृति दी",
+    "what": "सरकार ने पायरा और रामपाल पावर प्लांट के लिए टैरिफ को मंजूरी दी है और 4.40 लाख टन अमेरिकी गेहूं के आयात को स्वीकृति दी है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "गेहूं के आयात से देश में गेहूं की उपलब्धता बढ़ेगी, जिससे गेहूं के दाम गिर सकते हैं।"
+   },
+   "mr": {
+    "title": "सरकारने पायरा आणि रामपाल पॉवर प्लांटसाठी टॅरिफला मान्यता दिली, ४.४० लाख टन अमेरिकन गव्हाच्या आयातीला मान्यता दिली",
+    "what": "सरकारने पायरा आणि रामपाल पॉवर प्लांटसाठी टॅरिफला मान्यता दिली आहे आणि ४.४० लाख टन अमेरिकन गव्हाच्या आयातीला मान्यता दिली आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "गव्हाच्या आयातीमुळे देशात गव्हाची उपलब्धता वाढेल, ज्यामुळे गव्हाच्या भावात घट होऊ शकते."
+   },
+   "auto": true,
+   "addedAt": "2026-11-29T19:23:51.472Z"
+  },
+  {
    "id": "a-cc81c92a1843",
    "date": "2026-11-29",
    "crops": [
@@ -61,6 +92,68 @@
    },
    "auto": true,
    "addedAt": "2026-11-29T07:42:17.642Z"
+  },
+  {
+   "id": "a-062840ed991b",
+   "date": "2026-11-28",
+   "crops": [
+    "rice"
+   ],
+   "type": "policy",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPY3FpRDJTOG5kTDZKYmsyZTRnbjdIRk1kU3ZBYXRCUEMwSGJ5akxROXJBY0pQSE9UcUVuSThaY0Z5eFFtOW8zYkItR3JJY0lnWFJyOEZ4WkJOWXBGSjJCQWlwYW9UdGdqdnRCMTBHRzJWU2hBYkFPak1jam00QVBqRFNRVXlSRDA?oc=5",
+   "source_name": "Indian Rice Exporters Federation",
+   "headline": "IREF Raises Concern Over Calls for Broken Rice Export Restrictions, Says Trade Bodies Must Protect Exporters’ Interests - Indian Rice Exporters Federation",
+   "hi": {
+    "title": "भारतीय चावल निर्यात संघ ने टूटे हुए चावल के निर्यात पर प्रतिबंध की मांग पर चिंता व्यक्त की",
+    "what": "भारतीय चावल निर्यात संघ (आईआरईएफ) ने टूटे हुए चावल के निर्यात पर प्रतिबंध की मांग पर चिंता व्यक्त की है। संघ का कहना है कि व्यापारिक संगठनों को निर्यातकों के हितों की रक्षा करनी चाहिए।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "निर्यात पर प्रतिबंध लगने से देश में चावल की मात्रा बढ़ सकती है, जिससे किसानों को मिलने वाला मूल्य गिर सकता है।"
+   },
+   "mr": {
+    "title": "भारतीय चावल निर्यात संघाने तोडलेल्या तांदूळावर निर्यात नियंत्रणांवर चिंता व्यक्त केली",
+    "what": "भारतीय चावल निर्यात संघाने (आईआरईएफ) तोडलेल्या तांदूळावर निर्यात नियंत्रणांवर चिंता व्यक्त केली आहे. संघाचे म्हणणे आहे की व्यापारी संघटनांनी निर्यातदारांच्या हिताचे रक्षण करावे. ",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "निर्यातवर नियंत्रण आल्यास देशात तांदूळचे प्रमाण वाढू शकते, ज्यामुळे शेतकऱ्यांना मिळणारा मूल्य घटू शकतो."
+   },
+   "auto": true,
+   "addedAt": "2026-11-29T19:24:04.852Z"
+  },
+  {
+   "id": "a-cee7be443cb7",
+   "date": "2026-11-28",
+   "crops": [
+    "wheat"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "2.5m",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1CeWdfNHZEV050R1hPaDJGRzdVeC1UcmU0VWpiclFDV2Nibml5cENXZEJOT3ZtZUk5SV80?oc=5",
+   "source_name": "Howl.Link",
+   "headline": "Why Is Pakistan Importing Wheat? Cap Now 2.5m Tonnes – The Pakistan Daily - Howl.Link",
+   "hi": {
+    "title": "पाकिस्तान 2.5 मिलियन टन गेहूं का आयात कर रहा है",
+    "what": "पाकिस्तान गेहूं का आयात कर रहा है और आयात की सीमा 2.5 मिलियन टन है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "भारतीय किसानों के लिए गेहूं का भाव गिर सकता है क्योंकि पाकिस्तान के आयात से दुनिया में गेहूं की आपूर्ति बढ़ जाएगी।"
+   },
+   "mr": {
+    "title": "पाकिस्तानने २.५ मिलियन टन गव्हाचा आयात केला",
+    "what": "पाकिस्तानने गव्हाचा आयात केला आहे आणि आयातीची मर्यादा २.५ मिलियन टन आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "पाकिस्तानच्या आयातमुळे जगभरात गव्हाचा पुरवठा वाढेल, त्यामुळे भारतीय शेतकऱ्यांसाठी गव्हाची किंमत कमी होऊ शकते."
+   },
+   "auto": true,
+   "addedAt": "2026-11-29T19:23:38.944Z"
   },
   {
    "id": "a-7a8a1787623f",
@@ -374,6 +467,37 @@
    },
    "auto": true,
    "addedAt": "2026-11-28T07:41:08.316Z"
+  },
+  {
+   "id": "a-16fa45188373",
+   "date": "2026-11-27",
+   "crops": [
+    "rice"
+   ],
+   "type": "export",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "15,000 tonnes",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTThoVngwR2tEMEVoeUZZVDZ6Q1FDTlNjdUNldHRRRkFqbzNsem45djZiMThhQi1uT2taWUtzbWU5ZHVPeFNBVVJXSEtsS3BOdkJJVjdOcmRsbFNyOVRIQk9abEJ4SEN6M2VqWksyTzRwczdKWEdMWFg4OXVXVnZNYXFB?oc=5",
+   "source_name": "24NewsHD",
+   "headline": "Pakistan to export 15,000 tonnes of rice to Kenya - 24NewsHD",
+   "hi": {
+    "title": "पाकिस्तान केन्या को 15,000 टन चावल निर्यात करेगा",
+    "what": "पाकिस्तान केन्या को 15,000 टन चावल निर्यात करने जा रहा है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "चावल की निर्यात से देश में चावल की कमी हो सकती है, जिससे किसानों को चावल का भाव बढ़ सकता है।"
+   },
+   "mr": {
+    "title": "पाकिस्तान केनियाला १५,००० टन तांदूळ निर्यात करणार",
+    "what": "पाकिस्तान केनियाला १५,००० टन तांदूळ निर्यात करणार आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "तांदूळ निर्यातीमुळे देशात तांदूळ कमी होऊ शकतो, ज्यामुळे शेतकऱ्यांना तांदूळची किंमत वाढू शकते."
+   },
+   "auto": true,
+   "addedAt": "2026-11-29T19:24:48.073Z"
   },
   {
    "id": "a-ea002d76ed6d",
@@ -4545,130 +4669,6 @@
    },
    "auto": true,
    "addedAt": "2026-11-23T13:47:19.171Z"
-  },
-  {
-   "id": "a-c129fffc718c",
-   "date": "2026-11-22",
-   "crops": [
-    "wheat"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVUlNa1NraGVRS1dIeU1SVE9FNnY0aUZtRlpzRzlaZ1pfejQ5QkNlREI5bDhIdGZpNVQ5dVNxbllvM3ozckdiSG5uVU12TWF5NzF4X1V3N2xERmtjRDJFZ0UzbUpIRGVreGNpZnlybVpEZUZQeE9CR3Z1UlZldXNQN1EzaFBFYW1v0gGOAUFVX3lxTFBqSGhRLThDVW5xZWl0RmFfMkZzWVk0NnhHcmNpR0pCM0dHdWVWajNKU21PTFVuN0VNTXJkSHJOdWRJMTFRQTBoWkQ1b1Y5elZyNUc1TDFMNFZjcWxZc0lodVl6SW1VRWhhZnBZWElYOHRodWJERDZFVG4zU0RuWWV0elFVSnotTG9MdTUybGc?oc=5",
-   "source_name": "ProPakistani",
-   "headline": "Ex-Finance Minister Reveals Govt’s Wheat Import Plan - ProPakistani",
-   "hi": {
-    "title": "पूर्व वित्त मंत्री ने सरकार की गेहूं आयात योजना का खुलासा किया",
-    "what": "पूर्व वित्त मंत्री ने बताया कि सरकार गेहूं आयात करने की योजना बना रही है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "गेहूं की आयात से देश में गेहूं की अधिकता हो सकती है, जिससे किसानों को गेहूं का दाम कम मिल सकता है।"
-   },
-   "mr": {
-    "title": "माजी अर्थमंत्र्यांनी सरकारच्या गव्हाच्या आयात योजनेचे खुलासा केले",
-    "what": "माजी अर्थमंत्र्यांनी सांगितले की सरकार गव्हाच्या आयातीची योजना तयार करण्याचा विचार करत आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "गव्हाच्या आयातीमुळे देशात गव्हाची अधिकता होऊ शकते, ज्यामुळे शेतकऱ्यांना गव्हाचे भाव कमी मिळू शकतात."
-   },
-   "auto": true,
-   "addedAt": "2026-11-23T08:00:00.131Z"
-  },
-  {
-   "id": "a-ff4c8fa8bfb3",
-   "date": "2026-11-22",
-   "crops": [
-    "rice"
-   ],
-   "type": "policy",
-   "dir": "pos",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeF8taUVzcFVVLV96cGtJSUVmMUktUkhZTGN0dm1PUVZQNE9kYlhvTU45eGR5Q1h1WklBaHpsSzdRN2JvaEplQ0dPOVQ3bkJkdnNLaC10dkZ4YUVWYUtyNjhMMDNYMUhVTFA0a3BMRERKV3pXQ3VyQkY2Yk4tN0dRVEFLM2NTc1F0?oc=5",
-   "source_name": "JournalArta",
-   "headline": "India weighs export curbs on non-Basmati rice - JournalArta",
-   "hi": {
-    "title": "भारत नॉन-बासमती चावल पर निर्यात प्रतिबंध पर विचार कर रहा है",
-    "what": "भारत नॉन-बासमती चावल के निर्यात पर प्रतिबंध लगाने पर विचार कर रहा है। यह फैसला देश में चावल की उपलब्धता और कीमतों को नियंत्रित करने के लिए किया जा सकता है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "निर्यात प्रतिबंध लगने से देश में चावल की उपलब्धता बढ़ सकती है, जिससे कीमतें नियंत्रित हो सकती हैं और किसानों को फायदा हो सकता है।"
-   },
-   "mr": {
-    "title": "भारत नॉन-बासमती तांदूळवर निर्यात नियंत्रण विचार करत आहे",
-    "what": "भारत नॉन-बासमती तांदूळच्या निर्यातवर नियंत्रण आणण्याबाबत विचार करत आहे. हा निर्णय देशात तांदूळाच्या उपलब्धता आणि किमती नियंत्रित करण्यासाठी घेतला जाऊ शकतो.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "निर्यात नियंत्रण लागू झाल्यास देशात तांदूळाच्या उपलब्धता वाढू शकते, ज्यामुळे किमती नियंत्रित होऊ शकतात आणि शेतकऱ्यांना फायदा होऊ शकतो."
-   },
-   "auto": true,
-   "addedAt": "2026-11-23T01:44:58.180Z"
-  },
-  {
-   "id": "a-4f314b542a8c",
-   "date": "2026-11-22",
-   "crops": [
-    "rice"
-   ],
-   "type": "policy",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBPcjMwaXBZbVhoTkRzMnJnSVhwTEtFQ0ZTQkpyTmJGRU1ETlRIUWVaYnF3dFBnR3hXX3NiZ3k0UUZIWVdtSXpaVUstemF6QWxEY3o3VnJ1RzVfNDlEdVVJaHRDRnJMTUR5eUNSdnprcjJfTXo2TEFB?oc=5",
-   "source_name": "Daijiworld",
-   "headline": "India weighs rice export duty to curb prices - Daijiworld",
-   "hi": {
-    "title": "भारत चावल निर्यात शुल्क लगाने पर विचार कर रहा है",
-    "what": "भारत चावल की कीमतों को नियंत्रित करने के लिए निर्यात शुल्क लगाने पर विचार कर रहा है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चावल की कीमतें गिर सकती हैं क्योंकि निर्यात शुल्क लगने से देश में चावल की मात्रा बढ़ जाएगी।"
-   },
-   "mr": {
-    "title": "भारत चावल निर्यात कर आकारणी करण्याचा विचार करत आहे",
-    "what": "भारत चावलाच्या किमती नियंत्रित करण्यासाठी निर्यात कर आकारणी करण्याचा विचार करत आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "चावलाच्या किमती कमी होऊ शकतात कारण निर्यात कर आकारणीमुळे देशात चावलाचे प्रमाण वाढेल।"
-   },
-   "auto": true,
-   "addedAt": "2026-11-23T01:44:46.074Z"
-  },
-  {
-   "id": "a-c9d4e8e5056c",
-   "date": "2026-11-22",
-   "crops": [
-    "rice"
-   ],
-   "type": "policy",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxON0oyMk5iQ2lnck1XcENFVjE3aU9pbDRfTndjMkVnMFd6VzV6Ym9ScWZBRkZ2aXI3am03Vl9SR1QxM192N3VQclAxMjFHeTBwb1lLcFRJclZPdmRCZDd4dW9iQ0NyMHdNbUFqZUVhcTNEN3lGN00zQTFTdC1PZWdPeExMeG9yZUdHQmZxR25WNzg?oc=5",
-   "source_name": "CMB News",
-   "headline": "India mulls non-basmati rice export duty and MEP to cool prices — CMB News - CMB News",
-   "hi": {
-    "title": "भारत नॉन-बासमती चावल पर निर्यात शुल्क और एमईपी लगाने पर विचार कर रहा है",
-    "what": "भारत सरकार नॉन-बासमती चावल पर निर्यात शुल्क और न्यूनतम निर्यात मूल्य (एमईपी) लगाने पर विचार कर रही है। इसका उद्देश्य चावल की कीमतों को नियंत्रित करना है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "निर्यात शुल्क और एमईपी लगाने से चावल की कीमतें गिर सकती हैं क्योंकि इससे निर्यात कम होगा और घरेलू बाजार में चावल की अधिक मात्रा उपलब्ध होगी।"
-   },
-   "mr": {
-    "title": "भारत नॉन-बासमती तांदूळवर निर्यात कर आणि एमईपी लागू करण्याबद्दल विचार करीत आहे",
-    "what": "भारत सरकार नॉन-बासमती तांदूळवर निर्यात कर आणि किमान निर्यात मूल्य (एमईपी) लागू करण्याबद्दल विचार करीत आहे. याचा उद्देश तांदूळाच्या किमती नियंत्रित करणे आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "निर्यात कर आणि एमईपी लागू केल्याने तांदूळाच्या किमती कमी होऊ शकतात कारण यामुळे निर्यात कमी होईल आणि देशांतर्गत बाजारपेठेत अधिक तांदूळ उपलब्ध होईल।"
-   },
-   "auto": true,
-   "addedAt": "2026-11-23T01:44:36.866Z"
   }
  ],
  "seen": [
@@ -4939,8 +4939,16 @@
   "a-b35f12faa796",
   "a-3d7727954012",
   "a-7a8a1787623f",
-  "a-ea002d76ed6d"
+  "a-ea002d76ed6d",
+  "a-87534cca45b3",
+  "a-51d0bda2da11",
+  "a-cee7be443cb7",
+  "a-eaf88f4769c5",
+  "a-062840ed991b",
+  "a-8ce440e06610",
+  "a-3b95f6ee1c82",
+  "a-16fa45188373"
  ],
- "updated": "2026-11-29T13:29:15.186Z",
+ "updated": "2026-11-29T19:24:52.080Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
