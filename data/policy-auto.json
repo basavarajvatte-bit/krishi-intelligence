@@ -63,6 +63,37 @@
    "addedAt": "2026-11-29T07:42:17.642Z"
   },
   {
+   "id": "a-7a8a1787623f",
+   "date": "2026-11-28",
+   "crops": [
+    "wheat"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "high",
+   "qty": "2.5mt",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOGhZeUxvcUVsMXNzY2pJdkZVMmNObExFX0NVRndfV3BPcURPRkhSUDZIUklaMjFBVmdqY2NTRldSVXdDa0thVmhQRWlWOWl5eS04cG5INjdKdVpGX2RuVEdoSUFqM0xTdWVURmI2Skx6RzB4T1BleHQ3bTJEbV8tRg?oc=5",
+   "source_name": "Investify",
+   "headline": "ECC raises wheat import to 2.5mt - Investify",
+   "hi": {
+    "title": "ईसीसी ने गेहूं का आयात 2.5 मिलियन टन तक बढ़ाया",
+    "what": "ईसीसी ने गेहूं का आयात 2.5 मिलियन टन तक बढ़ाया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "गेहूं के दाम गिरने की संभावना है क्योंकि देश में गेहूं की अधिक आपूर्ति होगी"
+   },
+   "mr": {
+    "title": "ईसीसीने गव्हाचा आयात २.५ मिलियन टनपर वाढवला",
+    "what": "ईसीसीने गव्हाचा आयात २.५ मिलियन टनपर वाढवला आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "गव्हाच्या भावात घट होण्याची शक्यता आहे कारण देशात गव्हाची अधिक पुरवठा होईल"
+   },
+   "auto": true,
+   "addedAt": "2026-11-29T13:29:01.602Z"
+  },
+  {
    "id": "a-c268e270e43d",
    "date": "2026-11-28",
    "crops": [
@@ -343,6 +374,68 @@
    },
    "auto": true,
    "addedAt": "2026-11-28T07:41:08.316Z"
+  },
+  {
+   "id": "a-ea002d76ed6d",
+   "date": "2026-11-27",
+   "crops": [
+    "rice"
+   ],
+   "type": "policy",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUkJyb0p4VWRZczNXX0dtV20zQmZZTVBzZ1JMaXI3SjZONTFkWTFGS1A4b2lkUEI4eEtPNHFEZzhkLTVlWFptUm5fN2RlX0RZWDR0UEhfTWJ4RS1BV1AybS00MWZnSmticnMwT2FGZm1DTnJPbjhkenJhbFNiTUs2MzhWZGhOSFhaVWdyaUlOUUFjZVdxYnNyS3BuUXBTUWxv?oc=5",
+   "source_name": "CMB News",
+   "headline": "Rice Price India, 27 Nov 2026: Export Duty Risk Clouds Outlook - CMB News",
+   "hi": {
+    "title": "चावल की कीमतें भारत में 27 नवंबर 2026: निर्यात शुल्क का जोखिम दृष्टिकोण को प्रभावित करता है",
+    "what": "भारत में चावल की कीमतों पर निर्यात शुल्क का जोखिम मंडरा रहा है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "चावल की कीमतें गिर सकती हैं क्योंकि निर्यात शुल्क के कारण देश में चावल की अधिक मात्रा रह जाएगी।"
+   },
+   "mr": {
+    "title": "भारतातील तांदूळाच्या किमती २७ नोव्हेंबर २०२६: निर्यात कर आकारणीचा धोका दृष्टीकोनाला घालवून देतो",
+    "what": "भारतात तांदूळाच्या किमतींवर निर्यात कर आकारणीचा धोका मंडळतो आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "तांदूळाच्या किमती खाली येऊ शकतात कारण निर्यात कर आकारणीमुळे देशात तांदूळाचे प्रमाण वाढेल."
+   },
+   "auto": true,
+   "addedAt": "2026-11-29T13:29:11.175Z"
+  },
+  {
+   "id": "a-de7c944cac56",
+   "date": "2026-11-27",
+   "crops": [
+    "soybean"
+   ],
+   "type": "export",
+   "dir": "pos",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAybEVQWEtsVGJTNGlHYlFzWC0wRUNNb0cwWGVzN1RHUmpFaVIzVjBJekV1cjJxVklzNUV6UzZnWmk4NW5CdVBYVGE1V0lnZGx6S2V2Yk9hR2U3VmRSS01v?oc=5",
+   "source_name": "Farm Progress",
+   "headline": "USDA Exports: Netherlands buy soybeans - Farm Progress",
+   "hi": {
+    "title": "USDA निर्यात: नीदरलैंड ने सोयाबीन खरीदे",
+    "what": "नीदरलैंड ने सोयाबीन खरीदे हैं। यह निर्यात की एक बड़ी डील है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "सोयाबीन के दाम बढ़ सकते हैं क्योंकि निर्यात से देश में सोयाबीन की मात्रा कम होगी।"
+   },
+   "mr": {
+    "title": "यूएसडीए निर्यात: नेदरलँड्सने सोयाबीन खरेदी केले",
+    "what": "नेदरलँड्सने सोयाबीन खरेदी केले आहे. ही निर्यातीची मोठी डील आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "सोयाबीनच्या दरात वाढ होऊ शकते कारण निर्यातीमुळे देशात सोयाबीनचे प्रमाण कमी होईल"
+   },
+   "auto": true,
+   "addedAt": "2026-11-29T13:28:26.999Z"
   },
   {
    "id": "a-86b2e7db07c1",
@@ -4576,99 +4669,6 @@
    },
    "auto": true,
    "addedAt": "2026-11-23T01:44:36.866Z"
-  },
-  {
-   "id": "a-541b0154c840",
-   "date": "2026-11-22",
-   "crops": [
-    "wheat"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "high",
-   "qty": "0.8MT",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNc1BnY203SkpLaXVOSG9IRVZ1WkhsWXFpVVlTZ2tLQlVDOEFubklLSkxtYUZJTkJvU0ptVy1xb0NfNmtFZ2JJN2FuR1RDQ0RFQmdjZDRwLXBJZllBSy1nZ205cFU4Qk9kQ1UwejdmU09OU3BsWFlacUZWU3ZLaGlWTkdR0gFWQVVfeXFMT1lrMWVpejE5NHE2RmdNdkgyY3dxNlBzMzFKeGxzTFh1Z0xKWV9rS2tMR2laVUNIUFBJb2tHVVMyV1RDMXRvVG5ma0J2YjFWdkZ6dzYyeEE?oc=5",
-   "source_name": "Business Recorder",
-   "headline": "TCP tenders for 0.8MT of wheat import - Business Recorder",
-   "hi": {
-    "title": "TCP 0.8 मिलियन टन गेहूं के आयात के लिए टेंडर जारी करता है",
-    "what": "पाकिस्तान के ट्रेडिंग कॉर्पोरेशन (TCP) ने 0.8 मिलियन टन गेहूं के आयात के लिए टेंडर जारी किया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "देश में गेहूं की अधिक आपूर्ति होने से कीमतें गिर सकती हैं"
-   },
-   "mr": {
-    "title": "टीसीपी ८ लाख मेट्रिक टन गव्हाच्या आयातीसाठी टेंडर जारी करतो",
-    "what": "पाकिस्तानच्या ट्रेडिंग कॉर्पोरेशनने (टीसीपी) ८ लाख मेट्रिक टन गव्हाच्या आयातीसाठी टेंडर जारी केला आहे.",
-    "why": "बातमीमध्ये कारण नमूद केलेले नाही",
-    "effect": "देशात गव्हाची अधिक पुरवठा होण्याने किंमती कमी होऊ शकतात"
-   },
-   "auto": true,
-   "addedAt": "2026-11-23T01:44:25.210Z"
-  },
-  {
-   "id": "a-54bef5564dc7",
-   "date": "2026-11-22",
-   "crops": [
-    "cotton"
-   ],
-   "type": "policy",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "till Dec",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZThKZVA0X2ZNcFhaM2w5YWgyMDlxZ0xxc2lmQmR0bXRJd0Y2T0liOG96bmEyQzE5VjRUQ1B6Y2VOc1JVSXVfeW1OaTRsRk9tVTh3MlJHWTk2YUpHWUFZMjhkSXpCY2tXeWVuS0dZMjUtaUlocEFFYWExSnB6X2RXT0FrSlR1WmhQSzRzX3pDRzhHNFlCc2fSAZYBQVVfeXFMT2U4SmVQNF9mTXBYWjNsOWFoMjA5cWdMcXNpZkJkdG10SXdGNk9JYjhvem5hMkMxOVY0VENQemNlTnNSVUl1X3ltTmk0bEZPbVU4dzJSR1k5NmFKR1lBWTI4ZEl6QmNrV3llbktHWTI1LWlJaHBBRWFhMUpwel9kV09Ba0pUdVpoUEs0c196Q0c4RzRZQnNn?oc=5",
-   "source_name": "MillenniumPost",
-   "headline": "Govt extends cotton import relief till Dec - MillenniumPost",
-   "hi": {
-    "title": "सरकार ने दिसंबर तक कपास आयात राहत बढ़ाई",
-    "what": "सरकार ने कपास आयात राहत को दिसंबर तक बढ़ा दिया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "कपास आयात राहत बढ़ाने से देश में कपास की उपलब्धता बढ़ेगी, जिससे किसानों को कम दाम मिल सकते हैं।"
-   },
-   "mr": {
-    "title": "शासनाने डिसेंबरपर्यंत कापूस आयात राहत वाढवली",
-    "what": "शासनाने कापूस आयात राहत डिसेंबरपर्यंत वाढवली आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "कापूस आयात राहत वाढल्यामुळे देशात कापूसची उपलब्धता वाढेल, ज्यामुळे शेतकऱ्यांना कमी दर मिळू शकतो."
-   },
-   "auto": true,
-   "addedAt": "2026-11-23T01:44:14.035Z"
-  },
-  {
-   "id": "a-f1c6211fb586",
-   "date": "2026-11-22",
-   "crops": [
-    "rice"
-   ],
-   "type": "export",
-   "dir": "pos",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeVphWkZQbUFFeWlnTElEcThSVm56QmoxVnBaUFhpVTVMM204WHQ2em5sZkVqMjdiRlloYU9rc1VmTlFOR0J3LVFJbnRGZFdWLXdzY1pZOGJ5RlZheDVERm45UjdZajVFdkEzZlFodmMyTEtCWGFqZzNHT19DaEJkTjNvOFplUmxJLUFnODBrZUtoWFnSAZoBQVVfeXFMUGwxSm9xUnplVF8wOXc4dUZrZ0pvQ0tpd05CNXRtRUJCbG1jLVhPZTV2d25WQmdUYy1GM2Q5MGphT3AxVVBYcHM4ZHl5Z2ZyMzhWVGdLTVpBVWxoZFpjSG5udFBaWDZBUkJLdEV6c0hXSzRVNldHR1YtU2RkUTd1UVJzdUhlVGxYSWNrODVYdlpWOTFPNlo2eWd5Zw?oc=5",
-   "source_name": "The Financial Express",
-   "headline": "Govt mulls curbs on rice exports - The Financial Express",
-   "hi": {
-    "title": "सरकार चावल निर्यात पर प्रतिबंध लगाने पर विचार कर रही है",
-    "what": "सरकार चावल निर्यात पर प्रतिबंध लगाने पर विचार कर रही है। यह फैसला अभी तक नहीं हुआ है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "अगर प्रतिबंध लगाया जाता है, तो चावल का भाव बढ़ने की संभावना है क्योंकि देश में चावल की मात्रा कम हो जाएगी।"
-   },
-   "mr": {
-    "title": "सरकार चावल निर्यात वर प्रतिबंध लागू करण्याबद्दल विचार करीत आहे",
-    "what": "सरकार चावल निर्यात वर प्रतिबंध लागू करण्याबद्दल विचार करीत आहे. हा निर्णय अद्याप घेतलेला नाही.",
-    "why": "बातमीमध्ये कारण नमूद केलेले नाही",
-    "effect": "जेव्हा प्रतिबंध लागू केले जातील, तेव्हा चावलाची किंमत वाढण्याची शक्यता आहे कारण देशात चावलाची प्रमाणात कमी होईल।"
-   },
-   "auto": true,
-   "addedAt": "2026-11-22T19:16:40.551Z"
   }
  ],
  "seen": [
@@ -4931,8 +4931,16 @@
   "a-cc81c92a1843",
   "a-0b7cae38fcd4",
   "a-a0d8a35ef937",
-  "a-c268e270e43d"
+  "a-c268e270e43d",
+  "a-aeb60cca8adc",
+  "a-6ab7dd45658a",
+  "a-de7c944cac56",
+  "a-0a014cf264d1",
+  "a-b35f12faa796",
+  "a-3d7727954012",
+  "a-7a8a1787623f",
+  "a-ea002d76ed6d"
  ],
- "updated": "2026-11-29T07:43:10.286Z",
+ "updated": "2026-11-29T13:29:15.186Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
