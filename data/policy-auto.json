@@ -1,6 +1,68 @@
 {
  "items": [
   {
+   "id": "a-6fdd1d1fcc2a",
+   "date": "2026-11-30",
+   "crops": [
+    "soybean"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZk4wRU91Z3ZoOHBCU3ZkTHlVeHNXUjVGMHBNa1dNcHBYUEZldENubkpxcVM5dTRxVjRrV19obmFxUDQ2YmNOMTlrX3hXQmUxMVBWSDFfbTczam1UUUU5aUkzQk5lTHU0V21hSzlpVEhmbm03VWFRc2RpUmRnck1oeHFGVjRGUVVlMUNyMnRBTldQOGtPZ3FlR3prWWtzVDh4b3Fpd1M0bDg?oc=5",
+   "source_name": "УкрАгроКонсалт",
+   "headline": "Indonesia plans to expand soybean acreage to reduce import dependence - УкрАгроКонсалт",
+   "hi": {
+    "title": "इंडोनेशिया सोयाबीन के आयात पर निर्भरता कम करने के लिए खेती का विस्तार करने की योजना बना रहा है",
+    "what": "इंडोनेशिया सोयाबीन के आयात पर निर्भरता कम करने के लिए खेती का विस्तार करने की योजना बना रहा है। यह देश में सोयाबीन का उत्पादन बढ़ाने के लिए किया जा रहा है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "इंडोनेशिया में सोयाबीन का उत्पादन बढ़ने से दुनिया में सोयाबीन की कीमतें कम हो सकती हैं, जिससे भारतीय किसानों को नुकसान हो सकता है।"
+   },
+   "mr": {
+    "title": "इंडोनेशिया सोयाबीन आयात अवलंबित्वा कमी करण्यासाठी शेती विस्तार करण्याची योजना करत आहे",
+    "what": "इंडोनेशिया सोयाबीन आयात अवलंबित्वा कमी करण्यासाठी शेती विस्तार करण्याची योजना करत आहे. हे देशात सोयाबीन उत्पादन वाढवण्यासाठी केले जात आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "इंडोनेशियामध्ये सोयाबीन उत्पादन वाढल्याने जगभरातील सोयाबीनच्या किमती कमी होऊ शकतात, ज्यामुळे भारतीय शेतकऱ्यांना नुकसान होऊ शकते."
+   },
+   "auto": true,
+   "addedAt": "2026-11-30T13:49:57.306Z"
+  },
+  {
+   "id": "a-16202ee20628",
+   "date": "2026-11-30",
+   "crops": [
+    "soybean"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "22 Million Tons",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNVNLQkhJYjF2WkZSdmFvWDAxMW9kcU5NN1dIVzl2QlU2RVdwTEdITjZ3a2FDOGNzbDVrVXFPZVJLZFNCZEx4bUNBdDF6MWNHLWp2WW9VU291OTV6bEFndHhic0hLVnpRUHBCeEpvLXpuQUNnVzBnbkFxaHhOVjlIQ0llWmRRZmU2OGwtY3lvRjRVeXZiYjYwVWFyYmxDbTA5OGRYVmZNTVA?oc=5",
+   "source_name": "AgroLatam",
+   "headline": "China's Soybean Purchases Near 22 Million Tons as Tariff Risks Persist - AgroLatam",
+   "hi": {
+    "title": "चीन की 22 मिलियन टन सोयाबीन खरीद के करीब पहुंची",
+    "what": "चीन ने लगभग 22 मिलियन टन सोयाबीन खरीदा है। टैरिफ जोखिम बने हुए हैं।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "सोयाबीन की कीमतें गिर सकती हैं क्योंकि चीन की खरीद से दुनिया में सोयाबीन की आपूर्ति बढ़ जाती है।"
+   },
+   "mr": {
+    "title": "चीनच्या २२ दशलक्ष टन सोयाबीन खरीदीच्या जवळपास",
+    "what": "चीनने सुमारे २२ दशलक्ष टन सोयाबीन खरीदले आहे. टॅरिफ जोखीम कायम आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "सोयाबीनच्या किमती कमी होऊ शकतात कारण चीनच्या खरेदीमुळे जगभरातील सोयाबीनचा पुरवठा वाढतो."
+   },
+   "auto": true,
+   "addedAt": "2026-11-30T13:49:43.397Z"
+  },
+  {
    "id": "a-f300d51f3ac6",
    "date": "2026-11-30",
    "crops": [
@@ -4605,68 +4667,6 @@
    },
    "auto": true,
    "addedAt": "2026-11-23T13:46:52.029Z"
-  },
-  {
-   "id": "a-64e89569ecb0",
-   "date": "2026-11-23",
-   "crops": [
-    "rice"
-   ],
-   "type": "export",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "0.35m tonnes",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1VQnFVWmdISDFYSTNuNkg5WFppeFJUMTRrSURhNElDYmxyTlFUdlpnVUxEQzdZUmZXQnpvZ3BfSEJHME82enpXXw?oc=5",
-   "source_name": "Dawn",
-   "headline": "Rice exports up by 0.35m tonnes in four months - Dawn",
-   "hi": {
-    "title": "चार महीनों में चावल निर्यात में 0.35 मिलियन टन की वृद्धि",
-    "what": "पाकिस्तान में चार महीनों में चावल निर्यात में 0.35 मिलियन टन की वृद्धि हुई है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चावल का निर्यात बढ़ने से देश में चावल की कमी हो सकती है, जिससे किसानों को चावल का भाव बढ़ सकता है।"
-   },
-   "mr": {
-    "title": "चार महिन्यांत तांदूळ निर्यात ०.३५ मिलियन टनने वाढले",
-    "what": "पाकिस्तानमध्ये चार महिन्यांत तांदूळ निर्यात ०.३५ मिलियन टनने वाढले आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "तांदूळ निर्यात वाढल्याने देशात तांदूळची कमी होऊ शकते, ज्यामुळे शेतकऱ्यांना तांदूळचा भाव वाढू शकतो."
-   },
-   "auto": true,
-   "addedAt": "2026-11-23T08:00:26.785Z"
-  },
-  {
-   "id": "a-2921e762bde8",
-   "date": "2026-11-23",
-   "crops": [
-    "rice"
-   ],
-   "type": "policy",
-   "dir": "pos",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVHI0STZQaTlKODJVOERCdllYZFVIMmVQNGdjRzdhNXJZRmRkLU80LWl6VEhxUHlybU5ETEJPVGxjQzFkRERyUTNFSEphNzktTmVTZEZHMFp2YUlac1h5TnUxY2N2NDZheExqejU5cmE3RlV5TG81dndOaldYWWJiQlNMdWhGWUdhMDlfb2NQTE9UOGQ3anEycG82dUtGVkU?oc=5",
-   "source_name": "CMB News",
-   "headline": "Indian Fine Rice Market Firm on Tight Paddy and Export Demand — CMB News - CMB News",
-   "hi": {
-    "title": "भारतीय फाइन राइस बाजार में तेजी",
-    "what": "भारतीय फाइन राइस बाजार में तेजी है क्योंकि पैडी की कमी और निर्यात मांग है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चावल का भाव बढ़ेगा क्योंकि पैडी की कमी और निर्यात मांग से बाजार में तेजी आती है।"
-   },
-   "mr": {
-    "title": "भारतीय फाइन तांदूळ बाजारात चढउतार",
-    "what": "भारतीय फाइन तांदूळ बाजारात चढउतार आहे कारण पाडी कमी आहे आणि निर्यात मागणी आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "तांदूळची किंमत वाढेल कारण पाडी कमी आणि निर्यात मागणीमुळे बाजारात चढउतार येतो."
-   },
-   "auto": true,
-   "addedAt": "2026-11-23T08:00:09.171Z"
   }
  ],
  "seen": [
@@ -4957,8 +4957,12 @@
   "a-e156b10ecdf1",
   "a-f481daf9fb0f",
   "a-b781966deb22",
-  "a-f300d51f3ac6"
+  "a-f300d51f3ac6",
+  "a-64fd956f27c1",
+  "a-0a47ff8ae0a1",
+  "a-16202ee20628",
+  "a-6fdd1d1fcc2a"
  ],
- "updated": "2026-11-30T08:06:06.004Z",
+ "updated": "2026-11-30T13:50:01.314Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
