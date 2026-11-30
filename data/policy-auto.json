@@ -1,6 +1,100 @@
 {
  "items": [
   {
+   "id": "a-b77b018944b1",
+   "date": "2026-11-30",
+   "crops": [
+    "sugar"
+   ],
+   "type": "policy",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "4000 quintals",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQjl6MjBDTWE4OFJfdzdFUVVvaFQtU0prVkZ5Ujd0SmtyX3diX080QXdqRUE5Q18wLXJJM1V5elFEaTN5Z1ZTd2gwUTRFTmE0ZVZweUwtWEhVS0VKTGk2VTZfUEtyUHhSM0ZPRlM0eGNVZGZfVFEyOVdWWWZmX09iQnc0WF93SWhKUXc?oc=5",
+   "source_name": "India Business Trade",
+   "headline": "Centre raises sugar stock limit to 4,000 quintals - India Business Trade",
+   "hi": {
+    "title": "केंद्र सरकार ने चीनी की स्टॉक सीमा 4000 क्विंटल तक बढ़ाई",
+    "what": "केंद्र सरकार ने चीनी की स्टॉक सीमा 4000 क्विंटल तक बढ़ा दी है। इसका मतलब है कि अब चीनी व्यापारी और उत्पादक 4000 क्विंटल चीनी का स्टॉक रख सकते हैं।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "चीनी की स्टॉक सीमा बढ़ने से बाजार में चीनी की अधिक मात्रा आ जाएगी, जिससे चीनी के दाम गिर सकते हैं।"
+   },
+   "mr": {
+    "title": "केंद्र सरकारने साखळी मर्यादा ४,००० क्विंटलपर्यंत वाढवली",
+    "what": "केंद्र सरकारने साखळी मर्यादा ४,००० क्विंटलपर्यंत वाढवली आहे. याचा अर्थ असा की आता साखळी व्यापारी आणि उत्पादक ४,००० क्विंटल साखळी साठा ठेवू शकतात.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "साखळी साठा मर्यादा वाढल्याने बाजारात साखळीचे प्रमाण वाढेल, ज्यामुळे साखळीची किंमत कमी होऊ शकते."
+   },
+   "auto": true,
+   "addedAt": "2026-11-30T19:33:09.993Z"
+  },
+  {
+   "id": "a-7f3f012cf54e",
+   "date": "2026-11-30",
+   "crops": [
+    "soybean"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTWdiOV92LTl4OVNCX2pNVHAwRWF0ZVVzalhfS0NBRGFGNFZMT3FTUTJaNy10WFF1VjJlMVZabkZhTUV1YXdJOGVZMUZJYUJQblBjdVpRd3B0MzFBLWE0ZHp0UGRnUmtqMTVVcWVyZXp5WnhqTWhHYjQzX1Y4RHBldEYtLTVVeFBMZFZZYVowNGdoc19sOUJ2TWNWcng1Q1k3eWNyeFRmeWZQR2wyWmR3?oc=5",
+   "source_name": "електронна зернова біржа України",
+   "headline": "Egypt increases soybean oil exports and displaces Ukraine in the EU market - електронна зернова біржа України",
+   "hi": {
+    "title": "मिस्र ने सोयाबीन तेल का निर्यात बढ़ाया और यूरोपीय संघ में यूक्रेन को पीछे छोड़ दिया",
+    "what": "मिस्र ने सोयाबीन तेल का निर्यात बढ़ाया है और यूरोपीय संघ में यूक्रेन को पीछे छोड़ दिया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "इसका भारतीय सोयाबीन किसानों पर नकारात्मक प्रभाव पड़ सकता है क्योंकि दुनिया में सोयाबीन तेल की अधिक आपूर्ति होने से इसकी कीमतें कम हो सकती हैं।"
+   },
+   "mr": {
+    "title": "मिस्रने सोयाबीन तेल निर्यात वाढवले आणि युरोपीयन संघात युक्रेनला मागे टाकले",
+    "what": "मिस्रने सोयाबीन तेल निर्यात वाढवले आहे आणि युरोपीयन संघात युक्रेनला मागे टाकले आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "याचा भारतीय सोयाबीन शेतकऱ्यांवर नकारात्मक परिणाम होऊ शकतो कारण जगात सोयाबीन तेलाचा पुरवठा वाढल्याने त्याच्या किमती कमी होऊ शकतात."
+   },
+   "auto": true,
+   "addedAt": "2026-11-30T19:32:34.358Z"
+  },
+  {
+   "id": "a-f1585bc48ac2",
+   "date": "2026-11-30",
+   "crops": [
+    "onion",
+    "other"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "$4.75 million",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd2ljaVVUN2tpaTFtWk1tQ3hCaUxVT0ZwcWRPUXZUbF9mSGVzOTZsbnc1UTgza0RIRFloQmRCWDdSZ1lVVDA3c09sbnAtZHhPVkxXaS1pRU5aM3B5czNIVU1ISUNTcU5FSGlfaEdXcHhNQlBxWG01UkZZczhlUFFzVGpNMzk2eHdwbm5SUGFkS3RFZTRpd01FdENvNWFwQVZCUTY5QWVVZDZBRm1yVE1SWG1n?oc=5",
+   "source_name": "FreshPlaza",
+   "headline": "Kyrgyzstan increases onion and garlic exports to $4.75 million - FreshPlaza",
+   "hi": {
+    "title": "किर्गिस्तान ने प्याज और लहसुन का निर्यात बढ़ाया",
+    "what": "किर्गिस्तान ने प्याज और लहसुन का निर्यात बढ़ाकर $4.75 मिलियन कर दिया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "किर्गिस्तान से प्याज और लहसुन का निर्यात बढ़ने से भारतीय किसानों को नुकसान हो सकता है, क्योंकि दुनिया में प्याज और लहसुन की अधिक आपूर्ति होगी जिससे उनके दाम गिर सकते हैं।"
+   },
+   "mr": {
+    "title": "किर्गिस्तान प्याज व लसूण निर्यात वाढवितो",
+    "what": "किर्गिस्तानने प्याज व लसूण निर्यात वाढवून $४.७५ मिलियन केले आहे.",
+    "why": "बातमीत कारण नाही सांगितले",
+    "effect": "किर्गिस्तानने प्याज व लसूण निर्यात वाढवल्यामुळे भारतीय शेतकऱ्यांना नुकसान होऊ शकते, कारण जगात प्याज व लसूणचा पुरवठा वाढेल ज्यामुळे त्यांच्या भावात घट होऊ शकते।"
+   },
+   "auto": true,
+   "addedAt": "2026-11-30T19:32:01.024Z"
+  },
+  {
    "id": "a-6fdd1d1fcc2a",
    "date": "2026-11-30",
    "crops": [
@@ -310,6 +404,37 @@
    },
    "auto": true,
    "addedAt": "2026-11-29T07:42:17.642Z"
+  },
+  {
+   "id": "a-5c8bb10c9dfe",
+   "date": "2026-11-28",
+   "crops": [
+    "wheat"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "high",
+   "qty": "2.5 million tonnes",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeVBIWFpPTGtKR1FLTXNKcHRwNkpFbVVPbTVmbHJtb3BablFNYndZaHJralN2Q2pWMXhucjBNVlcwQnVfZGZjMElvbW1RM3lhbFZHLVRmazdsNUpwQnpxTnlOa1k3TmwxbVNRTmIyTzRrS0N6SVROYWlqdDRKTGhra3dabmpnWlRRYnpsOVhNcF9TY3VjT3BmbE1WZDhBaVhmWW1sRmpON0NOdVpENnRYSkplazJLek5OUkE?oc=5",
+   "source_name": "Investify",
+   "headline": "As flour prices climb, ECC raises wheat import ceiling to 2.5 million tonnes - Investify",
+   "hi": {
+    "title": "गेहूं के दाम बढ़ने पर ईसीसी ने 2.5 मिलियन टन तक गेहूं के आयात की सीमा बढ़ाई",
+    "what": "गेहूं के दाम बढ़ने के कारण ईसीसी ने गेहूं के आयात की सीमा 2.5 मिलियन टन तक बढ़ा दी है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "गेहूं के आयात की सीमा बढ़ने से देश में गेहूं की अधिक आपूर्ति होगी, जिससे गेहूं के दाम गिर सकते हैं।"
+   },
+   "mr": {
+    "title": "गव्हाच्या किमती वाढल्याने ईसीसीने २.५ मिलियन टनपर्यंत गव्हाच्या आयातची मर्यादा वाढवली",
+    "what": "गव्हाच्या किमती वाढल्याने ईसीसीने गव्हाच्या आयातची मर्यादा २.५ मिलियन टनपर्यंत वाढवली आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "गव्हाच्या आयातची मर्यादा वाढल्याने देशात गव्हाची अधिक पुरवठा होईल, ज्यामुळे गव्हाच्या किमती कमी होऊ शकतात."
+   },
+   "auto": true,
+   "addedAt": "2026-11-30T19:33:20.335Z"
   },
   {
    "id": "a-a74ccdc4e790",
@@ -4543,130 +4668,6 @@
    },
    "auto": true,
    "addedAt": "2026-11-23T13:48:07.985Z"
-  },
-  {
-   "id": "a-7032f9f42c94",
-   "date": "2026-11-23",
-   "crops": [
-    "wheat"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "high",
-   "qty": "800,000 tonnes",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZGFlSjVwb2VFVWpJbm5BZHgwLXZZektDZTlvWFhFUFExcXVIOWdVd3ExNzdqdHFOUnFLY1VhZE5HTEh1LUtTVWdfS3N6MVZQU21MVmh1WFpSZkp0ZVRMZDVNeUNBem5hR2ZydHh1c0RSS3NjeXlsTTNydER5cWhzWWg4MUdIZjNNSTlzT3FNMVpDMXM?oc=5",
-   "source_name": "Daily Times",
-   "headline": "Pakistan invites bids to import 800,000 tonnes of wheat - Daily Times",
-   "hi": {
-    "title": "पाकिस्तान ८ लाख टन गेहूं के आयात के लिए बोली आमंत्रित करता है",
-    "what": "पाकिस्तान ने ८ लाख टन गेहूं के आयात के लिए बोली आमंत्रित की है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "भारतीय किसानों के लिए गेहूं का भाव गिरने का दबाव हो सकता है क्योंकि पाकिस्तान के आयात से दुनिया में गेहूं की आपूर्ति बढ़ेगी।"
-   },
-   "mr": {
-    "title": "पाकिस्तान ८ लाख टन गहू आयात करण्यासाठी बोली आमंत्रित करतो",
-    "what": "पाकिस्तानने ८ लाख टन गहू आयात करण्यासाठी बोली आमंत्रित केली आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "भारतीय शेतकऱ्यांसाठी गहू च्या भावात घट होण्याचा दबाव असू शकतो कारण पाकिस्तानच्या आयातमुळे जगभरातील गहू पुरवठा वाढेल."
-   },
-   "auto": true,
-   "addedAt": "2026-11-23T13:47:52.971Z"
-  },
-  {
-   "id": "a-942cfeb8dc56",
-   "date": "2026-11-23",
-   "crops": [
-    "cotton"
-   ],
-   "type": "policy",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "31st December",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRmhnUG5JbWhlczNCQXRXSGFlVmVUd3Z4TjhKV1puX3BMS2daclExYzVpRVpCcmw2U0FLeFJSeHVjcWZLRHJCZHo2QmxBX18yMWZsejF6amljMlJZRk9OUGUyTUo4NDhqeUtKdjRIakJNTHNpcktVc2VDb3RyV3VZT3FqN01VbzJpNm5wZXkxa1VyUTlORm1WVHRvdnBYcHRZeTVZS2dGeDZzZlVsb2UtTE1wcEI5NndndDRmMw?oc=5",
-   "source_name": "Apparel Resources",
-   "headline": "India extends cotton import duty exemption until 31st December - Apparel Resources",
-   "hi": {
-    "title": "भारत ने 31 दिसंबर तक कॉटन आयात पर शुल्क छूट बढ़ा दी",
-    "what": "भारत ने 31 दिसंबर तक कॉटन आयात पर शुल्क छूट बढ़ा दी है। यह निर्णय कॉटन आयातकों के लिए लाभकारी हो सकता है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "कॉटन की आयात बढ़ने से इसकी कीमतें गिर सकती हैं क्योंकि देश में कॉटन की अधिक उपलब्धता होगी"
-   },
-   "mr": {
-    "title": "भारताने ३१ डिसेंबरपर्यंत कापड आयातवर करात्मक छूट वाढवली",
-    "what": "भारताने ३१ डिसेंबरपर्यंत कापड आयातवर करात्मक छूट वाढवली आहे. हा निर्णय कापड आयातदारांसाठी फायदेशीर ठरू शकतो.",
-    "why": "बातमीमध्ये कारण नमूद केलेले नाही",
-    "effect": "कापड आयात वाढल्याने त्याच्या किमती कमी होऊ शकतात कारण देशात कापडाची अधिक उपलब्धता असेल"
-   },
-   "auto": true,
-   "addedAt": "2026-11-23T13:47:40.274Z"
-  },
-  {
-   "id": "a-415d07974260",
-   "date": "2026-11-23",
-   "crops": [
-    "soybean"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "7%",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZnRrOTZzNFpabnRtSFcwWldyOXJBU1VNQmk1UTNjaWRvVTFPdURseDFnX3FFaGJxYm5FcFR6UjZMTEZZYVZlc1hoTHZod1hxNE9mcmliN1lEY014Y0NJVldfckFpQXNQRmp6aGZGUnRxVlNLMlpacmVrRUZGbHVOTlBzSmx3MC1iQlZEbDhaUzNaY2FqY3MwOE9UYw?oc=5",
-   "source_name": "УкрАгроКонсалт",
-   "headline": "India’s soybean oil imports rise 7% in October to record high - УкрАгроКонсалт",
-   "hi": {
-    "title": "भारत में सोयाबीन तेल का आयात अक्टूबर में 7% बढ़कर रिकॉर्ड उच्च स्तर पर पहुंच गया",
-    "what": "भारत में सोयाबीन तेल का आयात अक्टूबर में 7% बढ़कर रिकॉर्ड उच्च स्तर पर पहुंच गया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "सोयाबीन तेल के आयात में वृद्धि से सोयाबीन किसानों को कम भाव मिल सकता है क्योंकि आयातित तेल सस्ता होता है।"
-   },
-   "mr": {
-    "title": "भारतात सोयाबीन तेल आयात ऑक्टोबरमध्ये ७% ने वाढून विक्रमी उच्चांक गाठला",
-    "what": "भारतात सोयाबीन तेल आयात ऑक्टोबरमध्ये ७% ने वाढून विक्रमी उच्चांक गाठला आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "सोयाबीन तेल आयात वाढल्यामुळे सोयाबीन शेतकऱ्यांना कमी भाव मिळू शकतो कारण आयातित तेल स्वस्त असते."
-   },
-   "auto": true,
-   "addedAt": "2026-11-23T13:47:29.685Z"
-  },
-  {
-   "id": "a-142d8c255904",
-   "date": "2026-11-23",
-   "crops": [
-    "sugar"
-   ],
-   "type": "export",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "high",
-   "priority": "high",
-   "qty": "until September 2026",
-   "official": true,
-   "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN0hDSEY1Ml9mQ3NPb2c1eDNrWEN0cVEtTzNhUU50b0xPZEdjeUdZU2kzWUUyVzJSYmZKQ2Jfc0k2Ml9lUEs4NHgyYno1UnFudC1wR3p2UmlwN2dEOGZkYkdXY0o3TGRHb0xBTjZ0a01zR2lobGxDbFc5bi1aeENVZklJby1BdlhGaHF1QUZmU1NQcmUteXVkUA?oc=5",
-   "source_name": "DD News",
-   "headline": "India bans sugar exports with immediate effect until September 2026 - DD News",
-   "hi": {
-    "title": "भारत ने चीनी निर्यात पर तत्काल प्रभाव से प्रतिबंध लगाया",
-    "what": "भारत ने चीनी निर्यात पर तत्काल प्रभाव से प्रतिबंध लगा दिया है, जो सितंबर 2026 तक लागू रहेगा।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चीनी की कीमतें बढ़ सकती हैं क्योंकि देश में चीनी की उपलब्धता बढ़ जाएगी"
-   },
-   "mr": {
-    "title": "भारताने साखर निर्यातवर तात्काळ परिणाम सितंबर 2026 पर्यंत बंदी आणली",
-    "what": "भारताने साखर निर्यातवर तात्काळ परिणाम सितंबर 2026 पर्यंत बंदी आणली आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "साखरच्या किमती वाढू शकतात कारण देशात साखरची उपलब्धता वाढेल"
-   },
-   "auto": true,
-   "addedAt": "2026-11-23T13:46:52.029Z"
   }
  ],
  "seen": [
@@ -4961,8 +4962,12 @@
   "a-64fd956f27c1",
   "a-0a47ff8ae0a1",
   "a-16202ee20628",
-  "a-6fdd1d1fcc2a"
+  "a-6fdd1d1fcc2a",
+  "a-f1585bc48ac2",
+  "a-7f3f012cf54e",
+  "a-b77b018944b1",
+  "a-5c8bb10c9dfe"
  ],
- "updated": "2026-11-30T13:50:01.314Z",
+ "updated": "2026-11-30T19:33:24.343Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
