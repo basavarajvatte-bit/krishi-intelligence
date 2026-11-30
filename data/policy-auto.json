@@ -1,6 +1,37 @@
 {
  "items": [
   {
+   "id": "a-b1f0b304701a",
+   "date": "2026-11-29",
+   "crops": [
+    "wheat"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "high",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc3JVbVZvMTVuOE51dlFIOWVldHBkR0R1YlF1LWNuR1BzYVBiWFhyLThvRXRPbFRTTmVSc0k2U1dqYUZjSGZ6emlJeWtlUXFVc2p3MlpXMHpxemRkWG9BYnNkRXhkWHRMMWtORWNGSkM3bWd2M2R0TlRGSHBxZjBBVjdCZGNZdC01UnF5dGo3dWzSAZgBQVVfeXFMT0ROcnBWVW1WdE9mRHJhZXRkT3NUWC10U3FqeWdNcWh2ZHFvdXlxWFVheVZ1aTJlcE14RGdkSnRGZmNOZEMyT3JBWHJtSHFMVFRaOGNMYzFzOVZPX19veUwwY1I5Q1hzTkN4cmtxNUJsYy1ITzMzSjBXRHNxWG90TE5Ob0o2YU5VRTRybWlLb25SU29qaWpSYWU?oc=5",
+   "source_name": "The Express Tribune",
+   "headline": "Govt signals more wheat imports amid rising prices - The Express Tribune",
+   "hi": {
+    "title": "सरकार ने गेहूं की बढ़ती कीमतों के बीच और आयात का संकेत दिया",
+    "what": "पाकिस्तान सरकार ने गेहूं की बढ़ती कीमतों के बीच और आयात का संकेत दिया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "गेहूं की कीमतें गिर सकती हैं क्योंकि आयात बढ़ने से बाजार में गेहूं की उपलब्धता बढ़ जाएगी।"
+   },
+   "mr": {
+    "title": "शासकीयने गव्हाच्या वाढत्या किमतींमध्ये अधिक आयातीचे संकेत दिले",
+    "what": "पाकिस्तान शासकीयने गव्हाच्या वाढत्या किमतींमध्ये अधिक आयातीचे संकेत दिले आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "गव्हाच्या किमती कमी होऊ शकतात कारण आयात वाढल्याने बाजारात गव्हाची उपलब्धता वाढेल."
+   },
+   "auto": true,
+   "addedAt": "2026-11-30T01:50:33.487Z"
+  },
+  {
    "id": "a-eaf88f4769c5",
    "date": "2026-11-29",
    "crops": [
@@ -92,6 +123,37 @@
    },
    "auto": true,
    "addedAt": "2026-11-29T07:42:17.642Z"
+  },
+  {
+   "id": "a-a74ccdc4e790",
+   "date": "2026-11-28",
+   "crops": [
+    "rice"
+   ],
+   "type": "policy",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "high",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQbmtVT0ZVamQtejhxeDlmb1NlNmgtdDVSMEZmTG1qZy1BT05tRXVjRnE2ZTB6U3JmbkNZSmRHTjE2VzE2S0k5ZTFlM0ZkUXMxb01DYjNLaW96dVd0NC1TVXl3VTlEYWdZQjFCMXRjRXBreXFEcFdKU3RTUQ?oc=5",
+   "source_name": "Indian Rice Exporters Federation",
+   "headline": "Top Rice News: India’s Rice Export Duty And Banning Of Toxic Pesticide - Indian Rice Exporters Federation",
+   "hi": {
+    "title": "भारत का चावल निर्यात शुल्क और जहरीले कीटनाशक पर प्रतिबंध",
+    "what": "भारत ने चावल निर्यात पर शुल्क लगाया है और जहरीले कीटनाशक पर प्रतिबंध लगाया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "चावल का निर्यात शुल्क बढ़ने से किसानों को चावल का दाम गिर सकता है क्योंकि देश में चावल की मात्रा बढ़ जाएगी।"
+   },
+   "mr": {
+    "title": "भारताच्या बासमती निर्यात वरची शुल्क आणि विषारी कीटनाशकावर बंदी",
+    "what": "भारताने बासमती निर्यात वर शुल्क आकारले आहे आणि विषारी कीटनाशकावर बंदी घातली आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "बासमती निर्यात वरची शुल्क वाढल्याने शेतकऱ्यांना बासमतीच्या भावात घट होऊ शकते कारण देशात बासमतीचे प्रमाण वाढेल।"
+   },
+   "auto": true,
+   "addedAt": "2026-11-30T01:50:47.390Z"
   },
   {
    "id": "a-062840ed991b",
@@ -4605,70 +4667,6 @@
    },
    "auto": true,
    "addedAt": "2026-11-24T01:42:31.739Z"
-  },
-  {
-   "id": "a-477f10e5a2d5",
-   "date": "2026-11-22",
-   "crops": [
-    "rice"
-   ],
-   "type": "export",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "20%",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTHBQckNNUTFJaUlfZDF3c1RvUmI0SFpoQ0d1UUMzc3NiaWRYcVJlOExzeHNfOFNXOXJsRmpzN2NFWnVZRDhaaUgxb1JUd1JlVDhhcGZqSk5BMi1xRXczaDBKbERGRk5ZSWstZHJGaG9fSFlMOGx6QTVacHBORllIRXBxWVpXVDk3M1UzNVpfSzVZd3ZRVnZFb1NRTDRvelZVYzV6R0c5Q3NOUQ?oc=5",
-   "source_name": "scanx.trade",
-   "headline": "India considers 20% export duty on rice to boost local supplies - scanx.trade",
-   "hi": {
-    "title": "भारत चावल पर 20% निर्यात शुल्क लगाने पर विचार कर रहा है",
-    "what": "भारत चावल पर 20% निर्यात शुल्क लगाने पर विचार कर रहा है ताकि स्थानीय आपूर्ति बढ़ाई जा सके।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चावल का निर्यात शुल्क बढ़ने से किसानों को कम भाव मिलेगा क्योंकि निर्यात पर बन लगने से देश में चावल की अधिक मात्रा रह जाएगी और इसकी कीमतें गिरेंगी।"
-   },
-   "mr": {
-    "title": "भारत चावलावर २०% निर्यात कर आकारणी करण्याबद्दल विचार करीत आहे",
-    "what": "भारत चावलावर २०% निर्यात कर आकारणी करण्याबद्दल विचार करीत आहे जेणेकरून स्थानिक पुरवठा वाढवला जाईल.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "चावलावर निर्यात कर वाढल्याने शेतकऱ्यांना कमी भाव मिळेल कारण निर्यातवर बंदी येत असल्याने देशात चावलाचे प्रमाण वाढेल आणि त्याच्या किंमती खाली येतील."
-   },
-   "auto": true,
-   "addedAt": "2026-11-23T19:27:18.819Z"
-  },
-  {
-   "id": "a-390ea3c7e5b0",
-   "date": "2026-11-22",
-   "crops": [
-    "tomato",
-    "other",
-    "onion"
-   ],
-   "type": "export",
-   "dir": "pos",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTVpXQXR6eHQtRjZqNkE0U3gzOEg4MFJWekRUZFFjQ2hDN0VjY3BVaWVralZCX2RJMkMtcm9rWUdrbjlFcnZNVmhja0w0a2pxNFdNaUVTNUltczQ5WmprNi1VbnlodjBqdXl4Q09PdTQ2cmR4RGVoVm9FQkEyOEZSOTU0OEF3Vm5LeVA5Tk9xd0ZCMlV5bjhnSFl4eWI?oc=5",
-   "source_name": "Apa.az",
-   "headline": "Iran bans tomato, potato and onion exports amid soaring food prices - Apa.az",
-   "hi": {
-    "title": "इरान ने टमाटर, आलू और प्याज के निर्यात पर प्रतिबंध लगाया",
-    "what": "इरान ने टमाटर, आलू और प्याज के निर्यात पर प्रतिबंध लगा दिया है। यह फैसला बढ़ती खाद्य कीमतों के बीच लिया गया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "इरान से इन फसलों का निर्यात कम होने से भारत में इनकी कीमतें बढ़ सकती हैं क्योंकि देश में कम माल होगा।"
-   },
-   "mr": {
-    "title": "इरानने टोमॅटो, बटाट्या आणि कांद्याच्या निर्यातवर निर्बंध लादले",
-    "what": "इरानने टोमॅटो, बटाट्या आणि कांद्याच्या निर्यातवर निर्बंध लादले आहेत. हा निर्णय वाढत्या अन्न किमतींमध्ये घेतला गेला आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "इरानच्या निर्यात कमी होण्यामुळे भारतात या पिकांच्या किमती वाढू शकतात कारण देशात कमी माल असेल।"
-   },
-   "auto": true,
-   "addedAt": "2026-11-23T13:47:19.171Z"
   }
  ],
  "seen": [
@@ -4947,8 +4945,16 @@
   "a-062840ed991b",
   "a-8ce440e06610",
   "a-3b95f6ee1c82",
-  "a-16fa45188373"
+  "a-16fa45188373",
+  "a-2855bf7de3de",
+  "a-f17e165b93be",
+  "a-d94ae4fabab8",
+  "a-b1f0b304701a",
+  "a-a74ccdc4e790",
+  "a-539b7f9017a7",
+  "a-d657fd36fd4c",
+  "a-2cd2373b2a67"
  ],
- "updated": "2026-11-29T19:24:52.080Z",
+ "updated": "2026-11-30T01:51:36.762Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
