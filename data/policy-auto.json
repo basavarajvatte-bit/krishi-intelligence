@@ -1,6 +1,130 @@
 {
  "items": [
   {
+   "id": "a-3d43a577bac9",
+   "date": "2026-12-02",
+   "crops": [
+    "rice"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "109%",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTnJYeHhCbVlRanJJc1hNWTRyZzNVeGJrOUxWTVRXNGIycXdnTTk5SjhoeUlkekJYeTJ6c3dxeXZKQm5TZlZzX3VJUVVhb1U0OW9pOVBjLTY2dmlqdlpoREVmd2JmSEpzQUItNjc0SUc3c3NTTU0zVjlaTFRDcEdPTzdKMXpRVEoyZWZvU1N4c1VZU05qeGdpdFRZOV9hTG9CUGhiOUxTbw?oc=5",
+   "source_name": "Spherical Insights",
+   "headline": "Thailand Expands Rice Export Markets as ASEAN Shipments Surge 109% - Spherical Insights",
+   "hi": {
+    "title": "थाईलैंड ने चावल निर्यात बाजारों का विस्तार किया क्योंकि एएसईएएन की खेप 109% बढ़ी",
+    "what": "थाईलैंड ने चावल निर्यात बाजारों का विस्तार किया है। एएसईएएन देशों में चावल की खेप 109% बढ़ी है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "भारतीय किसानों के लिए चावल का भाव गिरने का दबाव हो सकता है क्योंकि दुनिया में चावल की आपूर्ति बढ़ रही है।"
+   },
+   "mr": {
+    "title": "थायलंडने तांदूळ निर्यात बाजारपेठा विस्तारित केल्या जसे एएसईएएन शिपमेंट १०९% वाढले",
+    "what": "थायलंडने तांदूळ निर्यात बाजारपेठा विस्तारित केल्या आहेत. एएसईएएन देशांमध्ये तांदूळ शिपमेंट १०९% वाढले आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "भारतीय शेतकऱ्यांसाठी तांदूळची किंमत कमी होण्याचा दबाव असू शकतो कारण जगात तांदूळची पुरवठा वाढत आहे."
+   },
+   "auto": true,
+   "addedAt": "2026-12-02T15:14:07.512Z"
+  },
+  {
+   "id": "a-9e0ef63fbf8a",
+   "date": "2026-12-02",
+   "crops": [
+    "wheat"
+   ],
+   "type": "policy",
+   "dir": "neu",
+   "when": "short",
+   "conf": "low",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYmdMT180UGpnS2lpQmtRWUhydGZiM1Jxa3MzeVk3ZWJrTHpxZHBIaVZVbFpaTVJKSmtCNXVSWWJCd0xadmxOVF9UMzVicGI2LVdCb2RRdzlLZVotQlp4dmF1WkxHMG5lX1pLaWhJT2liOXMxN3E4QkVYcFF6cDFxVElRNENlMXlvdXBsQmRJN2lZcVFIb2lHdmZTekFKTXVF?oc=5",
+   "source_name": "UrduPoint",
+   "headline": "KP Food Department orders review of Pankot mill’s wheat quota records - UrduPoint",
+   "hi": {
+    "title": "KP खाद्य विभाग ने पंकोट मिल के गेहूं कोटा रिकॉर्ड की समीक्षा का आदेश दिया",
+    "what": "पाकिस्तान के खाद्य विभाग ने पंकोट मिल के गेहूं कोटा रिकॉर्ड की समीक्षा का आदेश दिया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "इस फैसले का गेहूं के दाम पर अभी कोई स्पष्ट असर नहीं होगा क्योंकि यह समीक्षा का मामला है।"
+   },
+   "mr": {
+    "title": "के.पी. अन्न विभागाने पंकोट मिलच्या गव्हाच्या कोटा रेकॉर्डची पुनरावृत्ती करण्याचे आदेश दिले",
+    "what": "पाकिस्तानच्या अन्न विभागाने पंकोट मिलच्या गव्हाच्या कोटा रेकॉर्डची पुनरावृत्ती करण्याचे आदेश दिले आहेत.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "या निर्णयाचा गव्हाच्या भावावर आता कोणताही स्पष्ट परिणाम होणार नाही कारण ही पुनरावृत्ती आहे."
+   },
+   "auto": true,
+   "addedAt": "2026-12-02T15:13:15.131Z"
+  },
+  {
+   "id": "a-42af9bc51883",
+   "date": "2026-12-02",
+   "crops": [
+    "wheat"
+   ],
+   "type": "policy",
+   "dir": "pos",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9Dd2ZnOXBHdGFxdi0zQXpVRmNBRS1LZS1nYS1jSTBQTTQtbzZzcHR6eXpTUEx3Y3paNGtMemM0TEJ4U2FFT2pNdQ?oc=5",
+   "source_name": "Dawn",
+   "headline": "PTI assails wheat import U-turn as govt defends policy - Dawn",
+   "hi": {
+    "title": "पाकिस्तान में गेहूं आयात पर नीति बदलने का सरकार का फैसला",
+    "what": "पाकिस्तान सरकार ने गेहूं आयात पर अपनी नीति बदली है, जिसका विपक्षी दल पीटीआई ने विरोध किया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "गेहूं आयात बढ़ने से देश में गेहूं की कीमतें गिर सकती हैं, जो किसानों के लिए नकारात्मक हो सकता है।"
+   },
+   "mr": {
+    "title": "पाकिस्तानात गव्हाच्या आयातवर धोरण बदलण्याचा सरकारचा निर्णय",
+    "what": "पाकिस्तान सरकारने गव्हाच्या आयातवर धोरण बदलले आहे, याचा विरोधी पक्ष पीटीआईने विरोध केला आहे.",
+    "why": "बातमीत कारण नाही सांगितले",
+    "effect": "गव्हाची आयात वाढल्याने देशात गव्हाच्या किमती कमी होऊ शकतात, जे शेतकऱ्यांसाठी नकारात्मक असू शकते."
+   },
+   "auto": true,
+   "addedAt": "2026-12-02T15:12:53.792Z"
+  },
+  {
+   "id": "a-99689d4320e0",
+   "date": "2026-12-01",
+   "crops": [
+    "wheat"
+   ],
+   "type": "policy",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "high",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Kam5JZnBiWGlsdERzNlZ6VlZkZnAxRG5ZMWdlVlJPOFczSVZEamR5TnhPcHpkOWM1ZEIxd2lNZkJuSWU1STBpcEVFWUdLbE810gFWQVVfeXFMUHBnZjJua211dzVDZjlwMnJVRktyZ0xCTE5ZYmFYQl9fTDdrdHozZHJ6bDBsX1d1MXR1Uk14M3pfNG0zU19EdEhGdlhVaV9pQkJNalU1NGc?oc=5",
+   "source_name": "Business Recorder",
+   "headline": "PTI assails govt over move to raise wheat import ceiling - Business Recorder",
+   "hi": {
+    "title": "सरकार के गेहूं आयात सीमा बढ़ाने के फैसले पर पीटीआई ने हमला किया",
+    "what": "पाकिस्तान तहरीक-ए-इंसाफ (पीटीआई) ने सरकार के गेहूं आयात सीमा बढ़ाने के फैसले पर हमला किया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "गेहूं की आयात सीमा बढ़ने से देश में गेहूं की अधिकता हो सकती है, जिससे गेहूं के दाम गिर सकते हैं।"
+   },
+   "mr": {
+    "title": "सरकारच्या गव्हाची आयात मर्यादा वाढवण्याच्या निर्णयावर पीटीआयने टीका केली",
+    "what": "पाकिस्तान तहरीक-ए-इंसाफ (पीटीआय) ने सरकारच्या गव्हाची आयात मर्यादा वाढवण्याच्या निर्णयावर टीका केली आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "गव्हाची आयात मर्यादा वाढल्याने देशात गव्हाचे प्रमाण वाढू शकते, ज्यामुळे गव्हाच्या भावात घट होऊ शकते।"
+   },
+   "auto": true,
+   "addedAt": "2026-12-02T15:13:04.843Z"
+  },
+  {
    "id": "a-ab862a594ec1",
    "date": "2026-12-01",
    "crops": [
@@ -4545,130 +4669,6 @@
    },
    "auto": true,
    "addedAt": "2026-11-24T01:43:14.568Z"
-  },
-  {
-   "id": "a-184e6fcb82e4",
-   "date": "2026-11-23",
-   "crops": [
-    "rice"
-   ],
-   "type": "policy",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQnJhblg1X3AzYXZ0anFEYXQ0SEdPOUduNjJiYTZLT2Vxc092a2s2clhmYktPZzVYRzdIX1l1QkhrQXU2WHdYX29QQXhPRzc2ek5ycVYxVWRIbTByaG9Wb3gxd0NIWkFYdG9FWUx2d3p4NjFEWDhjdTVxYnZGNk1xQnF4Ynl3N2lhbXNobzhCOXNUSVRDRHR0U2JmRjhsSjMxckdTRllvVUw0aC000gGsAUFVX3lxTE1CcmFuWDVfcDNhdnRqcURhdDRIR085R242MmJhNktPZXFzT3ZrazZyWGZiS09nNVhHN0hfWXVCSGtBdTZYd1hfb1BBeE9HNzZ6TnJxVjFVZEhtMHJob1ZveDF3Q0haQVh0b0VZTHZ3eng2MURYOGN1NXFidkY2TXFCcXhieXc3aWFtc2hvOEI5c1RJVENEdHRTYmZGOGxKMzFyR1NGWW9VTDRoLTQ?oc=5",
-   "source_name": "CNBC TV18",
-   "headline": "India is considering imposing export duties on certain rice varieties to improve their domestic supplies and m - CNBC TV18",
-   "hi": {
-    "title": "भारत चावल की घरेलू आपूर्ति में सुधार के लिए कुछ चावल किस्मों पर निर्यात शुल्क लगाने पर विचार कर रहा है",
-    "what": "भारत कुछ चावल किस्मों पर निर्यात शुल्क लगाने पर विचार कर रहा है। इसका उद्देश्य घरेलू आपूर्ति में सुधार करना है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चावल की घरेलू आपूर्ति में सुधार होने से किसानों को बेहतर मूल्य मिल सकता है क्योंकि देश में चावल की कमी होगी"
-   },
-   "mr": {
-    "title": "भारत चावलाच्या देशांतर्गत पुरवठ्यात सुधारणा करण्यासाठी काही चावल प्रजातींवर निर्यात कर आकारण्याचा विचार करत आहे",
-    "what": "भारत काही चावल प्रजातींवर निर्यात कर आकारण्याचा विचार करत आहे. याचा उद्देश देशांतर्गत पुरवठ्यात सुधारणा करणे आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "चावलाच्या देशांतर्गत पुरवठ्यात सुधारणा होण्याने शेतकऱ्यांना चांगले मूल्य मिळू शकते कारण देशात चावलाची कमी होईल"
-   },
-   "auto": true,
-   "addedAt": "2026-11-24T01:43:04.686Z"
-  },
-  {
-   "id": "a-ab361427d156",
-   "date": "2026-11-23",
-   "crops": [
-    "wheat"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "high",
-   "qty": "800,000 metric tons",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVVgxUzZMVTFpSF9hZXdPSm1DMi03QmgzTVZDR1doSU1qU2VUU3FONU82QVNRQl9lWW96V3B6UVdJMXc2TlgwN0ppOV95ekR5bE16d19wVmEwUFVjTGJZVVJLZkNBZGJzamVXQS1UMThnTHpyN1ZzVDhXbDlNZ2VMSVIwa1lSNVY3OFptOGxUeGJ2QXgydDJCdXdZR2dGWGNWV0lQZll1Y3BDQXVTaHfSAVZBVV95cUxPbjR5QkpzaTNuMmltQTUxXzJZbEFWOURwNk5pVVQ2c3VRNUVJTnAzbWJUcmlNakFGdU1aQ3NIQ1RSZ0JPMC1FQmpFOHlGRlpiSlBERHR3QQ?oc=5",
-   "source_name": "Dunya News",
-   "headline": "Pakistan issues third International tender to import 800,000 metric tons of wheat - Dunya News",
-   "hi": {
-    "title": "पाकिस्तान ने 8 लाख मीट्रिक टन गेहूं के आयात के लिए तीसरा अंतरराष्ट्रीय टेंडर जारी किया",
-    "what": "पाकिस्तान ने 8 लाख मीट्रिक टन गेहूं के आयात के लिए तीसरा अंतरराष्ट्रीय टेंडर जारी किया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "भारतीय किसानों के लिए गेहूं का भाव गिरने की संभावना है क्योंकि पाकिस्तान के आयात से दुनिया में गेहूं की आपूर्ति बढ़ेगी।"
-   },
-   "mr": {
-    "title": "पाकिस्तानने ८ लाख मेट्रिक टन गव्हाच्या आयातीसाठी तिसरी आंतरराष्ट्रीय तांत्रिक निविदा जारी केली",
-    "what": "पाकिस्तानने ८ लाख मेट्रिक टन गव्हाच्या आयातीसाठी तिसरी आंतरराष्ट्रीय तांत्रिक निविदा जारी केली आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "भारतीय शेतकऱ्यांसाठी गव्हाची किंमत कमी होण्याची शक्यता आहे कारण पाकिस्तानच्या आयातमुळे जगभरात गव्हाचा पुरवठा वाढेल."
-   },
-   "auto": true,
-   "addedAt": "2026-11-24T01:42:53.772Z"
-  },
-  {
-   "id": "a-6f6e2ca4aaa4",
-   "date": "2026-11-23",
-   "crops": [
-    "soybean"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPR19MYmxBSW1rVGFPbGZTOVcxVTFvNlBOR2VzbzU4Nm1ka0YyVXBjUVRlLTBrTXNHd3ByblJsb3NPQzJNVGpNQ3RrdU5qd2pVWFRBN0hoRUdjRDJ1SWVpVkFqSTlra1BQY09uYy1pUWZwNkVuOWZoQVhCRlRvQnlwZmVxZw?oc=5",
-   "source_name": "RFD-TV",
-   "headline": "China’s Soybean Slowdown Raises Concerns For U.S. Exports - RFD-TV",
-   "hi": {
-    "title": "चीन की सोयाबीन मांग में कमी से अमेरिकी निर्यात पर चिंता",
-    "what": "चीन की सोयाबीन मांग में कमी के कारण अमेरिकी निर्यात पर चिंता बढ़ रही है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "इसका अमेरिकी सोयाबीन किसानों के लिए भाव कम होने का दबाव हो सकता है, जो भारतीय सोयाबीन किसानों के लिए भी नकारात्मक हो सकता है।"
-   },
-   "mr": {
-    "title": "चीनच्या सोयाबीन मागणीतील घट कमी अमेरिकन निर्यातसाठी चिंता निर्माण करते",
-    "what": "चीनच्या सोयाबीन मागणीतील घट कमी अमेरिकन निर्यातसाठी चिंता निर्माण करते आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "याचा अमेरिकन सोयाबीन शेतकऱ्यांसाठी किंमत कमी होण्याचा दबाव होऊ शकतो, जे भारतीय सोयाबीन शेतकऱ्यांसाठी देखील नकारात्मक असू शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-11-24T01:42:42.696Z"
-  },
-  {
-   "id": "a-cd273e7151e1",
-   "date": "2026-11-23",
-   "crops": [
-    "rice"
-   ],
-   "type": "export",
-   "dir": "pos",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRnd0NW11NmREZHdKU2pSNjUtQTJZTi15NnRIQ3JIdlBfQkxsbmFaR1FKamFvLXFRUjZWSHNqekY4d1dzMGl4em1mMXlOY0VjQ2VPaG1jOVhhdTNfZkwyMzkxeDI2WDBKOEUxclJ4ZnJVV2xFaWpuRFM1T2M1WXFuSmVpUlMtZjV0RDN0SkdSa1FvRkYzWXE3MGhNWkQ5YUIxMDdF?oc=5",
-   "source_name": "Magzter",
-   "headline": "Centre mulls curbs on rice exports - Magzter",
-   "hi": {
-    "title": "केंद्र चावल निर्यात पर प्रतिबंध लगाने पर विचार कर रहा है",
-    "what": "केंद्र सरकार चावल निर्यात पर प्रतिबंध लगाने पर विचार कर रही है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चावल के दाम बढ़ सकते हैं क्योंकि देश में चावल की मात्रा कम हो जाएगी और मांग पूरी करने के लिए कम चावल होगा।"
-   },
-   "mr": {
-    "title": "केंद्र चावल निर्यात वर प्रतिबंध लागू करण्याबद्दल विचार करीत आहे",
-    "what": "केंद्र सरकार चावल निर्यात वर प्रतिबंध लागू करण्याबद्दल विचार करीत आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "चावलाच्या किमती वाढू शकतात कारण देशात चावलाची प्रमाण कमी होईल आणि मागणी पूर्ण करण्यासाठी कमी चावल असेल।"
-   },
-   "auto": true,
-   "addedAt": "2026-11-23T19:27:06.923Z"
   }
  ],
  "seen": [
@@ -4975,8 +4975,16 @@
   "a-be8636962dd4",
   "a-fca5f8e5230e",
   "a-ab862a594ec1",
-  "a-f4856cdb6a87"
+  "a-f4856cdb6a87",
+  "a-1009e241cbb8",
+  "a-6c0bf2b1c0ea",
+  "a-42af9bc51883",
+  "a-99689d4320e0",
+  "a-9e0ef63fbf8a",
+  "a-a07d65b0d36a",
+  "a-54f3755122fa",
+  "a-3d43a577bac9"
  ],
- "updated": "2026-12-01T16:19:42.811Z",
+ "updated": "2026-12-02T15:14:11.523Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
