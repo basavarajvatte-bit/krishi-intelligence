@@ -1,6 +1,192 @@
 {
  "items": [
   {
+   "id": "a-e552c76ae05b",
+   "date": "2026-12-03",
+   "crops": [
+    "other"
+   ],
+   "type": "import",
+   "dir": "pos",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdjZHN3VvLWYzWGp4bkFvY1hpcnA0bHJFTFd3bUxjM0lrajNndS1FLXFJanRCSVc5aFIwcS1XQS1MZGp2UFBEbUJzS1NjcXpaMWViWXFhVVplNGEwQmJTdWE4YW9TUEhhTFBHWGlyaTN0YzJ0d0t1cEN6MHdEX0Z1b25FVW03cG5kVzRWUHJMNVZYU01uX1NoWkRTZEI3ZEF4YXBfRjRac0xJcGNRTmw0dHkyLVhWUTNTMW1iUlZ4WkxleF9fMGt5UnNyWXNxcldKblVxeUNITnVsd9IB4AFBVV95cUxNNWxURWExSktObGZsOENrTGdRR3pTZmlUa3djMEV4M2tHVWVxNFNmZ2tvd1NrcXkwYXgzVktFc2NYZkZQTFpiZnNETWlQbnlpRVAwOUZqRVowNTdMRk5TSGUtMEEwN25QUXBnY0dISUZvdFBhZXhWQndsMGJTSXNNSGF4RXZFUXdXQnVmTWJTaGhvUmo2RUlQUzRZTXFRYVgtX09MX0NCVFduTWFFM29pX1ZLVkZuWU5EQWYybGFlVkR3cFdUOWlrT2tyOVlxRWdub1d0SVUzbmJGNlAzbmx5bg?oc=5",
+   "source_name": "BusinessLine",
+   "headline": "Dal millers seek duty free imports of pulses amid crop concerns - BusinessLine",
+   "hi": {
+    "title": "दाल मिलर्स ने चिंताओं के बीच दालों के शुल्क-मुक्त आयात की मांग की",
+    "what": "दाल मिलर्स ने दालों के शुल्क-मुक्त आयात की मांग की है। उन्हें फसल की चिंता है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "दालों के आयात पर शुल्क-मुक्त होने से देश में दालों की उपलब्धता बढ़ेगी और कीमतें गिर सकती हैं।"
+   },
+   "mr": {
+    "title": "डॉलर्सने चिंता दरम्यान डॉलर्सची शुल्कविरहित आयात मागितली",
+    "what": "",
+    "why": "",
+    "effect": ""
+   },
+   "auto": true,
+   "addedAt": "2026-12-03T19:45:39.179Z"
+  },
+  {
+   "id": "a-124b5c3ed6ee",
+   "date": "2026-12-03",
+   "crops": [
+    "cotton"
+   ],
+   "type": "policy",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZTlfMF9EX092SGo2UURDUGhKSXdndXA3UnRBMDVSRTJ1SktoTEpWcEY5ejN3b3FaMGFteXpxR1F5c2tzeVBQX2ZXR0ZHTFRta0xNZlVYZnRXa2lDMjIzVVZxSUs1bGN0QURPaU5WRnhCVThXVHRULWtxYXhUR1lCTXBBbUk0LVJoTzBRTmcweUlmbDNNU0NOMTBabnBiSG1PeWZwNEFiNkdmanBybkt4emF0T29UdGNwTU9KcmZtclBuTWlWSWE4OXlRSzVmN3l6Ui1YeHNRalRSYk3SAeABQVVfeXFMTzBCLVZTZG5fZjZLR3NkY2RWRF9uNFdsZzZhWWxMNFpWLTRkVlRMSmEtSjd4T1lYV0ppOGNrUFpLekZnVk85U3Boa3ZZZ200bmRQVUxrR2drM1ZxX2o1TUNkZGhOTVpZOHVyUDhiNHJaVkFJNVY0YWlfVVNzUlN5aW9ETlVDSlZFcnhHY1N6MWFWUm9jaHV2TkxPc2J2ZmUtQ1dCa25MaWhqX0ZZMC1oUGJyU3RtZXBXZmhGOF85TEE2RzVyUjlpQWo1TUxNNmwxSnFiTHpnbVhobGpQbEhybm4?oc=5",
+   "source_name": "Moneycontrol.com",
+   "headline": "CITI urges extension of cotton import duty waiver amid falling domestic output - Moneycontrol.com",
+   "hi": {
+    "title": "कपास आयात शुल्क माफी की अवधि बढ़ाने की मांग",
+    "what": "सिटी ने कपास आयात शुल्क माफी की अवधि बढ़ाने की मांग की है। घरेलू उत्पादन में गिरावट के कारण यह मांग की गई है।",
+    "why": "घरेलू उत्पादन में गिरावट के कारण",
+    "effect": "कपास किसानों को फायदा हो सकता है क्योंकि आयात शुल्क माफी से घरेलू बाजार में कपास की कीमतें बढ़ सकती हैं"
+   },
+   "mr": {
+    "title": "कापूस आयात कर माफी कालावधी वाढवण्याची मागणी",
+    "what": "सिटीने कापूस आयात कर माफी कालावधी वाढवण्याची मागणी केली आहे. देशांतर्गत उत्पादनात घट झाल्यामुळे ही मागणी केली आहे.",
+    "why": "देशांतर्गत उत्पादनात घट झाल्यामुळे",
+    "effect": "कापूस उत्पादक शेतकऱ्यांना फायदा होऊ शकतो कारण आयात कर माफीमुळे देशांतर्गत बाजारात कापूसच्या किमती वाढू शकतात"
+   },
+   "auto": true,
+   "addedAt": "2026-12-03T19:45:19.353Z"
+  },
+  {
+   "id": "a-5b66b74b33f2",
+   "date": "2026-12-03",
+   "crops": [
+    "cotton"
+   ],
+   "type": "policy",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNblM4ZU5hY0tPMXRXd1FZUmszOFBmMThjZk5WWnZiSDdwRV93VFZ5MUJGNW5NRGl4ZzQyTUxkM0prQ3BsS29nX2NUcUFQUFZkcWNxYWthZ0RKMXpodlhtaHMxQ0IzSGpmRUFGZVNzMnphdFBoQ1gtdGRsbXNoQ1RmYWozV0p6R3dKVVcyZmlQb0t2MzVabnVHRVFhcDRvLWdyeGRKWk5VTGRGRWwtVTVFZlJEMjFoN0p1eUE?oc=5",
+   "source_name": "Apparel Views",
+   "headline": "Cotton import duty waiver | CITI seeks extension amid persistent domestic supply-demand gap - Apparel Views",
+   "hi": {
+    "title": "कपास आयात शुल्क माफी की मियाद बढ़ाने की मांग",
+    "what": "कपास आयात शुल्क माफी की मियाद बढ़ाने की मांग की जा रही है। घरेलू आपूर्ति और मांग में अंतर के कारण यह मांग की जा रही है।",
+    "why": "घरेलू आपूर्ति और मांग में अंतर के कारण",
+    "effect": "कपास आयात शुल्क माफी की मियाद बढ़ने से कपास की कीमतें बढ़ सकती हैं क्योंकि आयात शुल्क माफी से घरेलू कपास की आपूर्ति बढ़ जाएगी और किसानों को बेहतर मूल्य मिलेगा।"
+   },
+   "mr": {
+    "title": "कापूस आयात कर माफीची मुदत वाढवण्याची मागणी",
+    "what": "कापूस आयात कर माफीची मुदत वाढवण्याची मागणी केली जात आहे. देशांतर्गत पुरवठा आणि मागणी यांच्यातील अंतरामुळे ही मागणी केली जात आहे.",
+    "why": "देशांतर्गत पुरवठा आणि मागणी यांच्यातील अंतरामुळे",
+    "effect": "कापूस आयात कर माफीची मुदत वाढल्यास कापूसच्या किंमती वाढू शकतात कारण आयात कर माफीमुळे देशांतर्गत कापूस पुरवठा वाढेल आणि शेतकऱ्यांना चांगले मूल्य मिळेल."
+   },
+   "auto": true,
+   "addedAt": "2026-12-03T19:45:08.782Z"
+  },
+  {
+   "id": "a-4e00f8cf9167",
+   "date": "2026-12-03",
+   "crops": [
+    "cotton"
+   ],
+   "type": "policy",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOd0lPTElsQ3M4dDlOTmQ2REc4SW1nRkVZT3gwaG9RTTRGd25RcFNhRDlTaUpJYjktNFZaWUw1U0pSRG1MaTVtSE5xLXRKdmpZZG5vcmVYSDVCZUw5N09QYTNUV2t5UnhKTFdsLWZzYjN2VDBuZ0Y2U1FXcHlaTjg0T3NvZFV5a2x6d2hISlpzR3M2aUN0bkdXaWhuQklPOENuSmxzVjlWaTM3cWFFYnRKOS1ja18zclRHLVlyc3dlYTg3T1NJeTFIUDBEYw?oc=5",
+   "source_name": "Fibre2Fashion",
+   "headline": "India's CITI seeks extension of duty waiver on cotton imports - Fibre2Fashion",
+   "hi": {
+    "title": "कपास आयात पर शुल्क माफी की अवधि बढ़ाने की मांग",
+    "what": "कपास आयात पर शुल्क माफी की अवधि बढ़ाने के लिए CITI ने मांग की है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "कपास आयात पर शुल्क माफी की अवधि बढ़ने से कपास किसानों को नुकसान हो सकता है, क्योंकि आयात बढ़ सकती है और घरेलू उत्पादन की मांग घट सकती है।"
+   },
+   "mr": {
+    "title": "कापूस आयातवरील सूटची मुदतवाढ करण्याची मागणी",
+    "what": "कापूस आयातवरील सूटची मुदतवाढ करण्यासाठी सिटीने मागणी केली आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "कापूस आयातवरील सूटची मुदतवाढ होण्याने कापूस उत्पादक शेतकऱ्यांना नुकसान होऊ शकते, कारण आयात वाढू शकते आणि देशांतर्गत उत्पादनाची मागणी कमी होऊ शकते."
+   },
+   "auto": true,
+   "addedAt": "2026-12-03T19:44:53.614Z"
+  },
+  {
+   "id": "a-3f8705e677ac",
+   "date": "2026-12-03",
+   "crops": [
+    "onion"
+   ],
+   "type": "policy",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "high",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQkpITEN6cnJTNGRwLVBBRFo1Nmc4QzNyTG5oNTE5V0xzNExTZG5sMUY0bm9wWGpkNlhmTzFHQUVmNU96TnZUZXNJUlNicmZUUEd6Vzl0MkxHakJ4MG5mWktFZlNDSXA1TFVPdEo1WVYxR0xUTzQydWo0UXlic0IxMzhISEpFM0Y2R3c?oc=5",
+   "source_name": "CMB News",
+   "headline": "Onion Prices India, 3 Dec 2026: Plunge on Surging Kharif Crop - CMB News",
+   "hi": {
+    "title": "भारत में प्याज की कीमतें 3 दिसंबर 2026: खरीफ फसल में वृद्धि के कारण गिरावट",
+    "what": "भारत में प्याज की कीमतें गिर गई हैं क्योंकि खरीफ फसल में वृद्धि हुई है।",
+    "why": "खरीफ फसल में वृद्धि के कारण प्याज की कीमतें गिर गई हैं।",
+    "effect": "प्याज की कीमतें गिरेंगी क्योंकि देश में प्याज की अधिकता होगी।"
+   },
+   "mr": {
+    "title": "भारतात प्याजच्या किमती ३ डिसेंबर २०२६: खरीप हंगामात वाढीमुळे घट",
+    "what": "भारतात प्याजच्या किमती घटल्या आहेत कारण खरीप हंगामात वाढ झाली आहे.",
+    "why": "खरीप हंगामात वाढीमुळे प्याजच्या किमती घटल्या आहेत.",
+    "effect": "प्याजच्या किमती घटतील कारण देशात प्याजची अधिकता होईल।"
+   },
+   "auto": true,
+   "addedAt": "2026-12-03T19:44:26.986Z"
+  },
+  {
+   "id": "a-7225c67b349b",
+   "date": "2026-12-02",
+   "crops": [
+    "onion"
+   ],
+   "type": "policy",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "high",
+   "qty": "30% in 10 days",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNajRhWUF1RmhmUmQweEV5WVN5ZS04ZXBDZm5WLXNQbzlxci1IX3N2QkN3ZFBfZ3pzbzJiVXJzY3RmLTV1c0FFRlI1WTA1SG5ubjNiM1FhSlBLZHRta1M3OFZKTzFGZ3hueEFtTkdYd01IRmoyQ253Y0QyR1VENXVIR2RwUWp2VWpRanJaUjd2V2w1cG9WZmlMM3BvUGo5YjRURnB4bldkbWVUUHV1WGtrSXRrZEROSVJzQ1lYTG1qYmhBd2kwZXdJVGNsTHplYjU4eUFZMC1XcXhEUlYtMGhJTVFkUGJqR1VubVVybi1NbVVabHN5ZFJyTnRn?oc=5",
+   "source_name": "The Economic Times",
+   "headline": "Onion prices crash 30% in 10 days as kharif arrivals rise, export demand weakens - The Economic Times",
+   "hi": {
+    "title": "प्याज की कीमतें 10 दिनों में 30% गिरी",
+    "what": "प्याज की कीमतें 10 दिनों में 30% गिर गई हैं क्योंकि खरीफ फसल की आवक बढ़ रही है और निर्यात मांग कमजोर हो रही है।",
+    "why": "खरीफ फसल की आवक बढ़ने और निर्यात मांग कमजोर होने के कारण",
+    "effect": "प्याज की कीमतें गिरेंगी क्योंकि बाजार में प्याज की अधिकता है"
+   },
+   "mr": {
+    "title": "कांद्याच्या किमती १० दिवसांत ३०% खाली",
+    "what": "कांद्याच्या किमती १० दिवसांत ३०% खाली आल्या आहेत कारण खरीप हंगामातील पीक येत आहे आणि निर्यात मागणी कमी होत आहे.",
+    "why": "खरीप हंगामातील पीक येण्याच्या आणि निर्यात मागणी कमी होण्याच्या कारणामुळे",
+    "effect": "कांद्याच्या किमती खाली येतील कारण बाजारात कांद्याची अधिकता आहे"
+   },
+   "auto": true,
+   "addedAt": "2026-12-03T19:44:37.354Z"
+  },
+  {
    "id": "a-3d43a577bac9",
    "date": "2026-12-02",
    "crops": [
@@ -4483,192 +4669,6 @@
    },
    "auto": true,
    "addedAt": "2026-11-26T01:46:39.818Z"
-  },
-  {
-   "id": "a-3e7a9610d1eb",
-   "date": "2026-11-23",
-   "crops": [
-    "onion"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lTE11dmhCN3B2ZTFuUFpxN2NQSjlaZGd3VjVzQjNPMjRMbHRFNXNGQVlWd3JHMTg5c0ZVa3FMZGt2LUQyNlpLNjZTWExTZEU3SzlCM2Fn?oc=5",
-   "source_name": "RTV News",
-   "headline": "Bangladesh Achieves Onion Self-Sufficiency, No Need for Imports: DAE - RTV News",
-   "hi": {
-    "title": "बांग्लादेश में प्याज की आत्मनिर्भरता हासिल, आयात की जरूरत नहीं",
-    "what": "बांग्लादेश ने प्याज की आत्मनिर्भरता हासिल कर ली है, जिससे आयात की जरूरत नहीं रह गई है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "भारतीय किसानों के लिए प्याज का भाव गिरने की संभावना है, क्योंकि बांग्लादेश अब प्याज का आयात नहीं करेगा।"
-   },
-   "mr": {
-    "title": "बांग्लादेश प्याजात आत्मनिर्भर झाले, आयातीची गरज नाही",
-    "what": "बांग्लादेशने प्याजात आत्मनिर्भरता मिळवली आहे, ज्यामुळे आयातीची गरज राहिली नाही.",
-    "why": "बातमीत कारण नाही",
-    "effect": "भारतीय शेतकऱ्यांसाठी प्याजाची किंमत कमी होण्याची शक्यता आहे, कारण बांग्लादेश आता प्याज आयात करणार नाही."
-   },
-   "auto": true,
-   "addedAt": "2026-11-24T13:42:53.572Z"
-  },
-  {
-   "id": "a-e7526373405d",
-   "date": "2026-11-23",
-   "crops": [
-    "other"
-   ],
-   "type": "intl",
-   "dir": "neu",
-   "when": "short",
-   "conf": "low",
-   "priority": "normal",
-   "qty": "6%",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ3RmQTZPdnNnMk5LN2htVHNIakd0VzBVQ09SSUR4RmhVbWlnN0FrTUlJYnZQTk1FTnRPQmpoSEZEZUFBYVRFZ29LNXNBZjZEX0tRelUwdDkySlRNQUx6VlpoWDA3d2RDUWRYc0YxTW5VT3FEa21fbk1WMTdhOFQ1S3BOS0lxN3FBbkFhQURoRkg4dlZ5eHYxRHd3a2lOaUxHYkVv?oc=5",
-   "source_name": "DTN Progressive Farmer",
-   "headline": "USDA Crop Progress: 6% of Corn Left to Harvest; Winter Wheat Condition Up as of Nov. 22 - DTN Progressive Farmer",
-   "hi": {
-    "title": "USDA फसल प्रगति: 6% मक्का काटने के लिए बाकी; सर्दियों के गेहूं की स्थिति में सुधार",
-    "what": "USDA की रिपोर्ट के अनुसार, 6% मक्का काटने के लिए बाकी है। सर्दियों के गेहूं की स्थिति में सुधार हुआ है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "इस रिपोर्ट का मक्का और गेहूं की कीमतों पर कोई खास असर नहीं पड़ेगा क्योंकि यह जानकारी पहले से ही बाजार में शामिल हो चुकी है।"
-   },
-   "mr": {
-    "title": "यूएसडीए क्रॉप प्रग्रेस: ६% कोर्न शिल्लक आहे; विंटर व्हीट कंडीशन वाढली",
-    "what": "",
-    "why": "",
-    "effect": ""
-   },
-   "auto": true,
-   "addedAt": "2026-11-24T07:48:26.934Z"
-  },
-  {
-   "id": "a-661b78ec3e37",
-   "date": "2026-11-23",
-   "crops": [
-    "soybean"
-   ],
-   "type": "intl",
-   "dir": "pos",
-   "when": "long",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAweEdfX2VLQzFvSnhoaUhQbXNfRlJ1b3VnOFB2cC1PMHVnbkp6WWZlam1XT2tNVzVpUlEyQnJicWRCR1l3YzBsNUF4aFBmWnAwdVU5cmhVWkM1Ulk4SWlEYkM0RDMxdw?oc=5",
-   "source_name": "Guangdong News",
-   "headline": "New soybean variety could lessen import reliance - Guangdong News",
-   "hi": {
-    "title": "नई सोयाबीन किस्म से आयात पर निर्भरता कम हो सकती है",
-    "what": "चीन के गुआंग्डोंग प्रांत में एक नई सोयाबीन किस्म विकसित की गई है। यह किस्म आयात पर निर्भरता कम कर सकती है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "भारतीय सोयाबीन किसानों के लिए दुनिया में सोयाबीन की अधिक घरेलू उत्पादन से भाव गिरने का दबाव हो सकता है"
-   },
-   "mr": {
-    "title": "नवीन सोयाबीन प्रजाती आयातवर अवलंबित्वा कम करू शकते",
-    "what": "चीनच्या ग्वांगडोंग प्रांतात नवीन सोयाबीन प्रजाती विकसित केली आहे. ही प्रजाती आयातवर अवलंबित्वा कम करू शकते.",
-    "why": "बातमीत कारण नाही सांगितले",
-    "effect": "जगात सोयाबीनच्या अधिक घरगुती उत्पादनामुळे भारतीय सोयाबीन शेतकऱ्यांसाठी भाव खाली येण्याचा दबाव असू शकतो"
-   },
-   "auto": true,
-   "addedAt": "2026-11-24T07:48:17.965Z"
-  },
-  {
-   "id": "a-e26ca3533204",
-   "date": "2026-11-23",
-   "crops": [
-    "sugar"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "3.5 million tonnes",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbXl6WmpWX2RUWktTWlBhUkV0akhoY3Q5bGRUUHk2M0JwREp6TzZEOWlyaXFvR3VFdTM5dWZHbEpBT2VSOUFCeEpKd1BoS21UVTlaTVNuaUFGM1BQbElUMEY1UHdaa1k4Z0c1Z1BXTzBvMks3RHNONzFuMTQtaThteU5RdUo3TVdzdGd5NkxHaF94NlVMNjN5anIydHpWODVDTC1mTkpkQW1peUdBck5lWmVhVU9TVU82RDRlUnZIRGlna1RVTW5TLVRJNmtYOFZoWWhCN3k0dnp1ZzFzRnppOF9EbzhZdw?oc=5",
-   "source_name": "ANI News",
-   "headline": "India may need up to 3.5 million tonnes of sugar imports as production falls below consumption: Report - ANI News",
-   "hi": {
-    "title": "भारत को 3.5 मिलियन टन चीनी आयात की आवश्यकता हो सकती है",
-    "what": "भारत में चीनी का उत्पादन खपत से कम हो गया है, जिसके कारण 3.5 मिलियन टन चीनी आयात की आवश्यकता हो सकती है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चीनी का आयात बढ़ने से देश में चीनी की कीमतें गिर सकती हैं क्योंकि बाजार में चीनी की अधिकता होगी।"
-   },
-   "mr": {
-    "title": "भारताला ३.५ मिलियन टन साखर आयात करणे आवश्यक असू शकते",
-    "what": "भारतात साखरचे उत्पादन वापरापेक्षा कमी झाले आहे, त्यामुळे ३.५ मिलियन टन साखर आयात करणे आवश्यक असू शकते.",
-    "why": "बातमीत कारण नाही",
-    "effect": "साखरच्या आयातमुळे देशात साखरच्या किमती कमी होऊ शकतात कारण बाजारात साखरची अधिकता असेल।"
-   },
-   "auto": true,
-   "addedAt": "2026-11-24T01:43:45.197Z"
-  },
-  {
-   "id": "a-5916f58f32c8",
-   "date": "2026-11-23",
-   "crops": [
-    "rice"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "1.35 million tonnes",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Hdm1od3hHNnZBVTZuSHNwSWxTanF3cGc0Wi0wUTczUmFYbkNCa0lPT3doTkwxN3MxdjNzazNVTEpUNDVMWHB5WWVmdjRqLTVtNDFYUk11ZnA1a3FWdjFEU29RQkZZaElEUmRqU2c3akJ3cVpjMi13N3hqTm9iem8?oc=5",
-   "source_name": "WE News English",
-   "headline": "Pakistan Rice Exports Rise 1.35 Million Tonnes In Four Months - WE News English",
-   "hi": {
-    "title": "पाकिस्तान के चावल निर्यात में 4 महीनों में 1.35 मिलियन टन की वृद्धि",
-    "what": "पाकिस्तान के चावल निर्यात में 4 महीनों में 1.35 मिलियन टन की वृद्धि हुई है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "भारतीय किसानों के लिए चावल का भाव गिरने का दबाव हो सकता है क्योंकि दुनिया में चावल की अधिक आपूर्ति हो रही है।"
-   },
-   "mr": {
-    "title": "पाकिस्तानच्या भात निर्यातात ४ महिन्यांत १.३५ मिलियन टन वाढ",
-    "what": "पाकिस्तानच्या भात निर्यातात ४ महिन्यांत १.३५ मिलियन टन वाढ झाली आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "जगात भाताचा पुरवठा वाढल्यामुळे भारतीय शेतकऱ्यांसाठी भाताच्या भावात घट होण्याची शक्यता आहे."
-   },
-   "auto": true,
-   "addedAt": "2026-11-24T01:43:23.495Z"
-  },
-  {
-   "id": "a-75431038acc7",
-   "date": "2026-11-23",
-   "crops": [
-    "rice"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYW5sNlU2OUJNQVA5SWFnWm1ubmt2MGVJU3dvd2d2TG1mRGFBc0tyQlVzS3c3ZVRjSlRaVXdsN01DUG55SDNDaGJtaFdRN2pCN08wWkhkdGJnR1hPTVFZQ1NyZ3dxaXd6QmZ2bWNhUHBGanBkazdyNlgzM0RIdUd4TUFzOFg1QTlQRXgwTlNVbw?oc=5",
-   "source_name": "CMB News",
-   "headline": "Indonesia rice reserves ease near-term import pressure — CMB News - CMB News",
-   "hi": {
-    "title": "इंडोनेशिया में चावल भंडार से निकट भविष्य में आयात दबाव कम हुआ",
-    "what": "इंडोनेशिया में चावल भंडार से निकट भविष्य में आयात दबाव कम हुआ है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "भारतीय किसानों के लिए चावल का भाव गिर सकता है क्योंकि इंडोनेशिया के पास चावल का भंडार होने से आयात दबाव कम हुआ है।"
-   },
-   "mr": {
-    "title": "इंडोनेशियामध्ये तांदूळ साठा नजीकच्या काळात आयात दबाव कमी केला",
-    "what": "इंडोनेशियामध्ये तांदूळ साठा नजीकच्या काळात आयात दबाव कमी केला आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "भारतीय शेतकऱ्यांसाठी तांदूळची किंमत कमी होऊ शकते कारण इंडोनेशियाकडे तांदूळ साठा असल्याने आयात दबाव कमी झाला आहे."
-   },
-   "auto": true,
-   "addedAt": "2026-11-24T01:43:14.568Z"
   }
  ],
  "seen": [
@@ -4983,8 +4983,16 @@
   "a-9e0ef63fbf8a",
   "a-a07d65b0d36a",
   "a-54f3755122fa",
-  "a-3d43a577bac9"
+  "a-3d43a577bac9",
+  "a-3f8705e677ac",
+  "a-7225c67b349b",
+  "a-80d49ab5c867",
+  "a-4e00f8cf9167",
+  "a-5b66b74b33f2",
+  "a-124b5c3ed6ee",
+  "a-ee18f17e7fc9",
+  "a-e552c76ae05b"
  ],
- "updated": "2026-12-02T15:14:11.523Z",
+ "updated": "2026-12-03T19:45:43.186Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
