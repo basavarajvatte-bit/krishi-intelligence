@@ -1,6 +1,70 @@
 {
  "items": [
   {
+   "id": "a-567d3f64afa6",
+   "date": "2026-12-04",
+   "crops": [
+    "sugar"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "3 mn tonnes",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVVRWX0VpNWRneXVUbV9GSXVtMkJ2X2JMNzItT1NubHpWZ3BwN0JSeFlsRUNhODVIeEJZRzZCUWdVSzJMUE41SVFfekVsbmpEZGpyQ19uZW1HTElrZ2hramd6VWtKRk9vMWYtcWJSengzcl9sUEd2YTBhRnZ2U1RoR1ZlaXI2azlyNGhMbWpSc1lLU043bWtxU2xYakh4QTdBbWtzUWZHb25ObHBDQnRzMlFKckdaX2l4Z0FaMEpiUDQ1VGIwUGRR0gHHAUFVX3lxTE5VVFZfRWk1ZGd5dVRtX0ZJdW0yQnZfYkw3Mi1PU25selZncHA3QlJ4WWxFQ2E4NUh4QllHNkJRZ1VLMkxQTjVJUV96RWxuakRkanJDX25lbUdMSWtnaGtqZ3pVa0pGT28xZi1xYlJ6eDNyX2xQR3ZhMGFGdnZTVGhHVmVpcjZrOXI0aExtalJzWUtTTjdta3FTbFhqSHhBN0Fta3NRZkdvbk5scENCdHMyUUpyR1pfaXhnQVowSmJQNDVUYjBQZFE?oc=5",
+   "source_name": "Daily Excelsior",
+   "headline": "India needs to import additional 3 mn tonnes of sugar, trade body AISTA says; seeks duty waiver - Daily Excelsior",
+   "hi": {
+    "title": "भारत को 3 मिलियन टन चीनी का अतिरिक्त आयात करने की आवश्यकता है",
+    "what": "भारत को 3 मिलियन टन चीनी का अतिरिक्त आयात करने की आवश्यकता है। व्यापारिक संगठन एआईएसटीए ने शुल्क माफी की मांग की है",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "देश में चीनी की अधिक आपूर्ति होने से इसकी कीमतें गिर सकती हैं"
+   },
+   "mr": {
+    "title": "भारताला ३० लाख मेट्रिक टन साखर आयात करण्याची गरज आहे",
+    "what": "भारताला ३० लाख मेट्रिक टन साखर आयात करण्याची गरज आहे. व्यापारी संघटना एआईएसटीएने सूट देण्याची मागणी केली आहे",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "देशात साखरच्या पुरवठ्यात वाढ होण्याने त्याच्या किमती कमी होऊ शकतात"
+   },
+   "auto": true,
+   "addedAt": "2026-12-05T01:07:05.566Z"
+  },
+  {
+   "id": "a-98e2f05cf099",
+   "date": "2026-12-04",
+   "crops": [
+    "maize",
+    "sugar",
+    "other"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "short",
+   "conf": "high",
+   "priority": "normal",
+   "qty": null,
+   "official": true,
+   "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeHZPSldzNHFjMEpkeWxtRklaZG1GN2ZKYVI0SEFZa2MtekdRTmhRZ2ZzTjhXRGc0Mm41OXRjZ1JMM3hwMDZYN3NRWl9maG5MV1BmMXZqQWt5RTZQc2UyeWphWUJsaG9CdW1zQlpFQmhPOHMtSnJUZjBqaXJoRWZnNXM5a1hsVlNHVU4xUlJZWC1oRXlqWk1SRm5LOTc5MUhPQjVvbmVZY1AyYWJYNG4tZw?oc=5",
+   "source_name": "Food and Agriculture Organization",
+   "headline": "FAO Food Price Index declines in November, led by maize and sugar prices - Food and Agriculture Organization",
+   "hi": {
+    "title": "FAO खाद्य मूल्य सूचकांक नवंबर में गिरा, मक्का और चीनी की कीमतों में कमी",
+    "what": "फूड एंड एग्रीकल्चर ऑर्गनाइजेशन (FAO) के अनुसार नवंबर में खाद्य मूल्य सूचकांक में गिरावट आई है। मक्का और चीनी की कीमतों में कमी के कारण यह गिरावट आई है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "भारतीय किसानों के लिए मक्का और चीनी की कीमतें गिरने से नकारात्मक प्रभाव पड़ेगा क्योंकि दुनिया में इन फसलों की कीमतें कम हो रही हैं।"
+   },
+   "mr": {
+    "title": "एफएओ अन्न मूल्य सूचकांक नोव्हेंबरमध्ये खाली झाला, मका आणि साखरेच्या किमती घटल्या",
+    "what": "अन्न आणि कृषी संघटना (एफएओ) नुसार नोव्हेंबरमध्ये अन्न मूल्य सूचकांकात घट झाली आहे. मका आणि साखरेच्या किमती घटल्यामुळे ही घट झाली आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "भारतीय शेतकऱ्यांसाठी मका आणि साखरेच्या किमती घटल्यामुळे नकारात्मक परिणाम होईल कारण जगभरात या पिकांच्या किमती कमी होत आहेत."
+   },
+   "auto": true,
+   "addedAt": "2026-12-05T01:05:55.837Z"
+  },
+  {
    "id": "a-1c13678cb4d1",
    "date": "2026-12-04",
    "crops": [
@@ -123,6 +187,68 @@
    },
    "auto": true,
    "addedAt": "2026-12-04T13:28:26.714Z"
+  },
+  {
+   "id": "a-d8b2336b7b04",
+   "date": "2026-12-03",
+   "crops": [
+    "wheat"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "high",
+   "qty": "150,000-tonne",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSjB4R0dpQU1wbzhySkowU2hQel9hSUFwNGtoUU5ZUXpfSXo2Z04xN1lBT3o1QmNibUs4U2VPOElSaEczMnhuUjh1eEJfZXJsMHpkeC13anMtT2Y0OUFaam5Ub3B3YWZUSDNrZHNkdDBPT0hEeHFXYlJxNUdBUm9Rby1HNnVOb2g4V3d5a0htYVNscWJVYjk5ZFVn?oc=5",
+   "source_name": "Daily Times",
+   "headline": "Sindh cabinet approves additional 150,000-tonne wheat import - Daily Times",
+   "hi": {
+    "title": "सिंध कैबिनेट ने 1.5 लाख टन गेहूं के अतिरिक्त आयात को मंजूरी दी",
+    "what": "सिंध कैबिनेट ने 1.5 लाख टन गेहूं के अतिरिक्त आयात को मंजूरी दी है। यह आयात देश में गेहूं की उपलब्धता बढ़ाने के लिए किया जा रहा है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "गेहूं के आयात से देश में गेहूं की अधिकता होगी, जिससे किसानों को गेहूं का दाम गिर सकता है।"
+   },
+   "mr": {
+    "title": "सिंध मंत्रिमंडळाने १.५ लाख टन गव्हाच्या अतिरिक्त आयातला मान्यता दिली",
+    "what": "सिंध मंत्रिमंडळाने १.५ लाख टन गव्हाच्या अतिरिक्त आयातला मान्यता दिली आहे. ही आयात देशात गव्हाच्या पुरवठ्यात वाढ करण्यासाठी केली जात आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "गव्हाच्या आयातमुळे देशात गव्हाची अधिकता होईल, ज्यामुळे शेतकऱ्यांना गव्हाची किंमत कमी होऊ शकते."
+   },
+   "auto": true,
+   "addedAt": "2026-12-05T01:06:55.097Z"
+  },
+  {
+   "id": "a-81b1634443e0",
+   "date": "2026-12-03",
+   "crops": [
+    "wheat"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "high",
+   "qty": "910,000 MT",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbW1nNUpwWWxZT092T2JRenl4eWQ3ZEgtb3lLOHRmVDV3X29ydW5TYl9CZVFDM2lnX3I1bXF5Q3lwcnRLU1U2OEltYTl1M3hsaW5nbG02NzU5aGJzcWRFRmJiQkxPOTQ0V1ZYbVR6UFRnakpqMVR5QVlLdHAwNHRjNlg5czVyYjl0UXZDYkNyeHhzRU5Ec0JFSdIBVkFVX3lxTE1KdkRseW00bEZ4S0NMeElFYThWSEU5YVZwcjJTZmw0aUlqQ1R6NmN2TEpicDNrbXJYWTREb0c2Y3RJZllMWnRjOVRTNHVKT2JuT0pha1dR?oc=5",
+   "source_name": "Business Recorder",
+   "headline": "TCP receives 10 bids for import of 910,000 MT of wheat - Business Recorder",
+   "hi": {
+    "title": "TCP को 910,000 मीट्रिक टन गेहूं के आयात के लिए 10 बोलियाँ मिली",
+    "what": "पाकिस्तान के ट्रेडिंग कॉर्पोरेशन (TCP) को 910,000 मीट्रिक टन गेहूं के आयात के लिए 10 बोलियाँ मिली हैं।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "देश में गेहूं की अधिक आपूर्ति होने से इसकी कीमतों पर दबाव पड़ सकता है और कीमतें गिर सकती हैं।"
+   },
+   "mr": {
+    "title": "टीसीपीला ९१०,००० मेट्रिक टन गव्हाच्या आयातसाठी १० बोली मिळाल्या",
+    "what": "पाकिस्तानच्या ट्रेडिंग कॉर्पोरेशनला (टीसीपी) ९१०,००० मेट्रिक टन गव्हाच्या आयातसाठी १० बोली मिळाल्या आहेत.",
+    "why": "बातमीत कारण नाही",
+    "effect": "देशात गव्हाची अधिक पुरवठा होण्यामुळे त्याच्या किमतीवर दाब पडू शकतो आणि किमती कमी होऊ शकतात."
+   },
+   "auto": true,
+   "addedAt": "2026-12-05T01:06:44.064Z"
   },
   {
    "id": "a-88a2efb61726",
@@ -403,6 +529,37 @@
    },
    "auto": true,
    "addedAt": "2026-12-03T19:44:26.986Z"
+  },
+  {
+   "id": "a-ca1eea4565d1",
+   "date": "2026-12-02",
+   "crops": [
+    "wheat"
+   ],
+   "type": "policy",
+   "dir": "pos",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeWRSNEt0U1dDTE9vWE1DSXVqYTY0dkVDSEdMaFU1Z2dkOXMyeUxWMWo0NDNEZ1N1VDVYT0hwWXRJU0lIWGtHZ3ItMFN0MnVrRTM2YTU1TF91TjVCR1RZVTRHT2dxb19BQXRlQW9tZ1VrYXF3LXh2N09KM1pXYTNIVVM5c2pXcnEwcld1M2lJNHFlZkY0SmVWcWFsbkVISUZBZ05HUUc5d3VhcUVwakhXNzljbDNtRmVCNUhYRmpudUtBT3Br0gHEAUFVX3lxTE15ZFI0S3RTV0NMT29YTUNJdWphNjR2RUNIR0xoVTVnZ2Q5czJ5TFYxajQ0M0RnU3VUNVhPSHBZdElTSUhYa0dnci0wU3QydWtFMzZhNTVMX3VONUJHVFlVNEdPZ3FvX0FBdGVBb21nVWthcXcteHY3T0ozWldhM0hVUzlzaldycTByV3UzaUk0cWVmRjRKZVZxYWxuRUhJRkFnTkdRRzl3dWFxRXBqSFc3OWNsM21GZUI1SFhGam51S0FPcGs?oc=5",
+   "source_name": "Livemint",
+   "headline": "Despite slower wheat sowing, govt banks on surplus stocks to keep prices in check - Livemint",
+   "hi": {
+    "title": "सरकार को उम्मीद, सरप्लस स्टॉक से गेहूं की कीमतें नियंत्रित रहेंगी",
+    "what": "सरकार को उम्मीद है कि गेहूं की सरप्लस स्टॉक से कीमतें नियंत्रित रहेंगी। गेहूं की बुवाई में कमी आई है, लेकिन सरकार के पास पर्याप्त स्टॉक है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "गेहूं की कीमतें नियंत्रित रहेंगी क्योंकि सरकार के पास सरप्लस स्टॉक है जो बाजार में आपूर्ति को बनाए रखने में मदद करेगा।"
+   },
+   "mr": {
+    "title": "सरकारला आशा आहे, सरप्लस स्टॉकमुळे गव्हाच्या किमती नियंत्रणात राहतील",
+    "what": "सरकारला आशा आहे की गव्हाच्या सरप्लस स्टॉकमुळे किमती नियंत्रणात राहतील. गव्हाच्या लागवडीत कमी आली आहे, परंतु सरकारला पुरेसा स्टॉक आहे.",
+    "why": "बातमीमध्ये कारण नाही सांगितले",
+    "effect": "गव्हाच्या किमती नियंत्रणात राहतील कारण सरकारला सरप्लस स्टॉक आहे जो बाजारातील पुरवठा टिकवून ठेवण्यात मदत करेल."
+   },
+   "auto": true,
+   "addedAt": "2026-12-05T01:06:30.636Z"
   },
   {
    "id": "a-7225c67b349b",
@@ -4513,161 +4670,6 @@
    },
    "auto": true,
    "addedAt": "2026-11-24T19:26:42.811Z"
-  },
-  {
-   "id": "a-addc59cfc792",
-   "date": "2026-11-24",
-   "crops": [
-    "sugar"
-   ],
-   "type": "export",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "8,606 MTRV",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYjVzUkk3MmpPRmdRcnI1dEpLM1pHUE80ZzVvMHYzTmNpXzc1anFFZ3RKSmE3MkhnWklxUVQtdVd5WnZVX1BFb2xuTUZraFR1Z0R5eG9sRFNlcGNDeHVMcDVtQVh4am5EVVRWeWNfeEVWdFB6VjVYSGVCNGtRZ1hkRmdPRk1fbHdUR25jeFJwRnVpaEw0ckVFV1pnaC0?oc=5",
-   "source_name": "TaxGuru",
-   "headline": "DGFT Allocates 8,606 MTRV Raw Cane Sugar Export Quota to USA for FY 2027 - TaxGuru",
-   "hi": {
-    "title": "DGFT ने अमेरिका को FY 2027 के लिए 8,606 MTRV कच्ची गन्ना चीनी निर्यात कोटा आवंटित किया",
-    "what": "DGFT ने अमेरिका को FY 2027 के लिए 8,606 MTRV कच्ची गन्ना चीनी निर्यात कोटा आवंटित किया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "इसका मतलब है कि देश से चीनी की निर्यात बढ़ेगी, जिससे देश में चीनी की कमी हो सकती है और इसका दाम बढ़ सकता है, लेकिन निर्यात कोटा आवंटन से चीनी किसानों को नुकसान हो सकता है क्योंकि देश में चीनी की अधिक मात्रा निर्यात होगी।"
-   },
-   "mr": {
-    "title": "DGFT ने अमेरिकेला FY 2027 साठी 8,606 MTRV कच्ची गन्ना साखर निर्यात कोटा वाटला",
-    "what": "DGFT ने अमेरिकेला FY 2027 साठी 8,606 MTRV कच्ची गन्ना साखर निर्यात कोटा वाटला आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "याचा अर्थ असा आहे की देशातून साखरचा निर्यात वाढेल, ज्यामुळे देशात साखरची कमी होऊ शकते आणि त्याची किंमत वाढू शकते, परंतु निर्यात कोटा वाटपामुळे साखर उत्पादक शेतकऱ्यांना नुकसान होऊ शकते कारण देशातील साखरची अधिक प्रमाणात निर्यात होईल।"
-   },
-   "auto": true,
-   "addedAt": "2026-11-24T19:26:32.160Z"
-  },
-  {
-   "id": "a-2f5386f74fd1",
-   "date": "2026-11-24",
-   "crops": [
-    "wheat"
-   ],
-   "type": "import",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "800,000 tonnes",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUXhGOFlzMHJSNXFtNVVyc2VqLXR0N0pfZXhiWXlrN3poQXBhU09uRC1OVXktQU9Lb01wXy1UUVplSDB5eHBUc2dXak1KZWVfZTI0SjM1a2dqZG5rbDkwaGVTMjNzcHdkYmNsc193NUNTaWZvUkp5YTl1MERqVGdDZVpwWGNkVG9FZENLZ3BlZWRXMS1RS0c2cjQ2TG1Dc2lIeFRqb1B3TVlXZjBNUGxMUGJHNE1CUzF0V1E?oc=5",
-   "source_name": "www.thesamaja.com",
-   "headline": "Pakistan invites bids to import 800,000 tonnes of wheat amid supply concerns - www.thesamaja.com",
-   "hi": {
-    "title": "पाकिस्तान ने 8 लाख टन गेहूं के आयात के लिए बोली आमंत्रित की",
-    "what": "पाकिस्तान ने गेहूं की आपूर्ति की चिंताओं के बीच 8 लाख टन गेहूं के आयात के लिए बोली आमंत्रित की है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "पाकिस्तान में गेहूं की मांग बढ़ने से भारतीय किसानों को गेहूं का भाव बढ़ सकता है क्योंकि देश में माल कम होने से भाव बढ़ने की संभावना होती है।"
-   },
-   "mr": {
-    "title": "पाकिस्तानने ८ लाख टन गहू आयातासाठी बोली निमंत्रित केली",
-    "what": "पाकिस्तानने गहू पुरवठ्याबद्दलच्या चिंतांमध्ये ८ लाख टन गहू आयातासाठी बोली निमंत्रित केली आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "पाकिस्तानमध्ये गहू मागणी वाढल्याने भारतीय शेतकऱ्यांना गहू चा भाव वाढू शकतो कारण देशात माल कमी असल्याने भाव वाढण्याची शक्यता असते."
-   },
-   "auto": true,
-   "addedAt": "2026-11-24T19:26:16.592Z"
-  },
-  {
-   "id": "a-b46b72ce75b0",
-   "date": "2026-11-24",
-   "crops": [
-    "wheat"
-   ],
-   "type": "export",
-   "dir": "pos",
-   "when": "short",
-   "conf": "medium",
-   "priority": "high",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSTJaYTZlOTR0bFN4RUR3LWVCeDJFd0Jxb0R3ZUtiSFFmYklfVnQzVVFEcmVDNzBGeWZpNmtUM1VBcWJfNTlzRVlDVkIzODc3LWFuQjJVbXhBUmVtbVVLQ2NTLVpTM0hMRzhGYlVycmF0WXNHVll1VzE2X29WVlduaG9ockFCU0RnekllS3BsU0hWaTJVM1NMMkxNSzBwS1d3WGlpOXZXMWY0UFRLRXdiU3A5M3d3bzZ0T2RBRTNKVGtxaFpPT0Zrem9Sa2k1TWdZaWJfVHRpZWVGbU1T0gHcAUFVX3lxTE5JMlphNmU5NHRsU3hFRHctZUJ4MkV3QnFvRHdlS2JIUWZiSV9WdDNVUURyZUM3MEZ5Zmk2a1QzVUFxYl81OXNFWUNWQjM4NzctYW5CMlVteEFSZW1tVUtDY1MtWlMzSExHOEZiVXJyYXRZc0dWWXVXMTZfb1ZWV25ob2hyQUJTRGd6SWVLcGxTSFZpMlUzU0wyTE1LMHBLV3dYaWk5dlcxZjRQVEtFd2JTcDkzd3dvNnRPZEFFM0pUa3FoWk9PRmt6b1JraTVNZ1lpYl9UdGllZUZtTVM?oc=5",
-   "source_name": "Livemint",
-   "headline": "India weighs wheat export curbs amid concerns over lower production - Livemint",
-   "hi": {
-    "title": "भारत निर्यात पर नियंत्रण लगाने पर विचार कर रहा है",
-    "what": "भारत में गेहूं का उत्पादन कम होने की चिंता के बीच निर्यात पर नियंत्रण लगाने पर विचार किया जा रहा है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "गेहूं का भाव बढ़ने की संभावना है क्योंकि निर्यात पर नियंत्रण से देश में गेहूं की उपलब्धता कम हो जाएगी।"
-   },
-   "mr": {
-    "title": "भारत निर्यातवर नियंत्रण आणण्याबद्दल विचार करत आहे",
-    "what": "भारतात गव्हाचे उत्पादन कमी होण्याच्या चिंतेच्या पार्श्वभूमीवर निर्यातवर नियंत्रण आणण्याबद्दल विचार केला जात आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "गव्हाची किंमत वाढण्याची शक्यता आहे कारण निर्यातवर नियंत्रणामुळे देशात गव्हाची उपलब्धता कमी होईल।"
-   },
-   "auto": true,
-   "addedAt": "2026-11-24T19:26:05.400Z"
-  },
-  {
-   "id": "a-6ae44a54118a",
-   "date": "2026-11-24",
-   "crops": [
-    "rice"
-   ],
-   "type": "intl",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "high",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUzZnb1lTRjZnR2t3ME10azdFdDROVXo0N2F5dWhBbWVkbU9MVTQzMDZlZXFMdHFUaGZPRkJmYWtvOVlJcTlCUEYtZmt0SzVtWXpqVGRBdEM2Y01XNG44amVQNjc1Q1pUQnhxV1FicVlwdFY2VFFadHNaTER0QzlpMmdZYkFVUERwYXhETGhBdTRpS3h3ejl2aU5pemFBR1N4UUhRSl9oUHI1bG51SEJjeElXaGFUTmdzbnpzWkRQWlV1Zw?oc=5",
-   "source_name": "AgroSpectrum India",
-   "headline": "Global rice production set to decline for first time in 11 years: IGC Report - AgroSpectrum India",
-   "hi": {
-    "title": "वैश्विक चावल उत्पादन 11 वर्षों में पहली बार घटेगा : आईजीसी रिपोर्ट",
-    "what": "वैश्विक चावल उत्पादन 11 वर्षों में पहली बार घटेगा। आईजीसी रिपोर्ट के अनुसार यह गिरावट होगी।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चावल का उत्पादन कम होने से इसकी कीमतें बढ़ सकती हैं क्योंकि दुनिया में चावल की कमी होगी।"
-   },
-   "mr": {
-    "title": "जगातील तांदूळ उत्पादन ११ वर्षांनंतर पहिल्यांदा घटणार : आयसीजी अहवाल",
-    "what": "जगातील तांदूळ उत्पादन ११ वर्षांनंतर पहिल्यांदा घटणार आहे. आयसीजी अहवालानुसार ही घट होणार आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "तांदूळ उत्पादन कमी होण्यामुळे त्याच्या किमती वाढू शकतात कारण जगात तांदूळ कमी होईल।"
-   },
-   "auto": true,
-   "addedAt": "2026-11-24T19:25:50.795Z"
-  },
-  {
-   "id": "a-2c677c413026",
-   "date": "2026-11-24",
-   "crops": [
-    "rice"
-   ],
-   "type": "export",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "high",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUU9VVElCeFhEWWh2XzBQUHhUamh4cXlScUV1VWFIWnl1RGx0WTMxNjluOFNuQWQzUjNBYUE1bV8zMVlnMUw3ZVREZEtnREtBTnMwMG9yREozS0s5OHlFb25NOGhvTkVQRGNGTXJzY0FheVlpNUVRalVlX3ItYmpaNm9sa0ZpeGxsR2l0amk3NklWek83T3F3MEZIYTJVNlpCN1gyeGJNYUQyT2dwWFo0NUtZNXd6ZUt0ZENKS0tBaEpnNHM?oc=5",
-   "source_name": "Kalkine India",
-   "headline": "India Rice Export Duties and Domestic Price Pressures - Kalkine India",
-   "hi": {
-    "title": "भारत में चावल निर्यात शुल्क और घरेलू मूल्य दबाव",
-    "what": "भारत में चावल निर्यात शुल्क और घरेलू मूल्य दबाव की खबर है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चावल के निर्यात शुल्क के कारण घरेलू बाजार में चावल की कीमतें गिर सकती हैं।"
-   },
-   "mr": {
-    "title": "भारतात चावल निर्यात कर आणि देशांतर्गत किंमतीचे दाब",
-    "what": "भारतात चावल निर्यात कर आणि देशांतर्गत किंमतीचे दाब याबाबतची बातमी आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "चावल निर्यात करामुळे देशांतर्गत बाजारात चावलाच्या किंमती कमी होऊ शकतात."
-   },
-   "auto": true,
-   "addedAt": "2026-11-24T13:42:42.245Z"
   }
  ],
  "seen": [
@@ -4998,8 +5000,16 @@
   "a-fe74a38403a6",
   "a-3718095ad0b1",
   "a-88a2efb61726",
-  "a-1c13678cb4d1"
+  "a-1c13678cb4d1",
+  "a-98e2f05cf099",
+  "a-094addbba5af",
+  "a-7cf7fa37e9b4",
+  "a-ca1eea4565d1",
+  "a-81b1634443e0",
+  "a-d8b2336b7b04",
+  "a-567d3f64afa6",
+  "a-23819975dabf"
  ],
- "updated": "2026-12-04T13:29:45.697Z",
+ "updated": "2026-12-05T01:07:21.110Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
