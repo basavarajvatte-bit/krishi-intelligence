@@ -1,6 +1,130 @@
 {
  "items": [
   {
+   "id": "a-9019f38aefa8",
+   "date": "2026-12-06",
+   "crops": [
+    "sugar"
+   ],
+   "type": "export",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "additional",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM3h1eEJxdThRalAyb1c2RkZSZzE2MlJINVVEMVZWbk5uUXZhbTlMQk5VSXRuelBtck45YWhTbENILWVkX21CdEV5Qk90elFuRUl0YkRBQzd0elhfYW1MNG1ZYnlkcXV1eVN1OF9MOFBjV3hqdGlac21hWkY3ZGVHazZha2VIUUJhT1hpVTRlS1RUSHRx?oc=5",
+   "source_name": "Traders Union",
+   "headline": "Pakistan banks clear additional sugar export quota after cabinet approval - Traders Union",
+   "hi": {
+    "title": "पाकिस्तान में चीनी के अतिरिक्त निर्यात कोटा को कैबिनेट की मंजूरी के बाद बैंकों ने स्वीकृति दी",
+    "what": "पाकिस्तान में चीनी के अतिरिक्त निर्यात कोटा को कैबिनेट की मंजूरी मिली है। बैंकों ने इसे स्वीकृति दे दी है।",
+    "why": "कैबिनेट की मंजूरी के बाद",
+    "effect": "भारतीय किसानों के लिए चीनी का भाव गिर सकता है, क्योंकि पाकिस्तान से अधिक चीनी का निर्यात होगा"
+   },
+   "mr": {
+    "title": "पाकिस्तानमध्ये साखरेच्या अतिरिक्त निर्यात कोट्याला मंत्रिमंडळाच्या मान्यतेनंतर बँकांनी मान्यता दिली",
+    "what": "पाकिस्तानमध्ये साखरेच्या अतिरिक्त निर्यात कोट्याला मंत्रिमंडळाची मान्यता मिळाली आहे. बँकांनी त्याला मान्यता दिली आहे.",
+    "why": "मंत्रिमंडळाच्या मान्यतेनंतर",
+    "effect": "भारतीय शेतकऱ्यांसाठी साखरेच्या भावात घट होऊ शकते, कारण पाकिस्तानमधून अधिक साखरेचा निर्यात होईल"
+   },
+   "auto": true,
+   "addedAt": "2026-12-06T07:52:37.277Z"
+  },
+  {
+   "id": "a-0f27eb9a1694",
+   "date": "2026-12-06",
+   "crops": [
+    "cotton"
+   ],
+   "type": "policy",
+   "dir": "pos",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYnMtc1JPcFNBakN2Snd0dFVrZnVkbFZ5bzN3SVJZUTlETUVsLXZGbk9Ta2phcE9EVDI2LUdXeGFQc0l0VVdfUFNOMTFtWU9fTUszQXlhVG5RQkxac2NaVDdXbDk4Y2NsbmE0aG1YbVpPNmptdjJPcU5oUFJqaVFaekg1eEJ6QUU4Z0M0MVhCLXo?oc=5",
+   "source_name": "CMB News",
+   "headline": "Cotton Price India, 6 Dec 2026: Supply Squeezed, Imports Key - CMB News",
+   "hi": {
+    "title": "कपास की कीमतें बढ़ सकती हैं",
+    "what": "कपास की आपूर्ति कम हो गई है, जिससे आयात की जरूरत है",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "कपास की कीमतें बढ़ सकती हैं क्योंकि आपूर्ति कम होने से मांग को पूरा करने के लिए आयात करना पड़ सकता है"
+   },
+   "mr": {
+    "title": "कापूसची किंमत वाढू शकते",
+    "what": "कापूसची पुरवठा कमी झाली आहे, ज्यामुळे आयात करणे आवश्यक आहे",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "कापूसची किंमत वाढू शकते कारण पुरवठा कमी होण्यामुळे मागणी पूर्ण करण्यासाठी आयात करावी लागेल"
+   },
+   "auto": true,
+   "addedAt": "2026-12-06T07:52:06.008Z"
+  },
+  {
+   "id": "a-9d26201da51d",
+   "date": "2026-12-05",
+   "crops": [
+    "rice"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "high",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT1owZkxfWVBITWlFdm1iQjlGNWx0aFF0VFdYYTFpNElMbW5pckhVQldMMUhHdUU3V3lTLU80Um5telVBMjhqVXRxR2VPdGxTTExTUXlPSGsyZllZdkhCLXVzSEJ5TFQ0Y0FqdnBaWjNpSlFRemY5YW1oMUhIZkhvTllxLTF3eGRQcWxxdlFUb2ZPRmFHVVE0cnRWdnk2bWVNTkEtMnBOdXFKNGZJaDhpRmFDMEJMeG4yS1h3bw?oc=5",
+   "source_name": "The Financial Express",
+   "headline": "Bangladesh faces import cost risks as global rice prices hit near-two-year high - The Financial Express",
+   "hi": {
+    "title": "वैश्विक चावल कीमतें लगभग दो साल के उच्चतम स्तर पर",
+    "what": "वैश्विक चावल कीमतें लगभग दो साल के उच्चतम स्तर पर पहुंच गई हैं। बांग्लादेश को आयात लागत के जोखिम का सामना करना पड़ रहा है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "भाव बढ़ने से बांग्लादेश को आयात पर अधिक खर्च करना पड़ सकता है, जिससे किसानों को नुकसान हो सकता है।"
+   },
+   "mr": {
+    "title": "जगातील भाताच्या किमती जवळजवळ दोन वर्षांच्या उच्चतम स्तरावर",
+    "what": "जगातील भाताच्या किमती जवळजवळ दोन वर्षांच्या उच्चतम स्तरावर पोहोचल्या आहेत. बांगलादेशला आयात खर्चाच्या जोखिमाचा सामना करावा लागत आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "किमती वाढल्यामुळे बांगलादेशला आयातवर अधिक खर्च करावा लागेल, ज्यामुळे शेतकऱ्यांना नुकसान होऊ शकते."
+   },
+   "auto": true,
+   "addedAt": "2026-12-06T07:53:09.352Z"
+  },
+  {
+   "id": "a-9c19b03032af",
+   "date": "2026-12-05",
+   "crops": [
+    "wheat"
+   ],
+   "type": "policy",
+   "dir": "pos",
+   "when": "short",
+   "conf": "medium",
+   "priority": "high",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5FVlFpVWF0WnIyaXJxSS1pQ0NMQ0VtTjUxMXgtTlROdThlelprM1I0YlNnUjA1Um1rLXpvVllRSHFxZkVlcG52Ug?oc=5",
+   "source_name": "Dawn",
+   "headline": "Analysis: Policy missteps, import delays fuel wheat crisis - Dawn",
+   "hi": {
+    "title": "गेहूं संकट: नीतिगत गलतियाँ और आयात में देरी",
+    "what": "पाकिस्तान में गेहूं संकट की स्थिति है, जिसके लिए नीतिगत गलतियाँ और आयात में देरी जिम्मेदार है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "गेहूं की कीमतें बढ़ सकती हैं क्योंकि देश में गेहूं की कमी है"
+   },
+   "mr": {
+    "title": "गव्हाचा संकट: धोरणात्मक चुका आणि आयातीतील विलंब",
+    "what": "पाकिस्तानमध्ये गव्हाचे संकट निर्माण झाले आहे, ज्यास धोरणात्मक चुका आणि आयातीतील विलंब कारणीभूत आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "गव्हाच्या किमती वाढू शकतात कारण देशात गव्हाची कमी आहे"
+   },
+   "auto": true,
+   "addedAt": "2026-12-06T07:52:25.776Z"
+  },
+  {
    "id": "a-c8b866ba9421",
    "date": "2026-12-05",
    "crops": [
@@ -216,6 +340,37 @@
    },
    "auto": true,
    "addedAt": "2026-12-05T15:48:59.454Z"
+  },
+  {
+   "id": "a-5c795caae84a",
+   "date": "2026-12-04",
+   "crops": [
+    "other"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRHdBZ1BXcDB6SDJWRzVLVFZBNFcwbnBDSWhYUkZlOEVpaUdydDZLVDlGamlaQnc2SVNnUGlhQUtkMzVtSFVuVW5VcmloeHlQTlAzWGYzd0NFdDEteWQ1anZQOG9CbnpJZDhidkNZVjlET3pJNXMyZ3E1RjdEV0Q5Z2ZsMHZfZnZIQnhfZVo4UE5sRW1WQUJieFIxNWVJeF9SNnFNdTdjMTlkM1pYeVI5VGtDWdIBtgFBVV95cUxPRHppdHNMTHRTQXFxdU8yU3VIcUZ1aEliVVNRcFZLRm5BU2F1MURZb2o4UE5XNm1nZXZiZzBuSnp6c2Qtbm8xejZmOXVlY05PUkpQb3ZOdE9KTHdTUDJWS0xXRXNiV0p5UEM3RXVrVEZZLUxpS0xSODRDeGFBS2MwTEtZeGtfWHNLUWg3RExvT3MwTnRlVTZWUlFNLS1PRTFZWVJiNzN4Zmd2bnprNkZvRGJVRGtLdw?oc=5",
+   "source_name": "Rediff.com",
+   "headline": "Why US Tariffs Threaten Indian Seafood While Rice and Livestock Brace for Impact - Rediff.com",
+   "hi": {
+    "title": "अमेरिकी टैरिफ से भारतीय समुद्री भोजन को खतरा",
+    "what": "अमेरिका ने भारतीय समुद्री भोजन पर टैरिफ लगाया है। इसका असर भारतीय समुद्री भोजन निर्यात पर पड़ेगा।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "इसका मतलब है कि भारतीय समुद्री भोजन का निर्यात कम हो सकता है, जिससे कीमतें गिर सकती हैं।"
+   },
+   "mr": {
+    "title": "अमेरिकन टॅरिफमुळे भारतीय समुद्री अन्नधान्याला धोका",
+    "what": "अमेरिकेने भारतीय समुद्री अन्नधान्यावर टॅरिफ लादला आहे. याचा परिणाम भारतीय समुद्री अन्नधान्य निर्यातवर होणार आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "याचा अर्थ असा की भारतीय समुद्री अन्नधान्याचा निर्यात कमी होऊ शकतो, ज्यामुळे किंमती कमी होऊ शकतात."
+   },
+   "auto": true,
+   "addedAt": "2026-12-06T07:52:46.731Z"
   },
   {
    "id": "a-4d3aad7c1b76",
@@ -4513,162 +4668,6 @@
    },
    "auto": true,
    "addedAt": "2026-11-25T13:47:52.028Z"
-  },
-  {
-   "id": "a-432e7c9e68d1",
-   "date": "2026-11-25",
-   "crops": [
-    "soybean",
-    "oilseed"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNDlMWTB4WXNXeUY2QTBpVlNrU3o2Q3BwRE1oMXFIQmFKTUVhSV9ZcThKbmlhRU4zV005RUMzVWpJbzRFRWxXa2l2T3VNbVJFaHhIMzdrb3lfTmRsMksxb093c1piVVVxU1l5N0NPbVp3MXBGOWYxLV9MUVFoMkQtT3pkQWFLeDU4OGJIeEp6NnZ5Q05NU19uTEI2d1NpZHBlbnM1dXlVZ2VfQ1plVE5wUGFNREF3UQ?oc=5",
-   "source_name": "Bloomberg",
-   "headline": "China’s Surprise Soyoil Export Boom Cools as India Turns to Palm - Bloomberg",
-   "hi": {
-    "title": "चीन का सोया तेल निर्यात में आश्चर्यजनक वृद्धि ठंडी पड़ी, भारत ने पाम तेल की ओर रुख किया",
-    "what": "चीन का सोया तेल निर्यात में आश्चर्यजनक वृद्धि ठंडी पड़ गई है क्योंकि भारत पाम तेल की ओर रुख कर रहा है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "भारत में सोया तेल की मांग कम होने से सोयाबीन किसानों के लिए भाव गिरने की संभावना है क्योंकि पाम तेल सस्ता है।"
-   },
-   "mr": {
-    "title": "चीनच्या सोयाबीन तेल निर्यातातील आश्चर्यकारक वाढ थंडावली, भारत पाम तेलाकडे वळला",
-    "what": "चीनच्या सोयाबीन तेल निर्यातातील आश्चर्यकारक वाढ थंडावली आहे कारण भारत पाम तेलाकडे वळला आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "भारतात सोयाबीन तेलाची मागणी कमी होण्यामुळे सोयाबीन शेतकऱ्यांसाठी भाव कमी होण्याची शक्यता आहे कारण पाम तेल स्वस्त आहे."
-   },
-   "auto": true,
-   "addedAt": "2026-11-25T13:47:29.773Z"
-  },
-  {
-   "id": "a-a2fc22d41de0",
-   "date": "2026-11-25",
-   "crops": [
-    "onion"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "15%",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNVBWcE5mczM0YWs0b01nNG9Za1hFSDVUZW0ydmRnczRqQXljZS1pZENoOU1CdWVhaERULXo1cWlLNHNOZkRyZ3NzcTZnejhLRUM5czN2M3FaMHF0ekVkc2xZWWVGTjVwc2xJbEYyc1k4Rno3XzBRaU1IOWhQUlhKck5TcXQzdVB5VEpMam9MM0ZYTkJsbmZZbmpMMnY2N0xHb3lBUVVrc0pONk95YU9WNzBrLVdXWW5GS2JjbTdKaw?oc=5",
-   "source_name": "FreshPlaza",
-   "headline": "Dutch onion exports hit weekly record despite 15% harvest decline - FreshPlaza",
-   "hi": {
-    "title": "डच प्याज निर्यात में साप्ताहिक रिकॉर्ड",
-    "what": "डच प्याज निर्यात में साप्ताहिक रिकॉर्ड बना है,尽管 प्याज की फसल में 15% की गिरावट आई है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "प्याज की कीमतें गिर सकती हैं क्योंकि डच प्याज निर्यात में वृद्धि से दुनिया में प्याज की आपूर्ति बढ़ जाएगी।"
-   },
-   "mr": {
-    "title": "डच कांद्याच्या निर्यातीत आठवड्याचा विक्रम",
-    "what": "डच कांद्याच्या निर्यातीत आठवड्याचा विक्रम झाला आहे, जरी कांद्याच्या पीकात 15% ची घट झाली आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "कांद्याच्या किमती कमी होऊ शकतात कारण डच कांद्याच्या निर्यातीत वाढ झाल्याने जगभरात कांद्याचा पुरवठा वाढेल."
-   },
-   "auto": true,
-   "addedAt": "2026-11-25T13:46:58.439Z"
-  },
-  {
-   "id": "a-3e3328338faf",
-   "date": "2026-11-25",
-   "crops": [
-    "rice"
-   ],
-   "type": "policy",
-   "dir": "pos",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTS1yYU42azE2T3dHVTgxOE1hMzlWOE03VWFVQmVoTVIyOEhkZjFFWVRDT1Bzc3lJVWpsMmlSR25vLVpuSEE2dkdZSU9nMWZNRUJkSFlYUFFFVlBmd2pSSGNXRGJ6b0I5YldJUi1TWXZQeVpjQ3BuMmFGOWRfbXc4SC1OUFpsdzdacHhWWmI1dFVtREkxZElzQkdIOA?oc=5",
-   "source_name": "Unique Times Magazine",
-   "headline": "India Considers Rice Export Duties as Domestic Prices Continue to Rise - Unique Times Magazine",
-   "hi": {
-    "title": "भारत चावल निर्यात शुल्क पर विचार कर रहा है क्योंकि घरेलू कीमतें बढ़ रही हैं",
-    "what": "भारत चावल की घरेलू कीमतें बढ़ने के कारण निर्यात शुल्क लगाने पर विचार कर रहा है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चावल की कीमतें बढ़ सकती हैं क्योंकि निर्यात शुल्क लगने से चावल का निर्यात कम हो सकता है और घरेलू बाजार में चावल की उपलब्धता बढ़ सकती है।"
-   },
-   "mr": {
-    "title": "भारत चावल निर्यात कर आकारणी करण्याचा विचार करत आहे कारण देशांतर्गत किंमती वाढत आहेत",
-    "what": "भारत चावलाच्या देशांतर्गत किंमती वाढत असल्याने निर्यात कर आकारणी करण्याचा विचार करत आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "चावलाच्या किंमती वाढू शकतात कारण निर्यात कर आकारण्यामुळे चावलाचा निर्यात कमी होऊ शकतो आणि देशांतर्गत बाजारपेठेत चावलाचा पुरवठा वाढू शकतो."
-   },
-   "auto": true,
-   "addedAt": "2026-11-25T07:52:10.206Z"
-  },
-  {
-   "id": "a-61f05f0810ed",
-   "date": "2026-11-25",
-   "crops": [
-    "rice"
-   ],
-   "type": "export",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "6.7%",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcTdSTG05c0tuaVloQmptU0ZxQk1EWTQ2SHRvVmFELUxBamNReFBSLUFjLW9FZUxwdTJYS1RUR2ZwTmdpVzRXaWpuOU9sNE01djU2RFNERHNCTjJrdV8yaWFVM1JqbTZ1YXE5OFpUS1BjVlZKZDdrTUdOR2tkRHQ1WVlYLXJIZFZwWjExR2J3d2w1WEpySWtDSWMxa1J1TmxFZHduM09sUmk1dFdWYXh6bUdBbw?oc=5",
-   "source_name": "Investing.com India",
-   "headline": "India’s Non-Basmati Rice Exports Rise 6.7% During April-October By Kedia Advisory - Investing.com India",
-   "hi": {
-    "title": "भारत के गैर-बासमती चावल के निर्यात में अप्रैल- अक्टूबर के दौरान 6.7% की वृद्धि",
-    "what": "भारत के गैर-बासमती चावल के निर्यात में अप्रैल- अक्टूबर के दौरान 6.7% की वृद्धि हुई है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चावल के दाम गिरने की संभावना है क्योंकि देश से अधिक चावल का निर्यात हो रहा है।"
-   },
-   "mr": {
-    "title": "भारताच्या नॉन-बासमती तांदूळ निर्यातीत एप्रिल-ऑक्टोबर दरम्यान ६.७% वाढ",
-    "what": "भारताच्या नॉन-बासमती तांदूळ निर्यातीत एप्रिल-ऑक्टोबर दरम्यान ६.७% वाढ झाली आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "तांदूळाच्या भावात घट होण्याची शक्यता आहे कारण देशातून अधिक तांदूळ निर्यात होत आहे."
-   },
-   "auto": true,
-   "addedAt": "2026-11-25T07:51:56.315Z"
-  },
-  {
-   "id": "a-35abaf388473",
-   "date": "2026-11-25",
-   "crops": [
-    "sugar"
-   ],
-   "type": "export",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "8606",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONHJ0NWVpYkxzZWVQbkhLQnk5TDFmZTlIQ09JT180ajhucnM0VkNVcEpCcTUyLUVoMmhWYlVTZ2xZOWxQUGNkTFd6bWpkLVFGV2ZjemJxMS1uWXItNEdKQVdmZHFfWkhjT1dfUzN0dEdoNk9LU0xQQ21UZEdNRDh3VE5fc2RXVFVDWExEQmhfcjVLM3JpS3RkLXNEUEt3SlBWZUhSdGh4RXRTNnNhOGNWaGhqeVJGWEpDYXFDUXpwMU0yM1R6ZG56V1M2TDBmVVVDT1lIa9IB2gFBVV95cUxOckh2MWFoUk1KTk1OQTJtWVFtNm90SWJUOGk2cHcyQlRvLUJtTk11NEdPVzhlTm9xejNXWjY0YlJwajhqbS1MSWNfUEV0VVBrTGo4TVhiWlVZNEFVNFZVSmZfYjAxZmtiekpQMXAycEhTekdqbWdEZkZNdEE0N3hoRkV6bzZxamNESl9KakdjTy1WR3hwN3FDWm5aeklqdnkxcUwtLUVuVWhCam1LVWFYdUVSYWJXS0w4SkdpWDlKWkI4T1IyTWhkLWdRZVBGVHZjQzhFbWlzR2JCQQ?oc=5",
-   "source_name": "Free Press Journal",
-   "headline": "India Opens New Sugar Export Avenue, 8,606 Tonnes Earmarked For US Under Preferential Tariff Scheme - Free Press Journal",
-   "hi": {
-    "title": "भारत ने अमेरिका के लिए चीनी निर्यात का नया मार्ग खोला",
-    "what": "भारत ने अमेरिका के लिए ८६०६ टन चीनी निर्यात के लिए प्राथमिकता वाले टैरिफ योजना के तहत आवंटन किया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चीनी किसानों को इसका फायदा हो सकता है क्योंकि निर्यात बढ़ने से चीनी की कीमतें बढ़ सकती हैं।"
-   },
-   "mr": {
-    "title": "भारताने अमेरिकेसाठी साखर निर्यातचा नवा मार्ग उघडला",
-    "what": "भारताने अमेरिकेसाठी ८६०६ टन साखर निर्यातीसाठी प्राधान्य टॅरिफ योजनेअंतर्गत वाटप केले आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "साखर उत्पादक शेतकऱ्यांना याचा फायदा होऊ शकतो कारण निर्यात वाढल्याने साखरच्या किमती वाढू शकतात."
-   },
-   "auto": true,
-   "addedAt": "2026-11-25T07:51:44.442Z"
   }
  ],
  "seen": [
@@ -5023,8 +5022,16 @@
   "a-deaabe6d0746",
   "a-c8b866ba9421",
   "a-ff59f1abcf81",
-  "a-9564f6967d27"
+  "a-9564f6967d27",
+  "a-0f27eb9a1694",
+  "a-76e9aaed6fa2",
+  "a-9c19b03032af",
+  "a-9019f38aefa8",
+  "a-5c795caae84a",
+  "a-93e0f7acaf47",
+  "a-9d26201da51d",
+  "a-2fc5019f2cb1"
  ],
- "updated": "2026-12-06T00:20:06.877Z",
+ "updated": "2026-12-06T07:53:24.605Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
