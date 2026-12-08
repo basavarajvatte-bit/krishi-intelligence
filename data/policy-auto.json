@@ -1,6 +1,224 @@
 {
  "items": [
   {
+   "id": "a-7ee764645bdf",
+   "date": "2026-12-08",
+   "crops": [
+    "cotton"
+   ],
+   "type": "policy",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNXQ5dFA0MnJjTVRhRTg2NkdiYTlaTlY3REZhZXRQemhZaVcwampaNTk0TDNDTWlxM0l4NXV1alVETzZidkUzb05aWW5XMU1NLUpsa3ZMTmd4dHlVQWZ3ZVEtN2ExbGxQajZwZTFtOHVrOG0wekMxYnVsSVc3VHJ1N1BjX3g4em1RV3JzRGF0YjVZOVpYYk5zVzJB?oc=5",
+   "source_name": "CMB News",
+   "headline": "Cotton Prices India, 8 Dec 2026: Imports to Rise on Weak Crop - CMB News",
+   "hi": {
+    "title": "कपास की कीमतें भारत, 8 दिसंबर 2026: कमजोर फसल के कारण आयात बढ़ने की संभावना",
+    "what": "कपास की फसल कमजोर होने के कारण आयात बढ़ने की संभावना है।",
+    "why": "कपास की फसल कमजोर होने से आयात बढ़ने की संभावना है।",
+    "effect": "कपास की कीमतें गिर सकती हैं क्योंकि आयात बढ़ने से बाजार में कपास की मात्रा बढ़ जाएगी।"
+   },
+   "mr": {
+    "title": "कापूसच्या किंमती भारत, ८ डिसेंबर २०२६: कमजोर पीक कारण आयात वाढण्याची शक्यता",
+    "what": "कापूसच्या पीक कमजोर होने कारण आयात वाढण्याची शक्यता आहे.",
+    "why": "कापूसच्या पीक कमजोर होने मुळे आयात वाढण्याची शक्यता आहे.",
+    "effect": "कापूसच्या किंमती खाली येऊ शकतात कारण आयात वाढल्याने बाजारात कापूसची मात्रा वाढेल।"
+   },
+   "auto": true,
+   "addedAt": "2026-12-08T18:51:45.841Z"
+  },
+  {
+   "id": "a-d16114207710",
+   "date": "2026-12-08",
+   "crops": [
+    "soybean",
+    "oilseed"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "90.35%",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVTFpb1F4bFJidkRDRi14bGhNT1l0clNfTzBwRjNaOWd4WVU4WDQxRE1XdHVzYmVCYUZmQ2Y4NUF1SUNhRTRUS0dKWlhRRTVETUVFd3ROYTZGTVFUTmRhVEFRY2dtOXgzM19rSDRvSm1xMUprbllneHBpSUJaaDJCTXlpV2p2OVZwMHZvQlQ3cmJtaVc2Ynd3Qw?oc=5",
+   "source_name": "UrduPoint",
+   "headline": "Pakistan’s Soybean Oil Imports Fall 90.35% as Palm Oil Imports Rise 1.44% - UrduPoint",
+   "hi": {
+    "title": "पाकिस्तान में सोयाबीन तेल का आयात 90.35% घटा",
+    "what": "पाकिस्तान में सोयाबीन तेल का आयात 90.35% घटा है, जबकि पाम ऑयल का आयात 1.44% बढ़ा है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "सोयाबीन किसानों के लिए भाव गिरने का दबाव हो सकता है क्योंकि पाम ऑयल का आयात बढ़ने से सोयाबीन तेल की मांग घट सकती है।"
+   },
+   "mr": {
+    "title": "पाकिस्तानमध्ये सोयाबीन तेल आयात ९०.३५% घटले",
+    "what": "पाकिस्तानमध्ये सोयाबीन तेल आयात ९०.३५% घटले आहे, तर पाम ऑयल आयात १.४४% वाढले आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "सोयाबीन शेतकऱ्यांसाठी भाव खाली येण्याचा दबाव असू शकतो कारण पाम ऑयल आयात वाढल्याने सोयाबीन तेलची मागणी कमी होऊ शकते."
+   },
+   "auto": true,
+   "addedAt": "2026-12-08T18:51:11.183Z"
+  },
+  {
+   "id": "a-5dbc80684563",
+   "date": "2026-12-08",
+   "crops": [
+    "soybean"
+   ],
+   "type": "intl",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "November",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPN1g1NVFUazI2d3lKSFYwLW1CSDd3eVhScUsyMVZmX1pLXy1jd2RhM0tBNDduZDVBMzdsNEJVcTUxcS1BSlhPcHlrV01BVWwxdm16alNLc0FwdElHd2lpbWpNLXBETjAweWlJRmE3NUk4R1FRSzA1MEJ3UGRRZUw3bFdMT0R3Z0dIWkNZUFplQk51emNFYXlYQTZVcmtRampBZ2NEckxQaVZxWjQyVXNIOWln?oc=5",
+   "source_name": "Investing.com India",
+   "headline": "China’s November Soybean Imports Hit Eight-Year Monthly Low By Kedia Advisory - Investing.com India",
+   "hi": {
+    "title": "चीन के नवंबर में सोयाबीन आयात आठ साल के मासिक निम्न स्तर पर",
+    "what": "चीन के नवंबर में सोयाबीन आयात आठ साल के मासिक निम्न स्तर पर पहुंच गया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "भारतीय सोयाबीन किसानों के लिए दाम बढ़ने की संभावना है क्योंकि दुनिया में सोयाबीन की मांग कम होने से दाम बढ़ सकते हैं।"
+   },
+   "mr": {
+    "title": "चीनच्या नोव्हेंबरमध्ये सोयाबीन आयात आठ वर्षांच्या मासिक निम्न स्तरावर",
+    "what": "चीनच्या नोव्हेंबरमध्ये सोयाबीन आयात आठ वर्षांच्या मासिक निम्न स्तरावर पोहोचली आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "भारतीय सोयाबीन शेतकऱ्यांसाठी किंमत वाढण्याची शक्यता आहे कारण जगभरातील सोयाबीनची मागणी कमी होण्यामुळे किंमत वाढू शकते."
+   },
+   "auto": true,
+   "addedAt": "2026-12-08T18:50:50.889Z"
+  },
+  {
+   "id": "a-ff3386f14232",
+   "date": "2026-12-08",
+   "crops": [
+    "soybean"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQkxMTW9YVTQzSHhlV0xRVWl1QUJTUERTeDRfN3VwM0E4VU1jS3NkcGRnX2xXM3U1OGVxZXAxNTVzZFdGeDhJdnN3andwbW5FWGdNcmY4dGFHSC1yNTJnaC05bENDbUhuekY2LVlCLTFGYmJnc1JEMjk0Y3QxcEYwR0dfeDExdw?oc=5",
+   "source_name": "CMB News",
+   "headline": "Soybean Prices China, 8 Dec 2026: Demand Hit by Weak Imports - CMB News",
+   "hi": {
+    "title": "चीन में सोयाबीन की कीमतें 8 दिसंबर 2026: कमजोर आयात से मांग प्रभावित",
+    "what": "चीन में सोयाबीन की मांग कमजोर आयात के कारण प्रभावित हुई है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "चीन में सोयाबीन की कीमतें गिर सकती हैं, जिससे भारतीय सोयाबीन किसानों को नुकसान हो सकता है।"
+   },
+   "mr": {
+    "title": "चीनमध्ये सोयाबीनच्या किमती ८ डिसेंबर २०२६: कमजोर आयातमुळे मागणी प्रभावित",
+    "what": "चीनमध्ये सोयाबीनच्या मागणी कमजोर आयातमुळे प्रभावित झाली आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "चीनमध्ये सोयाबीनच्या किमती खाली येऊ शकतात, ज्यामुळे भारतीय सोयाबीन शेतकऱ्यांना नुकसान होऊ शकते."
+   },
+   "auto": true,
+   "addedAt": "2026-12-08T18:50:40.391Z"
+  },
+  {
+   "id": "a-ae9ecf19bb4f",
+   "date": "2026-12-07",
+   "crops": [
+    "cotton"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "9.5 million tonnes",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaWNXcnh1clRPalM3M3phcjVCVDBxbThBUXlMQ2wzZUppWlIxcl91MFNOSVR2SjRMa0VsMkZNODRkV2NTOW9tUWwwNjVtd2YtUjZsMU1ra3NQeHhZdTg2ZEpWUV9kMWVkNTRLX283UHA0YUQ0dVlGbF9GZEkxcFhVMXB3eU44VWdqS0NVVllQNktiaGhDTzZIM0ZJLXlSQWF1Yi1OS1RTcEtXY1pPdXZDN2E4NmxEaDNpWDJGaW5QNGNwTm5CcVE?oc=5",
+   "source_name": "KNN India",
+   "headline": "India’s Cotton Imports May Hit Record 9.5 Million Tonnes As Domestic Output Falls - KNN India",
+   "hi": {
+    "title": "भारत में कपास का आयात रिकॉर्ड 9.5 मिलियन टन तक पहुंच सकता है",
+    "what": "भारत में कपास का आयात रिकॉर्ड 9.5 मिलियन टन तक पहुंच सकता है क्योंकि घरेलू उत्पादन में गिरावट आई है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "कपास किसानों के लिए भाव गिरने का दबाव हो सकता है क्योंकि देश में कपास की अधिक आपूर्ति होगी"
+   },
+   "mr": {
+    "title": "भारतात कापूस आयात ९.५ मिलियन टनपर येईल",
+    "what": "भारतात कापूस आयात ९.५ मिलियन टनपर येईल कारण देशातील उत्पादनात घट झाली आहे.",
+    "why": "बातमीत कारण नाही सांगितले",
+    "effect": "कापूस उत्पादक शेतकऱ्यांसाठी भाव कमी होण्याचा दबाव असू शकतो कारण देशात कापूसची अधिक पुरवठा होईल"
+   },
+   "auto": true,
+   "addedAt": "2026-12-08T18:51:57.693Z"
+  },
+  {
+   "id": "a-393c8102dc90",
+   "date": "2026-12-07",
+   "crops": [
+    "cotton"
+   ],
+   "type": "policy",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTkF3cXUtNjFqLU94SElXTVphOUx6Y096WVN3dVlpSG1FTE9Oa1ZkcERyMUQ5U0pVT1hqeHNsRWtDaUJkcXhhbzdld045T01hOENmSU9FdU94bXM2Mi1nbE94cVdLTkRKOUhSWDhKM2Y0Um50b1Qyak9ZNmNsV0xMVEJXRTBKVzRHeXpyOTBsbmZZWmFzUW5fNXNxZG4zc2tmSXYtSXlTeEQ2VzFPalZJU0Z0SXN2Y0tJNElMaTRHa0MwQktRZTdMTlVZaXpRcjdTRnBj?oc=5",
+   "source_name": "Fibre2Fashion",
+   "headline": "El Nino to hit India's cotton crop; industry seeks duty-free imports - Fibre2Fashion",
+   "hi": {
+    "title": "एल नीनो से भारत की कपास फसल पर असर पड़ेगा; उद्योग ने शुल्क-मुक्त आयात की मांग की",
+    "what": "एल नीनो के कारण भारत की कपास फसल पर असर पड़ने की संभावना है। उद्योग ने शुल्क-मुक्त आयात की मांग की है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "कपास की फसल पर असर पड़ने से इसकी कीमतें गिर सकती हैं क्योंकि देश में कपास की अधिक उपलब्धता होगी।"
+   },
+   "mr": {
+    "title": "एल निनो भारतातील कापूस पीकवर परिणाम करेल; उद्योग शुल्क-मुक्त आयात करण्याची मागणी करतो",
+    "what": "एल निनो मुळे भारतातील कापूस पीकवर परिणाम होण्याची शक्यता आहे. उद्योग शुल्क-मुक्त आयात करण्याची मागणी करतो.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "कापूस पीकवर परिणाम होण्यामुळे त्याच्या किमती कमी होऊ शकतात कारण देशात कापूसची अधिक उपलब्धता असेल।"
+   },
+   "auto": true,
+   "addedAt": "2026-12-08T18:51:34.546Z"
+  },
+  {
+   "id": "a-d183a6a0c320",
+   "date": "2026-12-07",
+   "crops": [
+    "soybean"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTGFzQThTWmQ1aVBvdVdyRHk2Q1lGSFVVSnR6TWR0UVBVNncyN2QxMkJuWEhkMzNmeTcyT1FrRmxCS0p1N2FpMlBiQU9rS1BEUDl3SGJQelVsVVJDUXVLTjA5aGxyOUVDa0YtV1VrMW1aUW5LWFM2ZFd6SDV0SVFOOHJTVVFXcDlYSTMyQjRqX0VRTS1iQkpiOVgzdmMzSlZXWGp0Ui1LNkc?oc=5",
+   "source_name": "УкрАгроКонсалт",
+   "headline": "US-China soybean trade recovers amid risks of new tariff restrictions - УкрАгроКонсалт",
+   "hi": {
+    "title": "अमेरिका-चीन सोयाबीन व्यापार में सुधार, नए टैरिफ प्रतिबंधों के जोखिम के बीच",
+    "what": "अमेरिका और चीन के बीच सोयाबीन व्यापार में सुधार हुआ है, लेकिन नए टैरिफ प्रतिबंधों के जोखिम के बीच",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "दुनिया में सोयाबीन की अधिक आपूर्ति के कारण भारतीय किसानों के लिए सोयाबीन का भाव गिर सकता है"
+   },
+   "mr": {
+    "title": "अमेरिका-चीन सोयाबीन व्यापारात सुधारणा, नवीन टॅरिफ निर्बंधांच्या धोक्यात",
+    "what": "",
+    "why": "",
+    "effect": ""
+   },
+   "auto": true,
+   "addedAt": "2026-12-08T18:50:59.725Z"
+  },
+  {
    "id": "a-9ddaa5359170",
    "date": "2026-12-07",
    "crops": [
@@ -185,6 +403,37 @@
    },
    "auto": true,
    "addedAt": "2026-12-07T08:38:24.083Z"
+  },
+  {
+   "id": "a-a32cbcdbf5db",
+   "date": "2026-12-06",
+   "crops": [
+    "cotton"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "76.8%",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TVUdhb19JNkNKbkNRd0V4Ri1jQ2pBWFdMbDczS2FCRE44aUNELU1lV1VZUTgwTTBmWGN1REU2N1NNUUliQWZPamViZ0FXZmRvbkhpclFCcG1mUF8yYUZ6bHF1MnVlU04wdUFZS3BSRFJMdGN5bEYtbUpVOHd3SHc?oc=5",
+   "source_name": "Bénin Web TV",
+   "headline": "Benin: Cotton drives exports up 76.8% year-on-year - Bénin Web TV",
+   "hi": {
+    "title": "बेनिन: कपास ने निर्यात 76.8% बढ़ा दिया",
+    "what": "बेनिन में कपास के निर्यात में 76.8% की वृद्धि हुई है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "कपास के दाम गिर सकते हैं क्योंकि देश में कपास का निर्यात बढ़ गया है।"
+   },
+   "mr": {
+    "title": "बेनिन: कापूसने निर्यात ७६.८% वाढवले",
+    "what": "बेनिनमध्ये कापूसच्या निर्यातीत ७६.८% ची वाढ झाली आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "कापूसच्या किमती कमी होऊ शकतात कारण देशात कापूसचा निर्यात वाढला आहे."
+   },
+   "auto": true,
+   "addedAt": "2026-12-08T18:51:22.620Z"
   },
   {
    "id": "a-4a8c14769ea6",
@@ -4415,257 +4664,6 @@
    },
    "auto": true,
    "addedAt": "2026-11-27T19:24:11.476Z"
-  },
-  {
-   "id": "a-e7b9b46e6a54",
-   "date": "2026-11-25",
-   "crops": [
-    "soybean",
-    "wheat"
-   ],
-   "type": "intl",
-   "dir": "pos",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYmdYaXktbFFKMl9VTzJQdWpuN3VIM29PMUU5aVBkeEFkOEVHR0R1Z1V4V0pudGkxT0xPbEpkbVJlRXNOVlNWYXlLSHNERDBWLWRPcS1vWXZNbFZDdTNPOXcySENiVjg5Q3ROWmdFV2VTT3QyeVlXQzQ2VEhqQkdRbDVxMjJIZkJGUzlYa3RudDVHbTR6RzVRUjh2YzBEVHBMVEZadzZaamJFTHNXc0N4U2xZLW5veF9KOHZkUnln?oc=5",
-   "source_name": "Investing.com",
-   "headline": "Soybean futures rise on meal demand, wheat slips on crop data - Investing.com",
-   "hi": {
-    "title": "सोयाबीन फ्यूचर्स में तेजी, गेहूं में गिरावट",
-    "what": "सोयाबीन फ्यूचर्स में तेजी आई है, जबकि गेहूं में गिरावट आई है।",
-    "why": "सोयाबीन फ्यूचर्स में तेजी का कारण मील की मांग है, जबकि गेहूं में गिरावट का कारण फसल के आंकड़े हैं।",
-    "effect": "सोयाबीन किसानों के लिए भाव बढ़ने की संभावना है, जबकि गेहूं किसानों के लिए भाव गिरने की संभावना है।"
-   },
-   "mr": {
-    "title": "सोयाबीन फ्यूचर्समध्ये वाढ, गव्हाच्या पिकांच्या आकडेवरील घट",
-    "what": "सोयाबीन फ्यूचर्समध्ये वाढ झाली आहे, तर गव्हाच्या पिकांच्या आकडेवरील घट झाली आहे.",
-    "why": "सोयाबीन फ्यूचर्समध्ये वाढीचे कारण मीलची मागणी आहे, तर गव्हाच्या पिकांच्या आकडेवरील घटीचे कारण पिकांचे आकडे आहेत.",
-    "effect": "सोयाबीन उत्पादक शेतकऱ्यांसाठी भाव वाढण्याची शक्यता आहे, तर गव्हा उत्पादक शेतकऱ्यांसाठी भाव घटण्याची शक्यता आहे।"
-   },
-   "auto": true,
-   "addedAt": "2026-11-27T01:48:02.440Z"
-  },
-  {
-   "id": "a-150d63142c97",
-   "date": "2026-11-25",
-   "crops": [
-    "wheat",
-    "other"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNMVBVeW9YUVBwV25HWmpaM3RING03ZUo2NWcwZUQzZ3ZxS2NuajBPdTVQdXd3blQySkRUQUlmSzFSU0E2OERJTUhOSXhObkpPdUxFN2U2SUxiQnpsSVZyMzNBUkNaVHM5VUlvZmVKY0RFd2R5TWkzbnVsanI3U1JSR0FFaHBVY1lneXpsdGFBMVoxY0l0M3RxZEc2TXBPRzVFc1oxYUllLVFzX0Q4VjBUUm5EalgzYWdoWlNWNGQ1VlVCaUQwVHk1UkVUbmh4QlYzaGpxMmJIR1ZZU1hUczB5VzBTX0swZC1LSHJLVzVvRUhKMkp1c2dXSmZsbjhQWEl5blk5MzdzenI5ekwwTjI3aHJIQWNyRjdIQlE?oc=5",
-   "source_name": "The Globe and Mail",
-   "headline": "Grains Into Thanksgiving: Wheat Slips, Soybeans Tag Their Target on China Trade Talk, Corn Exports Lag - The Globe and Mail",
-   "hi": {
-    "title": "धान्य बाजार में उतार-चढ़ाव: गेहूं की कीमतें गिरीं, सोयाबीन की कीमतें चीन के व्यापार वार्ता से प्रभावित",
-    "what": "गेहूं की कीमतें गिर गईं, सोयाबीन की कीमतें चीन के व्यापार वार्ता से प्रभावित हुईं और मक्का के निर्यात में कमी आई।",
-    "why": "चीन के व्यापार वार्ता के कारण सोयाबीन की कीमतें प्रभावित हुईं।",
-    "effect": "भारतीय किसानों के लिए गेहूं और मक्का की कीमतें गिरने से नकारात्मक प्रभाव पड़ेगा, जबकि सोयाबीन की कीमतें में उतार-चढ़ाव के कारण मिला-जुला प्रभाव पड़ेगा।"
-   },
-   "mr": {
-    "title": "धान्य बाजारातील उतार-चढाव: गव्हाच्या किमती घटल्या, सोयाबीनच्या किमती चीनशी व्यापारी वाटाघाटींवर अवलंबून",
-    "what": "गव्हाच्या किमती घटल्या, सोयाबीनच्या किमती चीनशी व्यापारी वाटाघाटींवर अवलंबून आहेत आणि मक्याच्या निर्यातीत घट झाली आहे.",
-    "why": "चीनशी व्यापारी वाटाघाटींमुळे सोयाबीनच्या किमती अवलंबून आहेत.",
-    "effect": "भारतीय शेतकऱ्यांसाठी गव्ह आणि मक्याच्या किमती घटल्यामुळे नकारात्मक परिणाम होईल, तर सोयाबीनच्या किमतीतील उतार-चढावामुळे मिश्र परिणाम होईल."
-   },
-   "auto": true,
-   "addedAt": "2026-11-26T19:27:30.100Z"
-  },
-  {
-   "id": "a-79e886691f5b",
-   "date": "2026-11-25",
-   "crops": [
-    "other"
-   ],
-   "type": "export",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "20%",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPRkdLWldXTWpla0hXMC1lREpJeTd6R2JPNnIyNWpQU2dqdi1oTWR2Ml8zTUYxYlJodUxkTEIyVnhub0VnbENXQUlJcmJiUDNxVmViUVNkQmRhNlJhWHl3a3pFZmg4Y2Jnd1V3V0Y2WDVGZGE4d09sUTQxTEJWeXJBUmgyTHJoN3YzTENqRWpUU1BfSkdYdkRGSTV2SEFrbkR1cm40TTNmcHRabkpkbU5VQy1TYjBhN0ktNjBaWlpyVkVaWkhDMXIwZVhKWEVBZWFVTUFNOE91NEljdjk5eE1LNUZJWjE0Vjh3Zzc5MFNQalRUUHpZNVllVlhYZDJGbERWeUFHNnlwWFU2Q3ZuYTVYcUozb3pZaU9YaHpaYW9SbnBUMDk1dl9FNWp4cEdsd3hkTU9HS1BvTWNzbl94M0Z6SnhnZ1dlNnh0SHdvbVNrWUM5WmhuLTZhYmpTOVJJODVEUUtzbzhrQjE0UWtNM2ZyZ3JzZDLSAfoCQVVfeXFMTkF2VHEyR1ZJZ09PVkUyWXJkemJmVUEwekdDdzhqbGdFakVvVGh0Qlg0UmV4WklJc19vSDJQQUdXUS03YzE1Q3A3R1RTYnZXX1d0Qk1YaHlEZFBZRVdQOXp5XzNiVkE3Nk9QZlUwaUcyNkFyRkx0R1RWZURSUERFOVprOU9TMWxIWHg3LS15RWJ3Y3hnSzJwbGI0Y0dxZFFORGRNVmx4SmJjUzdzMG1scC1ia0hQUHpaYTVhNUctSE9vQ1NHZG16RWg3MVhnWXdMTmh0ZHBHZmZhX0FGSzI0aFAyYktpX0huNHhiYXdPQ0d0QjVOMDg1dWVLeUlNM0NsQzJsTkFoNjZmUE5jYXl0dUo2REYzaVlYbTVoenhmM2YwbEEwTHpjRnJ0U1puYWR2Y0FpM2RMdXNudkxOT2EzTHV3ay12a2xQazJOTHg4dk82bTdLalZHTjZoRmR6eDgweS1zWW9IU0tFajZMRGFUOEFyamNUenNnZUt3?oc=5",
-   "source_name": "The Times of India",
-   "headline": "Egg prices fall as much as 20% in just 8-10 days as bird flu stalls exports from Tamil Nadu, which accoun - The Times of India",
-   "hi": {
-    "title": "अंडे की कीमतें 8-10 दिनों में 20% तक गिरी",
-    "what": "तमिलनाडु से निर्यात पर प्रतिबंध के कारण अंडे की कीमतें गिर गई हैं",
-    "why": "पक्षी फ्लू के कारण निर्यात पर प्रतिबंध लगाया गया है",
-    "effect": "निर्यात पर प्रतिबंध के कारण देश में अंडे की मात्रा बढ़ जाती है, जिससे कीमतें गिरती हैं"
-   },
-   "mr": {
-    "title": "अंड्याच्या किमती ८-१० दिवसांत २०% ने खाली",
-    "what": "तमिळनाडूवरून निर्यात थांबवल्यामुळे अंड्याच्या किमती खाली आल्या आहेत",
-    "why": "पक्षी फ्लूमुळे निर्यातवर बंदी आहे",
-    "effect": "निर्यातवर बंदी असल्यामुळे देशात अंड्याचे प्रमाण वाढते, ज्यामुळे किमती खाली येतात"
-   },
-   "auto": true,
-   "addedAt": "2026-11-26T13:45:46.128Z"
-  },
-  {
-   "id": "a-802deb23813c",
-   "date": "2026-11-25",
-   "crops": [
-    "oilseed"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BV3E1VFFvd1BIS2dKMndnRjBmTjAwZkZYU2IyZmRuM3FNNi1rdHlIakhFLVpsUkFrMWRHQ2Z4QWxvM3p1MExLbDAxTUIzdlRyQi1Ra0hKWlJWT05HMmc?oc=5",
-   "source_name": "Sunsirs",
-   "headline": "High China Domestic Palm Oil Inventories Lead to Cancellation of Import Orders - Sunsirs",
-   "hi": {
-    "title": "चीन में पाम ऑयल का घरेलू स्टॉक बढ़ने से आयात ऑर्डर रद्द",
-    "what": "चीन में पाम ऑयल का घरेलू स्टॉक बढ़ने से आयात ऑर्डर रद्द हो रहे हैं",
-    "why": "चीन में पाम ऑयल का घरेलू स्टॉक बढ़ने के कारण",
-    "effect": "भारतीय तेल उत्पादकों के लिए पाम ऑयल की कीमतें गिर सकती हैं क्योंकि चीन की आयात में कमी से वैश्विक बाजार में तेल की अधिकता हो सकती है"
-   },
-   "mr": {
-    "title": "चीनमध्ये पाम ऑयलचा देशांतर्गत साठा वाढल्याने आयात ऑर्डर रद्द",
-    "what": "चीनमध्ये पाम ऑयलचा देशांतर्गत साठा वाढल्याने आयात ऑर्डर रद्द होत आहेत",
-    "why": "चीनमध्ये पाम ऑयलचा देशांतर्गत साठा वाढल्याने",
-    "effect": "भारतीय तेल उत्पादकांसाठी पाम ऑयलच्या किमती कमी होऊ शकतात कारण चीनच्या आयातीत घट होण्याने जागतिक बाजारात तेलाची अधिकता होऊ शकते"
-   },
-   "auto": true,
-   "addedAt": "2026-11-26T07:50:27.176Z"
-  },
-  {
-   "id": "a-1eceee2ee01c",
-   "date": "2026-11-25",
-   "crops": [
-    "soybean"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTnJKX1A5MWVSX0dZejdyaUNqcFUtQ0RrNDB2R3k5ZElrZmE1MkczVkNtYU5zX0tpbGEtY3FYdC1mcjhkQXc4NlhBMDVhVWFEYU0ycUNqM09JT0o0NFZuUnRLYVNscE45Y0g4Q3BldW9oWFBpMWZ4NGlNNXA2VnhaZkRDcVJxQnNiNVk5UlBOcnV5WFIxS0JNSDFZUXE?oc=5",
-   "source_name": "УкрАгроКонсалт",
-   "headline": "Soybean production costs in Brazil may decline in MY 2027/28 - УкрАгроКонсалт",
-   "hi": {
-    "title": "ब्राजील में सोयाबीन उत्पादन लागत में कमी आ सकती है",
-    "what": "ब्राजील में सोयाबीन उत्पादन लागत में कमी आ सकती है। यह कमी वित्तीय वर्ष 2027/28 में हो सकती है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "ब्राजील में सोयाबीन उत्पादन लागत में कमी से दुनिया भर में सोयाबीन की कीमतें कम हो सकती हैं, जिससे भारतीय किसानों को नुकसान हो सकता है।"
-   },
-   "mr": {
-    "title": "ब्राझीलमध्ये सोयाबीन उत्पादन खर्च कमी येऊ शकतो",
-    "what": "ब्राझीलमध्ये सोयाबीन उत्पादन खर्च कमी येऊ शकतो. ही कमी आर्थिक वर्ष 2027/28 मध्ये होऊ शकते.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "ब्राझीलमध्ये सोयाबीन उत्पादन खर्च कमी झाल्याने जगभरातील सोयाबीनच्या किमती कमी होऊ शकतात, ज्यामुळे भारतीय शेतकऱ्यांना नुकसान होऊ शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-11-26T07:50:16.568Z"
-  },
-  {
-   "id": "a-ce6c4a5625d0",
-   "date": "2026-11-25",
-   "crops": [
-    "maize",
-    "other"
-   ],
-   "type": "policy",
-   "dir": "pos",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVlI5b2hvcXJHMjZDUk82SU9KRFJZcWlUQ1dMUTdaaFlXZ2NqbGdGTTU0M0c0MmcyYXFiRTFZdHBqQlczalNHVVpPbmxWaHZmUW9RVXZ6VENaek0tMklnUzVCLTlONnlmeGRJbTROdVJKaVhqTTFNU3ZLTlZsWlNQR2I4WThsaTdwVER1QUdPbXJqX2hTcnFOVWRuSjdVV09tdE85d29NT0g1WEY3Wm5tMDFlYUdMMmwwSXM2U3FPbGtHeEnSAcMBQVVfeXFMTVZSOW9ob3FyRzI2Q1JPNklPSkRSWXFpVENXTFE3WmhZV2djamxnRk01NDNHNDJnMmFxYkUxWXRwakJXM2pTR1VaT25sVmh2ZlFvUVV2elRDWnpNLTJJZ1M1Qi05TjZ5ZnhkSW00TnVSSmlYak0xTVN2S05WbFpTUEdiOFk4bGk3cFREdUFHT21yal9oU3JxTlVkbko3VVdPbXRPOXdvTU9INVhGN1pubTAxZWFHTDJsMElzNlNxT2xrR3hJ?oc=5",
-   "source_name": "Rediff MoneyWiz",
-   "headline": "Poultry Body Seeks Stock Limits on Maize, Soyabean; Warns of Price Hike - Rediff MoneyWiz",
-   "hi": {
-    "title": "पोल्ट्री संगठन ने मक्का और सोयाबीन पर स्टॉक सीमा लगाने की मांग की",
-    "what": "पोल्ट्री संगठन ने मक्का और सोयाबीन पर स्टॉक सीमा लगाने की मांग की है। उन्होंने चेतावनी दी है कि अगर ऐसा नहीं किया गया तो कीमतें बढ़ सकती हैं।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "स्टॉक सीमा लगाने से मक्का और सोयाबीन की कीमतें बढ़ सकती हैं क्योंकि इससे बाजार में इनकी उपलब्धता कम हो जाएगी।"
-   },
-   "mr": {
-    "title": "पोल्ट्री संस्थेने मका आणि सोयाबीनवर स्टॉक मर्यादा घालण्याची मागणी केली",
-    "what": "पोल्ट्री संस्थेने मका आणि सोयाबीनवर स्टॉक मर्यादा घालण्याची मागणी केली आहे। त्यांनी इशारा दिला आहे की असे न केल्यास किंमती वाढू शकतात.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "स्टॉक मर्यादा घालण्यामुळे मका आणि सोयाबीनच्या किंमती वाढू शकतात कारण बाजारात त्यांची उपलब्धता कमी होईल।"
-   },
-   "auto": true,
-   "addedAt": "2026-11-26T07:50:05.595Z"
-  },
-  {
-   "id": "a-2427cd1782e2",
-   "date": "2026-11-25",
-   "crops": [
-    "other"
-   ],
-   "type": "export",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "20%",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNNjRvTHc5MU9FZjVuMkE1VFpHRmVuc1BPM2twYWQ4OUFMNjMzTDY4MDl6UnBJZVRzb0hqRjRCemdjcU96V21TQUZPNXRIeV9kMm9tYmxjd1lFTHYwQU9GSjM0ZGcxMFRyZ1JodXVCYXFka1Q3WXFETl9vb1FZZWNrVWFSRndSQnUzRXVyMllybHp1RGZwMDFaOE81UHBYUTd3T0FKREJtamZqeTVwNkFtOUJZVUdqWDJRSXpYNHRmQmlaQlNoLTA1RkFUQUNickpHX3lXZno0RVJOVXZiZzVpLVZvVFNYVXRHbVJjNi1GWUjSAfYBQVVfeXFMTnBQX291eVIyV1hNV1NNRFNSRGFadGhkWGRlbkhKNnpTYk9adjZQX0hRQnZyNXRHcDRPX2huX2hfenJDcUJFcndUWmljcm9NWmhiRmZDbWJfRC1vRjhoa1JlZHo3RUJlUXpucnJVWlVUc1p5NDVwVktoNFE1Z19zOHJqS3VhUmZRazVCdUFLMWluaFRqVDIwWlplNmVhdGNINW5RQXFKOFEzdWtMNTBFVmtTTEpNdWJDREs1VGtCcU1IcVRGREx2TWQ0U1hWaXBRNzhlNDVKTmw4R1p2Q1BZNlVubHZLbjl3TnVjbURWVkNOUlV6Zmt3?oc=5",
-   "source_name": "Livemint",
-   "headline": "Egg prices crash up to 20% in India as Tamil Nadu bird flu outbreak disrupts exports; poultry farmers hit - Livemint",
-   "hi": {
-    "title": "भारत में अंडे की कीमतें 20% तक गिरी",
-    "what": "तमिलनाडु में बर्ड फ्लू के प्रकोप के कारण निर्यात प्रभावित हुआ है, जिससे अंडे की कीमतें 20% तक गिर गई हैं",
-    "why": "तमिलनाडु में बर्ड फ्लू के प्रकोप के कारण",
-    "effect": "पोल्ट्री किसानों को नुकसान हुआ है क्योंकि निर्यात पर असर पड़ा है"
-   },
-   "mr": {
-    "title": "भारतात अंड्याच्या किमती २०% ने खाली आल्या",
-    "what": "तमिळनाडू मध्ये बर्ड फ्लू च्या प्रकोपामुळे निर्यात प्रभावित झाले आहे, ज्यामुळे अंड्याच्या किमती २०% ने खाली आल्या आहेत",
-    "why": "तमिळनाडू मध्ये बर्ड फ्लू च्या प्रकोपामुळे",
-    "effect": "पोल्ट्री शेतकऱ्यांना नुकसान झाले आहे कारण निर्यात वर परिणाम झाला आहे"
-   },
-   "auto": true,
-   "addedAt": "2026-11-26T07:49:26.959Z"
-  },
-  {
-   "id": "a-e17bcc0dbf6e",
-   "date": "2026-11-25",
-   "crops": [
-    "rice"
-   ],
-   "type": "export",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": true,
-   "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQVpiNDZWaGUxWFBXRzlmQU54XzdzRkVwUkFmeWFUeXFuRVoxWmVzUVlZNmlGVXdlTmtic3pSYnlJMHI2YmIzQ25pcTVuZVAxd2dhRGVidl9ZZ0JycERjUUplSlpha1J5UG0tZkZMa1NWNWlQQ1pHcFNMSE9fQ1RHNWUtZ3hxR2J1OWd2Z2d6UnJBSDhMc1FZNHQxYmZfQlJaR0x0dW9aUzU?oc=5",
-   "source_name": "DD News",
-   "headline": "India exports GI-tagged Joha rice from Assam to UK and Italy for the first time - DD News",
-   "hi": {
-    "title": "असम का जोहा चावल पहली बार यूके और इटली को निर्यात किया गया",
-    "what": "असम का जोहा चावल पहली बार यूके और इटली को निर्यात किया गया है। यह जोहा चावल जीआई टैग के साथ निर्यात किया गया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चावल के निर्यात से किसानों को फायदा हो सकता है, क्योंकि देश में चावल की मांग कम होगी और निर्यात से किसानों को बेहतर मूल्य मिलेगा।"
-   },
-   "mr": {
-    "title": "असममधील जोहा तांदूळ युनायटेड किंग्डम आणि इटलीला प्रथमच निर्यात",
-    "what": "असममधील जोहा तांदूळ युनायटेड किंग्डम आणि इटलीला प्रथमच निर्यात केले गेले आहे. हा जोहा तांदूळ जीआय टॅगसह निर्यात केला गेला आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "तांदूळ निर्यातामुळे शेतकऱ्यांना फायदा होऊ शकतो, कारण देशात तांदूळची मागणी कमी होईल आणि निर्यातीमुळे शेतकऱ्यांना चांगले मूल्य मिळेल."
-   },
-   "auto": true,
-   "addedAt": "2026-11-26T07:49:17.428Z"
   }
  ],
  "seen": [
@@ -5052,8 +5050,16 @@
   "a-eb50e3fc0d89",
   "a-d829521e63ac",
   "a-cecf39458e5a",
-  "a-88d132c3394d"
+  "a-88d132c3394d",
+  "a-ff3386f14232",
+  "a-5dbc80684563",
+  "a-d183a6a0c320",
+  "a-d16114207710",
+  "a-a32cbcdbf5db",
+  "a-393c8102dc90",
+  "a-7ee764645bdf",
+  "a-ae9ecf19bb4f"
  ],
- "updated": "2026-12-08T02:22:52.300Z",
+ "updated": "2026-12-08T18:52:01.700Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
