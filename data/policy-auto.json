@@ -1,6 +1,37 @@
 {
  "items": [
   {
+   "id": "a-9ddaa5359170",
+   "date": "2026-12-07",
+   "crops": [
+    "onion"
+   ],
+   "type": "policy",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQU5vaUF4RlFHdVBYQVBLcktFQ1FQSktLNnBTNm9la2Z6dFQwMW9WOEdtSVRVZTdyN2JzOXVMdEhoLTUxdWhxVkN4RENmTXc0NmtYclpMV25jaXhVTzM0S3otVUdRRWdOYW5KNkRlS3oyYjlOVFdrM1k5V2s0elFBak10WDE0NVlTdGFtU3FpWWowd3dWYl9mLTdZeUt4bU53Qm5xX2dzNklnZU5DTWVod1RQYnppQ3FWRFd6ZWZ0bjM2SXo3cE1wdTJ5bw?oc=5",
+   "source_name": "AgroSpectrum India",
+   "headline": "Onion mandi prices decline as Kharif arrivals increase from major producing states - AgroSpectrum India",
+   "hi": {
+    "title": "कहरीफ प्याज की आवक बढ़ने से मंडी की कीमतें गिरी",
+    "what": "कहरीफ प्याज की आवक बढ़ने से मंडी की कीमतें गिर गई हैं। यह बढ़ोतरी प्रमुख उत्पादक राज्यों से हो रही है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "प्याज की कीमतें गिरने से किसानों को नुकसान हो सकता है क्योंकि देश में प्याज की अधिक आवक हो रही है।"
+   },
+   "mr": {
+    "title": "खरीप प्याजच्या आवकीमुळे बाजारातील भाव खाली",
+    "what": "खरीप प्याजच्या आवकीमुळे बाजारातील भाव खाली आले आहेत. ही वाढ मुख्य उत्पादक राज्यांतून होत आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "प्याजच्या भावात घट होण्यामुळे शेतकऱ्यांना नुकसान होऊ शकते कारण देशात प्याजची अधिक आवक होत आहे."
+   },
+   "auto": true,
+   "addedAt": "2026-12-08T02:21:50.140Z"
+  },
+  {
    "id": "a-b4f9dc15e67c",
    "date": "2026-12-07",
    "crops": [
@@ -154,6 +185,37 @@
    },
    "auto": true,
    "addedAt": "2026-12-07T08:38:24.083Z"
+  },
+  {
+   "id": "a-4a8c14769ea6",
+   "date": "2026-12-06",
+   "crops": [
+    "rice"
+   ],
+   "type": "export",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "25%",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRzdIM1FvWjNQMFU0Xzc5eUJOa0U3b21JS3N4WW9qcmRNODZDNHZLZUZVS3BWbEhVRTJaQ1MwMHdTVFRYQUJVblpXSW1obktmNUstLUdDVmdOc2F4WnVTY04xcDBfTjQzcVAxUk5XWVdCZHdCUzk5d2g3UFl4eVFLWnk5R0EtMEQ4eGwySg?oc=5",
+   "source_name": "The Daily Star",
+   "headline": "BTTC for 25% duty on rice bran oil export - The Daily Star",
+   "hi": {
+    "title": "चावल के चोकर तेल पर 25% निर्यात शुल्क की सिफारिश",
+    "what": "बांग्लादेश ट्रेड एंड टैरिफ कमिटी (BTTC) ने चावल के चोकर तेल पर 25% निर्यात शुल्क लगाने की सिफारिश की है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "चावल के चोकर तेल का निर्यात महंगा हो जाएगा, जिससे इसकी घरेलू कीमतें बढ़ सकती हैं।"
+   },
+   "mr": {
+    "title": "तांदूळाच्या कोळशाच्या तेलावर 25% निर्यात कर सुचवला",
+    "what": "बांग्लादेश ट्रेड अँड टॅरिफ कमिटी (BTTC) ने तांदूळाच्या कोळशाच्या तेलावर 25% निर्यात कर सुचवला आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "तांदूळाच्या कोळशाच्या तेलाचा निर्यात महाग होईल, ज्यामुळे त्याच्या देशांतर्गत किंमती वाढू शकतात."
+   },
+   "auto": true,
+   "addedAt": "2026-12-08T02:21:59.716Z"
   },
   {
    "id": "a-70dc63bd0050",
@@ -4604,69 +4666,6 @@
    },
    "auto": true,
    "addedAt": "2026-11-26T07:49:17.428Z"
-  },
-  {
-   "id": "a-a35f0f4edfed",
-   "date": "2026-11-25",
-   "crops": [
-    "maize",
-    "other"
-   ],
-   "type": "policy",
-   "dir": "pos",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQbFpseWlPY2F4ejF4VUN0cktPNmlBV1J0SXVBMGNRYVF6eUVkSVo2d2txNkV4eU53NFRhUmdEN095dUJNZUtqSEVmOHl1QXdacVJmY3RhbjRtZFJ4M2dZLWRHcU14YzZqc214d1lVTzdJNi1tb1ZzV19WeDhuWml0TDhFMTljOEFPTUg1cjRhVld1LUQzLUs4YmdEQlJvUlpwNDR5RkFsUmYxNlpYSUhEQUFqSjhmTzVyMnJ3UGVYckM2Vmp6cUNRTWdhMXlDX1hFM3R3T0YzdmVaY3VhbUNQVXE0Z3VPdnY0dlE3TkYzMmMzYkItR1JiS051M3h4RHhWbk5MWFoxSEU3WGZ00gGGAkFVX3lxTE1HWXlSVlpsTG1fN2szX2dBYTJpUm4zNXhKaXBKZ0dTYm1ocE1VZnFPazJDc1RlNVJPX2VFMXhmLXg2QW1UNU9zUnZ6aDNxQzNtZjIwa1R5RzlEZll3NHExNXFYX0hGbzNzd2xGaW5XdFZMcXZSTksyUVNQa3oyaEZpZnpsdlRUUWpodW4zVjNpLVJ1ZTBWR1dnVC0yM25zX2RHalRRZHd4S1RVSEhXSHItQ2dhb0VFZjU0YXNpX1k2RnV1bjJnTzVtcGpobk1lbjJ2ZHNIXzQ5a3A0LTMwUG9BV1RxRVhhQThxTWVUNHZrdlVBQUJ6N3hvS1BsR05kdG13bWFQS2c?oc=5",
-   "source_name": "The Economic Times",
-   "headline": "Poultry body seeks stock limits on maize, soyabean; warns of Rs 40-50/kg rise in chicken price - The Economic Times",
-   "hi": {
-    "title": "पोल्ट्री उद्योग संगठन ने मक्का और सोयाबीन पर स्टॉक सीमा लगाने की मांग की",
-    "what": "पोल्ट्री उद्योग संगठन ने मक्का और सोयाबीन पर स्टॉक सीमा लगाने की मांग की है। उन्होंने चेतावनी दी है कि अगर ऐसा नहीं किया गया तो चिकन की कीमत 40-50 रुपये प्रति किलोग्राम तक बढ़ सकती है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "मक्का और सोयाबीन की कीमतें बढ़ने से चिकन की कीमतें भी बढ़ सकती हैं क्योंकि मक्का और सोयाबीन चिकन के उत्पादन में उपयोग होते हैं।"
-   },
-   "mr": {
-    "title": "पोल्ट्री संस्था मका आणि सोयाबीनवर साठा मर्यादा घालण्याची मागणी करते",
-    "what": "पोल्ट्री संस्थेने मका आणि सोयाबीनवर साठा मर्यादा घालण्याची मागणी केली आहे। त्यांनी इशारा दिला आहे की असे न केल्यास कोंबडीची किंमत ४०-५० रुपये प्रति किलोग्रामपर्यंत वाढू शकते।",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "मका आणि सोयाबीनच्या किमती वाढल्याने कोंबडीच्या किमतीही वाढू शकतात कारण मका आणि सोयाबीन कोंबडी उत्पादनात वापरले जातात"
-   },
-   "auto": true,
-   "addedAt": "2026-11-26T01:47:40.129Z"
-  },
-  {
-   "id": "a-e7ca03e937a0",
-   "date": "2026-11-25",
-   "crops": [
-    "sugar"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "high",
-   "qty": "10 lakh tonnes",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQU0YzZ0V5emEza2tzWGZTNHJVdGZpZ1BqY1UxaTlPYUFNR281SHFNZ0VKaVlRU3FNdDRyOXB0cU1ybXlvZDMwYzk3MmhhT05SMDBpWHVaaURuLWdzcDRlUWlsQ1lVZnZWaTVlWUxnQjRvblloSF9uRTB1SWs1ejlMMkRXYmRrUHFLUnVlZEc1MGpTbEYzcUpKaElGYTQyc1AyUWNSMUVtaEs2YmJscWg2bEgtR043TkJkSXFaMjVtVFJyeUVhVjV4blFjZXU?oc=5",
-   "source_name": "Big News Network.com",
-   "headline": "Centre extends duty-free import window for 10 lakh tonnes of raw sugar till March 2027 - Big News Network.com",
-   "hi": {
-    "title": "केंद्र सरकार ने 10 लाख टन कच्ची चीनी के लिए ड्यूटी-फ्री आयात की समय सीमा मार्च 2027 तक बढ़ा दी",
-    "what": "केंद्र सरकार ने 10 लाख टन कच्ची चीनी के लिए ड्यूटी-फ्री आयात की समय सीमा मार्च 2027 तक बढ़ा दी है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "इसका मतलब है कि देश में चीनी की अधिक आपूर्ति होगी, जिससे चीनी के दाम गिर सकते हैं।"
-   },
-   "mr": {
-    "title": "केंद्र सरकारने १० लाख टन कच्च्या साखरेच्या ड्यूटी-फ्री आयातची मुदत मार्च २०२७ पर्यंत वाढवली",
-    "what": "केंद्र सरकारने १० लाख टन कच्च्या साखरेच्या ड्यूटी-फ्री आयातची मुदत मार्च २०२७ पर्यंत वाढवली आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "याचा अर्थ असा की देशात साखरेची अधिक पुरवठा होईल, ज्यामुळे साखरेच्या भावात घट होऊ शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-11-26T01:47:27.457Z"
   }
  ],
  "seen": [
@@ -5045,8 +5044,16 @@
   "a-41fa70eef564",
   "a-7ee53a32d997",
   "a-b4f9dc15e67c",
-  "a-70dc63bd0050"
+  "a-70dc63bd0050",
+  "a-f919ed138256",
+  "a-9ddaa5359170",
+  "a-4a8c14769ea6",
+  "a-6adbdf1627fd",
+  "a-eb50e3fc0d89",
+  "a-d829521e63ac",
+  "a-cecf39458e5a",
+  "a-88d132c3394d"
  ],
- "updated": "2026-12-07T08:39:31.701Z",
+ "updated": "2026-12-08T02:22:52.300Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
