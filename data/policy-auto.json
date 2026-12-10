@@ -1,6 +1,164 @@
 {
  "items": [
   {
+   "id": "a-044a1dd95256",
+   "date": "2026-12-10",
+   "crops": [
+    "oilseed",
+    "other"
+   ],
+   "type": "intl",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQM1RIWVBGczFYVGlFUzlkd2g0c1EzMzJ5MkxjbExlY0hKcWF2X1VDQ0YtbzZzaDBwWmJtU3RlUWVLZ1duOVFjRGxRNW1xS2YwN1gya253cUlTS0dqZEs4WGtsNVFZNElQQ25VNUQ0dWhiZTNIdmprdHhuLUJxdUQ3dGFVQVI0VVBFWmphREE2ZUVjNzQ0endzd25BVW13eURGZ0JvYUlGbHAwUEFLMFpSdE44TmE3VElNcTFwRFRUd3JCSm8?oc=5",
+   "source_name": "УкрАгроКонсалт",
+   "headline": "USDA lowers global oilseed production forecast and raises Ukraine’s sunseed export outlook - УкрАгроКонсалт",
+   "hi": {
+    "title": "USDA ने वैश्विक तेल बीज उत्पादन के अनुमान को घटाया और यूक्रेन के सूरजमुखी निर्यात के दृष्टिकोण को बढ़ाया",
+    "what": "USDA ने वैश्विक तेल बीज उत्पादन के अनुमान को घटाया है और यूक्रेन के सूरजमुखी निर्यात के दृष्टिकोण को बढ़ाया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "दुनिया में तेल बीज की कमी होने से भारतीय किसानों को फायदा हो सकता है क्योंकि उनकी फसल की मांग बढ़ सकती है और दाम बढ़ सकते हैं।"
+   },
+   "mr": {
+    "title": "यूएसडीएने जागतिक तेल बियाणे उत्पादनाचा अंदाज कमी केला आणि युक्रेनच्या सूर्यफुलाच्या निर्यात दृष्टिकोनात वाढ केली",
+    "what": "यूएसडीएने जागतिक तेल बियाणे उत्पादनाचा अंदाज कमी केला आहे आणि युक्रेनच्या सूर्यफुलाच्या निर्यात दृष्टिकोनात वाढ केली आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "जगात तेल बियाण्याच्या कमतरतेमुळे भारतीय शेतकऱ्यांना फायदा होऊ शकतो कारण त्यांच्या पिकाची मागणी वाढू शकते आणि किंमती वाढू शकतात."
+   },
+   "auto": true,
+   "addedAt": "2026-12-10T23:12:36.028Z"
+  },
+  {
+   "id": "a-e556c8a78e35",
+   "date": "2026-12-10",
+   "crops": [
+    "other",
+    "cotton"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeHQxVWZUN3JRcDRjRE91VmpiaEduUFFad0tqcnZvNlZwVC1Rc3Q1b3UyZUR1ckFYeHRBNjk1SHBuNHNTOUpoY2hxcC1LZTd4ZXFqRmoyd3BMZ3E1eElVMjl0al9yMFo4WjloUjBCSmZrclpyeFNZWGx5aHd5VzJuRV90dGRJajlnTDJiVFR5Q2pqWHQxZTZValk2RjJoVlNGaFMzR2lFOXR6RE9qQnB6NDBjQQ?oc=5",
+   "source_name": "American Ag Network",
+   "headline": "December WASDE: Corn Stocks Climb as Exports Trimmed, Cotton Tightens - American Ag Network",
+   "hi": {
+    "title": "दिसंबर WASDE: मक्का के स्टॉक बढ़े, निर्यात कम हुए, कपास की स्थिति सख्त",
+    "what": "अमेरिकी कृषि विभाग की रिपोर्ट के अनुसार, मक्का के स्टॉक बढ़ गए हैं और निर्यात कम हो गए हैं। कपास की स्थिति सख्त हो गई है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "भारतीय किसानों के लिए मक्का का भाव गिरने की संभावना है, क्योंकि दुनिया में मक्का की अधिक उपलब्धता होगी।"
+   },
+   "mr": {
+    "title": "डिसेंबर वासडीई: मका साठे वाढले, निर्यात कमी झाले, कापूस तंग",
+    "what": "",
+    "why": "",
+    "effect": ""
+   },
+   "auto": true,
+   "addedAt": "2026-12-10T23:12:12.646Z"
+  },
+  {
+   "id": "a-546906480ca8",
+   "date": "2026-12-10",
+   "crops": [
+    "other"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRVRTaGl6NGRZRUd3VFUxNGkyLWRIRnd1Ml9XSjE5SWR3LVpvSGxuQ1N4Rnl6UE5ueDRrRlJxQzdjN3RnbnlxczBqTW9Ob1pBcUI5UU5hLTYyRFprWHRQNE9GSl9od3hRT0pIZEE1NWlNelhyUzdhVGlwMkk4OFlwMHRUQ1JQN0J2U3pTUlF4V0JRYTl2VHBGaWItMDB1VmxzR0k2WFRn?oc=5",
+   "source_name": "Michigan Farm News",
+   "headline": "WASDE: Corn suffers from ‘lackluster’ exports, while soybeans thrive - Michigan Farm News",
+   "hi": {
+    "title": "WASDE: मक्का को निर्यात में कमी का सामना करना पड़ रहा है, जबकि सोयाबीन की मांग बढ़ रही है",
+    "what": "अमेरिका में मक्का के निर्यात में कमी आई है, जबकि सोयाबीन की मांग बढ़ रही है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "इसका भारतीय किसानों पर नकारात्मक प्रभाव पड़ सकता है, क्योंकि दुनिया में मक्का की अधिक उपलब्धता के कारण इसकी कीमतें गिर सकती हैं।"
+   },
+   "mr": {
+    "title": "WASDE: मका निर्यात कमी असल्याने निराश झाले आहे, तर सोयाबीनची मागणी वाढत आहे",
+    "what": "अमेरिकेत मका निर्यात कमी झाली आहे, तर सोयाबीनची मागणी वाढत आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "याचा भारतीय शेतकऱ्यांवर नकारात्मक परिणाम होऊ शकतो, कारण जागतिक स्तरावर मका अधिक उपलब्ध असल्याने त्याच्या किमती कमी होऊ शकतात."
+   },
+   "auto": true,
+   "addedAt": "2026-12-10T23:12:01.959Z"
+  },
+  {
+   "id": "a-45c9c6a466b9",
+   "date": "2026-12-10",
+   "crops": [
+    "soybean"
+   ],
+   "type": "export",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "73.5%",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNc3lTbzUxRGlYS0xCN3BhUTNBU3JHMDNlT09SbFhxZmFiTjZMd1pGMHRaZ2d4elZJem9DX0ZzRGFuMFNNMjlFanE1SnF6TFdGODNsV3pUMjlmN25mRGNkRHZGWUwySlEwenBWWFU4dWZObTlOUjJCNEFMWW0xT0x0clhjTGdFUk9hQ1MwX3RTeFZjMmgyR2FTYS1mZFBGbFdWak9iQXlxVkZFZVJlQXo2d1o0cHU1cU52VzFXd0FlOU5LRUo1OFVjR0Z1cHpQREpqZTlHMy0yN19WeE1yYWdnNnU1RlB4ZkE5YUtqU0N0U0V5V0nSAfoBQVVfeXFMTVd1Y0RaTHg4c1czVlVJTklua1Jsak9WeTJUSGJhSW1RM2NjUGMzd0t5T1FYS1FLbHlWWERhSHVsNmhwbDgtZ0JMZmFJQUxYekZkUjFpVlRUWF9aZGJqUzJSUmtEaG50RmJ3eGd4ZDhNaFRKZkQ3TU5FamgzZ1Z2czRvdlFkT2RVMjBpbnlBQkxScDFyZGhlY0hJeWE5dE5IQ3ZlbnZPYXhSSDlHTnpoTG9OcGlJQnRuZUpSTUI0N1piY0hQdUNCUWkxTHBjTnZvQThYMnJtUUpWa3FzZzd5aDh3aHMzV2xVeW9sWU5uMlRjNVYyUnpyeGZvUQ?oc=5",
+   "source_name": "BusinessLine",
+   "headline": "Indian soymeal exports plunge 73.5%, dragging down H1 overall oilmeal shipments by 29% - BusinessLine",
+   "hi": {
+    "title": "भारतीय सोयामील निर्यात में 73.5% की गिरावट",
+    "what": "भारतीय सोयामील निर्यात में 73.5% की गिरावट आई है, जिससे पहली छमाही में तेल के निर्यात में 29% की कमी आई है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "सोयाबीन किसानों के लिए सोयामील की निर्यात में कमी से दाम गिरने का दबाव होगा"
+   },
+   "mr": {
+    "title": "भारतीय सोयामील निर्यात ७३.५% ने खाली केले",
+    "what": "भारतीय सोयामील निर्यात ७३.५% ने खाली केले आहे, ज्यामुळे पहिल्या सहामाहीत तेलाच्या निर्यातीत २९% ची कमी आली आहे.",
+    "why": "बातमीत कारण नाही सांगितले",
+    "effect": "सोयाबीन शेतकऱ्यांसाठी सोयामीलच्या निर्यातीत घटमाणामुळे भाव खाली येण्याचा दबाव असेल"
+   },
+   "auto": true,
+   "addedAt": "2026-12-10T23:11:33.536Z"
+  },
+  {
+   "id": "a-78bbfc5044c8",
+   "date": "2026-12-10",
+   "crops": [
+    "soybean",
+    "oilseed"
+   ],
+   "type": "export",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "29%",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQlJsQVk1RlV1VzNYYXVxdEdGTmFDaERPTVROcUxhS1JDWlBKajdCRVpNek5FekdrNDdkUjVfOWl5TGxLdWNtTjFDVzlUQnppcWd3aE1GaFJjVThuMVpoV2NMaGswWHJJbmVCckVSa3dnbTJFRzVMc0JPV3FCVkVlSnNCTFM5aVlMY1dvdU9FMW1YbnJiTnFpMkdaYmdEY3VkX2JwdVdR?oc=5",
+   "source_name": "Rediff MoneyWiz",
+   "headline": "India Oilmeal Exports Fall 29% on Soybean Meal Slump - Rediff MoneyWiz",
+   "hi": {
+    "title": "भारत का तेलबीज निर्यात 29% गिरा",
+    "what": "भारत का तेलबीज निर्यात 29% गिर गया है, जो मुख्य रूप से सोयाबीन भोजन की मांग में कमी के कारण है।",
+    "why": "सोयाबीन भोजन की मांग में कमी के कारण",
+    "effect": "सोयाबीन किसानों के लिए भाव गिरने की संभावना है क्योंकि निर्यात में कमी से देश में तेलबीज की अधिकता हो सकती है"
+   },
+   "mr": {
+    "title": "भारताचा तेलबियाणे निर्यात २९% खाली",
+    "what": "भारताचा तेलबियाणे निर्यात २९% खाली गेला आहे, हे मुख्यतः सोयाबीन भोजनाच्या मागणीतील घटामुळे आहे.",
+    "why": "सोयाबीन भोजनाच्या मागणीतील घटामुळे",
+    "effect": "सोयाबीन शेतकऱ्यांसाठी भाव खाली येण्याची शक्यता आहे कारण निर्यातीतील घटामुळे देशात तेलबियाणे अधिकता होऊ शकते"
+   },
+   "auto": true,
+   "addedAt": "2026-12-10T23:11:23.767Z"
+  },
+  {
    "id": "a-45c0ea938a2a",
    "date": "2026-12-09",
    "crops": [
@@ -4508,161 +4666,6 @@
    },
    "auto": true,
    "addedAt": "2026-11-28T13:28:51.243Z"
-  },
-  {
-   "id": "a-af57e6642c08",
-   "date": "2026-11-26",
-   "crops": [
-    "sugar"
-   ],
-   "type": "import",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTVFYNDJETl9ZSXJ2bDV5ZVNkcWN2dV83Wk53LW1jcXd1b0NyZ01pU0RTckJWbUZtS0RldllNQS1PUGFfdGpCTmhiVGhmXzNxdkZoWnhSRGs2TGVFa3Jwa1NnZTh5dUR1V0tNbmVuT01nQ2t5eG0yWXk5OEltTjBna1UyVldVRnhPWTF1ekxSVDdWYVBScmZsNzItWGZCellyNjh5V1BlcVp3ZnVidXVZ?oc=5",
-   "source_name": "The Fence Post",
-   "headline": "USTR proposes tariffs on Brazilian sugar, other countries’ manufactured goods - The Fence Post",
-   "hi": {
-    "title": "अमेरिका में ब्राजील के चीनी पर शुल्क लग सकता है",
-    "what": "अमेरिका ने ब्राजील के चीनी और अन्य देशों के निर्मित सामान पर शुल्क लगाने का प्रस्ताव दिया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "इसका भारतीय किसानों के लिए सकारात्मक प्रभाव पड़ सकता है क्योंकि ब्राजील की चीनी की कीमतें बढ़ सकती हैं और भारतीय चीनी की मांग बढ़ सकती है।"
-   },
-   "mr": {
-    "title": "अमेरिकेत ब्राझीलच्या साखरेवर शुल्क लागू होण्याची शक्यता",
-    "what": "अमेरिकेने ब्राझीलच्या साखरेवर आणि इतर देशांच्या उत्पादित मालावर शुल्क लागू करण्याचा प्रस्ताव मांडला आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "याचा भारतीय शेतकऱ्यांवर सकारात्मक परिणाम होऊ शकतो कारण ब्राझीलच्या साखरेच्या किमती वाढू शकतात आणि भारतीय साखरेची मागणी वाढू शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-11-28T13:27:50.916Z"
-  },
-  {
-   "id": "a-524a57e15326",
-   "date": "2026-11-26",
-   "crops": [
-    "sugar"
-   ],
-   "type": "policy",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9CMzJBN3RSTEItN1k4OUIxODVpajh5MXVVR2lXR2lPQWpVZ1F5SjRaLWFwRnNjNXlCTmdCM0wtYmFDbkhuZVZKY1lnMkpPdHp3cnc?oc=5",
-   "source_name": "Digg",
-   "headline": "India’s duty-free raw sugar window gets longer. The quota doesn’t. - Digg",
-   "hi": {
-    "title": "भारत के लिए शुल्क-मुक्त कच्ची चीनी की खिड़की लंबी हो गई। कोटा नहीं।",
-    "what": "भारत के लिए शुल्क-मुक्त कच्ची चीनी की खिड़की लंबी हो गई है, लेकिन कोटा नहीं बढ़ाया गया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "इससे चीनी का आयात बढ़ सकता है, जिससे घरेलू चीनी की कीमतें गिर सकती हैं।"
-   },
-   "mr": {
-    "title": "भारतासाठी शुल्कविहीन कच्ची साखरेची खिड़की लांब झाली आहे. कोटा नाही.",
-    "what": "भारतासाठी शुल्कविहीन कच्ची साखरेची खिड़की लांब झाली आहे, पण कोटा वाढवला नाही.",
-    "why": "बातमीत कारण नाही सांगितले",
-    "effect": "यामुळे साखरेचा आयात वाढू शकतो, ज्यामुळे देशांतर्गत साखरेच्या किमती कमी होऊ शकतात."
-   },
-   "auto": true,
-   "addedAt": "2026-11-28T13:27:30.065Z"
-  },
-  {
-   "id": "a-62ad94f91529",
-   "date": "2026-11-26",
-   "crops": [
-    "sugar"
-   ],
-   "type": "policy",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "265 lakh tonnes",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbElZY0VvQmQ4ZjhRQnAzaHd1YXJxakFoQi1rWFZrelBlY2p2VTVtZ2ZPOXFEbHU3MV9jb1AtazhCb1VVNDZiR1JMdmJGM3Zyb2ZHTGpaNFBuanFTaEp3UGNKQThFSDBvUnNJeGcyWE96WDliLUtvUHcxbkt1ZXE4Ykk2cHdtbm5xY2E4RWU5SzBKVHp2N0xSdldibUNpc21tMENiR2Fpa3J1UFlFbTNlT3NLOVlFX2NwUHpWcnBUZ1RSNWVMMWlRX3NWcnVCNHROTGNzb2F1SVhWNDFTc2lXcDB2WdIB6AFBVV95cUxQSHFIREVLOVhoX0Rsb0JDX21EVjh4R1lLZTZZbzR4bnBlajdlSGkyNWFWcUI1TkNHbTJVSTM0cVlYa1pvWWVoeDJPV2RmZ3ZITmthS2ZZSmZpenFPdENnOHZ1M3FHRU5lcjV3VWZWRU5hdjlnbDkwbFJhN2RJMUwzQUVEdVRkbVFJUDhtOWxmcWlaM1dVdGFhaElpeGh3el8tVFpkdHo3V2g4SE5vRnJKTE5HVDdEdFlDeUVaOGVhMjNHTFZZbXktU2RUSmRuZXk2T3p6VlFFT3VvUnZwY1BNWk9iaHZrUFVB?oc=5",
-   "source_name": "The Economic Times",
-   "headline": "India's sugar production to fall 5.4% to 265 lakh tonnes in 2026-27: ISMA - The Economic Times",
-   "hi": {
-    "title": "भारत में चीनी का उत्पादन 5.4% घटकर 265 लाख टन होने की संभावना",
-    "what": "भारत में चीनी का उत्पादन 2026-27 में 5.4% घटकर 265 लाख टन होने की संभावना है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चीनी का उत्पादन कम होने से इसकी कीमतें बढ़ सकती हैं, लेकिन किसानों को इसका लाभ मिल सकता है क्योंकि कम उत्पादन के कारण बाजार में चीनी की कमी हो सकती है।"
-   },
-   "mr": {
-    "title": "भारतातील साखरेचे उत्पादन ५.४% घटून २६५ लाख टन होण्याची शक्यता",
-    "what": "भारतातील साखरेचे उत्पादन २०२६-२७ मध्ये ५.४% घटून २६५ लाख टन होण्याची शक्यता आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "साखरेचे उत्पादन कमी होण्याने त्याच्या किमती वाढू शकतात, परंतु शेतकऱ्यांना त्याचा फायदा होऊ शकतो कारण कमी उत्पादनामुळे बाजारात साखरेची कमी होऊ शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-11-28T07:41:30.585Z"
-  },
-  {
-   "id": "a-f8ab5f224e46",
-   "date": "2026-11-26",
-   "crops": [
-    "other"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "high",
-   "qty": "double",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd0hiOHc1Wm1KdFA4b3Y4THRCVm0ycTlWQUhMRGNYeGdnTzRSUFpCS1V3MEsxekJSdVVEUndyOUFLZlhIbC0yemh4OVdBelVNcF9ENVkyOEVpOFpqY3k1bmc4aFMyQlE1eXdhR3A2bUhBa2xIcG9hb1VsMVgyVnVrYW1TcnJiY3hRU19PallnZGJBS2w4Tm1kMzNn?oc=5",
-   "source_name": "електронна зернова біржа України",
-   "headline": "China to double corn imports in 2026 - електронна зернова біржа України",
-   "hi": {
-    "title": "चीन 2026 में मक्का का आयात दोगुना करेगा",
-    "what": "चीन 2026 में मक्का का आयात दोगुना करने जा रहा है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "इसका भारतीय किसानों के लिए नकारात्मक प्रभाव पड़ सकता है क्योंकि दुनिया में मक्का की अधिक मांग से दाम कम हो सकते हैं।"
-   },
-   "mr": {
-    "title": "चीन २०२६ मध्ये मक्याचा आयात दुप्पट करणार",
-    "what": "चीन २०२६ मध्ये मक्याचा आयात दुप्पट करणार आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "याचा भारतीय शेतकऱ्यांवर नकारात्मक परिणाम होऊ शकतो कारण जगात मक्याची मागणी वाढल्याने किंमत कमी होऊ शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-11-27T01:48:33.076Z"
-  },
-  {
-   "id": "a-de0e243d6df8",
-   "date": "2026-11-26",
-   "crops": [
-    "wheat"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "0.5MT",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU0dOZ3JxMmJxLU9LWGoxd3Vnell1UjJHcF9tYjNNTEJ0ak9LU25udWNuY01sQ000WFNYcWI1dnVaWW4wU0RLcUIycXIxTW1CUWhpLWpybXllNmIwaGVwRGxfUVRoS1dmb29VcFdyeHYtSWpGaVE2NXZUXzktZkdvYlVvRkJZZlQyQ2fSAVZBVV95cUxNbTdFVGNBRzk4MENfSTRqbEZINExTVnM1V3ZlWC1PdnIyaDNrLXJIOVJ0bk9ENzJ1MVFlTGlXUGhtNUZER01CTWxDSnpqRkFVcDBFNGZaZw?oc=5",
-   "source_name": "Business Recorder",
-   "headline": "Govt mulls additional 0.5MT of wheat import - Business Recorder",
-   "hi": {
-    "title": "सरकार 0.5 एमटी गेहूं के अतिरिक्त आयात पर विचार कर रही है",
-    "what": "सरकार गेहूं के अतिरिक्त आयात पर विचार कर रही है। यह आयात 0.5 एमटी हो सकती है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "गेहूं की कीमतें गिर सकती हैं क्योंकि देश में गेहूं की अधिक उपलब्धता होगी"
-   },
-   "mr": {
-    "title": "शासन ०.५ एमटी गव्हाच्या अतिरिक्त आयातवर विचार करू इच्छिते आहे",
-    "what": "शासन गव्हाच्या अतिरिक्त आयातवर विचार करू इच्छिते आहे. ही आयात ०.५ एमटी असू शकते.",
-    "why": "बातमीत कारण नाही सांगितले",
-    "effect": "गव्हाच्या किमती कमी होऊ शकतात कारण देशात गव्हाची अधिक उपलब्धता होईल"
-   },
-   "auto": true,
-   "addedAt": "2026-11-27T01:47:50.687Z"
   }
  ],
  "seen": [
@@ -5073,8 +5076,16 @@
   "a-5930e2a6c39c",
   "a-c1a1ae0a7bdf",
   "a-b696c5cd6dd8",
-  "a-45c0ea938a2a"
+  "a-45c0ea938a2a",
+  "a-78bbfc5044c8",
+  "a-45c9c6a466b9",
+  "a-998c711ab079",
+  "a-17b247717e84",
+  "a-546906480ca8",
+  "a-e556c8a78e35",
+  "a-044a1dd95256",
+  "a-c51febcfa8ca"
  ],
- "updated": "2026-12-10T03:24:57.868Z",
+ "updated": "2026-12-10T23:12:51.726Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
