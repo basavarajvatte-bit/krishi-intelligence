@@ -1,6 +1,130 @@
 {
  "items": [
   {
+   "id": "a-f4d7f185ef8c",
+   "date": "2026-12-11",
+   "crops": [
+    "maize"
+   ],
+   "type": "intl",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMXV4NnA1ZEtOeFFzTDlfcXJyWE1tcmxlVzlHYWw2aGVEbDdMUGVQb09XMmV1ajFqLWUyZEpzRmtENE43anlCZUZNWV9lemd2YmhtazJoWUp1NXBobUJDUEN1ZHFYUHZGYTlmRXY0MDFyZTdGM3Y3Uk5ZZFh5dWlQSEkyQThPdmg2LXQ4TjRMb0p6TElpaFlwUE1WdUp2Zm03NUhiVDM5a1RmZjFYczdnSmJwaVFZTFprOU9CSnV6cGtleGJVR2h0M3pvcGs?oc=5",
+   "source_name": "електронна зернова біржа України",
+   "headline": "USDA significantly lowered forecasts for global corn production and exports, in particular for Ukraine, but quotes in Chicago continued to fall - електронна зернова біржа України",
+   "hi": {
+    "title": "USDA ने वैश्विक मक्का उत्पादन और निर्यात के अनुमान में कटौती की",
+    "what": "USDA ने वैश्विक मक्का उत्पादन और निर्यात के अनुमान में कटौती की है, खासकर यूक्रेन के लिए।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "इसका भारतीय किसानों के लिए मक्का के दाम बढ़ने की संभावना है, क्योंकि वैश्विक बाजार में मक्का की कमी होगी।"
+   },
+   "mr": {
+    "title": "यूएसडीएने जागतिक मक्याच्या उत्पादन आणि निर्यातीच्या अंदाजात कपात केली",
+    "what": "यूएसडीएने जागतिक मक्याच्या उत्पादन आणि निर्यातीच्या अंदाजात कपात केली आहे, विशेषत: युक्रेनसाठी.",
+    "why": "बातमीत कारण नाही",
+    "effect": "याचा भारतीय शेतकऱ्यांसाठी मक्याच्या भावात वाढ होण्याची शक्यता आहे, कारण जागतिक बाजारपेठेत मक्याची कमी होईल।"
+   },
+   "auto": true,
+   "addedAt": "2026-12-11T15:27:59.566Z"
+  },
+  {
+   "id": "a-6e5cb07fb3e3",
+   "date": "2026-12-11",
+   "crops": [
+    "soybean"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRXhvalJkOHJWaUc4c2ZyMTVDSzhheXc2dGFTT2lSOTlxakFmaktrUlNVd1Zlb3lzSHAwUzZmTVZUZWtsU1Q4Z3pJd0N1cE10ekdseGhuMVc4bEFtenkwdzU1ckhmbUh3VDNNRkdXbG5YVGRwZThMcVF0MmFtUWxEM3o0VVlLS3V3WlFWdmtHODM1dUtYZ0thNU5TMFRvdVdfZGdJUjZXYWlSaDBrRDE5UmlIOWx1Zw?oc=5",
+   "source_name": "CMB News",
+   "headline": "Soybean Prices Rise in US and China, 11 Dec 2026: EUR 0.83/kg FOB - CMB News",
+   "hi": {
+    "title": "सोयाबीन की कीमतें बढ़ीं",
+    "what": "अमेरिका और चीन में सोयाबीन की कीमतें बढ़ गई हैं। इसकी कीमत 0.83 यूरो प्रति किलोग्राम हो गई है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "भारतीय किसानों के लिए सोयाबीन की कीमतें गिर सकती हैं क्योंकि दुनिया में सोयाबीन की कीमतें बढ़ रही हैं।"
+   },
+   "mr": {
+    "title": "सोयाबीनच्या किमती वाढल्या",
+    "what": "अमेरिका आणि चीनमध्ये सोयाबीनच्या किमती वाढल्या आहेत. त्याची किंमत ०.८३ युरो प्रति किलोग्राम झाली आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "जगातील सोयाबीनच्या किमती वाढत असल्याने भारतीय शेतकऱ्यांसाठी सोयाबीनची कीमत कमी होऊ शकते."
+   },
+   "auto": true,
+   "addedAt": "2026-12-11T15:27:27.834Z"
+  },
+  {
+   "id": "a-2efe21bff597",
+   "date": "2026-12-11",
+   "crops": [
+    "soybean"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "record",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdUtmc29NT0ZqQUQwYllGeUN6VDRZLXNEQVRhVElrYnJnQmcyRk9rZk9hR1dCZmJQdUJXZ1ZORUJZYTMwbzBRQVg5NDM2ejJRakRLeEpEVUZLM2VyQTZTTXRfVDVJbFNiNnNRbktHU3piSnMydEd0TmFweTR2UVJ1cWFBTXMyRE51QXc3TDBVc1ZNWk90ZlBfTWgyLS1qME5ObGMwTw?oc=5",
+   "source_name": "УкрАгроКонсалт",
+   "headline": "Brazil could end 2026 with record soybean and soybean meal exports - УкрАгроКонсалт",
+   "hi": {
+    "title": "ब्राजील 2026 में रिकॉर्ड सोयाबीन और सोयाबीन मील निर्यात के साथ समाप्त हो सकता है",
+    "what": "ब्राजील 2026 में रिकॉर्ड सोयाबीन और सोयाबीन मील निर्यात कर सकता है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "दुनिया में सोयाबीन की अधिक आपूर्ति होने से भाव गिर सकता है"
+   },
+   "mr": {
+    "title": "ब्राझील २०२६ मध्ये रेकॉर्ड सोयाबीन आणि सोयाबीन मील निर्यातीने समाप्त होऊ शकते",
+    "what": "ब्राझील २०२६ मध्ये रेकॉर्ड सोयाबीन आणि सोयाबीन मील निर्यात करू शकते.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "जगात सोयाबीनच्या पुरवठ्यामुळे भाव कमी होऊ शकतो"
+   },
+   "auto": true,
+   "addedAt": "2026-12-11T15:27:17.939Z"
+  },
+  {
+   "id": "a-914b8e481d00",
+   "date": "2026-12-11",
+   "crops": [
+    "soybean"
+   ],
+   "type": "intl",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNS1F3Ym5XRjQxZEItQ1ZsRVM0ejhBQ3hGNU5UcFpGb2tFOFRKZG1OMTNOX2RqSDM1RUVqdVBMTGY2RnNDUlRiMl9zcU9fbllackRUd3duUVdXeHlzaUNZY0ZOQ0tKNVpaVTVUMXk4Tk9IZ2hRRHVQamVXRzNWN2dSTjFXQ3hTRHpESUUzUHVwTG05X0Y3OUp4OGt4T0pOYVRGc0pzT2tnZ05ONURpNVk0cURUaF9zc3hDbXhFRk5qazFSSTB3dGVWb0FreXp1bGZWNEE?oc=5",
+   "source_name": "Investment Guru",
+   "headline": "Global Soybean Stocks Decline as Export Demand Strengthens by Amit Gupta, Kedia Advisory - Investment Guru",
+   "hi": {
+    "title": "वैश्विक सोयाबीन स्टॉक में कमी",
+    "what": "वैश्विक सोयाबीन स्टॉक में कमी आई है क्योंकि निर्यात मांग मजबूत हो रही है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "सोयाबीन के दाम बढ़ सकते हैं क्योंकि वैश्विक स्टॉक में कमी से मांग को पूरा करने के लिए कम सोयाबीन उपलब्ध होगा।"
+   },
+   "mr": {
+    "title": "जगातील सोयाबीन साठा कमी झाला",
+    "what": "निर्यात मागणी मजबूत होत असल्याने जगातील सोयाबीन साठा कमी झाला आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "सोयाबीनच्या किमती वाढू शकतात कारण जगातील साठ्यात घट झाल्याने मागणी पूर्ण करण्यासाठी कमी सोयाबीन उपलब्ध असेल."
+   },
+   "auto": true,
+   "addedAt": "2026-12-11T15:27:08.381Z"
+  },
+  {
    "id": "a-044a1dd95256",
    "date": "2026-12-10",
    "crops": [
@@ -157,6 +281,37 @@
    },
    "auto": true,
    "addedAt": "2026-12-10T23:11:23.767Z"
+  },
+  {
+   "id": "a-f46d78ced23c",
+   "date": "2026-12-09",
+   "crops": [
+    "cotton"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "high",
+   "qty": "12 million bales",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd1pDR3FCRGI5TXhCNDZzSjQyeXNWVUtrOUFxX09obFVzUmFuUnJnbGhCMGJVYUM4eEpIRTd5cEVoMktQV2RoWXNlNXotTkhYN0QwVHpobUt3LUVLRWU4REF2amJLN0pna1hZUzZNYXdrTUYzbzFPVlpDYWZVZ3k5SHpxTUJnOUhCbjhGNVUyUkdHdzJrLTlQTUJzVlYybzhhNFU5OTVINlFqenpPV2c?oc=5",
+   "source_name": "Industry Odisha",
+   "headline": "Cotton shortage: India's imports could reach 12 million bales this season - Industry Odisha",
+   "hi": {
+    "title": "कपास की कमी: इस सीजन में भारत के आयात 12 मिलियन बेल तक पहुंच सकते हैं",
+    "what": "भारत में कपास की कमी के कारण आयात बढ़ सकता है। इस सीजन में आयात 12 मिलियन बेल तक पहुंच सकता है।",
+    "why": "कपास की कमी के कारण",
+    "effect": "कपास के दाम गिर सकते हैं क्योंकि देश में कपास की अधिक उपलब्धता होगी"
+   },
+   "mr": {
+    "title": "कापूसच्या कमतरतेमुळे: या हंगामात भारताचा आयात १२ दशलक्ष गाठीपर्यंत पोहोचेल",
+    "what": "भारतात कापूसच्या कमतरतेमुळे आयात वाढू शकतो. या हंगामात आयात १२ दशलक्ष गाठीपर्यंत पोहोचेल.",
+    "why": "कापूसच्या कमतरतेमुळे",
+    "effect": "कापूसच्या किमती कमी होऊ शकतात कारण देशात कापूसची अधिक उपलब्धता असेल"
+   },
+   "auto": true,
+   "addedAt": "2026-12-11T15:28:09.725Z"
   },
   {
    "id": "a-45c0ea938a2a",
@@ -436,6 +591,39 @@
    },
    "auto": true,
    "addedAt": "2026-12-09T11:43:48.996Z"
+  },
+  {
+   "id": "a-c4a0a9c9aef8",
+   "date": "2026-12-08",
+   "crops": [
+    "tomato",
+    "onion",
+    "other"
+   ],
+   "type": "export",
+   "dir": "pos",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcTVoakg1Tnh0bkRWNXJPM2tUcjZfR3U4MUdxZ0tPZ0xMUm1wcGNnMDVZYW83VWFzT2o4dVB5N3RubnR3Wklqb09WRUl5YWRaRnJyaDJrMVpVb1QzanBNNkhSRzV5dTdCOEtOWk5UejAtNVRDcVc3RDlXdERrYUF0NUoweGdpT01PWTVncGUtajQ1aVVaZGRBTmEtRUdyOFdyZFFuSnhmR3QtOXh2YV80anZiekFhY1BLeG1teXdQb0xFUzVBVjE0?oc=5",
+   "source_name": "FreshPlaza",
+   "headline": "Morocco delays resumption of tomato, onion, and potato exports ahead of Ramadan - FreshPlaza",
+   "hi": {
+    "title": "मोरक्को ने रमजान से पहले टमाटर, प्याज और आलू के निर्यात की फिर से शुरुआत में देरी की",
+    "what": "मोरक्को ने टमाटर, प्याज और आलू के निर्यात की फिर से शुरुआत में देरी की है। यह रमजान से पहले की गई है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "भारतीय किसानों के लिए टमाटर, प्याज और आलू के दाम बढ़ने की संभावना है क्योंकि मोरक्को के निर्यात में देरी से दुनिया में इन फसलों की कमी हो सकती है"
+   },
+   "mr": {
+    "title": "मोरोक्कोने रमजानपूर्व टोमॅटो, कांदा आणि बटाट्याच्या निर्यातीच्या पुनर्सुरू करण्यात विलंब केला",
+    "what": "मोरोक्कोने टोमॅटो, कांदा आणि बटाट्याच्या निर्यातीच्या पुनर्सुरू करण्यात विलंब केला आहे. ही रमजानपूर्व घडली आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "भारतीय शेतकऱ्यांसाठी टोमॅटो, कांदा आणि बटाट्याच्या किमती वाढण्याची शक्यता आहे कारण मोरोक्कोच्या निर्यातीतील विलंबामुळे जगभरात या पिकांच्या कमतरतेची शक्यता आहे"
+   },
+   "auto": true,
+   "addedAt": "2026-12-11T15:26:59.158Z"
   },
   {
    "id": "a-c1a1ae0a7bdf",
@@ -4479,193 +4667,6 @@
    },
    "auto": true,
    "addedAt": "2026-11-27T13:42:58.157Z"
-  },
-  {
-   "id": "a-07fb1780317a",
-   "date": "2026-11-27",
-   "crops": [
-    "soybean",
-    "oilseed"
-   ],
-   "type": "intl",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcHY0N0NCX0YzYTRNLUZNVm5PODF6ck8xdjRLVFIxd1BZQ3EzckkxRFRKbHhqMFZiMENXRm9pcklhZjFHcEI1QVRyX1p4ZXNaeW1MeVNhcEctbkdDT3ZLUEJxeWdLMUJsWmJHVFpRSGpJdEJkVzNFNkdHVTlnTC1jckxvSTdHUWJMSTZ5UzRJRWIxR1lHaWc?oc=5",
-   "source_name": "https://streamlinefeed.co.ke/",
-   "headline": "India's palm switch stalls China's soybean oil export surge - https://streamlinefeed.co.ke/",
-   "hi": {
-    "title": "भारत के पाम तेल पर स्विच करने से चीन के सोयाबीन तेल निर्यात में वृद्धि रुकी",
-    "what": "भारत ने पाम तेल पर स्विच किया है, जिससे चीन के सोयाबीन तेल निर्यात में वृद्धि रुक गई है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "भारतीय सोयाबीन किसानों के लिए सोयाबीन की कीमतें बढ़ सकती हैं क्योंकि पाम तेल की आयात कम होने से सोयाबीन तेल की मांग बढ़ सकती है।"
-   },
-   "mr": {
-    "title": "भारताच्या पाम तेलावर स्विच केल्याने चीनच्या सोयाबीन तेल निर्यात वाढ थांबली",
-    "what": "भारताने पाम तेलावर स्विच केले आहे, ज्यामुळे चीनच्या सोयाबीन तेल निर्यात वाढ थांबली आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "भारतीय सोयाबीन शेतकऱ्यांसाठी सोयाबीनच्या किमती वाढू शकतात कारण पाम तेल आयात कमी होण्याने सोयाबीन तेलची मागणी वाढू शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-11-27T13:42:48.797Z"
-  },
-  {
-   "id": "a-4f4512aac1c5",
-   "date": "2026-11-27",
-   "crops": [
-    "rice"
-   ],
-   "type": "export",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "high",
-   "qty": "30%",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN2N1RTRLQkJYa2I1bE9NdlE1M2xCNHF2ZktnazVqN3NvM1NQUGFrYVJreWFGd19uZ0JRSFdjMVVTdEpBNnNsQmtnN3pMTnc3Z3dJaVUxdGFnQ2x5VFkxaGh5MHVkZ1hYRWV2UGhqc05MM3ZKdkw5SmsyOUtPdEdLeVgxZnpYVVpJMjlXaURMQUpXYnh1N25rQ0h3cw?oc=5",
-   "source_name": "Trak.in",
-   "headline": "India Plans Up To 30% Export Duty On Non-Basmati Rice To Control Prices - Trak.in",
-   "hi": {
-    "title": "भारत गैर-बासमती चावल पर 30% तक निर्यात शुल्क लगाने की योजना बना रहा है",
-    "what": "भारत गैर-बासमती चावल पर 30% तक निर्यात शुल्क लगाने की योजना बना रहा है। यह कदम कीमतों को नियंत्रित करने के लिए उठाया जा रहा है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "इस निर्णय से गैर-बासमती चावल का निर्यात कम हो सकता है, जिससे देश में इसकी उपलब्धता बढ़ेगी और कीमतें नियंत्रित हो सकती हैं। इससे किसानों को कम भाव मिल सकता है।"
-   },
-   "mr": {
-    "title": "भारत गैर-बासमती तांदूळावर 30% पर्यंत निर्यात कर आकारणार आहे",
-    "what": "भारत गैर-बासमती तांदूळावर 30% पर्यंत निर्यात कर आकारणार आहे. हा पावित्रा किंमती नियंत्रित करण्यासाठी घेतला जात आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "या निर्णयामुळे गैर-बासमती तांदूळचा निर्यात कमी होऊ शकतो, ज्यामुळे देशात त्याची उपलब्धता वाढेल आणि किंमती नियंत्रित होऊ शकते. यामुळे शेतकऱ्यांना कमी भाव मिळू शकतो."
-   },
-   "auto": true,
-   "addedAt": "2026-11-27T07:47:53.312Z"
-  },
-  {
-   "id": "a-f150937af27a",
-   "date": "2026-11-27",
-   "crops": [
-    "wheat"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "high",
-   "qty": "500k-tonne",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9LRDhZNkNrT3NuNHBTMXc1UU9LWldDLXQ5V2xrR0w0Szlqa2hFOXFjdDdVUktlaE9xQ3Z2SG5kNWVlM2JLbm9KLVhIT0F3REVxajlhOU5ZVzVNSTJkQWZGU0sxMjRpOU1lS3V4Y3djeXAxby1YMXR1a2lQa9IBgwFBVV95cUxOSUpGc3h6aDR2eDdVTFNoTFlKSFJaUGJUNzVXelh5b19NT05kSHFneFVaaXUzbXQybWhlU2hrWGt1dFNjbmxzUHlKTXdpNkRKWFBEaklma1VmaS0xUDR4bTlST05XTjBtNUFubTBoYkdJWHNxM05lM1pRajZMRnliVURrVQ?oc=5",
-   "source_name": "The Express Tribune",
-   "headline": "Govt mulls 500k-tonne wheat import - The Express Tribune",
-   "hi": {
-    "title": "सरकार 5 लाख टन गेहूं आयात पर विचार कर रही है",
-    "what": "पाकिस्तान सरकार 5 लाख टन गेहूं आयात करने पर विचार कर रही है। यह आयात देश में गेहूं की कमी को पूरा करने के लिए किया जा रहा है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "गेहूं की आयात से देश में गेहूं की कीमतें गिर सकती हैं क्योंकि बाजार में गेहूं की अधिकता होगी।"
-   },
-   "mr": {
-    "title": "सरकार ५ लाख टन गव्हाचा आयात करण्याबद्दल विचार करीत आहे",
-    "what": "पाकिस्तान सरकार ५ लाख टन गव्हाचा आयात करण्याबद्दल विचार करीत आहे. हा आयात देशातील गव्हाच्या कमतरतेची पूर्तता करण्यासाठी केला जात आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "गव्हाच्या आयातमुळे देशातील गव्हाच्या किमती कमी होऊ शकतात कारण बाजारात गव्हाचे प्रमाण वाढेल."
-   },
-   "auto": true,
-   "addedAt": "2026-11-27T01:47:41.119Z"
-  },
-  {
-   "id": "a-a0d8a35ef937",
-   "date": "2026-11-26",
-   "crops": [
-    "rice"
-   ],
-   "type": "policy",
-   "dir": "pos",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQYnBuaGQ0UFl5bXBTWXQzeFhaNF94S1lxb3A3NnVPYnFUbGJieC1uQ051TUVGN0M4WjVKcEVlbUpnNEswZnotQTV5YzVmck1QSkZxWlYwV1o0aGU2ejVzemxMeUQ3TEl2TGtyQXFYQjV0UFo2ZUxDOFdheGFqSE90bEpIWld2NHBoX3c5SXRtLVFfTWJrVFhHYlp3VjFtX283SzBPQW9xX0NxMEtueDJKVFNiU0tVSDlGeXlmbXBCNmlXVjQwV2gtLTA0UW05Q1RSbVFkeVRGbEE2Tlk1MHBtMEd6cldrbDjSAecBQVVfeXFMUGJwbmhkNFBZeW1wU1l0M3hYWjRfeEtZcW9wNzZ1T2JxVGxiYngtbkNOdU1FRjdDOFo1SnBFZW1KZzRLMGZ6LUE1eWM1ZnJNUEpGcVpWMFdaNGhlNno1c3psTHlEN0xJdkxrckFxWEI1dFBaNmVMQzhXYXhhakhPdGxKSFpXdjRwaF93OUl0bS1RX01ia1RYR2Jad1YxbV9vN0swT0FvcV9DcTBLbngySlRTYlNLVUg5Rnl5Zm1wQjZpV1Y0MFdoLS0wNFFtOUNUUm1RZHlURmxBNk5ZNTBwbTBHenJXa2w4?oc=5",
-   "source_name": "BusinessLine",
-   "headline": "Why rice prices are rising in India despite record government stocks - BusinessLine",
-   "hi": {
-    "title": "क्यों बढ़ रहे हैं चावल के दाम",
-    "what": "भारत में चावल की कीमतें रिकॉर्ड सरकारी स्टॉक के बावजूद बढ़ रही हैं",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चावल की कीमतें बढ़ सकती हैं क्योंकि सरकारी स्टॉक के बावजूद मांग और आपूर्ति की स्थिति के कारण कीमतें बढ़ रही हैं"
-   },
-   "mr": {
-    "title": "चावलाच्या किमती वाढत आहेत",
-    "what": "भारतात चावलाच्या किमती रेकॉर्ड सरकारी साठ्याच्या विरुद्ध वाढत आहेत",
-    "why": "बातमीत कारण नाही सांगितले",
-    "effect": "चावलाच्या किमती वाढू शकतात कारण सरकारी साठ्याच्या विरुद्ध मागणी आणि पुरवठ्याच्या परिस्थितीमुळे किमती वाढत आहेत"
-   },
-   "auto": true,
-   "addedAt": "2026-11-29T07:42:52.531Z"
-  },
-  {
-   "id": "a-25c83f320f3d",
-   "date": "2026-11-26",
-   "crops": [
-    "rice"
-   ],
-   "type": "export",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "$7.5m",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPN2p6WG5neElIVGV6VXotXzQxVVpvc2tKZzg3UXhtTGFKT0pyUmpRa09jZUxxcmlyVF9hbzVZQXBtakltMnN0WWx3YmtLQWFuYU5SYTAzdlJIckdxTF9YcF9MNXJkMVJkdzBJanliN3E5R28wQjRsVlFuU2tyVXlZZkh1anVwQTkxOGdWWmVYOEM5ZzZ1TzNzeDZ0eUpDb21tcHQ2T1pLNHRTcmU2OUdtNUVUc2llU0RvMHpya19xYmIzeWhwNm1lNjNSUQ?oc=5",
-   "source_name": "Profit by Pakistan Today",
-   "headline": "Pakistan’s RB International secures $7.5m rice export deal - Profit by Pakistan Today",
-   "hi": {
-    "title": "पाकिस्तान की आरबी इंटरनेशनल ने 7.5 मिलियन डॉलर का चावल निर्यात सौदा हासिल किया",
-    "what": "पाकिस्तान की आरबी इंटरनेशनल ने 7.5 मिलियन डॉलर का चावल निर्यात सौदा हासिल किया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "भारतीय किसानों के लिए चावल का भाव गिर सकता है क्योंकि पाकिस्तान से चावल का निर्यात बढ़ रहा है।"
-   },
-   "mr": {
-    "title": "पाकिस्तानच्या आरबी इंटरनेशनलने ७.५ मिलियन डॉलरचा भात निर्यात करार मिळवला",
-    "what": "पाकिस्तानच्या आरबी इंटरनेशनलने ७.५ मिलियन डॉलरचा भात निर्यात करार मिळवला आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "भारतीय शेतकऱ्यांसाठी भाताची किंमत कमी होऊ शकते कारण पाकिस्तानमधून भाताचा निर्यात वाढत आहे."
-   },
-   "auto": true,
-   "addedAt": "2026-11-29T01:43:05.399Z"
-  },
-  {
-   "id": "a-057612fc5ba4",
-   "date": "2026-11-26",
-   "crops": [
-    "rice"
-   ],
-   "type": "policy",
-   "dir": "pos",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPODhieTN1TzdFd3NHalZ5dTZjem5IaUNPb2RPWm1YNzlSQnpJc3NVWnU3dEFYdkJqcm5fWExMOGFXTjNwdWI0TjZWMGJnWExOS0QxN21tUkdCaXhSMDJhQjRJUGFUMm5naHRPbnhkUElXT3Jpa2VwOVlfRkRfbWRUTjAwcXR4SG1UOUhudWd3RGkyY3F0eTlReUt6LVNRLVZmNFM1UU1QRFJLYzdjeGhNWHJpUEh5UktxN3FsQmRnWW8?oc=5",
-   "source_name": "NUFFOODS Spectrum ASIA",
-   "headline": "IREF Sees No Immediate Curbs on Non-Basmati Rice Exports, Flags Policy Risks - NUFFOODS Spectrum ASIA",
-   "hi": {
-    "title": "नॉन-बासमती चावल निर्यात पर तत्काल प्रतिबंध नहीं",
-    "what": "इंडियन राइस एक्सपोर्ट्स फाउंडेशन (आईआरईएफ) के अनुसार नॉन-बासमती चावल के निर्यात पर तत्काल प्रतिबंध नहीं लगेगा",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "निर्यात पर प्रतिबंध नहीं होने से किसानों को चावल का भाव बढ़ सकता है क्योंकि देश से चावल की निर्यात जारी रहेगी"
-   },
-   "mr": {
-    "title": "नॉन-बासमती तांदूळ निर्यातवर तात्काळ निर्बंध नाही",
-    "what": "इंडियन राइस एक्सपोर्ट्स फाउंडेशन (आईआरईएफ) नुसार नॉन-बासमती तांदूळ निर्यातवर तात्काळ निर्बंध नाही",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "निर्यातवर निर्बंध नसल्यामुळे शेतकऱ्यांना तांदूळची किंमत वाढू शकते कारण देशातून तांदूळ निर्यात सुरू राहील"
-   },
-   "auto": true,
-   "addedAt": "2026-11-28T13:28:51.243Z"
   }
  ],
  "seen": [
@@ -5084,8 +5085,16 @@
   "a-546906480ca8",
   "a-e556c8a78e35",
   "a-044a1dd95256",
-  "a-c51febcfa8ca"
+  "a-c51febcfa8ca",
+  "a-c4a0a9c9aef8",
+  "a-914b8e481d00",
+  "a-2efe21bff597",
+  "a-6e5cb07fb3e3",
+  "a-6832499d4f9b",
+  "a-f4d7f185ef8c",
+  "a-f46d78ced23c",
+  "a-29868885b9d1"
  ],
- "updated": "2026-12-10T23:12:51.726Z",
+ "updated": "2026-12-11T15:28:22.976Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
