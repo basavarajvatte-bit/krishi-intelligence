@@ -1,6 +1,193 @@
 {
  "items": [
   {
+   "id": "a-9b8f37928388",
+   "date": "2026-12-12",
+   "crops": [
+    "sugar"
+   ],
+   "type": "export",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "416,000 tonnes",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMDZSZmpWR2lKQ2puNi1FNUJzUEtQWjB0RlFSTERXRktnUmlXVnB3cTBIQU1wZ2FmQTRLSlBzeWMyVlJ0UnZpcWxFVVI3Vjc2bVVKcGhSY2FwU3VvMnVFZXdGb1Rjc0FKZjlVYWR5QkVvODQ4OG9hS1ItUGJwYldNTlh2Mmp5MzVNdElkSmlwc1lqX3FOaDBEYmxHSjgwZTBNY3hRcWlJejhub3RseEphU29OYTBzSm9KbDRzNXBIaWxZQkZnMDBlT0JSLXZKZw?oc=5",
+   "source_name": "Investify",
+   "headline": "ECC rejects Rs155/kg retail sugar price benchmark, allows additional exports of 416,000 tonnes - Investify",
+   "hi": {
+    "title": "चीनी की खुदरा कीमत के लिए 155 रुपये/किग्रा के बेंचमार्क को ईसीसी ने खारिज कर दिया, 416,000 टन के अतिरिक्त निर्यात की अनुमति दी",
+    "what": "चीनी की खुदरा कीमत के लिए 155 रुपये/किग्रा के बेंचमार्क को ईसीसी ने खारिज कर दिया है। इसके अलावा, 416,000 टन के अतिरिक्त निर्यात की अनुमति दी गई है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "चीनी की कीमतें गिर सकती हैं क्योंकि देश में चीनी की अधिक मात्रा होगी"
+   },
+   "mr": {
+    "title": "शेतकऱ्यांसाठी चीनी उत्पादनाच्या किंमतीचे मूल्यांकन",
+    "what": "चीनी उत्पादनाच्या किंमतीचे मूल्यांकन १५५ रुपये/किग्रा असेल, असा निर्णय ईसीसीने घेतला नाही। त्याचबरोबर ४१६,००० टन चीनी निर्यात करण्याची परवानगी देण्यात आली आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "चीनी उत्पादनाच्या किंमती कमी होऊ शकतात कारण देशात चीनी अधिक प्रमाणात असेल"
+   },
+   "auto": true,
+   "addedAt": "2026-12-12T09:48:49.457Z"
+  },
+  {
+   "id": "a-3861383eae95",
+   "date": "2026-12-12",
+   "crops": [
+    "sugar"
+   ],
+   "type": "export",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "616,000",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaDdOOF9YRmgyWWRuS2l0MjMwX1FPNEpoaGQ0aHB4aXZGLTI4UVpHNk5nUW52MkdSNUlNN1ZMd2NsbXlqZTNxSmEzWFZ5NXhwT2VTWHI1S0RBRUtZTE9jM0oydDV0VnBkZDFrSTZtZ2ZtMWhuSWpEeVFHY3ZWUEw5Sjd3UGRJRTV2S25kZko5emwxa3JP?oc=5",
+   "source_name": "Investify",
+   "headline": "ECC raises sugar export quota to 616,000 tonnes - Investify",
+   "hi": {
+    "title": "चीनी निर्यात कोटा 616,000 टन तक बढ़ाया गया",
+    "what": "आर्थिक समन्वय समिति (ईसीसी) ने चीनी निर्यात कोटा 616,000 टन तक बढ़ा दिया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "चीनी का निर्यात बढ़ने से देश में चीनी की कमी हो सकती है, जिससे चीनी के दाम बढ़ सकते हैं, लेकिन निर्यात बढ़ने से किसानों को चीनी का दाम गिर सकता है।"
+   },
+   "mr": {
+    "title": "शेतकऱ्यांसाठी साखर निर्यात कोटा ६१६,००० टन पर्यंत वाढवला",
+    "what": "आर्थिक समन्वय समितीने (ईसीसी) साखर निर्यात कोटा ६१६,००० टन पर्यंत वाढवला आहे.",
+    "why": "बातमीत कारण नाही सांगितले",
+    "effect": "साखरची निर्यात वाढल्याने देशात साखरची कमी होऊ शकते, ज्यामुळे साखरच्या भावात वाढ होऊ शकते, पण निर्यात वाढल्याने शेतकऱ्यांना साखरचा भाव खाली येऊ शकतो."
+   },
+   "auto": true,
+   "addedAt": "2026-12-12T09:48:36.988Z"
+  },
+  {
+   "id": "a-027f6c287455",
+   "date": "2026-12-12",
+   "crops": [
+    "oilseed",
+    "other"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "high",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU0VydEJXOFhFeXYzdUFWS3IxYmoyYkIxTERobHFiQ1AyS1NQRFRJMG5lYk9Qdk9PZmEzbmtPVl9maUlUdE0wejZYd0kyMjhHVWJ2SDQ1UkpSaGNvSmxYV3FWTW5pQ2oxT0tNZmUtODFCZ2t2dUVoRnVVcjFsb1VzZGdXLVluNFY2VVMyTHdsZGFqbXZELThWdnhoZWkwamNKbHNSbjNkc3JaSU95?oc=5",
+   "source_name": "Maritime Gateway",
+   "headline": "Hormuz disruption raises costs for India’s edible oil and fertiliser imports - Maritime Gateway",
+   "hi": {
+    "title": "होर्मुज़ बंद के कारण भारत के खाद्य तेल और उर्वरक आयात पर बढ़ती लागत",
+    "what": "होर्मुज़ बंद के कारण भारत के खाद्य तेल और उर्वरक आयात पर लागत बढ़ रही है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "भारत में खाद्य तेल और उर्वरक की कीमतें बढ़ सकती हैं क्योंकि आयात पर लागत बढ़ रही है।"
+   },
+   "mr": {
+    "title": "होर्मुझ बंदामुळे भारताच्या खाद्य तेल आणि खत आयातीचा खर्च वाढतो",
+    "what": "होर्मुझ बंदामुळे भारताच्या खाद्य तेल आणि खत आयातीचा खर्च वाढतो आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "भारतात खाद्य तेल आणि खताच्या किमती वाढू शकतात कारण आयातीचा खर्च वाढतो आहे."
+   },
+   "auto": true,
+   "addedAt": "2026-12-12T09:47:56.165Z"
+  },
+  {
+   "id": "a-e172fb2f0668",
+   "date": "2026-12-11",
+   "crops": [
+    "sugar"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQX0RaZWowbEdZRVE2bGtjT2U5UWNIOXJyN1BpQno2RmExOFg2aWMtNkY0Wk5oaWw2YWdKcTQ5MUtxSlMtbjZSc21HUTFzeXlDYkpBc2xocTZyLUktYlYzNE9MTWstY0ZpTklLdjNIWFlfLVJtSVIwRjFQSmN3MnNmUXB5ank3YVpPMmJqVldIMExWYUMyNUVfTF9Lb2xTZzJyd1J0NlEwN1Z3am1RcGVjc2poUWVZbGFSblFMQ2l6WkZUdG5BTTFZZ253YkJKWHRieUlFU1BESnJlOEJESkd3cFBmVEZITGZKSS12TGl2cGIzdw?oc=5",
+   "source_name": "A2Z Taxcorp LLP",
+   "headline": "Government Extends Timeline for Import of Raw Sugar under Tariff Rate Quota (TRQ) till March 31, 2027; Prescribes Deadline for Domestic Sale - A2Z Taxcorp LLP",
+   "hi": {
+    "title": "सरकार ने टैरिफ रेट कोटा (TRQ) के तहत कच्ची चीनी के आयात की समयसीमा 31 मार्च, 2027 तक बढ़ा दी",
+    "what": "सरकार ने कच्ची चीनी के आयात की समयसीमा 31 मार्च, 2027 तक बढ़ा दी है। इसके साथ ही घरेलू बिक्री के लिए एक समयसीमा भी निर्धारित की गई है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "देश में चीनी की अधिक आपूर्ति होने से इसकी कीमतें गिर सकती हैं"
+   },
+   "mr": {
+    "title": "सरकारने टॅरिफ रेट कोटा (TRQ) अंतर्गत कच्ची साखर आयाताची मुदत 31 मार्च, 2027 पर्यंत वाढवली",
+    "what": "सरकारने कच्ची साखर आयाताची मुदत 31 मार्च, 2027 पर्यंत वाढवली आहे. यासोबतच देशांतर्गत विक्रीसाठी एक मुदत निर्धारित केली आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "देशात साखरेच्या पुरवठ्यामुळे त्याच्या किमती कमी होऊ शकतात"
+   },
+   "auto": true,
+   "addedAt": "2026-12-12T09:49:12.663Z"
+  },
+  {
+   "id": "a-9ccd7b282cc1",
+   "date": "2026-12-11",
+   "crops": [
+    "sugar"
+   ],
+   "type": "policy",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPb1I0LWtsNlViNGV3MDJtR3lGb1E1VWZMYWNHODgwNXQxMkZoQmI5aURsWXBRb2FfSTRhSXVTa0ZDTG0zUFpiM2ljVkpRSFd1SklQaXZYNmx3TlQzdk5WOWhCVVVEOXlfN0ROTUhkUkFlaXZyT3BiM3J6WW80UHMzeU1OVW1IWkFfZVVLdE5wdlhxWW4xTXBVQWJMLUYzXzQ1cC02THB2TVFhbTZ5LTJ3T3NXcm1XdjlKWWVyMzNvdWkxLVF4TUluWHNPUk56c1R6eEZnTkppQnk5UlQyMHpIVHZiZXIzVm9mUWhJNzZZb0_SAeoBQVVfeXFMTnFPeWUwU01HY2FhNG55UkVKQVhWd1Rad2RNWjViaEtDcjc3YkFSZmswVGxhQXRVZVkxLXNaS2ZXb3pibkNtTWNZakcyRlEwN00zMFhiWml6czVTRjhldjhGTG5pdXNHTUl0UlRsX3poOTNpQjE5a2VYa2I3U21mRHhOclBVMU1hbGRIV1NaZ3dqNjI0Y2N3THRSeEE3R2duTnFKWGhMcWlhejhPbWVIQjBvQWQ4RHNjRDI5QXhRb3puN2cxdXNwY2JZQlRxNEZ1SFE5TWl6QkZFa2htajZreEFqVG9kR0hXVzh3?oc=5",
+   "source_name": "The Economic Times",
+   "headline": "Centre mandates domestic sale of imported raw sugar by September 2027 - The Economic Times",
+   "hi": {
+    "title": "केंद्र ने सितंबर 2027 तक आयातित कच्ची चीनी की घरेलू बिक्री अनिवार्य की",
+    "what": "केंद्र सरकार ने आयातित कच्ची चीनी की घरेलू बिक्री अनिवार्य कर दी है। यह नियम सितंबर 2027 से लागू होगा।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "इस निर्णय से घरेलू चीनी उत्पादकों को लाभ होगा क्योंकि आयातित चीनी को घरेलू बाजार में बेचना होगा, जिससे घरेलू चीनी की मांग बढ़ेगी और कीमतें बढ़ सकती हैं।"
+   },
+   "mr": {
+    "title": "केंद्राने सप्टेंबर 2027 पर्यंत आयातित कच्च्या साखरेची देशांतर्गत विक्री अनिवार्य केली",
+    "what": "केंद्र सरकारने आयातित कच्च्या साखरेची देशांतर्गत विक्री अनिवार्य केली आहे. हा नियम सप्टेंबर 2027 पासून लागू होईल.",
+    "why": "बातमीत कारण नाही सांगितले",
+    "effect": "या निर्णयामुळे देशांतर्गत साखर उत्पादकांना फायदा होईल कारण आयातित साखरेला देशांतर्गत बाजारपेठेत विकावे लागेल, ज्यामुळे देशांतर्गत साखरेची मागणी वाढेल आणि किंमती वाढू शकतात."
+   },
+   "auto": true,
+   "addedAt": "2026-12-12T09:49:01.557Z"
+  },
+  {
+   "id": "a-d381ce637df5",
+   "date": "2026-12-11",
+   "crops": [
+    "soybean"
+   ],
+   "type": "intl",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbWVOZUUxOVk3YmFmdXVpMUhiRzVVX3c0UlJvMWl4WnU0N19GYTVJRmNTc1dwT3B5UkdmaGV6RE55YjRybnJ4VVotQWFsYmhWZkxpNVpZR1dIOWFTQVZQakRqOV9LTE5fQ1l1d3hhc214WnFKcWoxeGhtTFdPWm9TRFViVEo0Q0RpbDhrSzQ1N0QyUE1fSmZiRFdaSEYzMUtyQW1qQk11M20yOUZvMDlpSnFDSQ?oc=5",
+   "source_name": "Investing.com India",
+   "headline": "Global Soybean Stocks Decline as Export Demand Strengthens By Kedia Advisory - Investing.com India",
+   "hi": {
+    "title": "वैश्विक सोयाबीन स्टॉक में कमी के कारण निर्यात मांग मजबूत हुई",
+    "what": "वैश्विक सोयाबीन स्टॉक में कमी आई है क्योंकि निर्यात मांग मजबूत हुई है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "सोयाबीन की कीमतें बढ़ सकती हैं क्योंकि वैश्विक स्टॉक में कमी आई है और निर्यात मांग मजबूत हुई है।"
+   },
+   "mr": {
+    "title": "जगातील सोयाबीन साठा कमी झाला कारण निर्यात मागणी मजबूत झाली",
+    "what": "जगातील सोयाबीन साठा कमी झाला आहे कारण निर्यात मागणी मजबूत झाली आहे.",
+    "why": "बातमीत कारण नाही सांगितले",
+    "effect": "सोयाबीनच्या किमती वाढू शकतात कारण जगातील साठा कमी झाला आहे आणि निर्यात मागणी मजबूत झाली आहे."
+   },
+   "auto": true,
+   "addedAt": "2026-12-12T09:48:05.385Z"
+  },
+  {
    "id": "a-f4d7f185ef8c",
    "date": "2026-12-11",
    "crops": [
@@ -123,6 +310,68 @@
    },
    "auto": true,
    "addedAt": "2026-12-11T15:27:08.381Z"
+  },
+  {
+   "id": "a-1e991cad016a",
+   "date": "2026-12-10",
+   "crops": [
+    "wheat"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNmhVSmdYSjdDWmZ5QWlsQjVNMzNEU0cxOUF6dmVlQkdNd3VZYTR5Mml1U2ZDTGZFQmN0VkF3NVA1VHdCbUdZZHU5dVRsODl2MGlpMFh6ZmRsZzc0X2lBYU5nSzJzNTFUTFRsMG1GVWNpQm4xNFhrd3VORkxJUDVrQ1JxcjVtaVE5clJpUzhfUFd0Rm5xWGpGMUJiRzTSAaoBQVVfeXFMTjFONG9adDJ4ZlY0MDhXc2dRYklXdFpoMmZUdXRQVkZfcFEyckQtcjBFSjRVLTJOdmxVamYxVjFNSnc2VjZxQWw1RENDcXZMenFrbXhrdDM3MVBjc2JBd21GOEM5SkZwOUVLRm5sUFBrc1lCc3ZDZ21oXzQyMjQyUGF4S2RnS0MxNDRDeUZ0WjhfVmRRNEM0S3c5MEc2bHAtS0pDVEFDMXFFa3c?oc=5",
+   "source_name": "Outlook India",
+   "headline": "Bigger Harvest, Costlier Flour: The Policy Missteps Behind Pakistan's Wheat Crisis - Outlook India",
+   "hi": {
+    "title": "पाकिस्तान में गेहूं संकट के पीछे की नीतिगत गलतियाँ",
+    "what": "पाकिस्तान में गेहूं की बड़ी फसल होने के बावजूद आटे की कीमतें बढ़ गई हैं",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "भारतीय किसानों के लिए दुनिया में गेहूं की अधिक फसल होने से गेहूं की कीमतें गिर सकती हैं"
+   },
+   "mr": {
+    "title": "पाकिस्तानातील गव्हाच्या संकटामागची धोरणात्मक चुका",
+    "what": "पाकिस्तानात गव्हाची मोठी पीक येत असतानाही गव्हाच्या पिठाच्या किंमती वाढल्या आहेत",
+    "why": "बातमीत कारण नाही",
+    "effect": "जगात गव्हाची अधिक पीक येण्यामुळे भारतीय शेतकऱ्यांसाठी गव्हाच्या किंमती कमी होऊ शकतात"
+   },
+   "auto": true,
+   "addedAt": "2026-12-12T09:48:25.251Z"
+  },
+  {
+   "id": "a-39a026064720",
+   "date": "2026-12-10",
+   "crops": [
+    "soybean"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMHpWZ1IyOUEtQ2RuRzJfNVd6b2lxbF9FVDh6clhZbDFOZnBlS3hPdTQ0VHplS3RoRzNJSGlsTHNoZXFtek54bDFVR0VCeDQxSlFmSFdCNXVhQmFNNVVHMkJhR1AxR1J5b0pTZnlwTm5CSmtlV3FhYmd1Y0lRRFAzQVRSd2RFbUhwbjkwRG1vNjAwdkk?oc=5",
+   "source_name": "Hoosier Ag Today",
+   "headline": "December WASDE Delivers a 'Snoozer' for Grain Futures, but Soybean Crush Cut Raises Red Flags - Hoosier Ag Today",
+   "hi": {
+    "title": "दिसंबर WASDE में अनाज भविष्य के लिए 'स्नूज़र' लाया है, लेकिन सोयाबीन क्रश कट से लाल झंडे उठ रहे हैं",
+    "what": "दिसंबर WASDE रिपोर्ट में सोयाबीन क्रश में कटौती की गई है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "सोयाबीन की कीमतें गिर सकती हैं क्योंकि सोयाबीन क्रश में कटौती से सोयाबीन की मांग कम हो सकती है।"
+   },
+   "mr": {
+    "title": "डिसेंबर WASDE मध्ये अनाज भविष्यासाठी 'स्नूजर' आणला आहे, परंतु सोयाबीन क्रश कात रेड फ्लॅग्स उभे करत आहे",
+    "what": "डिसेंबर WASDE रिपोर्टमध्ये सोयाबीन क्रशमध्ये कपात केली गेली आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "सोयाबीनच्या किमती कमी होऊ शकतात कारण सोयाबीन क्रशमध्ये कपातीमुळे सोयाबीनची मागणी कमी होऊ शकते."
+   },
+   "auto": true,
+   "addedAt": "2026-12-12T09:48:15.406Z"
   },
   {
    "id": "a-044a1dd95256",
@@ -4418,255 +4667,6 @@
    },
    "auto": true,
    "addedAt": "2026-11-27T19:24:53.613Z"
-  },
-  {
-   "id": "a-19bd5a255eb4",
-   "date": "2026-11-27",
-   "crops": [
-    "cotton"
-   ],
-   "type": "policy",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTjJScEF2QmJlRkZCaTU5SC1sdFV6VDlfTHlMMnQyU2JMUmpNSTBXU1dZQWRwaV8zMVRkanpEazZZTXVsTWlfWTlWdDVNbU5TcDE2TVJPV2JLSmtVVlJuQ0hEbTJUNVRRb3BjeWxGM0pOcTJ4dk1GOWJlOUJaV1pXVmNuNVFJN21XeTl6ZHAwYUJuX3VTR21sOXY1b2JrNjNkYS14NklPRm1PdHFqVlFiZVFmTUtlZnRm0gG_AUFVX3lxTE91TWJ5RkREbzhYMDh5RkZFb2g5VUtTcEZEYWJYNmkwN0xaa2RNS3FGVWxuY0lOeWlYU2Z1SG5tZlRPbEdFMXU2N3BGTnp2WVBEUlBLWnZSSmpBMmdvYUtmWEZFN3Z5ZVpndUlrZnl0TGMwVHI2bzZTb25KbFNwdGdHaVR3UGRhUFJMNUdXWW9DNmdERjdWaFlJdnJCdWtyM3VmcU94YjBRUnFaOE1WVVZmaEpKdXdlN0NNU3NFZFo0?oc=5",
-   "source_name": "The Hindu",
-   "headline": "Cotton output shortfall: SIMA seeks five-year import duty waiver - The Hindu",
-   "hi": {
-    "title": "कपास उत्पादन में कमी: SIMA ने पांच साल के आयात शुल्क माफी की मांग की",
-    "what": "कपास का उत्पादन कम होने के कारण कपास उद्योग संघ (SIMA) ने सरकार से पांच साल के लिए आयात शुल्क माफी की मांग की है।",
-    "why": "कपास का उत्पादन कम होने से घरेलू बाजार में कपास की कमी हो सकती है।",
-    "effect": "अगर आयात शुल्क माफी दी जाती है, तो कपास की कीमतें बढ़ सकती हैं क्योंकि आयात आसान हो जाएगी और घरेलू उत्पादकों को अपनी कपास बेचने का मौका मिलेगा।"
-   },
-   "mr": {
-    "title": "कापूस उत्पादनात कमी: एसआईएमएने पाच वर्षांची आयात कर माफी मागितली",
-    "what": "कापूस उत्पादनात कमी झाल्यामुळे कापूस उद्योग संघटनेने (एसआईएमए) सरकारकडे पाच वर्षांची आयात कर माफी मागितली आहे.",
-    "why": "कापूस उत्पादनात कमी झाल्यामुळे देशांतर्गत बाजारपेठेत कापूसची कमी होऊ शकते.",
-    "effect": "आयात कर माफी दिल्यास कापूसच्या किंमती वाढू शकतात कारण आयात सोपी होईल आणि देशांतर्गत उत्पादकांना त्यांचा कापूस विकण्याची संधी मिळेल।"
-   },
-   "auto": true,
-   "addedAt": "2026-11-27T19:24:44.411Z"
-  },
-  {
-   "id": "a-da18b456da0c",
-   "date": "2026-11-27",
-   "crops": [
-    "soybean"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNUV0a0p1dUJraTJnYkRKNWJnNzJaRDlqZlRWVmQ5aWkzaEhoSFJUUjVucnRMcENFR1ZlQjZBQnJWNUxmWFNYQlNYdjByclhyRmhGSF8zWHIwTkFjelBFYkIxNVJsZG90ak1VMUtyaURWNEFBYzVvb1BuSV8ya0drS2k4OUQ5MzhGc2NMbVdaSEE0Uk1qNk94aF9JRTVkUQ?oc=5",
-   "source_name": "IndexBox",
-   "headline": "US Tariffs on China Could Hit Soybean, Beef Trade: Platts - News and Statistics - IndexBox",
-   "hi": {
-    "title": "US पर चीन पर लगाए टैरिफ से सोयाबीन व्यापार पर असर",
-    "what": "अमेरिका ने चीन पर टैरिफ लगाए हैं, जिससे सोयाबीन व्यापार पर असर पड़ सकता है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "सोयाबीन का भाव गिर सकता है क्योंकि अमेरिका में चीन पर लगाए टैरिफ से सोयाबीन का निर्यात कम हो सकता है।"
-   },
-   "mr": {
-    "title": "यूएसने चीनवर टारिफ लादल्यामुळे सोयाबीन व्यापारावर परिणाम होण्याची शक्यता",
-    "what": "यूएसने चीनवर टारिफ लादले आहेत, ज्यामुळे सोयाबीन व्यापारावर परिणाम होण्याची शक्यता आहे.",
-    "why": "बातमीमध्ये कारण नमूद केलेले नाही",
-    "effect": "सोयाबीनची किंमत कमी होण्याची शक्यता आहे कारण यूएसने चीनवर लादलेल्या टारिफमुळे सोयाबीनचा निर्यात कमी होण्याची शक्यता आहे."
-   },
-   "auto": true,
-   "addedAt": "2026-11-27T19:24:32.395Z"
-  },
-  {
-   "id": "a-893bcb092b59",
-   "date": "2026-11-27",
-   "crops": [
-    "soybean"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "long",
-   "conf": "medium",
-   "priority": "high",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOE1UaG54T3dmRmJMaW83ZUgxODBMUzRCUjZONm5HYk1pVWxIM1BCNkZhRTcycmRqeUNYWXJJR0ctenhzNDZjRDk3aU1iZzZjUHBBN28zUExqZlN6UGxrWDV4XzhucWp4TEMzei1EaElEZk9fNnlUS25DRkZEMXAtdXJKTVFBYUVSc2RvZUxVMGJWZ2R1cllEZXZyTUpqSnZVYS1KRS1FMlotT3I1QTQ4ejJ6ODF3NzlTdzBGTjUxTVJOV0RKb0hwbnE5bUs?oc=5",
-   "source_name": "електронна зернова біржа України",
-   "headline": "China plans to drastically reduce soybean imports and change the structure of livestock farming and the feed market by 2030 - електронна зернова біржа України",
-   "hi": {
-    "title": "चीन 2030 तक सोयाबीन आयात में बड़ी कटौती करने की योजना बना रहा है",
-    "what": "चीन 2030 तक सोयाबीन आयात में बड़ी कटौती करने की योजना बना रहा है। यह फैसला पशुपालन और फीड बाजार की संरचना को बदलने के लिए किया जा रहा है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चीन की सोयाबीन आयात में कमी से दुनिया भर में सोयाबीन की कीमतें कम हो सकती हैं, जिससे भारतीय किसानों को नुकसान हो सकता है।"
-   },
-   "mr": {
-    "title": "चीन 2030 पर्यंत सोयाबीन आयातात जोरदार कपात करण्याची योजना करत आहे",
-    "what": "चीन 2030 पर्यंत सोयाबीन आयातात जोरदार कपात करण्याची योजना करत आहे. हा निर्णय पashupalan आणि फीड बाजारपेठेची रचना बदलण्यासाठी घेतला जात आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "चीनच्या सोयाबीन आयातीत घटामुळे जगभरातील सोयाबीनच्या किमती कमी होऊ शकतात, ज्यामुळे भारतीय शेतकऱ्यांना नुकसान होऊ शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-11-27T19:24:22.151Z"
-  },
-  {
-   "id": "a-93888dcee557",
-   "date": "2026-11-27",
-   "crops": [
-    "maize"
-   ],
-   "type": "intl",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "2.3M tonnes",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOXzc5MW0tcFV6aDNVaHY5NUxyaFI2NDNINkV1OXh6c2tRNC1WR1dXUTNadDlNTUdZbjlWOXVOUG5Cc0ZDU0xpMHdGckt0NXZGTldnMVg5YzdRWlFaZEhfQzI1UUNuRTNEbVpYV0lfaV9wMW14RlkzZHFWajd6SXNkdExVbnNzeHZKNDk4U3N0d3ZZVjBTTzB5ZkozVFQ?oc=5",
-   "source_name": "Milling Middle East & Africa",
-   "headline": "Kenya faces 2.3M tonnes maize import requirement amid production deficit - Milling Middle East & Africa",
-   "hi": {
-    "title": "केन्या को 2.3 मिलियन टन मक्का आयात की आवश्यकता",
-    "what": "केन्या में मक्का का उत्पादन कम होने के कारण 2.3 मिलियन टन मक्का आयात करने की आवश्यकता है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "केन्या में मक्का की कमी के कारण भाव बढ़ने की संभावना है क्योंकि आयात बढ़ेगी और मांग पूरी करने के लिए अधिक मक्का खरीदना होगा।"
-   },
-   "mr": {
-    "title": "केन्याला २.३ मिलियन टन मक्याची आयात आवश्यकता",
-    "what": "केन्यामध्ये मक्याचे उत्पादन कमी झाल्यामुळे २.३ मिलियन टन मक्याची आयात करण्याची गरज आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "केन्यामध्ये मक्याच्या कमतरतेमुळे किंमत वाढण्याची शक्यता आहे कारण आयात वाढेल आणि मागणी पूर्ण करण्यासाठी अधिक मक्याची खरेदी करावी लागेल."
-   },
-   "auto": true,
-   "addedAt": "2026-11-27T13:43:52.870Z"
-  },
-  {
-   "id": "a-44500f0a8626",
-   "date": "2026-11-27",
-   "crops": [
-    "rice"
-   ],
-   "type": "export",
-   "dir": "pos",
-   "when": "short",
-   "conf": "medium",
-   "priority": "high",
-   "qty": "30%",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdF9XbDBnVVJvbW1KeDJOTTNVU2hPSmM3WFRNdk1yMHhvZWQzNjIyQlY3YkxaWFM2dUVqdHRXdjc4LTYtMkZ2N2Vhdnc5dmdHcHR2QVY5U3NRTm5sYWd4blNqbk9sWmhyMGd0cjhzMjdHbHNnZm92Nzl4dWlaLVJ0R2I4eFBwei1jN2xqUXZBd2NFcEY5ZGd3d09wd194Qm8?oc=5",
-   "source_name": "Inshorts",
-   "headline": "India plans to reduce upto 30% non-basmati rice exports - Inshorts",
-   "hi": {
-    "title": "भारत 30% तक गैर-बासमती चावल निर्यात कम करने की योजना बना रहा है",
-    "what": "भारत गैर-बासमती चावल के निर्यात को 30% तक कम करने की योजना बना रहा है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "देश में चावल की कमी होने से इसकी कीमतें बढ़ सकती हैं क्योंकि निर्यात कम होने से घरेलू बाजार में चावल की उपलब्धता बढ़ जाएगी।"
-   },
-   "mr": {
-    "title": "भारत ३०% पर्यंत नॉन-बासमती तांदूळ निर्यात कम करण्याची योजना करत आहे",
-    "what": "भारत नॉन-बासमती तांदूळ निर्यात ३०% पर्यंत कम करण्याची योजना करत आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "देशात तांदूळाची कमी होण्यामुळे त्याच्या किमती वाढू शकतात कारण निर्यात कमी होण्यामुळे देशांतर्गत बाजारपेठेत तांदूळाचा पुरवठा वाढेल."
-   },
-   "auto": true,
-   "addedAt": "2026-11-27T13:43:31.880Z"
-  },
-  {
-   "id": "a-7ccf711f9a80",
-   "date": "2026-11-27",
-   "crops": [
-    "rice"
-   ],
-   "type": "policy",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUkJyb0p4VWRZczNXX0dtV20zQmZZTVBzZ1JMaXI3SjZONTFkWTFGS1A4b2lkUEI4eEtPNHFEZzhkLTVlWFptUm5fN2RlX0RZWDR0UEhfTWJ4RS1BV1AybS00MWZnSmticnMwT2FGZm1DTnJPbjhkenJhbFNiTUs2MzhWZGhOSFhaVWdyaUlOUUFjZVdxYnNyS3BuUXBTUWxv?oc=5",
-   "source_name": "CMB News",
-   "headline": "Rice Price India, 27 Nov 2026: Export Duty Risk Clouds Outlook — CMB News - CMB News",
-   "hi": {
-    "title": "चावल की कीमतें: निर्यात शुल्क का खतरा",
-    "what": "भारत में चावल की कीमतों पर निर्यात शुल्क का खतरा मंडरा रहा है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चावल की कीमतें गिर सकती हैं क्योंकि निर्यात शुल्क लगने से देश में चावल की मात्रा बढ़ जाएगी।"
-   },
-   "mr": {
-    "title": "तांदूळाच्या किमती: निर्यात कराचा धोका",
-    "what": "भारतात तांदूळाच्या किमतींवर निर्यात कराचा धोका मंडळत आहे.",
-    "why": "बातमीत कारण नाही सांगितले",
-    "effect": "तांदूळाच्या किमती खाली येऊ शकतात कारण निर्यात कर लागल्याने देशात तांदूळाचे प्रमाण वाढेल."
-   },
-   "auto": true,
-   "addedAt": "2026-11-27T13:43:21.241Z"
-  },
-  {
-   "id": "a-3f5dd46f8a8d",
-   "date": "2026-11-27",
-   "crops": [
-    "wheat"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "high",
-   "qty": "500,000 tonnes",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZ2xLT3BXN2FaaFg5M0EwcjVMTHJVUEdWSTExcnhoX3JRSHk4R0x1LXdQUDgwY0R5ZHdTVnppOHRneGVlUlIyV0JSMWFSb1Z5cFBPbWFyWXRnaW9SSU5aQ09mVC1yOEFXeXdKNVZsZWlBYnVlaXlJdmxaV1k0NkhRWEMyNF9xbEYzVjJNWEp0T0V3ZEZ0eE1MSXhiMUVrWnBMZE0tZ0Z0dFJDamszSEYyZ1FKMURvUm4wQ1BrWWlPQmhjb2o3aHNjUnZRcXE4UQ?oc=5",
-   "source_name": "Investify",
-   "headline": "Govt considers additional 500,000 tonnes of wheat imports, taking total to 1.85 million tonnes - Investify",
-   "hi": {
-    "title": "सरकार 1.85 मिलियन टन तक गेहूं के आयात की संख्या बढ़ाने पर विचार कर रही है",
-    "what": "सरकार गेहूं के आयात की संख्या बढ़ाने पर विचार कर रही है। इसके तहत 500,000 टन अतिरिक्त गेहूं आयात किया जा सकता है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "देश में गेहूं की अधिक उपलब्धता के कारण इसकी कीमतें गिर सकती हैं"
-   },
-   "mr": {
-    "title": "शासन 1.85 दशलक्ष टनपर्यंत गव्हाच्या आयातीची संख्या वाढवण्याबद्दल विचार करीत आहे",
-    "what": "शासन गव्हाच्या आयातीची संख्या वाढवण्याबद्दल विचार करीत आहे. यामध्ये 500,000 टन अतिरिक्त गव्हाची आयात केली जाऊ शकते.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "देशात गव्हाच्या अधिक उपलब्धतेमुळे त्याच्या किमती कमी होऊ शकतात"
-   },
-   "auto": true,
-   "addedAt": "2026-11-27T13:43:09.078Z"
-  },
-  {
-   "id": "a-6da3a80c0d79",
-   "date": "2026-11-27",
-   "crops": [
-    "oilseed",
-    "other"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "18.5 mln tons",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTGtKMjdDYzFsa3JoMjdfc05HWXRYSVBsbUtHRkU0QUFtV1YzcHpqbEEwWWpYNWkzMmlETjdjY2h6S3dqUjNwbTZncHNTcDVHdlhnbktLczZCeWFmaHFfcVlQUjRZNjRUTmpWQmlaNGxid1A4UXFfaDROTkpiNjZSR0tLRkM2SmhIN2N0a0U0a0JSR0lZWTg3bjhrSXp2Y1R6V2M3cA?oc=5",
-   "source_name": "УкрАгроКонсалт",
-   "headline": "India could increase imports of major edible oils to 18.5 mln tons - УкрАгроКонсалт",
-   "hi": {
-    "title": "भारत में खाद्य तेलों का आयात 18.5 मिलियन टन तक बढ़ सकता है",
-    "what": "भारत में खाद्य तेलों का आयात बढ़ सकता है। यह आयात 18.5 मिलियन टन तक पहुंच सकता है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "भारत में तेल की कीमतें गिर सकती हैं क्योंकि आयात बढ़ने से बाजार में तेल की अधिकता होगी"
-   },
-   "mr": {
-    "title": "भारतात खाद्य तेलांचा आयात १८.५ मिलियन टन पर्यंत वाढू शकतो",
-    "what": "भारतात खाद्य तेलांचा आयात वाढू शकतो. हा आयात १८.५ मिलियन टन पर्यंत पोहोचू शकतो.",
-    "why": "बातमीत कारण नाही सांगितले",
-    "effect": "भारतात तेलाच्या किमती कमी होऊ शकतात कारण आयात वाढल्याने बाजारात तेलाची अधिकता होईल"
-   },
-   "auto": true,
-   "addedAt": "2026-11-27T13:42:58.157Z"
   }
  ],
  "seen": [
@@ -5093,8 +5093,16 @@
   "a-6832499d4f9b",
   "a-f4d7f185ef8c",
   "a-f46d78ced23c",
-  "a-29868885b9d1"
+  "a-29868885b9d1",
+  "a-027f6c287455",
+  "a-d381ce637df5",
+  "a-39a026064720",
+  "a-1e991cad016a",
+  "a-3861383eae95",
+  "a-9b8f37928388",
+  "a-9ccd7b282cc1",
+  "a-e172fb2f0668"
  ],
- "updated": "2026-12-11T15:28:22.976Z",
+ "updated": "2026-12-12T09:49:16.673Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
