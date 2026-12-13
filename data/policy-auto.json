@@ -1,6 +1,194 @@
 {
  "items": [
   {
+   "id": "a-80ef134c9e53",
+   "date": "2026-12-13",
+   "crops": [
+    "other"
+   ],
+   "type": "policy",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcm42YnozMGpuUU1hcUNDRE9NNmVVVVY1Smw3cEo3NFRseUVudV9QUk8zMlNDM2lRUVpCS1R6dlJSTHd5eVVic2FoR1pXLXlJUDJrcVg4d0xuWHRiMmJWdzdFUUllbHJDdmJEVGtidzZJWU9wS2kzTVo3UVhJLTNhZ3d1Ty1qTTlxa3RtbFd0bXNwNVBkOExReTJTTnFyYkdFUjRYTXNFREo3WDdKclRIdDFoTmtmUkhYQVV1SS15M0RKdDloVHZNX0NkbFdVei1wM2pHODVTYkpZR0hxQ3fSAeMBQVVfeXFMTy1UMXRPem9uV1ZKZXYwSlBHeUtKSjZiSEh4akFNb3NuclNkU1ZjMWlpRkk4Q0dVNzdZUmdFOC1yUUNyOXZrd0FmbVpHdDVuZDl5aGdlWEx5a3NDbTRrY0RKYkx2RDNnWDJ1N0k3V084RGxrN19FTFZDUEVxMjBrams0Nlp1aXVJdGVrcUo5ZzVwUmVBcXhRdVBqQU1BemwwVno1dGR2VEJuc3FyUG5zU2c0NTZKcHpWQkdobW1DaEpTWDFEeGVUeUh5bU1QWWxCdlZ5cTlRcm1LdzYxNE90SXZ4cTA?oc=5",
+   "source_name": "The Economic Times",
+   "headline": "India to offer Canada quota-based yellow pea concession under CEPA - The Economic Times",
+   "hi": {
+    "title": "भारत कनाडा को सीपीईपीए के तहत पीले मटर के लिए कोटा-आधारित रियायत देगा",
+    "what": "भारत कनाडा को पीले मटर के लिए कोटा-आधारित रियायत देने जा रहा है। यह रियायत सीपीईपीए के तहत दी जाएगी।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "इसका मतलब है कि कनाडा से पीले मटर का आयात बढ़ सकता है, जिससे घरेलू बाजार में पीले मटर की कीमतें कम हो सकती हैं। लेकिन कोटा-आधारित रियायत होने के कारण आयात पर नियंत्रण रहेगा, जिससे घरेलू उत्पादकों को फायदा हो सकता है।"
+   },
+   "mr": {
+    "title": "भारत कनाडाला सीपीईपीए अंतर्गत पिवळ्या वाटाण्यासाठी कोटा-आधारित सूट देणार आहे",
+    "what": "भारत कनाडाला पिवळ्या वाटाण्यासाठी कोटा-आधारित सूट देणार आहे. ही सूट सीपीईपीए अंतर्गत दिली जाणार आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "याचा अर्थ असा आहे की कनाडातून पिवळ्या वाटाण्याचा आयात वाढू शकतो, ज्यामुळे देशांतर्गत बाजारपेठेत पिवळ्या वाटाण्याच्या किमती कमी होऊ शकतात. परंतु कोटा-आधारित सूट असल्याने आयातवर नियंत्रण राहील, ज्यामुळे देशांतर्गत उत्पादकांना फायदा होऊ शकतो."
+   },
+   "auto": true,
+   "addedAt": "2026-12-13T04:44:15.927Z"
+  },
+  {
+   "id": "a-c39f77af232a",
+   "date": "2026-12-13",
+   "crops": [
+    "soybean"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "10.3 Million Tons",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVDJJQnBaV2l2aFFHbk9TVE5YRFgtT1c5WHdtQ3Atb3FMNEEyM3loeDJxT0VPRlpabXB0a3BNSHUzdEthUzBOektBUHlWdE9yUmFjYV9mOVJnRXZkMUROalBWdDBaMzF5UTJTZlJWcHFydWxfS2VzVE9sVk0ydWVFVmhjVzA3QQ?oc=5",
+   "source_name": "Wisevoter",
+   "headline": "US Soybean Exports to China Reach 10.3 Million Tons as Tariff Risks Grow - Wisevoter",
+   "hi": {
+    "title": "US में सोयाबीन का निर्यात 10.3 मिलियन टन पर पहुंचा",
+    "what": "अमेरिका ने चीन को 10.3 मिलियन टन सोयाबीन का निर्यात किया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "भारतीय सोयाबीन किसानों के लिए दाम गिरने का दबाव हो सकता है क्योंकि दुनिया में सोयाबीन की आपूर्ति बढ़ रही है।"
+   },
+   "mr": {
+    "title": "यूएसमध्ये १०.३ मिलियन टन सोयाबीन निर्यात",
+    "what": "अमेरिकेने चीनला १०.३ मिलियन टन सोयाबीन निर्यात केले आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "भारतीय सोयाबीन शेतकऱ्यांसाठी किंमत कमी होण्याचा दबाव असू शकतो कारण जगभरात सोयाबीनचा पुरवठा वाढत आहे."
+   },
+   "auto": true,
+   "addedAt": "2026-12-13T04:43:52.103Z"
+  },
+  {
+   "id": "a-be4dd725736a",
+   "date": "2026-12-12",
+   "crops": [
+    "sugar"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "high",
+   "qty": "until July 2027",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcGg4VGw0ZzVZSG5BQnY0clRPQS1wMW9UWWdDVWd2VXpzVVpIV1pqWFV3R216c3lrUnJQWGRHTHhaTTYwZHFfRlJfZnBxYklXY1J2MzQ0cE1qRUppbXNPSjJmam5wb3Z2VndYYnlySk11UEVxT19LVzdWUm5zMnREXzlpZlA2R01LdU8zV3dNRUtHb0FqUkM3aU5STGRJU25IQm0tbmlEaTI5R1RILXfSAVZBVV95cUxOTkRuRXctUWVvWkJHM0ctRm5DX0ZYZDdLY2JTbGJOa0NMcjBEeldCN0ZTdDh2MkVBX1pYOGU1bFFMenZxdHZUM0NJVzdtZVViS05qSUlsdw?oc=5",
+   "source_name": "Business Recorder",
+   "headline": "India allows unrestricted duty-free raw sugar imports until July 2027 - Business Recorder",
+   "hi": {
+    "title": "भारत ने जुलाई 2027 तक कच्ची चीनी के निर्बाध और शुल्क-मुक्त आयात की अनुमति दी",
+    "what": "भारत ने जुलाई 2027 तक कच्ची चीनी के निर्बाध और शुल्क-मुक्त आयात की अनुमति दी है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "इसका भारतीय किसानों के लिए नकारात्मक प्रभाव पड़ेगा क्योंकि देश में चीनी की अधिक आपूर्ति होने से इसकी कीमतें गिरेंगी।"
+   },
+   "mr": {
+    "title": "भारताने जुलै २०२७ पर्यंत कच्ची साखरेच्या निर्बंधित शुल्कविरहित आयातीला परवानगी दिली",
+    "what": "भारताने जुलै २०२७ पर्यंत कच्ची साखरेच्या निर्बंधित शुल्कविरहित आयातीला परवानगी दिली आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "याचा भारतीय शेतकऱ्यांवर नकारात्मक परिणाम होईल कारण देशात साखरेच्या पुरवठ्यामुळे त्याच्या किमती कमी होतील।"
+   },
+   "auto": true,
+   "addedAt": "2026-12-13T04:44:36.121Z"
+  },
+  {
+   "id": "a-57ec1c377fd0",
+   "date": "2026-12-12",
+   "crops": [
+    "sugar"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "high",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPc0xPSkdUTjMtYVBNLVVoel85Sk9teUtYQjdiMGtmZFFQc1FCVVBTdlluZmtsR0ZJc196MlhmUnlQS0RLbldHUnI3UWtsdjROYnFzczlPODdqOEZjT3lweTlfckEwOXlOdE9LTFJfUUJoc2FYYmg1MU50NktsMDJKSnpwXzZNR3FlS3Q2VDlFLWt4MzM5Y0t2NW1ncGM1cFBrdmM2bnBhSWF1ZHF5aEhPZnltcU1IaUNyQ2ctampuWWZSQVNvZVNQOHZDUHVEOV9pSThGaHhyMEF0cG8?oc=5",
+   "source_name": "Taxscan",
+   "headline": "Centre Extends Customs Duty Exemption on Raw Sugar Imports Till March 2027, Mandates Domestic Sale by Sept. - Taxscan",
+   "hi": {
+    "title": "केंद्र सरकार ने मार्च 2027 तक कच्ची चीनी आयात पर सीमा शुल्क छूट बढ़ाई",
+    "what": "केंद्र सरकार ने मार्च 2027 तक कच्ची चीनी आयात पर सीमा शुल्क छूट बढ़ा दी है। इसके साथ ही घरेलू बिक्री सितंबर तक अनिवार्य की गई है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "इसका मतलब है कि देश में चीनी की अधिक आपूर्ति होगी, जिससे चीनी के दाम गिर सकते हैं।"
+   },
+   "mr": {
+    "title": "केंद्र सरकारने मार्च 2027 पर्यंत कच्च्या साखर आयातावर सीमा शुल्क सूट वाढवला",
+    "what": "केंद्र सरकारने मार्च 2027 पर्यंत कच्च्या साखर आयातावर सीमा शुल्क सूट वाढवला आहे. यासोबतच सप्टेंबरपर्यंत देशांतर्गत विक्री अनिवार्य केली आहे.",
+    "why": "बातमीत कारण नाही सांगितले",
+    "effect": "याचा अर्थ असा की देशात साखरेचा पुरवठा वाढेल, ज्यामुळे साखरेच्या भावात घट होऊ शकते."
+   },
+   "auto": true,
+   "addedAt": "2026-12-13T04:44:26.351Z"
+  },
+  {
+   "id": "a-ed49d4b1cacb",
+   "date": "2026-12-12",
+   "crops": [
+    "sugar"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "high",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQNW1sVjNoRFdVQ3FhclNqTXFmNEI4QWo4VG1DYUlVOThIdDhPaWpwdEU0U1cxUE5KOV84WjhDNTJlX0t0WjZtRUtpX0FjeTRrVzN1NmpJcGdHVDUwNlhad1VKZkxESjR2RVBzdXo1MXZtOVpuM1FTVlE2S0hiczQxbWxYbURqcTBSNHZpamxGU1Y4ZllxUmdtNUplZDFHczRmUy1aa1llOEJTUGk0QTdhRDV0UGdDWldVT29Ua2U1TjBLd0hvUmxEVHJzU3Fua196WGFpWnNSUjB4U1BrNXdUeEZNX0JpSmRGN3c40gHkAUFVX3lxTE1Ra05XY1U2aXhNNkI0ZGlYWlAzb0pXaUxFLXhnelk5Mkw2Q2dFdkdMU0dRcXVySHQzZWdLeGFQcld6M1RHM2xmSmlTLUJXT3lFbThwUUF6alNzcmExRHNJbDZtRkhDb3BuUUhELXoySWcxT1lfN2xXUVp3LUE3VGRFdkQ1dnhVNDhwWHp0WXZ6VUJkRmJGYzY4cm82bnVpQ1Q4cmMzUTFMMjk2N2lpN19OazgyaXJLdEJId1lfOVhkaG5GbVRDZHpzZWpvSmhTZlp3TllDQ3FmUURfcDJTeExManFXWA?oc=5",
+   "source_name": "The Economic Times",
+   "headline": "Govt allows duty-free raw sugar imports without quantity cap until July 31, 2027 - The Economic Times",
+   "hi": {
+    "title": "सरकार ने 31 जुलाई 2027 तक शुल्क-मुक्त कच्ची चीनी के आयात की अनुमति दी",
+    "what": "सरकार ने 31 जुलाई 2027 तक शुल्क-मुक्त कच्ची चीनी के आयात की अनुमति दी है। इसके लिए कोई मात्रा सीमा नहीं होगी।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "इसका सीधा असर यह होगा कि चीनी का दाम गिर सकता है, क्योंकि देश में चीनी की अधिक आपूर्ति होगी और घरेलू उत्पादकों के लिए प्रतिस्पर्धा बढ़ेगी।"
+   },
+   "mr": {
+    "title": "शुल्कविहीन कच्ची साखर आयातासाठी सरकारने परवानगी दिली",
+    "what": "शुल्कविहीन कच्ची साखर आयातासाठी सरकारने परवानगी दिली आहे. ३१ जुलै २०२७ पर्यंत कोणत्याही प्रमाण मर्यादा न घालता ही परवानगी दिली आहे.",
+    "why": "बातमीमध्ये कारण नमूद केलेले नाही",
+    "effect": "याचा थेट परिणाम असा होईल की साखरेच्या किमती कमी होऊ शकतात, कारण देशात साखरेचा पुरवठा वाढेल आणि घरेलू उत्पादकांसाठी स्पर्धा वाढेल।"
+   },
+   "auto": true,
+   "addedAt": "2026-12-13T04:44:04.439Z"
+  },
+  {
+   "id": "a-f77488292aeb",
+   "date": "2026-12-12",
+   "crops": [
+    "soybean",
+    "oilseed",
+    "other"
+   ],
+   "type": "export",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "29 percent",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaHdmVmhiMnFqc0QxT25UOXE0NklieWhXcXJnN0x0RnRKXzVsaXN3am1vRHhsTWhxeFFZSTNoVzAyc04yc1lNNzZHODdnbmtfNzBLVnhmZTFKOVVHZ0VETnJSV3pfWDFRVUY1dTUtMXl6S3lNSXBGWDlSU1NzMjhzZFk2ZzRITHJZcFBFVXZRNUFvWjJrMmk5Vi1nZTktR2RvdXJPRnRyVzZHXzV1aHVsR0FkTGlPZjh1Z2pQWTgyWkxZSDl3XzY1VWI2QkJDOFNIS0w1ZnFmUXpoaDA5cGVz0gHkAUFVX3lxTE5lbTFEWXo1R1BPQl8wQnJ1TXBWcDJNaWx2X1YwVFctb1V6cGxLeXhHaVR0aV80YkhkLWEyXzRCWEZXV1BGeEM4WFNyNkJmSFpNLS0xRGZINUhhVmJaYzR0YmhsbzdLZjVGZk1zbVZaVU5pRFZWV1JHaUVvNXF5bUswaUVjSTZOOGlXVnRhT2p5MDZ5VXBabnF0V1dCUE1oNnd2dUxJSFdadnZNc29Bdl9SSzlWOTZGMU14NHQtYzUyTE1tczFLUjVrd0hhZ0RhYTQyQXo3cDZtZFdXTGlTWFZsOUtzcw?oc=5",
+   "source_name": "RuralVoice",
+   "headline": "India Oilmeal Exports Fall 29 percent in H1 Amid Global Competition; Soybean Meal Exports Plunge 73 percent - RuralVoice",
+   "hi": {
+    "title": "भारत के तेल केक निर्यात में 29 प्रतिशत की गिरावट",
+    "what": "भारत के तेल केक निर्यात में 29 प्रतिशत की गिरावट दर्ज की गई है। सोयाबीन केक निर्यात में 73 प्रतिशत की गिरावट आई है।",
+    "why": "वैश्विक प्रतिस्पर्धा के कारण",
+    "effect": "सोयाबीन किसानों के लिए भाव गिरने की संभावना है क्योंकि निर्यात में कमी से घरेलू बाजार में अधिक माल उपलब्ध होगा"
+   },
+   "mr": {
+    "title": "भारताच्या तेलबियाणे निर्यातीत २९ टक्क्यांची घट",
+    "what": "भारताच्या तेलबियाणे निर्यातीत २९ टक्क्यांची घट झाली आहे. सोयाबीन केक निर्यातीत ७३ टक्क्यांची घट झाली आहे.",
+    "why": "जागतिक स्पर्धेमुळे",
+    "effect": "सोयाबीन शेतकऱ्यांसाठी भाव खाली येण्याची शक्यता आहे कारण निर्यातीत घटामुळे देशांतर्गत बाजारात अधिक माल उपलब्ध होईल"
+   },
+   "auto": true,
+   "addedAt": "2026-12-13T04:43:30.314Z"
+  },
+  {
    "id": "a-9b8f37928388",
    "date": "2026-12-12",
    "crops": [
@@ -93,6 +281,38 @@
    },
    "auto": true,
    "addedAt": "2026-12-12T09:47:56.165Z"
+  },
+  {
+   "id": "a-fcd41bd414d8",
+   "date": "2026-12-11",
+   "crops": [
+    "soybean",
+    "oilseed"
+   ],
+   "type": "export",
+   "dir": "pos",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "29%",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaUxMZXFGWmZEd29CYkc0djVRWEdfeGdncDdpWU9YYno2eDhVQzlYQkE0LTFrM2RVRW9XVUhudWt4cUlGTld0NFJzQmtnaUZGNmFKdl9IQnhZYWVSQlI4Z2NWYXRjaFBZZnZ3cjNSWkVLcWJhb2VkdWRvYXNWNURHdGtMX3ZCbmNPeEZUbXZFd1NSc3laczNLZVVaY2tlSXRKY3hVM00yOV9XUlVneEE?oc=5",
+   "source_name": "УкрАгроКонсалт",
+   "headline": "India cuts oilseed meal exports by 29% due to lower soybean meal shipments - УкрАгроКонсалт",
+   "hi": {
+    "title": "भारत ने तेल बीज के निर्यात में 29% की कटौती की",
+    "what": "भारत ने तेल बीज के निर्यात में 29% की कटौती की है। यह कटौती सोयाबीन भोजन की कम शिपमेंट के कारण हुई है।",
+    "why": "सोयाबीन भोजन की कम शिपमेंट के कारण",
+    "effect": "भारतीय किसानों के लिए सोयाबीन का भाव बढ़ने की संभावना है क्योंकि देश में तेल बीज की मांग बढ़ जाएगी और निर्यात कम हो जाएगा।"
+   },
+   "mr": {
+    "title": "भारताने तेलबियाणे निर्यात २९% कम केले",
+    "what": "भारताने तेलबियाणे निर्यात २९% कम केले आहे. हे कमी सोयाबीन भोजनच्या कमी शिपमेंटमुळे झाले आहे.",
+    "why": "सोयाबीन भोजनच्या कमी शिपमेंटमुळे",
+    "effect": "भारतीय शेतकऱ्यांसाठी सोयाबीनची किंमत वाढण्याची शक्यता आहे कारण देशात तेलबियाण्याची मागणी वाढेल आणि निर्यात कमी होईल."
+   },
+   "auto": true,
+   "addedAt": "2026-12-13T04:43:41.880Z"
   },
   {
    "id": "a-e172fb2f0668",
@@ -4450,223 +4670,6 @@
    },
    "auto": true,
    "addedAt": "2026-11-28T01:44:45.637Z"
-  },
-  {
-   "id": "a-30d560222c23",
-   "date": "2026-11-27",
-   "crops": [
-    "soybean"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVV91eVVwVXRyZmlDaERkVzUtclhETTlVWmJvRU8zbzRMZnBTN2RjYlpMWS1hZURfMzhoZUNUTGJkOGJQVEREWmJFTGF4M2dKWHFWNnBPYUpVMEdRems1V0RyN1JnVzVTVVNhRGNhZlVZNmFmTXROelM2bVB2cEtFdWNOZE8zUUNmMmVoY0E3NEZsNUdFZDZzemlHVzcyblhOcUJkMEVMX3QtZDBYaG82RkktYXM2LTlhYmc?oc=5",
-   "source_name": "AgroLatam",
-   "headline": "Trump's New Tariffs Raise Concerns Over Farm Costs, Soybean Exports and Global Trade - AgroLatam",
-   "hi": {
-    "title": "ट्रंप के नए टैरिफ से खेती लागत, सोयाबीन निर्यात और वैश्विक व्यापार पर चिंता",
-    "what": "अमेरिकी राष्ट्रपति ट्रंप ने नए टैरिफ लगाए हैं, जिससे खेती लागत, सोयाबीन निर्यात और वैश्विक व्यापार पर चिंता बढ़ गई है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "सोयाबीन के दाम गिर सकते हैं क्योंकि नए टैरिफ से सोयाबीन निर्यात पर असर पड़ सकता है"
-   },
-   "mr": {
-    "title": "ट्रंपच्या नवीन टॅरिफमुळे शेती खर्च, सोयाबीन निर्यात आणि जागतिक व्यापारावर चिंता",
-    "what": "अमेरिकेचे राष्ट्राध्यक्ष ट्रंपने नवीन टॅरिफ लागू केले आहेत, ज्यामुळे शेती खर्च, सोयाबीन निर्यात आणि जागतिक व्यापारावर चिंता वाढली आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "सोयाबीनच्या किमती कमी होऊ शकतात कारण नवीन टॅरिफमुळे सोयाबीन निर्यातीवर परिणाम होऊ शकतो"
-   },
-   "auto": true,
-   "addedAt": "2026-11-28T01:44:34.674Z"
-  },
-  {
-   "id": "a-a89641e0a077",
-   "date": "2026-11-27",
-   "crops": [
-    "maize"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQS3k1am5rdVFKSVRLNEJCSk02UFAwQ2xQZmtvUlNGcGQtbGN2NjgxTzhsUkRaWkJuU2kwZjBOdTNhVl9kaU4ybmh0b3oxWWZzQVp0UkVnbzl2enl4YzN2RGRvblRKakRuVy1UV210cWd4Mnk1TlZhNFpyYUZaUUNYREFLdURkdG5wVzR1eQ?oc=5",
-   "source_name": "Kpler",
-   "headline": "US corn exports 2026/27: slow sales, heavy stocks - Kpler",
-   "hi": {
-    "title": "US मक्का निर्यात 2026/27: धीमी बिक्री, भारी स्टॉक",
-    "what": "अमेरिका में मक्का की धीमी बिक्री और भारी स्टॉक है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "इसका भारतीय किसानों पर नकारात्मक प्रभाव पड़ सकता है क्योंकि दुनिया में मक्का की अधिक उपलब्धता के कारण इसकी कीमतें कम हो सकती हैं।"
-   },
-   "mr": {
-    "title": "यूएस कॉर्न निर्यात 2026/27: हळू विक्री, जड स्टॉक",
-    "what": "अमेरिकेत मक्याची हळू विक्री आणि जड स्टॉक आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "याचा भारतीय शेतकऱ्यांवर नकारात्मक परिणाम होऊ शकतो कारण जगात मक्याची अधिक उपलब्धता मुळे त्याच्या किमती कमी होऊ शकतात."
-   },
-   "auto": true,
-   "addedAt": "2026-11-28T01:44:23.655Z"
-  },
-  {
-   "id": "a-da6bfc2b4208",
-   "date": "2026-11-27",
-   "crops": [
-    "soybean"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdERJa2dmYXNla0lwc3dBV2lZRHhMQ2dZN01fOW82TkEtQlJXZGs0VklQQU1iUDhfa0N4RWFJeHJXR1pvWVVnZF9UMVRKNlNIa1NLY29jTlpqbFJsNng1LXpzQlZwOXFZUFpna2FMdjR4dGtmc0F5NnlzMlNjS2ZCQUZBcHVYZ1lvSmtwNENrZjBqcUVUdGxzNmEzSy16QXNib1FLaWVPN1Y1elp1VklvZg?oc=5",
-   "source_name": "Bloomberg.com",
-   "headline": "Rains Ease El Niño Crop Fears in Brazil’s Top Soybean Region - Bloomberg.com",
-   "hi": {
-    "title": "ब्राजील में सोयाबीन की फसल को लेकर चिंता कम हुई",
-    "what": "ब्राजील के शीर्ष सोयाबीन उत्पादक क्षेत्र में बारिश के कारण एल नीनो की वजह से फसल को होने वाले नुकसान की चिंता कम हुई है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "ब्राजील में सोयाबीन की फसल की बढ़ती पैदावार के कारण दुनिया भर में सोयाबीन की कीमतें कम हो सकती हैं, जिससे भारतीय किसानों को नुकसान हो सकता है।"
-   },
-   "mr": {
-    "title": "ब्राझिलमध्ये सोयाबीनच्या पिकाच्या निर्मितीच्या चिंता कमी झाल्या",
-    "what": "ब्राझिलच्या सर्वात मोठ्या सोयाबीन उत्पादक प्रदेशात पाऊस पडल्यामुळे एल निनो मुळे पिकाला होणारे नुकसान कमी झाले आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "ब्राझिलमध्ये सोयाबीनच्या पिकाच्या वाढत्या उत्पादनामुळे जगभरातील सोयाबीनच्या किमती कमी होऊ शकतात, ज्यामुळे भारतीय शेतकऱ्यांना नुकसान होऊ शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-11-28T01:44:14.018Z"
-  },
-  {
-   "id": "a-f166adaa7104",
-   "date": "2026-11-27",
-   "crops": [
-    "wheat"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "high",
-   "qty": "2.5MT",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ZbXRtblFWdUxJOTN4Z1B3WEl6UzdobzZGcC1xRjVfNjNFdldVS09rVGRtWmdoN20zbFRRT0xLbk13RFlMd2ZYakNrVkJJMWNO0gFWQVVfeXFMTVkwTFZOQkhleEJXdGI1RklzZ0tDaEw1bVZocnNILTNqbGFrMXR6OERLR3FDYW9yVHNsOVZvcHBKVGZyWHlDU1NqTXdLTmVySWo1OHU1TEE?oc=5",
-   "source_name": "Business Recorder",
-   "headline": "ECC approves enhancement of wheat import ceiling to 2.5MT - Business Recorder",
-   "hi": {
-    "title": "गेहूं के आयात की सीमा 2.5 मिलियन टन तक बढ़ाई गई",
-    "what": "आर्थिक समन्वय समिति (ईसीसी) ने गेहूं के आयात की सीमा 2.5 मिलियन टन तक बढ़ाने की मंजूरी दे दी है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "गेहूं की कीमतें गिर सकती हैं क्योंकि देश में गेहूं की अधिक आपूर्ति होगी।"
-   },
-   "mr": {
-    "title": "गव्हाची आयात मर्यादा २.५ मिलियन टन पर्यंत वाढवण्यास मान्यता",
-    "what": "आर्थिक समन्वय समितीने (ईसीसी) गव्हाची आयात मर्यादा २.५ मिलियन टन पर्यंत वाढवण्यास मान्यता दिली आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "गव्हाच्या किमती कमी होऊ शकतात कारण देशात गव्हाची अधिक पुरवठा होईल।"
-   },
-   "auto": true,
-   "addedAt": "2026-11-28T01:44:02.592Z"
-  },
-  {
-   "id": "a-aa5be79263d8",
-   "date": "2026-11-27",
-   "crops": [
-    "wheat"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "high",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQS2djTzhLVHphQTN4YkpaNG83VTQtQ0hONU12dFdsLTRGRXREYW1uQlRRRWU0TGpLUXlUdE1HcEtlZkp3TUtkbWRubVVldzJkTzA2VTZHSFhDT2JUeWVFT3ZEbXdXUHlOM2NZdldsbFVqSmhCaW5lMFZ4MkpJaEVYRVJ2eEQ5V1RlTzVUSjZn?oc=5",
-   "source_name": "The Financial Express",
-   "headline": "Wheat imports surge as domestic output dives - The Financial Express",
-   "hi": {
-    "title": "गेहूं के आयात में वृद्धि क्योंकि घरेलू उत्पादन गिरता है",
-    "what": "भारत में गेहूं का आयात बढ़ गया है क्योंकि घरेलू उत्पादन कम हो गया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "गेहूं के दाम गिर सकते हैं क्योंकि देश में गेहूं की अधिक आपूर्ति हो रही है।"
-   },
-   "mr": {
-    "title": "गव्हाचा आयात वाढला कारण देशांतर्गत उत्पादन खाली गेले",
-    "what": "भारतात गव्हाचा आयात वाढला आहे कारण देशांतर्गत उत्पादन कमी झाले आहे.",
-    "why": "बातमीत कारण नाही सांगितले",
-    "effect": "गव्हाच्या भावात घट होऊ शकते कारण देशात गव्हाची अधिक पुरवठा होत आहे."
-   },
-   "auto": true,
-   "addedAt": "2026-11-27T19:25:13.835Z"
-  },
-  {
-   "id": "a-d57b95d693fd",
-   "date": "2026-11-27",
-   "crops": [
-    "wheat"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "high",
-   "qty": "500,000 tonnes",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZVJBMFlkblR5ZUlQaEhHY0lJVF9rdEk3dEdXZzVaU0ZVaGVmUjRvWUtLazFZbEJQNGFjTnZ1R3R3bGN1d2RudFR5VUNkYm5oSldheVJZb3kwRmxPMDhDWWUxak5tUmY0SzR4NEZTTG01bU4yMk0yeVh3N29wVWo2RjJjSkJQM0YySENISnMtYVd3d2VWdWFXUVV3OERfeFVRZThQWg?oc=5",
-   "source_name": "Investify",
-   "headline": "Govt considers importing additional 500,000 tonnes of wheat - Investify",
-   "hi": {
-    "title": "सरकार 5 लाख टन गेहूं के अतिरिक्त आयात पर विचार कर रही है",
-    "what": "सरकार गेहूं की अतिरिक्त 5 लाख टन आयात पर विचार कर रही है। यह आयात गेहूं की घरेलू कमी को पूरा करने के लिए किया जा सकता है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "गेहूं की अतिरिक्त आयात से घरेलू बाजार में गेहूं की उपलब्धता बढ़ेगी, जिससे किसानों को गेहूं का दाम गिर सकता है।"
-   },
-   "mr": {
-    "title": "शासन ५ लाख टन गव्हाच्या अतिरिक्त आयातवर विचार करू इच्छिते आहे",
-    "what": "शासन गव्हाच्या अतिरिक्त ५ लाख टन आयातवर विचार करू इच्छिते आहे. ही आयात गव्हाच्या देशांतर्गत कमतरता पूर्ण करण्यासाठी केली जाऊ शकते.",
-    "why": "बातमीत कारण नाही सांगितले",
-    "effect": "गव्हाच्या अतिरिक्त आयातमुळे देशांतर्गत बाजारात गव्हाची उपलब्धता वाढेल, ज्यामुळे शेतकऱ्यांना गव्हाची किंमत कमी होऊ शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-11-27T19:25:04.711Z"
-  },
-  {
-   "id": "a-b580c42efa1d",
-   "date": "2026-11-27",
-   "crops": [
-    "wheat"
-   ],
-   "type": "policy",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "high",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWWVmODdHNFJvMVlDbVQ5MzZxWVBIa0ZZWWVTeUIwYU1sRkR1cmhsOHhPVnlJUTEwa3loVm9xLWEtWEJhM1k2X3puSG91ZUNtSWEybGlVYTEySFdYaDFRNWpSeUMwT3p6YmZOZEs2X3g1MkN5M2ZKUW0yQ3FJcDdXaVhndTJqWVFOeVVPeTc1ZkNlSjhBc21DVw?oc=5",
-   "source_name": "Dawn",
-   "headline": "Govt increases wheat import ceiling to curb price increases - Dawn",
-   "hi": {
-    "title": "सरकार ने गेहूं की कीमतों में वृद्धि को रोकने के लिए आयात सीमा बढ़ाई",
-    "what": "सरकार ने गेहूं की कीमतों में वृद्धि को रोकने के लिए आयात सीमा बढ़ा दी है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "गेहूं की कीमतें गिर सकती हैं क्योंकि देश में गेहूं की अधिक आपूर्ति होगी"
-   },
-   "mr": {
-    "title": "शासनाने गव्हाच्या आयातीची मर्यादा वाढवली",
-    "what": "शासनाने गव्हाच्या किमती वाढ रोकण्यासाठी आयातीची मर्यादा वाढवली आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "गव्हाच्या किमती कमी होऊ शकतात कारण देशात गव्हाची अधिक पुरवठा होईल"
-   },
-   "auto": true,
-   "addedAt": "2026-11-27T19:24:53.613Z"
   }
  ],
  "seen": [
@@ -5101,8 +5104,16 @@
   "a-3861383eae95",
   "a-9b8f37928388",
   "a-9ccd7b282cc1",
-  "a-e172fb2f0668"
+  "a-e172fb2f0668",
+  "a-f77488292aeb",
+  "a-fcd41bd414d8",
+  "a-c39f77af232a",
+  "a-ed49d4b1cacb",
+  "a-80ef134c9e53",
+  "a-57ec1c377fd0",
+  "a-be4dd725736a",
+  "a-cb27eb2e3cc1"
  ],
- "updated": "2026-12-12T09:49:16.673Z",
+ "updated": "2026-12-13T04:44:49.326Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
