@@ -1,6 +1,226 @@
 {
  "items": [
   {
+   "id": "a-00cfd1e73adf",
+   "date": "2026-12-15",
+   "crops": [
+    "other"
+   ],
+   "type": "policy",
+   "dir": "neu",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcThtNUhFaVdaTWxqRmpMMGU5TmxLRjhLRlJUMUxtcTJMRm9wbEJaRVhjeFBpQTVoaVZCaGN1TGE0RDZNakg3RkEzdEhVbHctZFE0bnJEWGt3dDdtQ0JuX2hLamZLNEZ2cEFkU1JfcGFKQWstOV9heGhlbFhzWktVc2h2WnhnTE9va08tWFhidnFHY2NITmdncE5oSkt5dVhNOFFOekdkcm9FZjVKU25FdlpHTnlraW1FWWd2MXZ0U3FDaXRUMTFQenp2NF92dm_SAdYBQVVfeXFMUGpIYk5qUUlXZDktNUd2T1d2U3NOSjhzNk5tRG0wWWxiazZSMnBXRURfZmVjdW5yWHUzQ01GNEhwak9seGIyXzRsYlhzWk0zQXpDbGdzVm1DVXliZW4wNGJZbExObXVhT1FMRzgzemdZcFc3OHNaWTlWdFNVbHBUZm1xNnotMUphNEdjVFZOYS1PU1NiMUtMd3JBM3VaSzR2Z0VEWnVtbkxteGsyTEJjSHN6Q0kwTGJFeXZIT2R3SnlmTlVKZkRhYk5xek50ekg0bG9zUUpGQQ?oc=5",
+   "source_name": "The Financial Express",
+   "headline": "Sensitive agri-items dairy, ethanol, GM crops kept out of India-US interim deal - The Financial Express",
+   "hi": {
+    "title": "भारत-अमेरिका अंतरिम समझौते से संवेदनशील कृषि उत्पादों को बाहर रखा गया",
+    "what": "भारत और अमेरिका के बीच हुए अंतरिम समझौते में डेयरी, एथेनॉल और जीएम फसलों को शामिल नहीं किया गया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "इस फैसले का कृषि उत्पादों की कीमतों पर कोई खास असर नहीं पड़ेगा क्योंकि यह समझौता इन उत्पादों को शामिल नहीं करता है।"
+   },
+   "mr": {
+    "title": "भारत-अमेरिका मध्यवर्ती करारातील संवेदनशील कृषी उत्पादने वगळली",
+    "what": "भारत आणि अमेरिका यांच्यातील मध्यवर्ती करारात दूध, इथेनॉल आणि जेनेटिक रूपांतरित पिकांचा समावेश करण्यात आलेला नाही.",
+    "why": "बातमीत कारण नमूद करण्यात आलेले नाही",
+    "effect": "या निर्णयाचा कृषी उत्पादनांच्या किमतींवर कोणताही विशेष परिणाम होणार नाही कारण हा करार या उत्पादनांचा समावेश करत नाही।"
+   },
+   "auto": true,
+   "addedAt": "2026-12-15T14:13:46.670Z"
+  },
+  {
+   "id": "a-ae27dd41269f",
+   "date": "2026-12-15",
+   "crops": [
+    "oilseed",
+    "other"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "53 Percent",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNU213RjZHSTcyTVNKTHNuNlZuTWVjMDJFV0dEUDB3ZlZUT21iaWltN0tUTmVZTWNQdk5FeUNYbUU2TEdmYXA2RlpCYkJTeXpaejN2SDBBbXp3WFdaTzlKQ1ZRRzNBenZ2WVdVMk5senM5WXZFNXZJNVRIQ3N4a3MzZUd2Ql81Uk5pY1JXUXB4U1pvTHp5aXg2SE5STlh1MkpueFR1M2JMcjB4ZnBoMXdWd0xVWlZ1UFZEUU1zNlJqTk1ybnBnZVdzU1R5Tm16ejRpVmlxMm1GWdIB3AFBVV95cUxNcFh1QlNYc19lUTFzWDhNQ0syaUhnY2xrM1BOeWJPeGlzckFMSnRNa1hPS0F0cHNrUml0blc3RFdmbzVKZ2ZhMW5ydldndGFPNVk5dzBmYWd4cE1iMTlOcHYySVZSeGxyNFVfX05jTVdsMmk4Y3FPeUktS1JWQm14RFBYYmszZjhJd3FqVlRZQTM2SXhpa1lrSk1ST3dfbVZQQlNrU2RfbFdpbEtpQVhmc0JNUmNKUEpiZk16T3RrOUhFQTJCdFFQcHZzbXMyblpXUVZjQU5UVHRZeVlz?oc=5",
+   "source_name": "RuralVoice",
+   "headline": "Crude Palm Oil Imports Rise 53 Percent in November as India’s Vegetable Oil Imports Decline 14 Percent - RuralVoice",
+   "hi": {
+    "title": "नवंबर में कच्चे पाम तेल के आयात में 53 प्रतिशत की वृद्धि",
+    "what": "नवंबर में कच्चे पाम तेल के आयात में 53 प्रतिशत की वृद्धि हुई है। भारत के सब्जी तेल आयात में 14 प्रतिशत की गिरावट आई है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "कच्चे पाम तेल के आयात में वृद्धि से सोयाबीन, मूंगफली और सरसों जैसे तेल बीज उत्पादक किसानों को नुकसान हो सकता है क्योंकि उनकी मांग घट जाएगी।"
+   },
+   "mr": {
+    "title": "नोव्हेंबरमध्ये कच्च्या पाम तेल आयात ५३ टक्क्यांनी वाढले",
+    "what": "नोव्हेंबरमध्ये कच्च्या पाम तेल आयात ५३ टक्क्यांनी वाढले आहे. भारताच्या भाजीपाला तेल आयातीत १४ टक्क्यांची घट झाली आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "कच्च्या पाम तेल आयात वाढल्यामुळे सोयाबीन, मूग आणि सरसों यांसारख्या तेल बियाणे उत्पादक शेतकऱ्यांना नुकसान होऊ शकते कारण त्यांची मागणी कमी होईल"
+   },
+   "auto": true,
+   "addedAt": "2026-12-15T14:13:34.772Z"
+  },
+  {
+   "id": "a-4164eefaf34e",
+   "date": "2026-12-15",
+   "crops": [
+    "soybean"
+   ],
+   "type": "import",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaXFic1hHb3pYZE1MTGpXaE9OaC0zcF9EMTFscEhjVGRsLVFITmFFWmpCbkU4emFiUG5SS2JmQmFXZ0pLN2dGUjdzdE5nNW5JZ2NvU2ZrN1FMUkxuUWVwM2Q3cXVJN3c3VjNMd0Vna2l5TGJZTWllOURvTzNaNUVGazE1TzhvTTVMXzl0M3p5N0E3bmRUMGVPYWhqWkVMakJWOW5tUGlObURYelNyRlE?oc=5",
+   "source_name": "Investing.com India",
+   "headline": "India’s Soybean Imports Set to Halve Amid Customs Probe By Kedia Advisory - Investing.com India",
+   "hi": {
+    "title": "भारत के सोयाबीन आयात में आधी की कमी",
+    "what": "भारत के सोयाबीन आयात में आधी की कमी आने की संभावना है। यह कमी कस्टम जांच के कारण हो रही है।",
+    "why": "कस्टम जांच के कारण",
+    "effect": "सोयाबीन किसानों को फायदा हो सकता है क्योंकि आयात में कमी से उनकी फसल की मांग बढ़ सकती है"
+   },
+   "mr": {
+    "title": "भारताच्या सोयाबीन आयातीत अर्धी कमी",
+    "what": "भारताच्या सोयाबीन आयातीत अर्धी कमी येण्याची शक्यता आहे। ही कमी कस्टम चौकशी मुळे होत आहे.",
+    "why": "कस्टम चौकशी मुळे",
+    "effect": "सोयाबीन शेतकऱ्यांना फायदा होऊ शकतो कारण आयातीत कमी झाल्याने त्यांच्या पिकाची मागणी वाढू शकते"
+   },
+   "auto": true,
+   "addedAt": "2026-12-15T14:13:07.779Z"
+  },
+  {
+   "id": "a-fe91bf904535",
+   "date": "2026-12-15",
+   "crops": [
+    "oilseed",
+    "other"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNaGJlWi01NkV2Sy00SG5kMnF4SHpFTm1wVUlaRWFTOFhSaEZ4WnRwQUFoV1JJTzZzMi0yWXh6NmI5Z0Q4Nk56SW5kNGduaTdORDdwSEhSVTE1VUNzOGZHYXA4TWQzTHRicm5Rb0FuT0xBZnRnMVlINl9xbXBtZFprYjdJLWhJTnZMbnJyZWpzZGdNTmZ1U3VfWkpaUnFwSzc0MUZQQW1PaDFseE1mWVpXdUpTUTZma0NUS2NvbnBSVnJNSTZweHZVYUpSUFZ2a2Z3S1BxLWdCbnVzTTcyLXBxNDVCY0ZRVDJ2YTlsSk5OaWZMNXpYZjJfazdMdFVRWmRRV1HSAYICQVVfeXFMTWhiZVotNTZFdkstNEhuZDJxeEh6RU5tcFVJWkVhUzhYUmhGeFp0cEFBaFdSSU82czItMll4ejZiOWdEODZOekluZDRnbmk3TkQ3cEhIUlUxNVVDczhmR2FwOE1kM0x0YnJuUW9Bbk9MQWZ0ZzFZSDZfcW1wbWRaa2I3SS1oSU52TG5ycmVqc2RnTU5mdVN1X1pKWlJxcEs3NDFGUEFtT2gxbHhNZllaV3VKU1E2ZmtDVEtjb25wUlZyTUk2cHh2VWFKUlBWdmtmd0tQcS1nQm51c003Mi1wcTQ1QmNGUVQydmE5bEpOTmlmTDV6WGYyX2s3THRVUVpkUVdR?oc=5",
+   "source_name": "The Economic Times",
+   "headline": "India's palm oil imports hit 15-month high in November as refiners shift from soft oils - The Economic Times",
+   "hi": {
+    "title": "भारत में पाम ऑयल का आयात 15 महीने के उच्चतम स्तर पर",
+    "what": "नवंबर में भारत में पाम ऑयल का आयात 15 महीने के उच्चतम स्तर पर पहुंच गया है। रिफाइनर्स ने सॉफ्ट ऑयल से पाम ऑयल की ओर रुख किया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "इसका सोयाबीन और मूंगफली के किसानों पर नकारात्मक प्रभाव पड़ेगा क्योंकि पाम ऑयल का आयात बढ़ने से उनकी मांग कम हो जाएगी।"
+   },
+   "mr": {
+    "title": "भारतात पाम ऑयल आयात १५ महिन्यांच्या उच्चतम स्तरावर",
+    "what": "नोव्हेंबरमध्ये भारतात पाम ऑयल आयात १५ महिन्यांच्या उच्चतम स्तरावर पोहोचला आहे. रिफाइनर्सने सॉफ्ट ऑयलच्या ऐवजी पाम ऑयलकडे वळले आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "याचा सोयाबीन आणि मोहरीच्या शेतकऱ्यांवर नकारात्मक परिणाम होईल कारण पाम ऑयल आयात वाढल्याने त्यांची मागणी कमी होईल."
+   },
+   "auto": true,
+   "addedAt": "2026-12-15T14:12:58.448Z"
+  },
+  {
+   "id": "a-c2b118730b2a",
+   "date": "2026-12-15",
+   "crops": [
+    "oilseed",
+    "other"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "23%",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeE5ydWJnYUwzZGpTZEMyY0l2WWpvTG1FSkJRbWZkUmgtTTg4QUxiZ1BRRi1Fd1ZRSHRZdXVocko0WFNKdmVDSXVESEhHV2JKcEdySHg1R1M0blRBcFBLR1ZfZm9lZFpqQW9hQmw3Q0FOaHd6aGJQbVpaNXVBeFROOGJ3X01ueW9yM1B2UmZEWW0yX3BGaThTWTRrV0s0Mzc5ZXVWQ08yWHhUcTDSAbABQVVfeXFMUGgteEdqQVpsdzIwbkpZb0NkcHVoR1Nwc1dWUXk5SWw0STUtWlczOE0tZXR2RWlscUYtOHhZVWs3dEJkWVJlaFZnWXRqYk1GOEJIVkREVC1pUE5EZ1lqSDE2TDhvN2pKbnhnM1pUWkh0VmlFMm1ma0tfLUp0clVkRkQzY1lOdEFSWFoxWnE4VkxtMmJrLTFSMmhWTWxKWlk4ZG1DaDBYWmdsSzBJaHpCa28?oc=5",
+   "source_name": "Rediff MoneyWiz",
+   "headline": "India Edible Oil Imports Up 23% in Nov on Crude Palm Oil - Rediff MoneyWiz",
+   "hi": {
+    "title": "नवंबर में पाम तेल के आयात में 23% की वृद्धि",
+    "what": "नवंबर में पाम तेल के आयात में 23% की वृद्धि हुई है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "इससे तेल उत्पादक किसानों को नुकसान हो सकता है क्योंकि आयात बढ़ने से उनकी फसल की मांग कम हो सकती है।"
+   },
+   "mr": {
+    "title": "नोव्हेंबरमध्ये पाम तेल आयात २३% वाढले",
+    "what": "नोव्हेंबरमध्ये पाम तेल आयात २३% वाढले आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "यामुळे तेल उत्पादक शेतकऱ्यांना नुकसान होऊ शकते कारण आयात वाढल्याने त्यांच्या पिकाची मागणी कमी होऊ शकते."
+   },
+   "auto": true,
+   "addedAt": "2026-12-15T14:12:47.563Z"
+  },
+  {
+   "id": "a-24e129611400",
+   "date": "2026-12-14",
+   "crops": [
+    "cotton"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQnFwdXpCaWd0Z0hqeGl1QmdaNWUyMGk2XzVDZDFKajJneWdDOGJxOXhRbExxUjc2SXRJN2ZWcEkxY2J6aXZpekR1VnNZZU5OMmNIbGNaLW0yYjhfYWUzQnIxaHBHa0txRHhTOTM2S1dPeHhBSWpGV1hSRzlNdExzbUlYVQ?oc=5",
+   "source_name": "RFD-TV",
+   "headline": "India Cotton Imports Rise As Textile Demand Strengthens - RFD-TV",
+   "hi": {
+    "title": "भारत में कपास का आयात बढ़ा",
+    "what": "भारत में कपास का आयात बढ़ गया है क्योंकि कपड़ा उद्योग की मांग मजबूत हो रही है।",
+    "why": "कपड़ा उद्योग की मांग बढ़ने से",
+    "effect": "कपास के दाम गिर सकते हैं क्योंकि देश में कपास की अधिक आपूर्ति हो रही है"
+   },
+   "mr": {
+    "title": "भारतात कापूस आयात वाढला",
+    "what": "भारतात कापूस आयात वाढला आहे कारण कपडे उद्योगाची मागणी मजबूत होत आहे.",
+    "why": "कपडे उद्योगाची मागणी वाढल्यामुळे",
+    "effect": "कापूसच्या भावात घट होऊ शकते कारण देशात कापूसचा पुरवठा वाढत आहे"
+   },
+   "auto": true,
+   "addedAt": "2026-12-15T14:14:06.632Z"
+  },
+  {
+   "id": "a-d5259c68c2e7",
+   "date": "2026-12-14",
+   "crops": [
+    "soybean"
+   ],
+   "type": "import",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUWFMc2NhUk5yN3kyN0l1UnpQdThwSG9tX25fUmVJd3hvUFJRWGE3QVFxQk9XLW9OWE9DR05zVTFuc1BwQWZXOGdWSFRMZzlYb3AwRHpock52VkI3d1lkMmEyTkJWV1hwV0MyQW5SV21YNWdKaXg1N1dfRHpjX3dIdVM4bDRPd2F2cGZKU3V2MFJhdDhpSnJTRENURzE1VWxjTnBuZk9ERmZ4UmN5a1pyVE56RF9tOWZfQWxlRlNvZlgtZXdHbnhJ?oc=5",
+   "source_name": "УкрАгроКонсалт",
+   "headline": "India to significantly reduce soybean imports and soybean meal exports in the 2026/27 season - УкрАгроКонсалт",
+   "hi": {
+    "title": "भारत 2026/27 सीज़न में सोयाबीन आयात और सोयाबीन मील निर्यात में महत्वपूर्ण कमी करेगा",
+    "what": "भारत 2026/27 सीज़न में सोयाबीन आयात और सोयाबीन मील निर्यात में कमी करेगा।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "सोयाबीन का भाव बढ़ने की संभावना है क्योंकि आयात में कमी से देश में सोयाबीन की कमी हो सकती है।"
+   },
+   "mr": {
+    "title": "भारत २०२६/२७ हंगामात सोयाबीन आयात आणि सोयाबीन मील निर्यात मध्ये महत्त्वपूर्ण घट करेल",
+    "what": "भारत २०२६/२७ हंगामात सोयाबीन आयात आणि सोयाबीन मील निर्यात मध्ये घट करेल.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "सोयाबीनची किंमत वाढण्याची शक्यता आहे कारण आयातीत घटामुळे देशात सोयाबीनची कमी होऊ शकते."
+   },
+   "auto": true,
+   "addedAt": "2026-12-15T14:13:21.169Z"
+  },
+  {
    "id": "a-99e02939c0aa",
    "date": "2026-12-14",
    "crops": [
@@ -4450,226 +4670,6 @@
    },
    "auto": true,
    "addedAt": "2026-11-29T13:29:01.602Z"
-  },
-  {
-   "id": "a-c268e270e43d",
-   "date": "2026-11-28",
-   "crops": [
-    "other"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPT0VxanN3R3hwVmdRTzlxc3pidHJTWkEzTUpFVG1GRXdzU3pjbmEzUnlHOXFybkxteWlFVVlXR2lEdzRHT295OFo1WE9raVNhQzJsZTJSSngxSmN2RUo5SVRhMGY2WlQ2RGVkOG8zdU02WmhPT0dMS3dzTF95a0RTWU1zazBGSnk1MXhXLUJJUXMyY0ZKYUR1LUlpWVVvZjdLNDE0My1US1hZb3pvQkp2UmJKNkQyeTJncDJTakZIMk1Ndl8tdzRveUZvOHlXSXlqcEZiV3c0eXJrR1hzU3paYnN1LW5OZw?oc=5",
-   "source_name": "Vietnam.vn",
-   "headline": "Coffee prices surged unexpectedly today, November 28th; pepper prices continued their sharp decline; and what is the progress of Vietnam's tariff negotiations with the United States? - Vietnam.vn",
-   "hi": {
-    "title": "वियतनाम में कॉफी की कीमतें अचानक बढ़ गईं, काली मिर्च की कीमतें गिरती रहीं",
-    "what": "वियतनाम में कॉफी की कीमतें 28 नवंबर को अचानक बढ़ गईं। काली मिर्च की कीमतें गिरती रहीं। वियतनाम और अमेरिका के बीच टैरिफ वार्ता में क्या प्रगति हुई?",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "वियतनाम में कॉफी की कीमतें बढ़ने से भारतीय कॉफी किसानों को नुकसान हो सकता है, क्योंकि वियतनाम दुनिया में कॉफी का एक बड़ा उत्पादक है और इसकी कीमतें दुनिया भर में कॉफी की कीमतों को प्रभावित कर सकती हैं।"
-   },
-   "mr": {
-    "title": "व्हिएतनाममध्ये कॉफीच्या किमती अचानक वाढल्या आहेत, मिरचीच्या किमती खाली येत आहेत",
-    "what": "व्हिएतनाममध्ये कॉफीच्या किमती २८ नोव्हेंबर रोजी अचानक वाढल्या आहेत. मिरचीच्या किमती खाली येत आहेत. व्हिएतनाम आणि अमेरिका दरम्यान टॅरिफच्या चर्चा मध्ये काय प्रगती झाली आहे?",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "व्हिएतनाममध्ये कॉफीच्या किमती वाढल्यामुळे भारतीय कॉफी उत्पादकांना नुकसान होऊ शकते, कारण व्हिएतनाम जगातील एक मोठा कॉफी उत्पादक आहे आणि त्याच्या किमती जगभरातील कॉफी किमतींवर परिणाम करू शकतात"
-   },
-   "auto": true,
-   "addedAt": "2026-11-29T07:43:06.276Z"
-  },
-  {
-   "id": "a-1601839178f2",
-   "date": "2026-11-28",
-   "crops": [
-    "cotton"
-   ],
-   "type": "import",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "$7.82b",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNE5zdEZ3WTFEbFppOWdLbll1NEFJT3NuMVNWRTZWZzRfb0NuSzYxaThoclh5TDdfRE5UWDRKUG42RTFzVEllTEdCcEJTTjBlTWNvOVAzZ3RLSUhOZURBTVJIbDRFQWV1LVYxc3lNZllpQVZvbHhyaUtIclNEdVNMbTBfRTZHT01Mdm8yaHh6Ml9rWDlPQnBXMQ?oc=5",
-   "source_name": "The Financial Express",
-   "headline": "Cotton import payments fall by 9.6 pc to $7.82b in FY 26 - The Financial Express",
-   "hi": {
-    "title": "कपास के आयात भुगतान में 9.6 प्रतिशत की गिरावट",
-    "what": "वित्त वर्ष 26 में कपास के आयात भुगतान में 9.6 प्रतिशत की गिरावट दर्ज की गई है, जो $7.82 बिलियन है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "कपास के आयात में कमी से घरेलू कपास की मांग बढ़ सकती है, जिससे किसानों को बेहतर मूल्य मिल सकता है।"
-   },
-   "mr": {
-    "title": "कापूस आयात भुगतानात ९.६ टक्क्यांनी घट",
-    "what": "आर्थिक वर्ष २६ मध्ये कापूस आयात भुगतानात ९.६ टक्क्यांनी घट झाली आहे, जी $७.८२ अब्ज आहे.",
-    "why": "बातमीत कारण नाही सांगितले",
-    "effect": "कापूस आयातात घट येत असल्याने देशांतर्गत कापूस मागणी वाढू शकते, ज्यामुळे शेतकऱ्यांना चांगले मूल्य मिळू शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-11-29T07:42:02.055Z"
-  },
-  {
-   "id": "a-9ff7e1922711",
-   "date": "2026-11-28",
-   "crops": [
-    "wheat"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "high",
-   "qty": "416,000 tonn",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbm1WZERvaGpFTVEyODRnbVUxU2ZkR1g2YnM4M3YwZFBkdzZhOENVRHBxUUh4QzdsRWtWdVNlS2hKbmpUZGNfZGhLcjZfUDBJQmtBYm1xZVpRbHJ1M2pOSEY2dGtsVjNqUEpkNHVaYUx4MzNKZG5ENGpIWkxuSWhBbGFVRkQwRTBaTXNBLVNoNHdsTExtSDJ6Wld5dHhwbU5qOW84WmVBUTZUSGEzeU1OcnZKS1NZZ0h0OHFlYjFZUF9CWExV?oc=5",
-   "source_name": "Pakistan Today",
-   "headline": "Dar orders immediate wheat imports, fast-tracks 416,000 tonn - Pakistan Today",
-   "hi": {
-    "title": "पाकिस्तान में गेहूं के आयात का आदेश",
-    "what": "पाकिस्तान के वित्त मंत्री ने गेहूं के आयात का आदेश दिया है और 416,000 टन गेहूं के आयात को तेजी से आगे बढ़ाया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "गेहूं के आयात से भारतीय किसानों को नुकसान हो सकता है क्योंकि दुनिया में गेहूं की अधिक आपूर्ति होगी जिससे गेहूं के दाम गिर सकते हैं।"
-   },
-   "mr": {
-    "title": "पाकिस्तानात गहू आयाताचा आदेश",
-    "what": "पाकिस्तानचे अर्थमंत्री यांनी गहू आयाताचा आदेश दिला आहे आणि ४१६,००० टन गहू आयातीला वेग दिला आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "गहू आयातामुळे भारतीय शेतकऱ्यांना नुकसान होऊ शकते कारण जगात गहू ची अधिक पुरवठा होईल ज्यामुळे गहू चे भाव खाली येऊ शकतात."
-   },
-   "auto": true,
-   "addedAt": "2026-11-29T01:42:38.138Z"
-  },
-  {
-   "id": "a-947cf526ad49",
-   "date": "2026-11-28",
-   "crops": [
-    "wheat"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "2.5 mln tons",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOENvcHhweFpLVHdjS1BpeVdRTEtUc0ktVzBnM3JNb29pMTYwcGIyZEdVbE5TMWpKdVl1QlI3M0hJaUNCTnFzXzNuaDI1TzZVaXJrdDNFUVR0aktOSWQwZkt3aDJUd1Rhdk83aElzZHFBem5Dd3Z3SVNMZFdmRm5YSXRBUzdhTEt2UnFsRU8xREk?oc=5",
-   "source_name": "УкрАгроКонсалт",
-   "headline": "Pakistan may increase wheat imports to 2.5 mln tons - УкрАгроКонсалт",
-   "hi": {
-    "title": "पाकिस्तान 2.5 मिलियन टन गेहूं का आयात बढ़ा सकता है",
-    "what": "पाकिस्तान गेहूं का आयात 2.5 मिलियन टन तक बढ़ा सकता है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "भारतीय किसानों के लिए गेहूं का भाव गिर सकता है क्योंकि पाकिस्तान के आयात बढ़ने से दुनिया में गेहूं की मांग बढ़ेगी और भारतीय गेहूं की कीमतें प्रभावित हो सकती हैं।"
-   },
-   "mr": {
-    "title": "पाकिस्तान २.५ मिलियन टन गहू आयात वाढवू शकतो",
-    "what": "पाकिस्तानने गहू आयात २.५ मिलियन टनपर्यंत वाढवू शकतो.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "भारतीय शेतकऱ्यांसाठी गहू दर कमी होऊ शकतो कारण पाकिस्तानच्या आयात वाढल्याने जगभरात गहू मागणी वाढेल आणि भारतीय गहू दर प्रभावित होऊ शकतो."
-   },
-   "auto": true,
-   "addedAt": "2026-11-28T19:21:58.548Z"
-  },
-  {
-   "id": "a-b27e0b3b1bf3",
-   "date": "2026-11-28",
-   "crops": [
-    "wheat",
-    "other",
-    "cotton"
-   ],
-   "type": "intl",
-   "dir": "pos",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbXJ0S3p6S1ZGYWFQN0VBeDhwbEFNMlhVaW9iSHJzWTZzSkVFOGdHQ0VJcXVRTldvTFVYOWxjOU1DYXctVlAtMzd6S29sTmZ2bkp3NVVhVlg0cGdSR3BXaU9NMHoxXzdUMm1Db0x4enJJTnpKNF93ajEySFJ6MW9TTjBEekp6aXdTYWMyUENCOWphcGxEMkpfdlRSNDA?oc=5",
-   "source_name": "IndexBox",
-   "headline": "USDA Weekly Export Sales: Wheat, Corn, Cotton Up; Soybeans, Sorghum, Beef Down - News and Statistics - IndexBox",
-   "hi": {
-    "title": "USDA साप्ताहिक निर्यात बिक्री: गेहूं, मक्का, कपास में वृद्धि; सोयाबीन, सोरघम, बीफ में गिरावट",
-    "what": "USDA की साप्ताहिक निर्यात बिक्री रिपोर्ट के अनुसार, गेहूं, मक्का और कपास की बिक्री में वृद्धि हुई है, जबकि सोयाबीन, सोरघम और बीफ की बिक्री में गिरावट आई है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "दुनिया में गेहूं, मक्का और कपास की मांग बढ़ने से भारतीय किसानों को भी इसका फायदा हो सकता है, जबकि सोयाबीन, सोरघम और बीफ की मांग कम होने से उन्हें नुकसान हो सकता है।"
-   },
-   "mr": {
-    "title": "यूएसडीए साप्ताहिक निर्यात विक्री: गव्हा, मका आणि कापूस वाढले; सोयाबीन, सोरघम आणि गोवंस निर्यात कमी",
-    "what": "यूएसडीएच्या साप्ताहिक निर्यात विक्री अहवालानुसार, गव्हा, मका आणि कापूसची विक्री वाढली आहे, तर सोयाबीन, सोरघम आणि गोवंसची निर्यात कमी झाली आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "जगात गव्हा, मका आणि कापूसची मागणी वाढल्याने भारतीय शेतकऱ्यांना फायदा होऊ शकतो, तर सोयाबीन, सोरघम आणि गोवंसची मागणी कमी होण्याने त्यांना नुकसान होऊ शकतो."
-   },
-   "auto": true,
-   "addedAt": "2026-11-28T19:21:48.627Z"
-  },
-  {
-   "id": "a-424686fcdfd2",
-   "date": "2026-11-28",
-   "crops": [
-    "rice"
-   ],
-   "type": "export",
-   "dir": "pos",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTElYbDBkT2IxSExpVmUtb2x5enFNUFVUa2ZuUGpxQmFyUUVGVEdpQW1xbWZMaUxqN2dkQUZRay15YU1hTlRja0hPaTlDdVhOajBnVHNsa1k2N0FSdl9NZExsTmN6S01BMEV6WWRZMUNhY1IxZEN0TWtncko3YjdxUmJmUVQtY1MtaklRYkQ3Z3V3N0hJN0Zwd05TTDliQ3NjaWZ2LURxemQtWHBQbjlvRTNVUQ?oc=5",
-   "source_name": "KNN India",
-   "headline": "No Immediate Curbs Expected on Non-Basmati Rice Exports, Says IREF - KNN India",
-   "hi": {
-    "title": "नॉन-बासमती चावल निर्यात पर तत्काल प्रतिबंध की उम्मीद नहीं",
-    "what": "नॉन-बासमती चावल निर्यात पर तत्काल प्रतिबंध की उम्मीद नहीं है। आईआरईएफ ने यह बयान दिया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चावल के दाम बढ़ने की संभावना है क्योंकि निर्यात पर प्रतिबंध नहीं होने से चावल की मांग बढ़ेगी"
-   },
-   "mr": {
-    "title": "नॉन-बासमती तांदूळ निर्यातवर तातडीची मर्यादा येणार नाही",
-    "what": "नॉन-बासमती तांदूळ निर्यातवर तातडीची मर्यादा येणार नाही, असे आयआरईफ म्हणते.",
-    "why": "बातमीत कारण नाही",
-    "effect": "तांदूळच्या भावात वाढ होण्याची शक्यता आहे कारण निर्यातवर मर्यादा नसल्याने तांदूळची मागणी वाढेल"
-   },
-   "auto": true,
-   "addedAt": "2026-11-28T13:28:27.807Z"
-  },
-  {
-   "id": "a-b9e5fd69803e",
-   "date": "2026-11-28",
-   "crops": [
-    "sugar",
-    "other"
-   ],
-   "type": "intl",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "10%",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcFJ3MGZaakl0ZTVqcjJpaGdQOGFlRDZtTE5zcGR2SFFHWXVYVVFjaEYtT0lNc05EOXJCTjRKbkxOTGdWQzdpTmduU0ljUzhGcVZ3eDdMcnZsa0hGeGZkdkR0Y2VpMmNRa0thZS03UnVtT2JPTFU5aU13a29lb2VkeC00UmVhMXg5WlZDOG1oUGlYMG53YlVLWUlUaWQ0bmNJTl9MMm9vc21uRlhSSjBvbTQ2OHk?oc=5",
-   "source_name": "inkl",
-   "headline": "Trump Proposes New 10% Tariffs on Brazil's Aircraft and Sugar Exports; Embraer Shares Slide - inkl",
-   "hi": {
-    "title": "ब्राजील के विमान और चीनी निर्यात पर ट्रंप ने 10% टैरिफ का प्रस्ताव दिया",
-    "what": "अमेरिकी राष्ट्रपति ट्रंप ने ब्राजील के विमान और चीनी निर्यात पर 10% टैरिफ लगाने का प्रस्ताव दिया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "इसका मतलब है कि ब्राजील से चीनी आयात करने वाले देशों को अधिक कीमत चुकानी होगी, जिससे भारतीय किसानों को अपनी चीनी बेचने में फायदा हो सकता है।"
-   },
-   "mr": {
-    "title": "ब्राझीलच्या विमान व साखर निर्यातवर ट्रंपने 10% टॅरिफची मागणी केली",
-    "what": "अमेरिकन राष्ट्राध्यक्ष ट्रंपने ब्राझीलच्या विमान व साखर निर्यातवर 10% टॅरिफची मागणी केली आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "याचा अर्थ ब्राझीलमधून साखर आयात करणाऱ्या देशांना जास्त किंमत मोजावी लागेल, ज्यामुळे भारतीय शेतकऱ्यांना साखर विकून फायदा होऊ शकतो."
-   },
-   "auto": true,
-   "addedAt": "2026-11-28T13:28:16.547Z"
   }
  ],
  "seen": [
@@ -5128,8 +5128,16 @@
   "a-9d402b95a19c",
   "a-c0a9a72c9bac",
   "a-3df2d12380d7",
-  "a-99e02939c0aa"
+  "a-99e02939c0aa",
+  "a-c2b118730b2a",
+  "a-fe91bf904535",
+  "a-4164eefaf34e",
+  "a-d5259c68c2e7",
+  "a-ae27dd41269f",
+  "a-00cfd1e73adf",
+  "a-88cf9002658c",
+  "a-24e129611400"
  ],
- "updated": "2026-12-14T14:36:01.694Z",
+ "updated": "2026-12-15T14:14:10.641Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
