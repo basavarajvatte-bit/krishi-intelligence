@@ -1,6 +1,195 @@
 {
  "items": [
   {
+   "id": "a-4ed57d119b83",
+   "date": "2026-12-16",
+   "crops": [
+    "oilseed"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZFVLcWFfTzI2QW9pMld0R3M3WjBXc3hXcnEtQkxzSlBuMExCYnY5OWd0dmczZWl1ZWNVVXJrdzJfazNQLTRfUnkwZTkyaUxBNnBhUmZ5eHhEam8wSWdnSG1HM29VTENmdjcwRGxXM3h5aFhXSURqd2tmUFliLVNwc0NlZG5jdjN6eTF0UUdnUEg2WjNOT1dIUGJrUnA2UQ?oc=5",
+   "source_name": "CMB News",
+   "headline": "Palm Oil Prices Ease in India Import Market, 16 Dec 2026 - CMB News",
+   "hi": {
+    "title": "पाम ऑयल की कीमतें भारतीय आयात बाजार में कम हुईं",
+    "what": "पाम ऑयल की कीमतें भारतीय आयात बाजार में कम हुईं हैं।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "इसका सोयाबीन, मूंगफली और सरसों के किसानों पर नकारात्मक प्रभाव पड़ेगा क्योंकि आयातित पाम ऑयल सस्ता होने से उनकी मांग कम हो सकती है।"
+   },
+   "mr": {
+    "title": "पाम ऑयलच्या किमती भारतीय आयात बाजारात कमी झाल्या आहेत",
+    "what": "पाम ऑयलच्या किमती भारतीय आयात बाजारात कमी झाल्या आहेत.",
+    "why": "बातमीत कारण नाही सांगितले",
+    "effect": "हे सोयाबीन, मूग आणि सरसोंच्या शेतकऱ्यांवर नकारात्मक परिणाम करेल कारण आयात केलेले पाम ऑयल स्वस्त असल्याने त्यांची मागणी कमी होऊ शकते."
+   },
+   "auto": true,
+   "addedAt": "2026-12-16T08:44:34.057Z"
+  },
+  {
+   "id": "a-85633a9ab345",
+   "date": "2026-12-16",
+   "crops": [
+    "oilseed"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ1BsZDFEcndVU1haTlRVM0lfeGZ5MVFtekpOeEp6Ym5nZ2MzQ3BsRGdaRjhCZ0wtQm8yZDJwby00a1A1bGpQQkktUDhfcUZRWXNCcXJnd2lIYTRKMTZlRDVSLVNUX2Q5cjNrTTYybkNkdFQzZ2E0Rnc0ZnBKXzN1dkhMS24wd3JnS3RGTnlMSDlmdDZQZFlz?oc=5",
+   "source_name": "CMB News",
+   "headline": "Palm Oil Prices Ease in India, 16 Dec 2026: Crude Imports Rise - CMB News",
+   "hi": {
+    "title": "पाम ऑयल की कीमतें भारत में कम हुईं",
+    "what": "पाम ऑयल की कीमतें भारत में कम हुईं क्योंकि कच्चे तेल के आयात में वृद्धि हुई है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "इससे तेल उत्पादक किसानों को नुकसान हो सकता है क्योंकि आयात बढ़ने से उनके उत्पाद की मांग कम हो सकती है।"
+   },
+   "mr": {
+    "title": "पाम ऑयलच्या किमती भारतात कमी झाल्या",
+    "what": "पाम ऑयलच्या किमती भारतात कमी झाल्या कारण कच्च्या तेलाच्या आयातीत वाढ झाली आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "यामुळे तेल उत्पादक शेतकऱ्यांना नुकसान होऊ शकते कारण आयात वाढल्याने त्यांच्या उत्पादनाची मागणी कमी होऊ शकते."
+   },
+   "auto": true,
+   "addedAt": "2026-12-16T08:44:00.764Z"
+  },
+  {
+   "id": "a-f70a05ef3ff7",
+   "date": "2026-12-15",
+   "crops": [
+    "other",
+    "rice",
+    "wheat",
+    "sugar"
+   ],
+   "type": "policy",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "high",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbVpxYjVmX3BzQXh1MFVlSzdUY0k3dE1wMDdHdVIwam94TkJMeFpzNERxSVJTVTdyTmlWRXVKVUxBa1puSTJWV200T2RKSzVCMjdrUEFiQkdmSXNFTzlfbzExZzNXQ1djSU9ZRWVnQXZZOG8wMXJ4aUJCLWgycU8xOHp5LW8tc1dyVXFkWFVIODJ4NFFCWlF2VjNaRGxKbnpEeTFDbHBBZ2VMTjR5Y05KNHNYbHZYZ3FsTENzUDJpZW5YSHlNbXJPRmZhb1FYeWNTQ0RNUW14aWpfalpR0gHiAUFVX3lxTE1KWnRLS0ZVS2tmYmZjaHQtWGIwd083UUk5ZC01SkgzM1RjY0x1Ym5IMmxYS2t6TUwxY3BpNU9Db1lwYjBSclY4MHl4RVZrUjZNNHB6THltWnN4WFBaSk11dDlVOW9wZU1Eek9mSDE2SWZCenhaalFRUlBxQlp3VF83OUJ1ampIXzhJWk1mQjJuZnpVQjJoWHp5N1g3TXgwOGx5Qi1FMnJuOFNPVng3QXlib1lkV2RkVzZXbTR6TExnY284V28xdm9zUDVkVHNReXQxcy02alAyYnc0QkE1aDdyV3c?oc=5",
+   "source_name": "The Statesman",
+   "headline": "India-US trade deal: Dairy, rice, wheat, sugar protected; Indian farm exports get zero-duty access - The Statesman",
+   "hi": {
+    "title": "भारत-अमेरिका व्यापार समझौता: दूध, चावल, गेहूं, चीनी सुरक्षित; भारतीय कृषि निर्यात को शून्य-शुल्क प्रवेश मिला",
+    "what": "भारत-अमेरिका व्यापार समझौते में दूध, चावल, गेहूं और चीनी को सुरक्षित रखा गया है। भारतीय कृषि निर्यात को अमेरिका में शून्य-शुल्क प्रवेश मिलेगा।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "भारतीय किसानों को अपनी फसलों के लिए बेहतर मूल्य मिलेगा क्योंकि उन्हें अमेरिका में शून्य-शुल्क प्रवेश मिलेगा और उनकी फसलें सुरक्षित होंगी।"
+   },
+   "mr": {
+    "title": "भारत-अमेरिका व्यापार करार: दूध, तांदूळ, गव्हा, साखर सुरक्षित; भारतीय शेती निर्यातला शून्य-कर प्रवेश मिळाला",
+    "what": "भारत-अमेरिका व्यापार करारात दूध, तांदूळ, गव्हा आणि साखर यांना सुरक्षित ठेवले आहे. भारतीय शेती निर्यातला अमेरिकेत शून्य-कर प्रवेश मिळाला आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "भारतीय शेतकऱ्यांना त्यांच्या पिकांसाठी चांगले मूल्य मिळेल कारण त्यांना अमेरिकेत शून्य-कर प्रवेश मिळेल आणि त्यांची पिके सुरक्षित राहतील।"
+   },
+   "auto": true,
+   "addedAt": "2026-12-16T08:45:21.360Z"
+  },
+  {
+   "id": "a-2229447b5414",
+   "date": "2026-12-15",
+   "crops": [
+    "cotton"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdjA0RTVjUDh0ZTdFcHcwazZWOHRPa2JGWHFNWFROcnFSUENmdXM4QjhhX2dMaFdZOHdONUdaaTNPLUZSdHlFTElQUDBJYXpJTU9FZFdwOVFQUkw1U0VPei1JelVhZDFmX0QtSmJpbGJFdHN4ODVoTHJYZlZ3REFqOVpiLWwzVG9N?oc=5",
+   "source_name": "Daily Times Of Bangladesh",
+   "headline": "India’s US tariff edge puts Bangladesh’s cotton strategy in focus - Daily Times Of Bangladesh",
+   "hi": {
+    "title": "भारत का अमेरिकी टैरिफ बढ़त के कारण बांग्लादेश की कपास रणनीति पर ध्यान केंद्रित",
+    "what": "भारत को अमेरिका से कपास आयात पर टैरिफ बढ़त मिली है, जिससे बांग्लादेश की कपास रणनीति पर ध्यान केंद्रित हो गया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "भारतीय कपास किसानों को नुकसान हो सकता है क्योंकि बांग्लादेश की कपास रणनीति पर ध्यान केंद्रित होने से उनकी कपास की मांग कम हो सकती है।"
+   },
+   "mr": {
+    "title": "भारताच्या अमेरिकन टॅरिफच्या बढतीमुळे बांगलादेशच्या कापूस रणनीतीवर लक्ष केंद्रित",
+    "what": "भारताला अमेरिकेकडून कापूस आयातवर टॅरिफ बढत मिळाली आहे, ज्यामुळे बांगलादेशच्या कापूस रणनीतीवर लक्ष केंद्रित झाले आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "भारतीय कापूस शेतकऱ्यांना नुकसान होऊ शकते कारण बांगलादेशच्या कापूस रणनीतीवर लक्ष केंद्रित होण्यामुळे त्यांच्या कापूसची मागणी कमी होऊ शकते."
+   },
+   "auto": true,
+   "addedAt": "2026-12-16T08:44:46.244Z"
+  },
+  {
+   "id": "a-f543be713d67",
+   "date": "2026-12-15",
+   "crops": [
+    "soybean"
+   ],
+   "type": "import",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4NGVFT0ZMVllOeG85elhQeE8tbkRQYU5vVl9TRWdUam56UlNxMkgweFdDaDVUSHM4RGpJU1l0RFZNd184V1drREtydngxSDczTFZUeGp0R1lkbktlTFlFUDVTb3R3cHk2eWFsZ0hMMmlzcjVBVXc?oc=5",
+   "source_name": "УкрАгроКонсалт",
+   "headline": "India may halve soybean imports - УкрАгроКонсалт",
+   "hi": {
+    "title": "भारत सोयाबीन का आयात आधा कर सकता है",
+    "what": "भारत सोयाबीन का आयात आधा कर सकता है। यह निर्णय भारतीय सोयाबीन उत्पादकों के लिए फायदेमंद हो सकता है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "सोयाबीन का आयात कम होने से भारतीय सोयाबीन किसानों को बेहतर मूल्य मिल सकता है क्योंकि आयात कम होने से घरेलू मांग बढ़ेगी और कीमतें बढ़ सकती हैं।"
+   },
+   "mr": {
+    "title": "भारत सोयाबीन आयात कम करू शकतो",
+    "what": "भारत सोयाबीन आयात कम करू शकतो. हे निर्णय भारतीय सोयाबीन उत्पादकांसाठी फायदेशीर ठरू शकतो.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "सोयाबीन आयात कम होण्याने भारतीय सोयाबीन शेतकऱ्यांना चांगला भाव मिळू शकतो कारण आयात कम होण्याने देशांतर्गत मागणी वाढेल आणि किंमती वाढू शकतात."
+   },
+   "auto": true,
+   "addedAt": "2026-12-16T08:44:21.316Z"
+  },
+  {
+   "id": "a-74fd041852d2",
+   "date": "2026-12-15",
+   "crops": [
+    "soybean"
+   ],
+   "type": "import",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOUc4SzZzcHgxNDdWOVpPbjFyVkNMZE82RGR1QTBrX2lHNnpqb2d6ZVNRdzZXWUdramJYSVk2VHhQMW0tWllQbTJURmNvai03T0VfdHdxdDQtalNCUTIxeTgyU0ZIRnZfLWt5U1FIOWRRQzR6RWN6TGJFTVRaREtubW9Ba3Vsck10NkRYc2xSUDhscGk5M29VQUpOcWtiNUl0SkFRd2llOGxHTnBkZUxzdHdhbUVUTjhkX2tqSW92ZFdQYlVjUVBqc2ZibVB6NW9p?oc=5",
+   "source_name": "Investment Guru India",
+   "headline": "India's Soybean Imports Set to Halve Amid Customs Probe By Amit Gupta - Kedia Advisory - Investment Guru India",
+   "hi": {
+    "title": "भारत के सोयाबीन आयात में आधी की कमी",
+    "what": "भारत के सोयाबीन आयात में आधी की कमी आने वाली है। इसका कारण कस्टम जांच है।",
+    "why": "कस्टम जांच के कारण",
+    "effect": "सोयाबीन किसानों को फायदा हो सकता है क्योंकि आयात कम होने से उनकी फसल की मांग बढ़ सकती है"
+   },
+   "mr": {
+    "title": "भारताच्या सोयाबीन आयातीत अर्धी कमी",
+    "what": "भारताच्या सोयाबीन आयातीत अर्धी कमी येणार आहे। ह्याचे कारण कस्टम चौकशी आहे.",
+    "why": "कस्टम चौकशी मुळे",
+    "effect": "सोयाबीन शेतकऱ्यांना फायदा होऊ शकतो कारण आयात कमी होण्याने त्यांच्या पिकाची मागणी वाढू शकते"
+   },
+   "auto": true,
+   "addedAt": "2026-12-16T08:44:10.477Z"
+  },
+  {
    "id": "a-00cfd1e73adf",
    "date": "2026-12-15",
    "crops": [
@@ -157,6 +346,68 @@
    },
    "auto": true,
    "addedAt": "2026-12-15T14:12:47.563Z"
+  },
+  {
+   "id": "a-ee52de99762b",
+   "date": "2026-12-14",
+   "crops": [
+    "other"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZ1hlUXVhamV2YlNuOFkteGVQVjBjc2tFNlVadXhSNVFLTjNJck02UGZhVlJGUnhMdEM1WFY2R2ZVRFVmMGhMTjUzM0lWTWVHaWtuRm5naUNteU83MjF3dDBqSEkxWHpsbWhpSl94elJLRWh0VGtHNUlLOEdhUktYX3hSc29zWjUybVZSYVE1UGVmQkNMRmYwT2JWdWpiekFRaVVzZ0pTdnpZTTBKVFFLbnNFaXNDZGJxMWdsbWJiSU1kc1ZicVBQZ0xGNDNIdVFqLVZiTFF4ZFJUOTBVQ1ZjaUNWN2fSAegBQVVfeXFMUHZ1OFdZOE00LVpta2V6Ti1VRWU5UDFVbU1IZmFld2Y3aVhnY2FBOTViX1c4R1ZVN3hWUXFyREl6eW5lX1VHazVKUkRFZW5oUWZNZFExbEpDTjVEMHI1TnpXZHJpVGNSTjF5czc4WjFnTkFVSm5PeEN4VFltbEs1SVp0WkNMX0JSUy1hekxUejRwNVdEdG0yRTRaTzVBR1lSMmxlM1NLSzVDNGpza3lOTGtwSFV0Y0NEWThWekg1eHBSajJaNWRyRG5JczYxbzZ1WjFGZ2NSN1E3S2JseXdJOTdCUy1sc2Y0cA?oc=5",
+   "source_name": "The Tribune",
+   "headline": "Canada to get tariff preference over Russia on yellow pea imports under trade deal, says Commerce Secretary - The Tribune",
+   "hi": {
+    "title": "कैनेडा को रूस के मुकाबले पीले मटर के आयात पर टैरिफ वरीयता मिलेगी",
+    "what": "कैनेडा को रूस के मुकाबले पीले मटर के आयात पर टैरिफ वरीयता मिलेगी। यह फैसला एक व्यापार समझौते के तहत लिया गया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "इसका मतलब है कि पीले मटर का आयात सस्ता होगा, जिससे घरेलू उत्पादकों को नुकसान हो सकता है क्योंकि आयातित मटर सस्ता होगा और घरेलू मटर की मांग कम हो सकती है।"
+   },
+   "mr": {
+    "title": "कॅनडाला पिवळ्या वाटाण्याच्या आयातीवर रशियाच्या तुलनेत टॅरिफ वरीयता मिळेल",
+    "what": "कॅनडाला पिवळ्या वाटाण्याच्या आयातीवर रशियाच्या तुलनेत टॅरिफ वरीयता मिळेल. हा निर्णय एक व्यापार करारांतर्गत घेतला गेला आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "याचा अर्थ असा की पिवळ्या वाटाण्याचा आयात कमी खर्चात होईल, ज्यामुळे देशांतर्गत उत्पादकांना नुकसान होऊ शकते कारण आयातित वाटाणे स्वस्त असतील आणि देशांतर्गत वाटाण्याची मागणी कमी होऊ शकते."
+   },
+   "auto": true,
+   "addedAt": "2026-12-16T08:45:08.557Z"
+  },
+  {
+   "id": "a-55faa5b5a8ca",
+   "date": "2026-12-14",
+   "crops": [
+    "other"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWVRXX3hzbm1HNUdtZ3JzVXBlVXNLRUtnU2Exd21yQm5HUGQxbnZGT1JVc2tLeHAwUVE4ZzI2c2lMcGVqNndNZXpXXy1SWGI3WFZSMm5VOG1OcWExc2ctbGpMZXpuaHgzeXcyX21mM0VYSk13VS1QLTlMdm15UWluTGJ1WjFrd1pIOWNnZlA1bUFxVTVRZ0RSazZqWkdMODluRDZlcDRrMHBGejZ1U0RoQkpOS3JZY3VaWDZscEZHRE84VWUwdjd1bTl4X2UwUWFCc1JjX0RCdnlDYTZz0gHjAUFVX3lxTE9WTjlFQ3NnYThHOTJ2Rmk0dzFNWVpZamNpaDNoT3JfNk5JU3VYRW1TYUhKX2tHNUFrenUxQ0U0RHRJeEJRNHVuQTVLd0YyczRaeUs0cHhrWjdPbGRNU1FmWWFVenpmN20wM1lMRVl4OFFGdHFlTHdIRWpGelFZaWdkcXBMSFVZVjVvSXZUNHo5T3k3TEVhaGplTGd6d0d2dFZHSDQwRWd2cjRvWlhWNUVwZlJXcDlLa093eldSMjZDY25fYm5Wb3JhSVl1Y2pVeTVRX1IwWEpMYTVUSW5OMXFWdUNz?oc=5",
+   "source_name": "BusinessLine",
+   "headline": "India to give Canada tariff preference on yellow peas when it decides to import - BusinessLine",
+   "hi": {
+    "title": "भारत कनाडा को पीले मटर पर टैरिफ वरीयता देगा जब वह आयात करने का फैसला करेगा",
+    "what": "भारत कनाडा को पीले मटर पर टैरिफ वरीयता देगा। यह तब होगा जब भारत पीले मटर का आयात करने का फैसला करेगा।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "इससे पीले मटर का आयात सस्ता हो सकता है, जिससे घरेलू उत्पादकों को नुकसान हो सकता है क्योंकि आयातित मटर सस्ता होगा और घरेलू मटर की मांग कम हो सकती है।"
+   },
+   "mr": {
+    "title": "भारत कनाडाला पिवळ्या वाटाण्यावर टॅरिफ वरीयता देईल जेव्हा ते आयात करण्याचा निर्णय घेईल",
+    "what": "भारत कनाडाला पिवळ्या वाटाण्यावर टॅरिफ वरीयता देईल. हे तेव्हा होईल जेव्हा भारत पिवळ्या वाटाण्याच्या आयात करण्याचा निर्णय घेईल.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "यामुळे पिवळ्या वाटाण्याची आयात स्वस्त होऊ शकते, ज्यामुळे देशांतर्गत उत्पादकांना नुकसान होऊ शकते कारण आयातित वाटाणे स्वस्त असतील आणि देशांतर्गत वाटाण्याची मागणी कमी होऊ शकते."
+   },
+   "auto": true,
+   "addedAt": "2026-12-16T08:44:57.716Z"
   },
   {
    "id": "a-24e129611400",
@@ -4422,254 +4673,6 @@
    },
    "auto": true,
    "addedAt": "2026-11-30T01:50:33.487Z"
-  },
-  {
-   "id": "a-eaf88f4769c5",
-   "date": "2026-11-29",
-   "crops": [
-    "wheat"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "4.40 lakh tonnes",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYWRtaFFCVURWZFVFVDNDYlRxcVRGZG92b1hOUWUtd1VHaFFZcFNFeERnVVR3UjRZWGtfLVB6ZDBZbHZxcHJGMWtERTMwbWltaVZFS0p2TGozcDI0NHNNLVVQTVJndmNSdnNQVXE5UUg2ODYtY0hVdnZXcGxFTk1QcXJFS2VjX1piRkpLSzhpNWZXQzdVLWxVWVJjc0F5QXd5TV8tUVR1RUdna1RPNmZVR1JOMVN0UDBKYl9samZUMThPc29aRTFHZ2Fqamd4eGVnNXZ1ZA?oc=5",
-   "source_name": "The Daily Star",
-   "headline": "Govt approves tariffs for Payra, Rampal power plants, clears 4.40 lakh tonnes of US wheat imports - The Daily Star",
-   "hi": {
-    "title": "सरकार ने पायरा और रामपाल पावर प्लांट के लिए टैरिफ को मंजूरी दी, 4.40 लाख टन अमेरिकी गेहूं के आयात को स्वीकृति दी",
-    "what": "सरकार ने पायरा और रामपाल पावर प्लांट के लिए टैरिफ को मंजूरी दी है और 4.40 लाख टन अमेरिकी गेहूं के आयात को स्वीकृति दी है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "गेहूं के आयात से देश में गेहूं की उपलब्धता बढ़ेगी, जिससे गेहूं के दाम गिर सकते हैं।"
-   },
-   "mr": {
-    "title": "सरकारने पायरा आणि रामपाल पॉवर प्लांटसाठी टॅरिफला मान्यता दिली, ४.४० लाख टन अमेरिकन गव्हाच्या आयातीला मान्यता दिली",
-    "what": "सरकारने पायरा आणि रामपाल पॉवर प्लांटसाठी टॅरिफला मान्यता दिली आहे आणि ४.४० लाख टन अमेरिकन गव्हाच्या आयातीला मान्यता दिली आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "गव्हाच्या आयातीमुळे देशात गव्हाची उपलब्धता वाढेल, ज्यामुळे गव्हाच्या भावात घट होऊ शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-11-29T19:23:51.472Z"
-  },
-  {
-   "id": "a-cc81c92a1843",
-   "date": "2026-11-29",
-   "crops": [
-    "wheat"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "high",
-   "qty": "2.5m tonnes",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUjFyQWJjT3haMWkzdkNQSnJjVGZQeUlhcTBSRlFseW1SODZTbG5SUEJGQk5CTDRpZWo5UGZZZFE3X2NfT1F4WUI3R3M5TDltMFAtVEFWNVpMbXhXZG9RQmZxOExpR2Fxc240Y1N3S011V0xVMTk2TDR1S3JYR2x3ZWR2eGtuRE9mYTE2RUR0ZGF2bjRSak4xaERtZGlnZERGUndRM2tXRXJ6VWNLZGk0?oc=5",
-   "source_name": "Investify",
-   "headline": "ECC approves in principle wheat import ceiling of up to 2.5m tonnes - Investify",
-   "hi": {
-    "title": "ECC ने 2.5 मिलियन टन गेहूं के आयात की सीमा को सिद्धांत रूप से मंजूरी दी",
-    "what": "पाकिस्तान के आर्थिक समन्वय समिति (ECC) ने 2.5 मिलियन टन गेहूं के आयात की सीमा को मंजूरी दी है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "गेहूं के आयात से देश में गेहूं की अधिकता होगी, जिससे किसानों को गेहूं का दाम कम मिलेगा।"
-   },
-   "mr": {
-    "title": "ईसीसी ने २.५ मिलियन टन गव्हाच्या आयातीची मर्यादा सिद्धांताने मंजूर केली",
-    "what": "पाकिस्तानच्या आर्थिक समन्वय समितीने (ईसीसी) २.५ मिलियन टन गव्हाच्या आयातीची मर्यादा मंजूर केली आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "गव्हाच्या आयातीमुळे देशात गव्हाचे प्रमाण वाढेल, ज्यामुळे शेतकऱ्यांना गव्हाचे भाव कमी मिळतील."
-   },
-   "auto": true,
-   "addedAt": "2026-11-29T07:42:31.783Z"
-  },
-  {
-   "id": "a-1f52a7286d57",
-   "date": "2026-11-29",
-   "crops": [
-    "wheat"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "high",
-   "qty": "2.5m tonnes",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQN0FwWXprcWxSb3I4aEktZDZ6S3lrUlpMWHlZWlQ5VlJ5ZjZQQk8ydWI2TDRmczlWVklGaFg5Yjg5RC04dEFJRmx5cmdnSDM2Y1l5REkyOHVLNk5KZGJmMFJnUDZSb0NSbVhBd054cmhJV2VjOGxYWjliRUl4MHdHam9lX0h4TjdIRVhmdHo1SkJFT0FxTVZXeXhwWHFvYTA?oc=5",
-   "source_name": "Investify",
-   "headline": "ECC raises wheat import ceiling to 2.5m tonnes for FY27 - Investify",
-   "hi": {
-    "title": "FY27 के लिए गेहूं का आयात सीमा 2.5 मिलियन टन तक बढ़ाया गया",
-    "what": "आर्थिक समन्वय समिति (ECC) ने FY27 के लिए गेहूं का आयात सीमा 2.5 मिलियन टन तक बढ़ा दिया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "गेहूं का आयात बढ़ने से देश में गेहूं की अधिकता हो सकती है, जिससे किसानों को गेहूं का दाम गिर सकता है।"
-   },
-   "mr": {
-    "title": "FY27 साठी गव्हाची आयात मर्यादा 2.5 मिलियन टन पर्यंत वाढवली",
-    "what": "आर्थिक समन्वय समिती (ECC) ने FY27 साठी गव्हाची आयात मर्यादा 2.5 मिलियन टन पर्यंत वाढवली आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "गव्हाची आयात वाढल्याने देशात गव्हाची अधिकता होऊ शकते, ज्यामुळे शेतकऱ्यांना गव्हाचा भाव खाली येऊ शकतो."
-   },
-   "auto": true,
-   "addedAt": "2026-11-29T07:42:17.642Z"
-  },
-  {
-   "id": "a-5c8bb10c9dfe",
-   "date": "2026-11-28",
-   "crops": [
-    "wheat"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "high",
-   "qty": "2.5 million tonnes",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeVBIWFpPTGtKR1FLTXNKcHRwNkpFbVVPbTVmbHJtb3BablFNYndZaHJralN2Q2pWMXhucjBNVlcwQnVfZGZjMElvbW1RM3lhbFZHLVRmazdsNUpwQnpxTnlOa1k3TmwxbVNRTmIyTzRrS0N6SVROYWlqdDRKTGhra3dabmpnWlRRYnpsOVhNcF9TY3VjT3BmbE1WZDhBaVhmWW1sRmpON0NOdVpENnRYSkplazJLek5OUkE?oc=5",
-   "source_name": "Investify",
-   "headline": "As flour prices climb, ECC raises wheat import ceiling to 2.5 million tonnes - Investify",
-   "hi": {
-    "title": "गेहूं के दाम बढ़ने पर ईसीसी ने 2.5 मिलियन टन तक गेहूं के आयात की सीमा बढ़ाई",
-    "what": "गेहूं के दाम बढ़ने के कारण ईसीसी ने गेहूं के आयात की सीमा 2.5 मिलियन टन तक बढ़ा दी है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "गेहूं के आयात की सीमा बढ़ने से देश में गेहूं की अधिक आपूर्ति होगी, जिससे गेहूं के दाम गिर सकते हैं।"
-   },
-   "mr": {
-    "title": "गव्हाच्या किमती वाढल्याने ईसीसीने २.५ मिलियन टनपर्यंत गव्हाच्या आयातची मर्यादा वाढवली",
-    "what": "गव्हाच्या किमती वाढल्याने ईसीसीने गव्हाच्या आयातची मर्यादा २.५ मिलियन टनपर्यंत वाढवली आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "गव्हाच्या आयातची मर्यादा वाढल्याने देशात गव्हाची अधिक पुरवठा होईल, ज्यामुळे गव्हाच्या किमती कमी होऊ शकतात."
-   },
-   "auto": true,
-   "addedAt": "2026-11-30T19:33:20.335Z"
-  },
-  {
-   "id": "a-a74ccdc4e790",
-   "date": "2026-11-28",
-   "crops": [
-    "rice"
-   ],
-   "type": "policy",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "high",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQbmtVT0ZVamQtejhxeDlmb1NlNmgtdDVSMEZmTG1qZy1BT05tRXVjRnE2ZTB6U3JmbkNZSmRHTjE2VzE2S0k5ZTFlM0ZkUXMxb01DYjNLaW96dVd0NC1TVXl3VTlEYWdZQjFCMXRjRXBreXFEcFdKU3RTUQ?oc=5",
-   "source_name": "Indian Rice Exporters Federation",
-   "headline": "Top Rice News: India’s Rice Export Duty And Banning Of Toxic Pesticide - Indian Rice Exporters Federation",
-   "hi": {
-    "title": "भारत का चावल निर्यात शुल्क और जहरीले कीटनाशक पर प्रतिबंध",
-    "what": "भारत ने चावल निर्यात पर शुल्क लगाया है और जहरीले कीटनाशक पर प्रतिबंध लगाया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चावल का निर्यात शुल्क बढ़ने से किसानों को चावल का दाम गिर सकता है क्योंकि देश में चावल की मात्रा बढ़ जाएगी।"
-   },
-   "mr": {
-    "title": "भारताच्या बासमती निर्यात वरची शुल्क आणि विषारी कीटनाशकावर बंदी",
-    "what": "भारताने बासमती निर्यात वर शुल्क आकारले आहे आणि विषारी कीटनाशकावर बंदी घातली आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "बासमती निर्यात वरची शुल्क वाढल्याने शेतकऱ्यांना बासमतीच्या भावात घट होऊ शकते कारण देशात बासमतीचे प्रमाण वाढेल।"
-   },
-   "auto": true,
-   "addedAt": "2026-11-30T01:50:47.390Z"
-  },
-  {
-   "id": "a-062840ed991b",
-   "date": "2026-11-28",
-   "crops": [
-    "rice"
-   ],
-   "type": "policy",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPY3FpRDJTOG5kTDZKYmsyZTRnbjdIRk1kU3ZBYXRCUEMwSGJ5akxROXJBY0pQSE9UcUVuSThaY0Z5eFFtOW8zYkItR3JJY0lnWFJyOEZ4WkJOWXBGSjJCQWlwYW9UdGdqdnRCMTBHRzJWU2hBYkFPak1jam00QVBqRFNRVXlSRDA?oc=5",
-   "source_name": "Indian Rice Exporters Federation",
-   "headline": "IREF Raises Concern Over Calls for Broken Rice Export Restrictions, Says Trade Bodies Must Protect Exporters’ Interests - Indian Rice Exporters Federation",
-   "hi": {
-    "title": "भारतीय चावल निर्यात संघ ने टूटे हुए चावल के निर्यात पर प्रतिबंध की मांग पर चिंता व्यक्त की",
-    "what": "भारतीय चावल निर्यात संघ (आईआरईएफ) ने टूटे हुए चावल के निर्यात पर प्रतिबंध की मांग पर चिंता व्यक्त की है। संघ का कहना है कि व्यापारिक संगठनों को निर्यातकों के हितों की रक्षा करनी चाहिए।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "निर्यात पर प्रतिबंध लगने से देश में चावल की मात्रा बढ़ सकती है, जिससे किसानों को मिलने वाला मूल्य गिर सकता है।"
-   },
-   "mr": {
-    "title": "भारतीय चावल निर्यात संघाने तोडलेल्या तांदूळावर निर्यात नियंत्रणांवर चिंता व्यक्त केली",
-    "what": "भारतीय चावल निर्यात संघाने (आईआरईएफ) तोडलेल्या तांदूळावर निर्यात नियंत्रणांवर चिंता व्यक्त केली आहे. संघाचे म्हणणे आहे की व्यापारी संघटनांनी निर्यातदारांच्या हिताचे रक्षण करावे. ",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "निर्यातवर नियंत्रण आल्यास देशात तांदूळचे प्रमाण वाढू शकते, ज्यामुळे शेतकऱ्यांना मिळणारा मूल्य घटू शकतो."
-   },
-   "auto": true,
-   "addedAt": "2026-11-29T19:24:04.852Z"
-  },
-  {
-   "id": "a-cee7be443cb7",
-   "date": "2026-11-28",
-   "crops": [
-    "wheat"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "2.5m",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1CeWdfNHZEV050R1hPaDJGRzdVeC1UcmU0VWpiclFDV2Nibml5cENXZEJOT3ZtZUk5SV80?oc=5",
-   "source_name": "Howl.Link",
-   "headline": "Why Is Pakistan Importing Wheat? Cap Now 2.5m Tonnes – The Pakistan Daily - Howl.Link",
-   "hi": {
-    "title": "पाकिस्तान 2.5 मिलियन टन गेहूं का आयात कर रहा है",
-    "what": "पाकिस्तान गेहूं का आयात कर रहा है और आयात की सीमा 2.5 मिलियन टन है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "भारतीय किसानों के लिए गेहूं का भाव गिर सकता है क्योंकि पाकिस्तान के आयात से दुनिया में गेहूं की आपूर्ति बढ़ जाएगी।"
-   },
-   "mr": {
-    "title": "पाकिस्तानने २.५ मिलियन टन गव्हाचा आयात केला",
-    "what": "पाकिस्तानने गव्हाचा आयात केला आहे आणि आयातीची मर्यादा २.५ मिलियन टन आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "पाकिस्तानच्या आयातमुळे जगभरात गव्हाचा पुरवठा वाढेल, त्यामुळे भारतीय शेतकऱ्यांसाठी गव्हाची किंमत कमी होऊ शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-11-29T19:23:38.944Z"
-  },
-  {
-   "id": "a-7a8a1787623f",
-   "date": "2026-11-28",
-   "crops": [
-    "wheat"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "high",
-   "qty": "2.5mt",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOGhZeUxvcUVsMXNzY2pJdkZVMmNObExFX0NVRndfV3BPcURPRkhSUDZIUklaMjFBVmdqY2NTRldSVXdDa0thVmhQRWlWOWl5eS04cG5INjdKdVpGX2RuVEdoSUFqM0xTdWVURmI2Skx6RzB4T1BleHQ3bTJEbV8tRg?oc=5",
-   "source_name": "Investify",
-   "headline": "ECC raises wheat import to 2.5mt - Investify",
-   "hi": {
-    "title": "ईसीसी ने गेहूं का आयात 2.5 मिलियन टन तक बढ़ाया",
-    "what": "ईसीसी ने गेहूं का आयात 2.5 मिलियन टन तक बढ़ाया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "गेहूं के दाम गिरने की संभावना है क्योंकि देश में गेहूं की अधिक आपूर्ति होगी"
-   },
-   "mr": {
-    "title": "ईसीसीने गव्हाचा आयात २.५ मिलियन टनपर वाढवला",
-    "what": "ईसीसीने गव्हाचा आयात २.५ मिलियन टनपर वाढवला आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "गव्हाच्या भावात घट होण्याची शक्यता आहे कारण देशात गव्हाची अधिक पुरवठा होईल"
-   },
-   "auto": true,
-   "addedAt": "2026-11-29T13:29:01.602Z"
   }
  ],
  "seen": [
@@ -5136,8 +5139,16 @@
   "a-ae27dd41269f",
   "a-00cfd1e73adf",
   "a-88cf9002658c",
-  "a-24e129611400"
+  "a-24e129611400",
+  "a-85633a9ab345",
+  "a-74fd041852d2",
+  "a-f543be713d67",
+  "a-4ed57d119b83",
+  "a-2229447b5414",
+  "a-55faa5b5a8ca",
+  "a-ee52de99762b",
+  "a-f70a05ef3ff7"
  ],
- "updated": "2026-12-15T14:14:10.641Z",
+ "updated": "2026-12-16T08:45:25.369Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
