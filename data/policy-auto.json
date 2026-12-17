@@ -1,6 +1,99 @@
 {
  "items": [
   {
+   "id": "a-efd8a37e1dc3",
+   "date": "2026-12-17",
+   "crops": [
+    "wheat"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "$333.33 per tonne",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOENuQXBOS2NvenhjbEpIVW80dWpuUEZkaVhyUW1tUXdvMXFXVENzUE1SemNqTmQ2bjNqSXRxQnltR2lFZUpOcGMtQVRmOGJnZjNVRmFvbHcxckNBbF9BUWpjUkZwVVJMUUcyWU1YYUVYRUlCcm9pTFM1OU81dThhUlFDT3BSMWEyRjNkU3p1R2JTMnE4bnJCd04wa3MwVjBIZ1QwM2VFTlJKYnc5bnJIQmNB?oc=5",
+   "source_name": "Profit by Pakistan Today",
+   "headline": "Pakistan caps Russian wheat import price at $333.33 per tonne - Profit by Pakistan Today",
+   "hi": {
+    "title": "पाकिस्तान ने रूसी गेहूं के आयात मूल्य को 333.33 डॉलर प्रति टन पर सीमित किया",
+    "what": "पाकिस्तान ने रूसी गेहूं के आयात मूल्य को 333.33 डॉलर प्रति टन पर सीमित किया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "भारतीय किसानों के लिए गेहूं का भाव गिरने की संभावना है क्योंकि पाकिस्तान ने आयात मूल्य को सीमित कर दिया है।"
+   },
+   "mr": {
+    "title": "पाकिस्तानने रशियन गव्हाची आयात किंमत ३३३.३३ डॉलर प्रति टनवर मर्यादित केली",
+    "what": "पाकिस्तानने रशियन गव्हाची आयात किंमत ३३३.३३ डॉलर प्रति टनवर मर्यादित केली आहे.",
+    "why": "बातमीत कारण नाही सांगितले",
+    "effect": "भारतीय शेतकऱ्यांसाठी गव्हाची किंमत कमी होण्याची शक्यता आहे कारण पाकिस्तानने आयात किंमत मर्यादित केली आहे."
+   },
+   "auto": true,
+   "addedAt": "2026-12-17T06:12:36.005Z"
+  },
+  {
+   "id": "a-f911fb712b17",
+   "date": "2026-12-17",
+   "crops": [
+    "wheat"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "high",
+   "qty": "500,000 tons",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUzgycGY3WS1mcDQxQXE3a1prWXBiVWhTNElMcTRoZGNGS0s3QjZQUE5TQjVmNGZ6WDItTFlWMWJDMmdQeGdLZW44bXo4STJqZGtVUWtOcHlLdHpuNEc5WGt6azV0by1SRTJYamtTOGJZWFA5c2NhNWowMVdGV0JCUHpWdHFVTG8tNnVWNGRUZjQwUdIBVkFVX3lxTE1UUUYyWHpxa1pack93eEFtNks4MHpqaFpvQk13RWpPdG5uZ2VxVTRZN0UtV0dVNXlHLWhXVlBMNVp0MkYtQ3dHaVhWc3h6Uk9IWjdJRVZn?oc=5",
+   "source_name": "Business Recorder",
+   "headline": "TCP issues tender to import 500,000 tons of wheat - Business Recorder",
+   "hi": {
+    "title": "TCP ने 500,000 टन गेहूं के आयात के लिए टेंडर जारी किया",
+    "what": "पाकिस्तान के ट्रेडिंग कॉर्पोरेशन (TCP) ने 500,000 टन गेहूं के आयात के लिए टेंडर जारी किया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "देश में गेहूं की अधिक आपूर्ति होने से इसकी कीमतें गिर सकती हैं"
+   },
+   "mr": {
+    "title": "टीसीपीने ५००,००० टन गव्हाच्या आयातीसाठी टेंडर जारी केला",
+    "what": "पाकिस्तानच्या ट्रेडिंग कॉर्पोरेशन (टीसीपी) ने ५००,००० टन गव्हाच्या आयातीसाठी टेंडर जारी केला आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "देशात गव्हाच्या अधिक पुरवठ्यामुळे त्याच्या किमती कमी होऊ शकतात"
+   },
+   "auto": true,
+   "addedAt": "2026-12-17T06:12:26.177Z"
+  },
+  {
+   "id": "a-5195b942cfea",
+   "date": "2026-12-17",
+   "crops": [
+    "cotton"
+   ],
+   "type": "policy",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOU3F5RGtCeEJ4bUtoaVBJY1BLNEpfZzVsZ2VWMXZWQ19ObF81OWJZdGR6emVGaGFhU2tPb0czb1lMcGhzeEtsSG5QRGhjZVF0OFNlYWVHLWYyS0czNWFHcWVOSFc4NWtiaHZLcVlzQ0dMOEJZT2NiS2NneUcxdTVac2F0TUtFZ2NkMUxVU2Y3S2VlYUVZUFR6RTlVSUg2MWwtdmpBa2VRdHB4REt4ck1YWlgxQi1ERlYtcVdSWnN5VjkxOXV0OUNoWDlWZU1UYXVqZzZmR0NXZWxMTGpaaXRwMUtwTlRlcDBMcTZ30gH4AUFVX3lxTE8tUEc0b0ktVTV2NUg5VlliZ2owUDFiVVUzLU55Uk1faU9aRUVpZ2xDUm1UTDhmR2hYMzM1SlpJdWdtbE9Cd045bkI0U3BpNUFWbXBSOW1JSVlnVVlyRGp5c1FGRXNlYmMycHYydTQ0N2daN1NReFF3c0xrSmlMQ1dQOVVHOEZMcVcydEdhVGFKT0x0LTZ4NXQ5dTY3S1hHQi1FV2dwb3haRENVbUhKQXR0R2RvdU52Nkt4Skl3Ym5jbi1wZ3YwZjdQY2pjMnhxU2laSEs5X2JHaWZ4dHBRdkNQN3dCOUpFNG1MdWl0S0FYdFY4VXlRVVNq?oc=5",
+   "source_name": "The New Indian Express",
+   "headline": "Tiruppur knitwear makers seek extension of cotton import duty exemption amid yarn price hike - The New Indian Express",
+   "hi": {
+    "title": "तिरुपुर के निटवियर निर्माता कपास आयात शुल्क छूट की अवधि बढ़ाने की मांग कर रहे हैं",
+    "what": "तिरुपुर के निटवियर निर्माता कपास आयात शुल्क छूट की अवधि बढ़ाने की मांग कर रहे हैं। यह मांग उन्होंने धागे की कीमतों में वृद्धि के बीच की है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "कपास आयात शुल्क छूट की अवधि बढ़ने से कपास की कीमतें कम हो सकती हैं, जिससे निटवियर निर्माताओं को फायदा हो सकता है।"
+   },
+   "mr": {
+    "title": "तिरुपूरच्या निटवेअर उत्पादकांनी कापूस आयात कर छूट वाढवण्याची मागणी केली आहे",
+    "what": "तिरुपूरच्या निटवेअर उत्पादकांनी कापूस आयात कर छूट वाढवण्याची मागणी केली आहे. ही मागणी त्यांनी धाग्याच्या किमती वाढल्यामुळे केली आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "कापूस आयात कर छूट वाढल्यास कापूसच्या किमती कमी होऊ शकतात, ज्यामुळे निटवेअर उत्पादकांना फायदा होऊ शकतो."
+   },
+   "auto": true,
+   "addedAt": "2026-12-17T06:12:17.031Z"
+  },
+  {
    "id": "a-7be2c0630f58",
    "date": "2026-12-16",
    "crops": [
@@ -282,6 +375,37 @@
    },
    "auto": true,
    "addedAt": "2026-12-16T08:44:00.764Z"
+  },
+  {
+   "id": "a-050024a88fe5",
+   "date": "2026-12-15",
+   "crops": [
+    "sugar"
+   ],
+   "type": "policy",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "9.77 Million Tonnes",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNVNPWkF3eTh0WkRtN3hFdWI0OE5hZGZZS24ySUR2WnhvQWIzT0syd0VhOXA1c0lMbGliRVlzV3dBZ3MwSktNQ19uS0JENTB5SlJoS1BLSDhWZl9aLXJHNmtUSElXVndqQVJfNGZDS0luTW1jYy14Q2NhTFhuVVBNc2FrTzJNVlJPNU5wdjRCVHpnUWNnbDVCRXl1eEp3OXdmelVxSGZLcTBUaE1NaHdPaTNuTnnSAboBQVVfeXFMUGt4RlZGS1FEX3FGcXZyYTJfWDlOa3ZXcGNyWXpXUnY1N0JaTUNEQzQza0c1X0tsMnRtN3JjXzlUN1pya2ZDaEZjYUVfcGtQcERkeS14VEpQcjFZeHk2NzdIUlppOFJnSlEzbG42Mjdnalk0aWNlRy1TZ3hUeGNNQ1Y4YVFrV3RCWl9YbF9IU2s4aHZ4S3lYcG5BY0VhM1kxSkp6STlrU2FZckxud0FkOFJyeTNfc1c2TFNB?oc=5",
+   "source_name": "CNBC TV18",
+   "headline": "India Sugar Production Rises 25 Percent to 9.77 Million Tonnes Till December 15 Says ISMA - CNBC TV18",
+   "hi": {
+    "title": "भारत में चीनी उत्पादन 25 प्रतिशत बढ़कर 15 दिसंबर तक 9.77 मिलियन टन हुआ",
+    "what": "भारत में चीनी उत्पादन 25 प्रतिशत बढ़कर 15 दिसंबर तक 9.77 मिलियन टन हुआ है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "चीनी का उत्पादन बढ़ने से इसकी कीमतें गिर सकती हैं क्योंकि बाजार में चीनी की अधिकता होगी।"
+   },
+   "mr": {
+    "title": "भारतातील साखर उत्पादन २५ टक्क्यांनी वाढून १५ डिसेंबरपर्यंत ९.७७ मिलियन टन झाले",
+    "what": "भारतातील साखर उत्पादन २५ टक्क्यांनी वाढून १५ डिसेंबरपर्यंत ९.७७ मिलियन टन झाले आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "साखर उत्पादन वाढल्यामुळे त्याच्या किमती कमी होऊ शकतात कारण बाजारात साखरचे प्रमाण वाढेल।"
+   },
+   "auto": true,
+   "addedAt": "2026-12-17T06:12:45.607Z"
   },
   {
    "id": "a-6fb7d417d38a",
@@ -598,6 +722,68 @@
    },
    "auto": true,
    "addedAt": "2026-12-15T14:12:47.563Z"
+  },
+  {
+   "id": "a-5affd1a93594",
+   "date": "2026-12-14",
+   "crops": [
+    "sugar"
+   ],
+   "type": "import",
+   "dir": "pos",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNmxzU3lEbFlPeHlJak50bVEweFNSd0RsMVF0d1NfUExrTUFndUQ4MFhwWHdtU29DVkx0b0pBczBfeC1aR2k2MnNxaF90bWFqVmd1TnFkRUNzQ3VVekZkTFRldG1xSzFRd29KZUtCVUlueGlqWURpX0pjT20tcTR2U1ZGM2VEdmpMRldQSTVYMU03MnV6cWtkZVhrWkpJM0tqdU84RklEYzBPajlTaURtbnhyZWI5N1BhcUtrX1hESm1BcVE?oc=5",
+   "source_name": "logos-pres.md",
+   "headline": "Sugar Prices Rise as India Eases Import Restrictions - logos-pres.md",
+   "hi": {
+    "title": "चीनी की कीमतें बढ़ीं: भारत ने आयात प्रतिबंधों में ढील दी",
+    "what": "भारत ने चीनी के आयात प्रतिबंधों में ढील दी है, जिससे चीनी की कीमतें बढ़ गई हैं।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "चीनी की कीमतें बढ़ने से किसानों को फायदा होगा क्योंकि देश में चीनी की कमी होगी और आयात कम होगी।"
+   },
+   "mr": {
+    "title": "साखरेच्या किमती वाढल्या : भारताने आयात निर्बंध शिथिल केले",
+    "what": "भारताने साखरेच्या आयात निर्बंध शिथिल केले आहेत, ज्यामुळे साखरेच्या किमती वाढल्या आहेत.",
+    "why": "बातमीत कारण नाही",
+    "effect": "साखरेच्या किमती वाढण्यामुळे शेतकऱ्यांना फायदा होईल कारण देशात साखरेची कमी होईल आणि आयात कमी होईल."
+   },
+   "auto": true,
+   "addedAt": "2026-12-17T06:13:03.909Z"
+  },
+  {
+   "id": "a-c20384351f20",
+   "date": "2026-12-14",
+   "crops": [
+    "sugar"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeXRZSlFyV0NubUZnWXRybm1QTzRlbGdDdzlyYUUtVWlyS1piZk9qbjZvWlg4ZWxjN1IxSVVmRjVfR09XbHBsb1MxZTFYR1lWYWE1LUpBX2w0dHB3YU9GSmlYMHZYMWdFVk5MaHpqenZfS05WOG11MFMtRWRVVTBBcnFqbExBXzNSZEVxNEh1aERSYVk?oc=5",
+   "source_name": "CMB News",
+   "headline": "Sugar Prices Mixed in Europe as India Imports Rise, 14 Dec 2026 - CMB News",
+   "hi": {
+    "title": "भारत में चीनी के आयात में वृद्धि से यूरोप में चीनी की कीमतें मिली-जुली",
+    "what": "भारत में चीनी के आयात में वृद्धि हुई है, जिससे यूरोप में चीनी की कीमतें मिली-जुली हो गई हैं।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "भारत में चीनी के आयात में वृद्धि से देश में चीनी की उपलब्धता बढ़ेगी, जिससे कीमतें गिर सकती हैं।"
+   },
+   "mr": {
+    "title": "भारतातील साखर आयात वाढल्याने युरोपमध्ये साखरच्या किमती मिश्र",
+    "what": "भारतातील साखर आयात वाढल्याने युरोपमध्ये साखरच्या किमती मिश्र झाल्या आहेत.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "भारतातील साखर आयात वाढल्याने देशातील साखरची उपलब्धता वाढेल, ज्यामुळे किमती खाली येऊ शकतात."
+   },
+   "auto": true,
+   "addedAt": "2026-12-17T06:12:55.043Z"
   },
   {
    "id": "a-ee52de99762b",
@@ -4488,193 +4674,6 @@
    },
    "auto": true,
    "addedAt": "2026-12-01T16:19:05.572Z"
-  },
-  {
-   "id": "a-b41df020ba94",
-   "date": "2026-12-01",
-   "crops": [
-    "soybean"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "record",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd050UVNUR2xsbC03dW9iTG9LOEg0WEg0UTNpVGNUdkEycEJVMm9DeGpwYXY1ODdqUHhLYmZlR2ZrNmxGNDR0b0NUU1RsaUtJd19QTzFIVGgwRU81TFVwOEt5YktYSWtIeWV0YUdhZmh5a09UZ2drUUVzcXVwb3NSazBVNjduLVpTdENjWXV0WTROUmdCcjZRTmpB?oc=5",
-   "source_name": "CMB News",
-   "headline": "Brazil’s Record Soybean Imports Reshape South American Trade Flows - CMB News",
-   "hi": {
-    "title": "ब्राज़ील के रिकॉर्ड सोयाबीन आयात से दक्षिण अमेरिकी व्यापार प्रवाह में बदलाव",
-    "what": "ब्राज़ील ने रिकॉर्ड सोयाबीन आयात की है, जिससे दक्षिण अमेरिकी व्यापार प्रवाह में बदलाव आया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "दुनिया में सोयाबीन की अधिक उपलब्धता के कारण भाव गिरने की संभावना है"
-   },
-   "mr": {
-    "title": "ब्राझिलच्या रेकॉर्ड सोयाबीन आयातमुळे दक्षिण अमेरिकेतील व्यापार प्रवाहात बदल",
-    "what": "ब्राझिलने रेकॉर्ड सोयाबीन आयात केली आहे, ज्यामुळे दक्षिण अमेरिकेतील व्यापार प्रवाहात बदल झाला आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "जगात सोयाबीनच्या अधिक उपलब्धतेमुळे भाव कमी होण्याची शक्यता आहे"
-   },
-   "auto": true,
-   "addedAt": "2026-12-01T16:18:46.506Z"
-  },
-  {
-   "id": "a-d133333f111d",
-   "date": "2026-12-01",
-   "crops": [
-    "soybean"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTVhyaXI1R2hpQWY2VWdYa2cxek0yUl9aWWRGOXBOWk05RnAzSEVJSlMwVk12WkNKSEpWNURxSVJsa2xwTEpnTHFRTDRGd0FOb0VxbjRhVWpSZTcyUmNHbEl2RHltdzBIME1vUHhsaUoyUi1NWGVaT0hoRlVuR2Z5SjlYQlRHSERFUTJkR20ycEdjNTRHdU1WNXBHM01yWUhpVU5kS1BUNXVjZHJ0ZTVNTWFJTHVydmM?oc=5",
-   "source_name": "УкрАгроКонсалт",
-   "headline": "Brazil increases soybean imports amid intensifying competition for raw materials - УкрАгроКонсалт",
-   "hi": {
-    "title": "ब्राजील ने कच्चे माल की बढ़ती प्रतिस्पर्धा के बीच सोयाबीन आयात बढ़ाई",
-    "what": "ब्राजील ने सोयाबीन आयात बढ़ाई है। यह कच्चे माल की बढ़ती प्रतिस्पर्धा के कारण है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "भारतीय सोयाबीन किसानों के लिए ब्राजील की सोयाबीन आयात बढ़ने से भाव गिरने का दबाव हो सकता है क्योंकि दुनिया में सोयाबीन की आपूर्ति बढ़ रही है।"
-   },
-   "mr": {
-    "title": "ब्राझीलने कच्च्या मालासाठी वाढत्या स्पर्धेमुळे सोयाबीन आयात वाढवली",
-    "what": "ब्राझीलने सोयाबीन आयात वाढवली आहे. हे कच्च्या मालासाठी वाढत्या स्पर्धेमुळे आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "ब्राझीलच्या सोयाबीन आयात वाढल्याने भारतीय सोयाबीन शेतकऱ्यांसाठी भाव खाली येण्याचा दबाव येऊ शकतो कारण जगभरात सोयाबीनचा पुरवठा वाढत आहे."
-   },
-   "auto": true,
-   "addedAt": "2026-12-01T16:18:37.527Z"
-  },
-  {
-   "id": "a-90ecbaaed2f5",
-   "date": "2026-12-01",
-   "crops": [
-    "oilseed",
-    "other"
-   ],
-   "type": "import",
-   "dir": "pos",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPS0VWWjduRndhZUFQaVJIQnBjVHhmNnNTMndfRHJ4UmdoM0xyUG5URGJvcnVQZllSWW1JQUF0UkY1V1pIU0xnQ2N3cVl2R2RIUzRmXzZLVjgtNkliUU5MVll1RkZKZ1o2dDZVUFV6UDI1bnRLYlNMZGoyMVpXSkhNOGtoejVTT0FGTjFsUldkRmstQnR3R3hOQ2FoQm81VFpPZ1BXSGFYX1F0X05VVzJhRWxNeGtYU1ExVjdsSjFXMi1tWUpRY2RrX3BfTjdYaGN3TnJqa213SnA0blRrQXJj?oc=5",
-   "source_name": "StudyCafe",
-   "headline": "CBIC Revises Tariff Values for Import of Silver, Gold, Edible Oils, Brass Scrap and Areca Nuts, Effective December 01 - StudyCafe",
-   "hi": {
-    "title": "सीबीआईसी ने चांदी, सोने, खाद्य तेल, पीतल कचरा और सुपारी के आयात के लिए टैरिफ मूल्य संशोधित किए",
-    "what": "सीबीआईसी ने चांदी, सोने, खाद्य तेल, पीतल कचरा और सुपारी के आयात के लिए टैरिफ मूल्य संशोधित किए हैं। यह बदलाव 1 दिसंबर से लागू होगा।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "खाद्य तेल के आयात पर टैरिफ मूल्य बढ़ने से तेल की कीमतें बढ़ सकती हैं, जिससे तेल उत्पादक किसानों को फायदा हो सकता है।"
-   },
-   "mr": {
-    "title": "सीबीआईसीने रोख, सोने, खाद्य तेल, पितळे स्क्रॅप आणि सुपारी आयात करण्यासाठी टॅरिफ मूल्ये सुधारली",
-    "what": "सीबीआईसीने रोख, सोने, खाद्य तेल, पितळे स्क्रॅप आणि सुपारी आयात करण्यासाठी टॅरिफ मूल्ये सुधारली आहेत. ही बदल १ डिसेंबर पासून लागू होतील.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "खाद्य तेल आयातवर टॅरिफ मूल्य वाढल्याने तेलाच्या किमती वाढू शकतात, ज्यामुळे तेल उत्पादक शेतकऱ्यांना फायदा होऊ शकतो."
-   },
-   "auto": true,
-   "addedAt": "2026-12-01T16:18:26.717Z"
-  },
-  {
-   "id": "a-f4856cdb6a87",
-   "date": "2026-11-30",
-   "crops": [
-    "sugar"
-   ],
-   "type": "policy",
-   "dir": "neu",
-   "when": "short",
-   "conf": "low",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM2FHRnNOWFJ0UXM4N0U5N2o2aFU1amd6UDRIaWFZVWJJbEJqOGJucTB0d1EtUmhYVHYtYnpjaTdCc2xISFBXZW4zaHhpcWJEOW01TjFwZi14a3hXQXc1SGN2M3ZQY0NLWkxNTWtzclJ6d3lxbUZDcWFFMmVqVTNTWWZNN25Ua3lVMmdpZg?oc=5",
-   "source_name": "ChiniMandi",
-   "headline": "State-wise monthly sugar quota for sale in December 2026 - ChiniMandi",
-   "hi": {
-    "title": "दिसंबर 2026 में बिक्री के लिए राज्य-वार मासिक चीनी कोटा",
-    "what": "दिसंबर 2026 में बिक्री के लिए राज्य-वार मासिक चीनी कोटा जारी किया गया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चीनी के दाम पर कोई खास असर नहीं पड़ेगा क्योंकि यह एक नियमित कोटा है।"
-   },
-   "mr": {
-    "title": "डिसेंबर 2026 साठी राज्यानुसार मासिक साखर कोटा",
-    "what": "डिसेंबर 2026 साठी राज्यानुसार मासिक साखर कोटा जाहीर करण्यात आला आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "साखरच्या भावावर काही विशेष परिणाम होणार नाही कारण ही एक नियमित कोटा आहे।"
-   },
-   "auto": true,
-   "addedAt": "2026-12-01T16:19:38.803Z"
-  },
-  {
-   "id": "a-b77b018944b1",
-   "date": "2026-11-30",
-   "crops": [
-    "sugar"
-   ],
-   "type": "policy",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "4000 quintals",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQjl6MjBDTWE4OFJfdzdFUVVvaFQtU0prVkZ5Ujd0SmtyX3diX080QXdqRUE5Q18wLXJJM1V5elFEaTN5Z1ZTd2gwUTRFTmE0ZVZweUwtWEhVS0VKTGk2VTZfUEtyUHhSM0ZPRlM0eGNVZGZfVFEyOVdWWWZmX09iQnc0WF93SWhKUXc?oc=5",
-   "source_name": "India Business Trade",
-   "headline": "Centre raises sugar stock limit to 4,000 quintals - India Business Trade",
-   "hi": {
-    "title": "केंद्र सरकार ने चीनी की स्टॉक सीमा 4000 क्विंटल तक बढ़ाई",
-    "what": "केंद्र सरकार ने चीनी की स्टॉक सीमा 4000 क्विंटल तक बढ़ा दी है। इसका मतलब है कि अब चीनी व्यापारी और उत्पादक 4000 क्विंटल चीनी का स्टॉक रख सकते हैं।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चीनी की स्टॉक सीमा बढ़ने से बाजार में चीनी की अधिक मात्रा आ जाएगी, जिससे चीनी के दाम गिर सकते हैं।"
-   },
-   "mr": {
-    "title": "केंद्र सरकारने साखळी मर्यादा ४,००० क्विंटलपर्यंत वाढवली",
-    "what": "केंद्र सरकारने साखळी मर्यादा ४,००० क्विंटलपर्यंत वाढवली आहे. याचा अर्थ असा की आता साखळी व्यापारी आणि उत्पादक ४,००० क्विंटल साखळी साठा ठेवू शकतात.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "साखळी साठा मर्यादा वाढल्याने बाजारात साखळीचे प्रमाण वाढेल, ज्यामुळे साखळीची किंमत कमी होऊ शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-11-30T19:33:09.993Z"
-  },
-  {
-   "id": "a-7f3f012cf54e",
-   "date": "2026-11-30",
-   "crops": [
-    "soybean"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTWdiOV92LTl4OVNCX2pNVHAwRWF0ZVVzalhfS0NBRGFGNFZMT3FTUTJaNy10WFF1VjJlMVZabkZhTUV1YXdJOGVZMUZJYUJQblBjdVpRd3B0MzFBLWE0ZHp0UGRnUmtqMTVVcWVyZXp5WnhqTWhHYjQzX1Y4RHBldEYtLTVVeFBMZFZZYVowNGdoc19sOUJ2TWNWcng1Q1k3eWNyeFRmeWZQR2wyWmR3?oc=5",
-   "source_name": "електронна зернова біржа України",
-   "headline": "Egypt increases soybean oil exports and displaces Ukraine in the EU market - електронна зернова біржа України",
-   "hi": {
-    "title": "मिस्र ने सोयाबीन तेल का निर्यात बढ़ाया और यूरोपीय संघ में यूक्रेन को पीछे छोड़ दिया",
-    "what": "मिस्र ने सोयाबीन तेल का निर्यात बढ़ाया है और यूरोपीय संघ में यूक्रेन को पीछे छोड़ दिया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "इसका भारतीय सोयाबीन किसानों पर नकारात्मक प्रभाव पड़ सकता है क्योंकि दुनिया में सोयाबीन तेल की अधिक आपूर्ति होने से इसकी कीमतें कम हो सकती हैं।"
-   },
-   "mr": {
-    "title": "मिस्रने सोयाबीन तेल निर्यात वाढवले आणि युरोपीयन संघात युक्रेनला मागे टाकले",
-    "what": "मिस्रने सोयाबीन तेल निर्यात वाढवले आहे आणि युरोपीयन संघात युक्रेनला मागे टाकले आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "याचा भारतीय सोयाबीन शेतकऱ्यांवर नकारात्मक परिणाम होऊ शकतो कारण जगात सोयाबीन तेलाचा पुरवठा वाढल्याने त्याच्या किमती कमी होऊ शकतात."
-   },
-   "auto": true,
-   "addedAt": "2026-11-30T19:32:34.358Z"
   }
  ],
  "seen": [
@@ -5157,8 +5156,16 @@
   "a-23fa7ddeae24",
   "a-3492ff86237d",
   "a-7be2c0630f58",
-  "a-6fb7d417d38a"
+  "a-6fb7d417d38a",
+  "a-9ad23ee98eb6",
+  "a-5195b942cfea",
+  "a-f911fb712b17",
+  "a-efd8a37e1dc3",
+  "a-050024a88fe5",
+  "a-c20384351f20",
+  "a-5affd1a93594",
+  "a-55134ea04146"
  ],
- "updated": "2026-12-16T21:17:08.484Z",
+ "updated": "2026-12-17T06:13:18.399Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
