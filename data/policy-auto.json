@@ -1,6 +1,37 @@
 {
  "items": [
   {
+   "id": "a-5297d0a3632d",
+   "date": "2026-12-17",
+   "crops": [
+    "rice"
+   ],
+   "type": "intl",
+   "dir": "pos",
+   "when": "short",
+   "conf": "medium",
+   "priority": "high",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xTjZuUjYxRGVTeUFiYU9zc1dmdkdXMlJrb0ZFZGsxSWRBYWNIMDRqeGZfZlVxX0tfcy1mbEJnT1N1eWNNd2RlZ1ZIdFJWQnZU?oc=5",
+   "source_name": "The Edge Malaysia",
+   "headline": "Indian rice export curb fears push prices to near two-year high; Thai rates jump - The Edge Malaysia",
+   "hi": {
+    "title": "भारतीय चावल निर्यात पर रोक की आशंका से कीमतें लगभग दो साल के उच्चतम स्तर पर",
+    "what": "भारतीय चावल निर्यात पर रोक की आशंका से विश्वभर में चावल की कीमतें लगभग दो साल के उच्चतम स्तर पर पहुंच गई हैं।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "चावल की कीमतें बढ़ सकती हैं क्योंकि निर्यात पर रोक से देश में चावल की उपलब्धता कम हो सकती है।"
+   },
+   "mr": {
+    "title": "भारतीय चावल निर्यातवर निर्बंधाची भीती मुळे किंमती जवळजवळ दोन वर्षांच्या उच्चतम स्तरावर",
+    "what": "भारतीय चावल निर्यातवर निर्बंधाची भीती मुळे जगभरातील चावलाच्या किंमती जवळजवळ दोन वर्षांच्या उच्चतम स्तरावर पोहोचल्या आहेत.",
+    "why": "बातमीत कारण नाही",
+    "effect": "चावलाच्या किंमती वाढू शकतात कारण निर्यातवर निर्बंधामुळे देशात चावलाची उपलब्धता कमी होऊ शकते."
+   },
+   "auto": true,
+   "addedAt": "2026-12-17T13:31:34.908Z"
+  },
+  {
    "id": "a-efd8a37e1dc3",
    "date": "2026-12-17",
    "crops": [
@@ -92,6 +123,68 @@
    },
    "auto": true,
    "addedAt": "2026-12-17T06:12:17.031Z"
+  },
+  {
+   "id": "a-3cd63ba555fb",
+   "date": "2026-12-16",
+   "crops": [
+    "rice"
+   ],
+   "type": "intl",
+   "dir": "pos",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14R0FCVnd1Z3VWdDdjM0pOWk8yb2hCZTVxZUVFdkdJR3JDR1MzZk5qMFdOMXpIS1VxeGNwVmh0ZU1TUDk2UlN6TVZibXE2T3QzOEI4cHBobngzQ1BCNl9zamNLaWFQSzBwdDAyVU83OElpWnVVVnc?oc=5",
+   "source_name": "Indian Rice Exporters Federation",
+   "headline": "Top Rice News: Price Surge, Record Exports And First Harvest - Indian Rice Exporters Federation",
+   "hi": {
+    "title": "चावल की कीमतों में तेजी, रिकॉर्ड निर्यात और पहली फसल",
+    "what": "चावल की कीमतें बढ़ रही हैं और रिकॉर्ड निर्यात हो रहा है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "चावल की कीमतें बढ़ने से किसानों को फायदा होगा क्योंकि देश में चावल की मांग बढ़ रही है और निर्यात भी बढ़ रहा है।"
+   },
+   "mr": {
+    "title": "तांदूळाच्या किमतीत वाढ, विक्रमी निर्यात आणि पहिली पीक",
+    "what": "तांदूळाच्या किमती वाढत आहेत आणि विक्रमी निर्यात होत आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "तांदूळाच्या किमती वाढल्याने शेतकऱ्यांना फायदा होईल कारण देशात तांदूळाची मागणी वाढत आहे आणि निर्यातही वाढत आहे."
+   },
+   "auto": true,
+   "addedAt": "2026-12-17T13:32:38.769Z"
+  },
+  {
+   "id": "a-cf13e993fa4f",
+   "date": "2026-12-16",
+   "crops": [
+    "rice"
+   ],
+   "type": "export",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "13 m tonnes",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOMkM5OE51ZFFFbjVlRG5MN0s2aGg4QlB2WEFRSS1aa2RsaWM0dC1sZnJmVXplOU9NY1FEdXJVajFndFJXZ2J3bmRtNlJ0NjJQRFJ6TnRoV2RnQ0VNQnVUS2ZhTDBKbkpaVEpzYzBvTjlNdHZmUUxIdWMxanR0di1UYzR1SUR2bmRyaUtVeUs3dkFjbXVlQkxucXNyaEtDdUd1TUNqRWlDS3VIZjhRREtpU09vZ1QtdlVlT3Nidk1jSXpaZFlhMXFoUV9ZS1BGUm5OVDc3N25VRjlLUGw1QzM5ZHY3VzZoOU1vTFI5Um4xbmxoWkdVbmRhb2xBZG1XZXJ1cHJfaQ?oc=5",
+   "source_name": "The Times of India",
+   "headline": "Interim trade deal: In a first, 13 m tonnes of Gobindobhog & Tulaipanji rice exported to US from Bengal - The Times of India",
+   "hi": {
+    "title": "अमेरिका को 13 मिलियन टन चावल का निर्यात",
+    "what": "पश्चिम बंगाल से अमेरिका को 13 मिलियन टन गोबिंदोभोग और तुलाईपानजी चावल का निर्यात किया गया है। यह पहली बार है जब इतनी बड़ी मात्रा में चावल का निर्यात किया गया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "चावल की कीमतें बढ़ सकती हैं क्योंकि देश से चावल का निर्यात हो रहा है जिससे देश में चावल की मात्रा कम हो सकती है"
+   },
+   "mr": {
+    "title": "अमेरिकेला १३ मिलियन टन तांदूळ निर्यात",
+    "what": "पश्चिम बंगालमधून अमेरिकेला १३ मिलियन टन गोबिंदोभोग आणि तुलाईपानजी तांदूळ निर्यात केला गेला आहे. ही पहिली वेळ आहे जेव्हा इतक्या मोठ्या प्रमाणात तांदूळ निर्यात केला गेला आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "तांदूळाच्या किमती वाढू शकतात कारण देशातून तांदूळ निर्यात होत आहे ज्यामुळे देशात तांदूळाची प्रमाण कमी होऊ शकते"
+   },
+   "auto": true,
+   "addedAt": "2026-12-17T13:32:23.558Z"
   },
   {
    "id": "a-7be2c0630f58",
@@ -375,6 +468,68 @@
    },
    "auto": true,
    "addedAt": "2026-12-16T08:44:00.764Z"
+  },
+  {
+   "id": "a-52b1d6437dfc",
+   "date": "2026-12-15",
+   "crops": [
+    "rice"
+   ],
+   "type": "export",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPeTN4ZWZJS3NtX1JpZlNTRTEwQnlOMk9ZMDhTdHBxUHE0ekxxSjM2MWY1cXF6d1BaZ3o3d3hLNmZMTmM5WEswUjk5S3Q1dkFpZ2FiUjI1NEdFUjhHMHNfbTJpc0dPd2pFSTk4cFdWUS1FMXVqZkhGZVYzeURTQWItUWU1ZU5DY0NRTFVNMHd0Z1g5YVFaWDBOTWxiN0NuX3ZrZHdGcnRrQ214MmN5X1pIS3Z3Mjl1RVhfQ3pqcm1VVVNraE1WeGs3dk9KWnpadFRVb3RFazVGMXh5RkJaSUZGTXoyOXE5Mk1kUWJJOGJMa25faVFvR0JOX2IyVERaNnBB0gGHAkFVX3lxTFBObkVrME5lM1QtTmxpZGUtTlloZUdUWEJFd0FkOWJPaVNpWnl0UVZMbDlhMXQ2b0tHa3ZYdTE0UG9paDB4bUR5UE96aXZmX1Y2SXQzeXRoVnhoV1lOVkUxQWh6NXJpX2lidEhESVBmTW5CVVdFVkhkc1M1OHI1aVd4NTBXY0ZYVG91VjdnUkJkWjVYSHVLdEFqWmdIRzBTV3ZCVUtvTkNVb3VMLVpydzRBOWlqbXg5STA1SURCalFpaTdVU1hTTjVEcldNZzl2bkJBa2RmMU1IOFc1S09HY3lJRFN5ME4yVjU5MWxycGt0bkp6dmlnc014ZFhUWWdRZVRnY1ZaTzBV?oc=5",
+   "source_name": "BusinessLine",
+   "headline": "IREF seeks hold on mandatory inspection norms for non-basmati rice exports - BusinessLine",
+   "hi": {
+    "title": "नॉन-बासमती चावल निर्यात के लिए अनिवार्य निरीक्षण मानदंडों पर रोक की मांग",
+    "what": "इंडियन राइस एक्सपोर्टर्स फेडरेशन (आईआरईएफ) ने नॉन-बासमती चावल निर्यात के लिए अनिवार्य निरीक्षण मानदंडों पर रोक की मांग की है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "निर्यात पर अनिवार्य निरीक्षण मानदंडों पर रोक होने से निर्यात बढ़ सकता है, जिससे चावल किसानों को बेहतर मूल्य मिल सकता है।"
+   },
+   "mr": {
+    "title": "नॉन-बासमती तांदूळ निर्यातसाठी अनिवार्य तपासणी मानकांवर आठवण",
+    "what": "भारतीय तांदूळ निर्यातदार संघटना (आयआरईएफ) ने नॉन-बासमती तांदूळ निर्यातसाठी अनिवार्य तपासणी मानकांवर आठवण केली आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "निर्यातवर अनिवार्य तपासणी मानकांवर आठवण झाल्यास निर्यात वाढू शकतो, ज्यामुळे तांदूळ शेतकऱ्यांना चांगले मूल्य मिळू शकते."
+   },
+   "auto": true,
+   "addedAt": "2026-12-17T13:32:01.919Z"
+  },
+  {
+   "id": "a-5f8e897f28de",
+   "date": "2026-12-15",
+   "crops": [
+    "rice"
+   ],
+   "type": "policy",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "high",
+   "qty": "30%",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPckJLLXZZZEhFZGc1X2MtckxzVGhMUVcwMG1OaVVqaWdHVV8wX3FSdjlJQk5YTmVUWnM0OEVQLURHNWhfV2ZISXMxem50QnJNbTJpOHJFU1FZS1VXQjYtXzg4QUktZWJXUWFwUlJiYnFKNkFYdmdtSmNGTmpsUHhqelNLcGlUMXpQTW9waDhncklfRkZ1TWFZ?oc=5",
+   "source_name": "Industry Odisha",
+   "headline": "India Eyes 30% Rice Export Duty as Domestic Prices Surge - Industry Odisha",
+   "hi": {
+    "title": "भारत 30% चावल निर्यात शुल्क पर विचार कर रहा है क्योंकि घरेलू कीमतें बढ़ रही हैं",
+    "what": "भारत चावल के निर्यात पर 30% शुल्क लगाने पर विचार कर रहा है। घरेलू कीमतें बढ़ रही हैं।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "चावल के निर्यात पर शुल्क लगने से देश में चावल की कीमतें कम हो सकती हैं क्योंकि निर्यात कम होगा और घरेलू बाजार में चावल की अधिक मात्रा उपलब्ध होगी।"
+   },
+   "mr": {
+    "title": "भारतात ३०% तांदूळ निर्यात कर आकारणी करण्याचा विचार केला जात आहे कारण देशांतर्गत किंमती वाढत आहेत",
+    "what": "भारत तांदूळ निर्यातीवर ३०% कर आकारणी करण्याचा विचार करीत आहे. देशांतर्गत किंमती वाढत आहेत.",
+    "why": "बातमीत कारण नाही",
+    "effect": "तांदूळ निर्यातीवर कर आकारणी केल्याने देशात तांदूळच्या किंमती कमी होऊ शकतात कारण निर्यात कमी होईल आणि देशांतर्गत बाजारपेठेत तांदूळचे प्रमाण वाढेल।"
+   },
+   "auto": true,
+   "addedAt": "2026-12-17T13:31:49.708Z"
   },
   {
    "id": "a-050024a88fe5",
@@ -722,6 +877,37 @@
    },
    "auto": true,
    "addedAt": "2026-12-15T14:12:47.563Z"
+  },
+  {
+   "id": "a-2c4b9fcd709d",
+   "date": "2026-12-14",
+   "crops": [
+    "sugar"
+   ],
+   "type": "import",
+   "dir": "pos",
+   "when": "short",
+   "conf": "medium",
+   "priority": "high",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ2l1SWNyTkVna2piU0lFS3BYQ2lNOUd6cF83d3htLUNQR1pqQ1RJS1hpQ0pQOXFqWE9TNm1YU2JSUENFN0ZjcTUwcDJ3dHFXd2x2X19jbVN1RWpaRnJkdE92MWxhNHJrNk1nRmpPWEdwc3lIcjMtVVR3bDVJcklmNHlGZGhCOUl5bVdxUE5sRUdzTk01aFFyN0xyUVBWb2g5Snlj?oc=5",
+   "source_name": "Barchart.com",
+   "headline": "Sugar Prices Rally as India Drops Raw Sugar Import Quotas - Barchart.com",
+   "hi": {
+    "title": "चीनी की कीमतें बढ़ी: भारत ने कच्ची चीनी आयात कोटा हटाया",
+    "what": "भारत ने कच्ची चीनी आयात कोटा हटा दिया है, जिससे चीनी की कीमतें बढ़ गई हैं।",
+    "why": "कच्ची चीनी आयात कोटा हटाने से देश में चीनी की कमी हो सकती है, जिससे कीमतें बढ़ जाती हैं।",
+    "effect": "चीनी की कीमतें बढ़ेंगी क्योंकि आयात कोटा हटाने से देश में चीनी की कमी हो सकती है।"
+   },
+   "mr": {
+    "title": "साखरेच्या किमती वाढल्या : भारताने कच्ची साखर आयात कोटा काढून टाकला",
+    "what": "भारताने कच्ची साखर आयात कोटा काढून टाकला आहे, ज्यामुळे साखरेच्या किमती वाढल्या आहेत.",
+    "why": "कच्ची साखर आयात कोटा काढून टाकल्याने देशात साखरेची कमी होऊ शकते, ज्यामुळे किमती वाढतात.",
+    "effect": "साखरेच्या किमती वाढतील कारण आयात कोटा काढून टाकल्याने देशात साखरेची कमी होऊ शकते."
+   },
+   "auto": true,
+   "addedAt": "2026-12-17T13:31:23.550Z"
   },
   {
    "id": "a-5affd1a93594",
@@ -4488,192 +4674,6 @@
    },
    "auto": true,
    "addedAt": "2026-12-03T19:44:37.354Z"
-  },
-  {
-   "id": "a-3d43a577bac9",
-   "date": "2026-12-02",
-   "crops": [
-    "rice"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "109%",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTnJYeHhCbVlRanJJc1hNWTRyZzNVeGJrOUxWTVRXNGIycXdnTTk5SjhoeUlkekJYeTJ6c3dxeXZKQm5TZlZzX3VJUVVhb1U0OW9pOVBjLTY2dmlqdlpoREVmd2JmSEpzQUItNjc0SUc3c3NTTU0zVjlaTFRDcEdPTzdKMXpRVEoyZWZvU1N4c1VZU05qeGdpdFRZOV9hTG9CUGhiOUxTbw?oc=5",
-   "source_name": "Spherical Insights",
-   "headline": "Thailand Expands Rice Export Markets as ASEAN Shipments Surge 109% - Spherical Insights",
-   "hi": {
-    "title": "थाईलैंड ने चावल निर्यात बाजारों का विस्तार किया क्योंकि एएसईएएन की खेप 109% बढ़ी",
-    "what": "थाईलैंड ने चावल निर्यात बाजारों का विस्तार किया है। एएसईएएन देशों में चावल की खेप 109% बढ़ी है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "भारतीय किसानों के लिए चावल का भाव गिरने का दबाव हो सकता है क्योंकि दुनिया में चावल की आपूर्ति बढ़ रही है।"
-   },
-   "mr": {
-    "title": "थायलंडने तांदूळ निर्यात बाजारपेठा विस्तारित केल्या जसे एएसईएएन शिपमेंट १०९% वाढले",
-    "what": "थायलंडने तांदूळ निर्यात बाजारपेठा विस्तारित केल्या आहेत. एएसईएएन देशांमध्ये तांदूळ शिपमेंट १०९% वाढले आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "भारतीय शेतकऱ्यांसाठी तांदूळची किंमत कमी होण्याचा दबाव असू शकतो कारण जगात तांदूळची पुरवठा वाढत आहे."
-   },
-   "auto": true,
-   "addedAt": "2026-12-02T15:14:07.512Z"
-  },
-  {
-   "id": "a-9e0ef63fbf8a",
-   "date": "2026-12-02",
-   "crops": [
-    "wheat"
-   ],
-   "type": "policy",
-   "dir": "neu",
-   "when": "short",
-   "conf": "low",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYmdMT180UGpnS2lpQmtRWUhydGZiM1Jxa3MzeVk3ZWJrTHpxZHBIaVZVbFpaTVJKSmtCNXVSWWJCd0xadmxOVF9UMzVicGI2LVdCb2RRdzlLZVotQlp4dmF1WkxHMG5lX1pLaWhJT2liOXMxN3E4QkVYcFF6cDFxVElRNENlMXlvdXBsQmRJN2lZcVFIb2lHdmZTekFKTXVF?oc=5",
-   "source_name": "UrduPoint",
-   "headline": "KP Food Department orders review of Pankot mill’s wheat quota records - UrduPoint",
-   "hi": {
-    "title": "KP खाद्य विभाग ने पंकोट मिल के गेहूं कोटा रिकॉर्ड की समीक्षा का आदेश दिया",
-    "what": "पाकिस्तान के खाद्य विभाग ने पंकोट मिल के गेहूं कोटा रिकॉर्ड की समीक्षा का आदेश दिया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "इस फैसले का गेहूं के दाम पर अभी कोई स्पष्ट असर नहीं होगा क्योंकि यह समीक्षा का मामला है।"
-   },
-   "mr": {
-    "title": "के.पी. अन्न विभागाने पंकोट मिलच्या गव्हाच्या कोटा रेकॉर्डची पुनरावृत्ती करण्याचे आदेश दिले",
-    "what": "पाकिस्तानच्या अन्न विभागाने पंकोट मिलच्या गव्हाच्या कोटा रेकॉर्डची पुनरावृत्ती करण्याचे आदेश दिले आहेत.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "या निर्णयाचा गव्हाच्या भावावर आता कोणताही स्पष्ट परिणाम होणार नाही कारण ही पुनरावृत्ती आहे."
-   },
-   "auto": true,
-   "addedAt": "2026-12-02T15:13:15.131Z"
-  },
-  {
-   "id": "a-42af9bc51883",
-   "date": "2026-12-02",
-   "crops": [
-    "wheat"
-   ],
-   "type": "policy",
-   "dir": "pos",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9Dd2ZnOXBHdGFxdi0zQXpVRmNBRS1LZS1nYS1jSTBQTTQtbzZzcHR6eXpTUEx3Y3paNGtMemM0TEJ4U2FFT2pNdQ?oc=5",
-   "source_name": "Dawn",
-   "headline": "PTI assails wheat import U-turn as govt defends policy - Dawn",
-   "hi": {
-    "title": "पाकिस्तान में गेहूं आयात पर नीति बदलने का सरकार का फैसला",
-    "what": "पाकिस्तान सरकार ने गेहूं आयात पर अपनी नीति बदली है, जिसका विपक्षी दल पीटीआई ने विरोध किया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "गेहूं आयात बढ़ने से देश में गेहूं की कीमतें गिर सकती हैं, जो किसानों के लिए नकारात्मक हो सकता है।"
-   },
-   "mr": {
-    "title": "पाकिस्तानात गव्हाच्या आयातवर धोरण बदलण्याचा सरकारचा निर्णय",
-    "what": "पाकिस्तान सरकारने गव्हाच्या आयातवर धोरण बदलले आहे, याचा विरोधी पक्ष पीटीआईने विरोध केला आहे.",
-    "why": "बातमीत कारण नाही सांगितले",
-    "effect": "गव्हाची आयात वाढल्याने देशात गव्हाच्या किमती कमी होऊ शकतात, जे शेतकऱ्यांसाठी नकारात्मक असू शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-12-02T15:12:53.792Z"
-  },
-  {
-   "id": "a-99689d4320e0",
-   "date": "2026-12-01",
-   "crops": [
-    "wheat"
-   ],
-   "type": "policy",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "high",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Kam5JZnBiWGlsdERzNlZ6VlZkZnAxRG5ZMWdlVlJPOFczSVZEamR5TnhPcHpkOWM1ZEIxd2lNZkJuSWU1STBpcEVFWUdLbE810gFWQVVfeXFMUHBnZjJua211dzVDZjlwMnJVRktyZ0xCTE5ZYmFYQl9fTDdrdHozZHJ6bDBsX1d1MXR1Uk14M3pfNG0zU19EdEhGdlhVaV9pQkJNalU1NGc?oc=5",
-   "source_name": "Business Recorder",
-   "headline": "PTI assails govt over move to raise wheat import ceiling - Business Recorder",
-   "hi": {
-    "title": "सरकार के गेहूं आयात सीमा बढ़ाने के फैसले पर पीटीआई ने हमला किया",
-    "what": "पाकिस्तान तहरीक-ए-इंसाफ (पीटीआई) ने सरकार के गेहूं आयात सीमा बढ़ाने के फैसले पर हमला किया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "गेहूं की आयात सीमा बढ़ने से देश में गेहूं की अधिकता हो सकती है, जिससे गेहूं के दाम गिर सकते हैं।"
-   },
-   "mr": {
-    "title": "सरकारच्या गव्हाची आयात मर्यादा वाढवण्याच्या निर्णयावर पीटीआयने टीका केली",
-    "what": "पाकिस्तान तहरीक-ए-इंसाफ (पीटीआय) ने सरकारच्या गव्हाची आयात मर्यादा वाढवण्याच्या निर्णयावर टीका केली आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "गव्हाची आयात मर्यादा वाढल्याने देशात गव्हाचे प्रमाण वाढू शकते, ज्यामुळे गव्हाच्या भावात घट होऊ शकते।"
-   },
-   "auto": true,
-   "addedAt": "2026-12-02T15:13:04.843Z"
-  },
-  {
-   "id": "a-ab862a594ec1",
-   "date": "2026-12-01",
-   "crops": [
-    "wheat"
-   ],
-   "type": "policy",
-   "dir": "pos",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdlM5WGl0OVZJM1ZhdjlkX3doT0hSMFJrdzZicTRhbkxqbjZKM2pFTW1nUlRmRktiRWNGVVNzOHZ3bWk2QWNWWC1HYmFFQXlqeFdhM3o2TWt4Ukplamk3blRtSFVzdUxGeWdKSldpelRRcVpkTW5QT0lHTllyVnpvMzVNUkZycU1oMHJVSUQyS3N0aWhESVV5bDJTdGFSWTjSAVZBVV95cUxQSFN5bGtub2hPQlBObXVQSTNIcmRhX3lfcGRFT0p6aTV1eFY0ZTJMVkU2SXZlcm1pejh3azFpMVFFTDZhVEtIUElmdjd1R21mdkJoTS1xZw?oc=5",
-   "source_name": "Business Recorder",
-   "headline": "Flour millers blame import delays for soaring wheat prices - Business Recorder",
-   "hi": {
-    "title": "आटा मिल मालिकों का आरोप: गेहूं की कीमतें बढ़ रही हैं क्योंकि आयात में देरी हो रही है",
-    "what": "आटा मिल मालिकों ने गेहूं की कीमतों में वृद्धि के लिए आयात में देरी को जिम्मेदार ठहराया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "गेहूं की कीमतें बढ़ सकती हैं क्योंकि आयात में देरी से देश में गेहूं की कमी हो सकती है"
-   },
-   "mr": {
-    "title": "गव्हाच्या आयातीतील विलंबामुळे किंमती वाढत आहेत, असा गव्हाच्या गिरणी मालकांचा आरोप",
-    "what": "गव्हाच्या गिरणी मालकांनी गव्हाच्या किंमतीतील वाढीसाठी आयातीतील विलंबाला जबाबदार धरले आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "गव्हाच्या किंमती वाढू शकतात कारण आयातीतील विलंबामुळे देशात गव्हाची कमी होऊ शकते"
-   },
-   "auto": true,
-   "addedAt": "2026-12-01T16:19:24.946Z"
-  },
-  {
-   "id": "a-be8636962dd4",
-   "date": "2026-12-01",
-   "crops": [
-    "cotton"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "9.6%",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQREFOWmhwRmRwbnNGMTlaM1ZYTXJWSE5qZDIzZ3pKQ0xlVjA0amVLVnpLcXk3WFRNMy1kRTdVeUtPTEZLbWgwSzE2a0NEMkZvY213XzRDNWFmNWgyNWhDVWJKN08xX09OZ01aTE1tRUZTdU45TUtHNFpyMFZlekRwbk5TNXhXSGUyRjd1c2pnWTRGbWpfMHRIOHcxZWdiZ1c2WWsyOVpoNGNxOUYxbnFUaUw0QXI1ZmEtSXlYS0dhNEdwN0lUc2R0d3h5WlVYWmc?oc=5",
-   "source_name": "Fibre2Fashion",
-   "headline": "Bangladesh's cotton import payments fall 9.6% in FY25-26 - Fibre2Fashion",
-   "hi": {
-    "title": "बांग्लादेश में कपास आयात भुगतान में 9.6% की गिरावट",
-    "what": "बांग्लादेश में कपास आयात भुगतान में 9.6% की गिरावट हुई है। यह गिरावट वित्त वर्ष 25-26 में हुई है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "कपास की कीमतें गिर सकती हैं क्योंकि बांग्लादेश में आयात भुगतान में कमी से दुनिया भर में कपास की मांग कम हो सकती है।"
-   },
-   "mr": {
-    "title": "बांग्लादेशमध्ये कापूस आयात भुगतानात ९.६% ची घट",
-    "what": "बांग्लादेशमध्ये कापूस आयात भुगतानात ९.६% ची घट झाली आहे. ही घट वित्त वर्ष २५-२६ मध्ये झाली आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "कापूसच्या किमती कमी होऊ शकतात कारण बांग्लादेशमध्ये आयात भुगतानातील घटामुळे जगभरातील कापूसची मागणी कमी होऊ शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-12-01T16:19:05.572Z"
   }
  ],
  "seen": [
@@ -5164,8 +5164,16 @@
   "a-050024a88fe5",
   "a-c20384351f20",
   "a-5affd1a93594",
-  "a-55134ea04146"
+  "a-55134ea04146",
+  "a-dea4f017b7d3",
+  "a-2c4b9fcd709d",
+  "a-5297d0a3632d",
+  "a-5f8e897f28de",
+  "a-52b1d6437dfc",
+  "a-dfbf8b4cb1c9",
+  "a-cf13e993fa4f",
+  "a-3cd63ba555fb"
  ],
- "updated": "2026-12-17T06:13:18.399Z",
+ "updated": "2026-12-17T13:32:42.777Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
