@@ -1,6 +1,224 @@
 {
  "items": [
   {
+   "id": "a-8c83dbaf36b4",
+   "date": "2026-12-18",
+   "crops": [
+    "rice"
+   ],
+   "type": "export",
+   "dir": "pos",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSzdyN2hoNm84Z2ZVN1pjZGRzZVpuc1Fjb01ZYmdkaGo2VGZKenZSS0FRc2l0cDVMTEZKOE1MckhoYjBPVk1OMlZIWVlINE4tVFBpczF1eTVLUW5pUHZ6ZndtdnEyMjV0ckhrdmZoOElNNXhoRHRmVjFlbEtqTGI1TEVYZTYzV25QYTRsSWl1Nl9nYTB2Y0tYNkRySHUyRHhIWFFsNkR6UjVmazRF?oc=5",
+   "source_name": "УкрАгроКонсалт",
+   "headline": "Indian rice prices rise amid concerns over potential export restrictions - УкрАгроКонсалт",
+   "hi": {
+    "title": "भारतीय चावल की कीमतें बढ़ीं",
+    "what": "भारतीय चावल की कीमतें बढ़ गई हैं क्योंकि निर्यात प्रतिबंधों की संभावना को लेकर चिंताएं हैं",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "चावल की कीमतें बढ़ेंगी क्योंकि निर्यात प्रतिबंधों से देश में चावल की मात्रा कम हो सकती है"
+   },
+   "mr": {
+    "title": "भारतीय तांदूळाच्या किमती वाढल्या",
+    "what": "भारतीय तांदूळाच्या किमती वाढल्या आहेत कारण निर्यात निर्बंधांची शक्यता योगे चिंता वाटत आहे",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "तांदूळाच्या किमती वाढतील कारण निर्यात निर्बंधांमुळे देशात तांदूळाच्या प्रमाणात कमी येईल"
+   },
+   "auto": true,
+   "addedAt": "2026-12-18T13:04:54.886Z"
+  },
+  {
+   "id": "a-e414cba7ab50",
+   "date": "2026-12-18",
+   "crops": [
+    "rice"
+   ],
+   "type": "export",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPa1ZyQjVld0ZUZ25OVlVvQk1TOVdDUVgyeENQb2ctVlI0NkRBT0tmNzZ0VU5pVGlkMFJlWmxTLU5CZkpVcWw1VEN5VWlRdmZnLXdVV3Q1dllEX3A1MW5IbnNLLXJ4R1BHdkRqYjNubk9SVjZOUTBwd3hpVUtvZEoyOGk2R0ZUenc5OGtLNTRUXzlIRElxa3BhQTFPWlpLa25ESEpyTUJ3aHF0YlNzX3Z6dEJyVXYwaC1KOVFTU3BHeHdDeW5RNFJHMjE1bFo5RlJQaXRMUndDRFlJUQ?oc=5",
+   "source_name": "AgroSpectrum India",
+   "headline": "West Bengal flags off first-ever export GI-tagged Tulaipanji rice and Gobindabhog rice to USA - AgroSpectrum India",
+   "hi": {
+    "title": "पश्चिम बंगाल से पहली बार जीआई-टैग्ड तुलाईपानजी चावल और गोबिंदभोग चावल का अमेरिका को निर्यात",
+    "what": "पश्चिम बंगाल से जीआई-टैग्ड तुलाईपानजी चावल और गोबिंदभोग चावल का अमेरिका को निर्यात किया गया है। यह पहली बार है जब इन चावलों का निर्यात किया जा रहा है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "निर्यात बढ़ने से किसानों को बेहतर मूल्य मिल सकता है क्योंकि देश में चावल की मांग कम होगी और निर्यात से आय बढ़ेगी।"
+   },
+   "mr": {
+    "title": "पश्चिम बंगालमधून प्रथमच जीआय टॅग केलेल्या तुलाईपानजी तांदूळ आणि गोबिंदभोग तांदूळचा अमेरिकेला निर्यात",
+    "what": "पश्चिम बंगालमधून जीआय टॅग केलेल्या तुलाईपानजी तांदूळ आणि गोबिंदभोग तांदूळचा अमेरिकेला निर्यात केला जात आहे. ही पहिल्यांदा आहे जेव्हा या तांदूळचा निर्यात केला जात आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "निर्यात वाढल्याने शेतकऱ्यांना चांगले मूल्य मिळू शकते कारण देशात तांदूळची मागणी कमी होईल आणि निर्यातीतून उत्पन्न वाढेल."
+   },
+   "auto": true,
+   "addedAt": "2026-12-18T13:04:44.596Z"
+  },
+  {
+   "id": "a-fb361d0e2dd8",
+   "date": "2026-12-18",
+   "crops": [
+    "other",
+    "rice"
+   ],
+   "type": "policy",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdWV1UVZxMEFWcFRSZG0taDZGMk5lS05vU1VJNGJVdzVEWnU3VW9Vc0czbkp0MloyTngtZmUzR0xtM0pmWHVWTm9Jc2FwS3lYVXptUVozNEdyTzVfcnRVaXpqUnQ3TjVpdnBKNWl2UlBGVlRPb3lqRzR6MGxhVXQyY2ZoTmhEelQtYTZUTVgyeUV6Wi0zcXpYM21zRlQ1QU9uVF8tR2x6ZnhiRmpsTy0weWI2bFVwbEc4VkVlMHZuc1dubVVwNGJKTDlDeUEzbExpY2fSAdgBQVVfeXFMUFpsanFXWTFTbWF5ODJyeXlaRFlsY2kxVGpMbERaZHJlWGZfWnZzWS13bmdIM2VfVkI4T1RGbEpSa1l6d2dCY0ZhZFhnSHU4WHFaRzFFWGFnQUt6VkJLUi1nVmVHNGNTYlphelVwQjJJNkkxUTctT0VIXzdXZl9SWXIwaUsyYWZGNU10NkRGYWJQMjh5SEVNUTZNQl9mLVJQWUVRYzB4ZGFaTkRLVDltNk1yemtua3A1STRFZmVQVHRBdnB4Y21oQVl1eW84cG9UeW1jNXAxRmdx?oc=5",
+   "source_name": "BusinessLine",
+   "headline": "India's ethanol makers urge duty-free corn imports and rice export curbs - BusinessLine",
+   "hi": {
+    "title": "भारत के इथेनॉल निर्माता कर-मुक्त मक्का आयात और चावल निर्यात पर प्रतिबंध की मांग कर रहे हैं",
+    "what": "भारत के इथेनॉल निर्माता कर-मुक्त मक्का आयात और चावल निर्यात पर प्रतिबंध की मांग कर रहे हैं।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "इसका मक्का किसानों के लिए सकारात्मक प्रभाव पड़ सकता है क्योंकि आयात पर प्रतिबंध होने से देश में मक्का की मांग बढ़ सकती है और चावल निर्यात पर प्रतिबंध से चावल की कीमतें बढ़ सकती हैं।"
+   },
+   "mr": {
+    "title": "भारतातील इथेनॉल उत्पादक करमुक्त मका आयात आणि तांदूळ निर्यातवर निर्बंधांची मागणी करत आहेत",
+    "what": "भारतातील इथेनॉल उत्पादक करमुक्त मका आयात आणि तांदूळ निर्यातवर निर्बंधांची मागणी करत आहेत.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "याचा मका शेतकऱ्यांसाठी सकारात्मक परिणाम होऊ शकतो कारण आयातवर निर्बंध असल्याने देशात मक्याची मागणी वाढू शकते आणि तांदूळ निर्यातवर निर्बंधामुळे तांदूळच्या किमती वाढू शकतात।"
+   },
+   "auto": true,
+   "addedAt": "2026-12-18T13:04:20.897Z"
+  },
+  {
+   "id": "a-751e01539b16",
+   "date": "2026-12-18",
+   "crops": [
+    "sugar"
+   ],
+   "type": "export",
+   "dir": "pos",
+   "when": "short",
+   "conf": "medium",
+   "priority": "high",
+   "qty": "924,000 tonnes",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeE1Ka25hQXVfQTlTRjNVaThjc1BZejlmRFhtWXNpMWpmM0VTTkUzOXRYeTNubEdlRXRJNGFKa2xsbS1VcXBaY0ZzMXppZlRPUjBOdmZxUFZfOE9fYnc1T1RONDM0UmdHeTZlRlpWUTNIdzZUVmRlNjlUN3ExUFNGZmswMkZWS2Fid3gzMEtMVzBnUGpzSzZFQ0w0QlIyM3ExMEIyYnVNS1FBSnZIMVk0NG5kSDdVV3lsTUlXTlBsdUVxdl9lR0E4NDcyRkx2Z2s?oc=5",
+   "source_name": "Profit by Pakistan Today",
+   "headline": "Sugar millers set to receive Rs23.5 billion as govt raises export quota to 924,000 tonnes - Profit by Pakistan Today",
+   "hi": {
+    "title": "पाकिस्तान सरकार ने चीनी निर्यात कोटा बढ़ाया",
+    "what": "पाकिस्तान सरकार ने चीनी निर्यात कोटा 924,000 टन तक बढ़ा दिया है, जिससे चीनी मिल मालिकों को 23.5 अरब रुपये मिलेंगे।",
+    "why": "सरकार ने निर्यात कोटा बढ़ाया है",
+    "effect": "चीनी का निर्यात बढ़ने से किसानों को बेहतर मूल्य मिलेगा क्योंकि देश में चीनी की मांग कम होगी और निर्यात से अधिक आय होगी"
+   },
+   "mr": {
+    "title": "पाकिस्तान सरकारने साखर निर्यात कोटा वाढवला",
+    "what": "पाकिस्तान सरकारने साखर निर्यात कोटा ९२४,००० टनपर वाढवला आहे, ज्यामुळे साखर मिल मालकांना २३.५ अब्ज रुपये मिळतील.",
+    "why": "सरकारने निर्यात कोटा वाढवला आहे",
+    "effect": "साखरचा निर्यात वाढल्याने शेतकऱ्यांना चांगला भाव मिळेल कारण देशात साखरची मागणी कमी होईल आणि निर्यातीतून अधिक उत्पन्न होईल"
+   },
+   "auto": true,
+   "addedAt": "2026-12-18T13:04:09.549Z"
+  },
+  {
+   "id": "a-ed70a4d0b1e4",
+   "date": "2026-12-18",
+   "crops": [
+    "sugar"
+   ],
+   "type": "policy",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPS3F2SEVLYUJKdFJ2MGZadjF6NGlUdW5xVTFmODFfNzd4ZmVMMFJmZ0RTbTZNYzNfdW1kQUhxdlZMbkZqeHhWY2U5LUZPcHlRYVdseWl0N2hwOExieXRmSVRMMzZnY0s1SW9PclFJNy1sTThOaF9fMVhDM3VCRzVtMG9uRlFINUg0VFRwRkhjaHQ2RmdUTHJjN1A1em5qQmF6QmFYSTFGSGdtUG9UMEZuT3RQQUFLQlo4Y2YwSENvWVdWZ2JMelFRNnYyaVdtN0FuLWVOdmF5c9IB3gFBVV95cUxNdE9rdjJJcXVnWnFEX0d0VXM1ZEZjSnEtUE80Sk84cU9xX2RuYUpKWll0YjFPMEx4RDBlZUs1YXpqMlJKN1JMX2pLbDdXS1F3ei1XcFdMalh2YTdiWXpPc2lDeUZMNXE0bXgtLWtaaXVCZTJnZ28yYXZCamtVa0VWN1Z3eC1oV19pMHRhWktKRmIwWVNhMjhBc2J4eS1NUlpGS3ZJVWZZcVNncnB1aUtOektUT01lNm1fVWFrcExJQjFlclB5TGpfRjhIdzRCYmpiVWtYSzc3elFfU2MwNmc?oc=5",
+   "source_name": "The Financial Express",
+   "headline": "Sugar imports unlikely to soften prices as output shortfall keeps market on edge - The Financial Express",
+   "hi": {
+    "title": "चीनी की कीमतें नहीं गिरेंगी",
+    "what": "चीनी का उत्पादन कम होने से बाजार में चीनी की कीमतें नहीं गिरेंगी",
+    "why": "चीनी का उत्पादन कम होने से",
+    "effect": "चीनी की कीमतें नहीं गिरेंगी क्योंकि देश में चीनी की कमी है"
+   },
+   "mr": {
+    "title": "साखरेच्या आयातीमुळे किंमती कमी होणार नाहीत",
+    "what": "साखरेचे उत्पादन कमी असल्याने बाजारात साखरेच्या किंमती कमी होणार नाहीत",
+    "why": "साखरेचे उत्पादन कमी असल्याने",
+    "effect": "साखरेच्या किंमती कमी होणार नाहीत कारण देशात साखरेची कमी आहे"
+   },
+   "auto": true,
+   "addedAt": "2026-12-18T13:03:58.378Z"
+  },
+  {
+   "id": "a-6ffce464d8a0",
+   "date": "2026-12-18",
+   "crops": [
+    "wheat"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "high",
+   "qty": "2.5 million tonnes",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNWtzUDhBUy14Z0hZOUdqRVI5RHFRNWN1bVB6aF9uYy1lTGZ5TjhsRlUyNXdRalRrcXFhWjR1Wjk0UnVXMC1JSlN5SFlkenNodU1BakZBM1Q1cU5wUkp0TXljV3V2MVdzNm01NUJJQnd6RjlCbnpVdnV0SC0zakI0V3BLbzhIRmRtcFd4Sk8xWS0yYTltYXZhUzBraw?oc=5",
+   "source_name": "UrduPoint",
+   "headline": "Pakistan Raises Wheat Import Ceiling to 2.5 Million Tonnes as Prices Come Under Watch - UrduPoint",
+   "hi": {
+    "title": "पाकिस्तान ने 2.5 मिलियन टन तक गेहूं आयात सीमा बढ़ाई",
+    "what": "पाकिस्तान ने गेहूं आयात सीमा 2.5 मिलियन टन तक बढ़ा दी है। यह फैसला कीमतों पर नजर रखने के बीच लिया गया है।",
+    "why": "कीमतों पर नजर रखने के कारण",
+    "effect": "भारतीय किसानों के लिए गेहूं की कीमतें गिर सकती हैं क्योंकि पाकिस्तान में गेहूं की आयात बढ़ने से दुनिया में गेहूं की आपूर्ति बढ़ेगी।"
+   },
+   "mr": {
+    "title": "पाकिस्तानने २.५ मिलियन टनपर्यंत गव्हाची आयात मर्यादा वाढवली",
+    "what": "पाकिस्तानने गव्हाची आयात मर्यादा २.५ मिलियन टनपर्यंत वाढवली आहे. हा निर्णय किमतींवर लक्ष देण्याच्या दरम्यान घेतला गेला आहे.",
+    "why": "किमतींवर लक्ष देण्याच्या कारणास्तव",
+    "effect": "भारतीय शेतकऱ्यांसाठी गव्हाच्या किमती कमी होऊ शकतात कारण पाकिस्तानमध्ये गव्हाची आयात वाढल्याने जगभरात गव्हाची पुरवठा वाढेल."
+   },
+   "auto": true,
+   "addedAt": "2026-12-18T13:03:49.311Z"
+  },
+  {
+   "id": "a-d857cb7341ce",
+   "date": "2026-12-18",
+   "crops": [
+    "soybean"
+   ],
+   "type": "export",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "40%",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSWQwZ2M0VUhMcEVSWVV2dGttUjlYSmQzeEp0eERGR01OWmV6RmltR29pMm5aWlF0TU9CVWY3TjB1RmNqWDF6c3NTb0ZzOWlISjdLcVRsMWpOSWZrdVZ4ME96V2JFMnF5VV81SHZwUVo4bnM5NWoyMUg4Y0hCT3F1TVNqS3czNEdWczU4STZGbG85UWtx?oc=5",
+   "source_name": "УкрАгроКонсалт",
+   "headline": "India may cut soybean meal exports by 40% in MY 2026/27 - УкрАгроКонсалт",
+   "hi": {
+    "title": "भारत में सोयाबीन भोजन निर्यात में 40% की कटौती हो सकती है",
+    "what": "भारत में सोयाबीन भोजन निर्यात में 40% की कटौती हो सकती है। यह कटौती वित्तीय वर्ष 2026/27 में हो सकती है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "सोयाबीन के दाम बढ़ सकते हैं क्योंकि निर्यात में कटौती से घरेलू बाजार में सोयाबीन की उपलब्धता बढ़ जाएगी और मांग के अनुसार आपूर्ति बढ़ जाएगी।"
+   },
+   "mr": {
+    "title": "भारतात सोयाबीन भोजन निर्यात ४०% कम होण्याची शक्यता",
+    "what": "भारतात सोयाबीन भोजन निर्यात ४०% कम होण्याची शक्यता आहे. ही कमी आर्थिक वर्ष २०२६/२७ मध्ये होण्याची शक्यता आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "सोयाबीनच्या किमती वाढू शकतात कारण निर्यात कमी होण्याने देशांतर्गत बाजारात सोयाबीनचा पुरवठा वाढेल आणि मागणी अनुसार पुरवठा वाढेल."
+   },
+   "auto": true,
+   "addedAt": "2026-12-18T13:03:35.463Z"
+  },
+  {
    "id": "a-3cef0278dc7f",
    "date": "2026-12-18",
    "crops": [
@@ -4457,223 +4675,6 @@
    },
    "auto": true,
    "addedAt": "2026-12-04T13:29:41.689Z"
-  },
-  {
-   "id": "a-9f53b2a6d4cf",
-   "date": "2026-12-04",
-   "crops": [
-    "cotton"
-   ],
-   "type": "policy",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSHc5RzZmZ2lES1dTcnpuTjRxdWlPT1QyRkl2dDRoRjdpblF4Nm0taGcweEJFWm92OU5Vd1lfOHdCTkFSc1Y0bVQ0RFhraGp0UmpUYjJSamg0Q3pQczBQS2hMZ0dydlpKSEJzanJMeXZOOWlKNW5Sdlk1ZnpvZmswVWhuT2xTVkF5QnI1X1B6akpTZVNuVV9rVUdjU0dwV0E5SlJORHVsME51cTN4djFZckZPcUd1Z0lHZmdmend3?oc=5",
-   "source_name": "KNN India",
-   "headline": "CITI Seeks Extension of Cotton Import Duty Exemption Beyond December 2026 - KNN India",
-   "hi": {
-    "title": "कपास आयात पर शुल्क छूट की समयसीमा बढ़ाने की मांग",
-    "what": "सीआईटीआई ने दिसंबर 2026 के बाद कपास आयात पर शुल्क छूट की समयसीमा बढ़ाने की मांग की है",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "अगर यह मांग मानी जाती है, तो कपास किसानों को नुकसान हो सकता है क्योंकि आयात पर शुल्क छूट से घरेलू बाजार में कपास की कीमतें कम हो सकती हैं"
-   },
-   "mr": {
-    "title": "कापूस आयातवर शुल्क सूटची मुदत वाढविण्याची मागणी",
-    "what": "सीआईटीआईने डिसेंबर 2026 नंतर कापूस आयातवर शुल्क सूटची मुदत वाढविण्याची मागणी केली आहे",
-    "why": "बातमीत कारण नाही",
-    "effect": "जर ही मागणी मानली जाते, तर कापूस शेतकऱ्यांना नुकसान होऊ शकते कारण आयातवर शुल्क सूटमुळे देशांतर्गत बाजारात कापूसच्या किमती कमी होऊ शकतात"
-   },
-   "auto": true,
-   "addedAt": "2026-12-04T13:28:58.062Z"
-  },
-  {
-   "id": "a-cd5723790ab5",
-   "date": "2026-12-04",
-   "crops": [
-    "onion"
-   ],
-   "type": "policy",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "high",
-   "qty": "41%",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZWQxWTVuZlBlNkpZWTk3WVhoS05mZ3BKMlRBbHhRa0w2aFhubXRBQ0ZWZEtMT0JfNF9LSXF4c0s1UTNaZmJOY0tOcURrXzR3aUlCbDZCdGVlVC1KSkJnSDBqVXltdFYwaUJRZlV3TkhQMl9YVlVJNDJOSWFzQ2ZMMEZwdGk4Xzk5VzhNbmhRMm9pLUJvaXNqMUt1VXFBam820gGmAUFVX3lxTFB4VGl5dm5RbUszZzNsdFppaDkyNFAtVndObWlXNjBkTUFXdzJJTDd4U0t5VV9UQmR0U0pCSHd1Y2tvaXF4TC1jRGdNS1lXTVd1ODE2eDNEV3Y4Q3FySkFLc0VGRWRHTVBsNHBxc2xtejZ6dEpGSGE0QkQ3YXhvZzBES0hMZ1ZweUFhT2pqVkZfRVNpUWJBNzV0RGlBc0RBb1dSMXktM0E?oc=5",
-   "source_name": "The Assam Tribune",
-   "headline": "Onion prices drop nearly 41% in mandis as new crop arrives - The Assam Tribune",
-   "hi": {
-    "title": "मंडियों में प्याज की कीमतें नई फसल के आगमन के साथ लगभग 41% गिरी",
-    "what": "मंडियों में प्याज की कीमतें लगभग 41% गिर गई हैं क्योंकि नई फसल आ गई है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "नई फसल के आगमन से मंडियों में प्याज की कीमतें गिर गई हैं क्योंकि बाजार में प्याज की अधिकता हो गई है।"
-   },
-   "mr": {
-    "title": "बाजारात प्याजाच्या किमती नवीन पीक आल्याने ४१% ने खाली",
-    "what": "बाजारात प्याजाच्या किमती नवीन पीक आल्याने ४१% ने खाली झाल्या आहेत.",
-    "why": "बातमीत कारण नाही",
-    "effect": "नवीन पीक आल्याने बाजारात प्याजाची अधिकता झाल्याने किमती खाली आल्या आहेत."
-   },
-   "auto": true,
-   "addedAt": "2026-12-04T13:28:35.611Z"
-  },
-  {
-   "id": "a-a2b9a2415004",
-   "date": "2026-12-04",
-   "crops": [
-    "onion"
-   ],
-   "type": "policy",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "high",
-   "qty": "41%",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01eEhlcEk1RWVuaWdBclN0bm81dTlVX3ZsZ091ZHdKeVVOQ2dZWUZveTRmUURuNUlIRFB0UXkyOW9RYmJFOFVDZnAxRm1hRmpDa3BENHJ4TVdmRWU4SzFHM3ZaNTBOQTVuTGdWeUFuZWc2S2JGeVR5SA?oc=5",
-   "source_name": "The Avenue Mail",
-   "headline": "Onion mandi prices crash 41% as fresh crops arrive - The Avenue Mail",
-   "hi": {
-    "title": "प्याज की मंडी की कीमतें 41% गिरी",
-    "what": "प्याज की मंडी की कीमतें 41% गिर गई हैं क्योंकि ताजी फसलें आ गई हैं।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "ताजी फसलें आने से बाजार में प्याज की मात्रा बढ़ जाती है, जिससे कीमतें गिरती हैं।"
-   },
-   "mr": {
-    "title": "कांद्याच्या बाजारपेठेच्या किंमती ४१% खाली",
-    "what": "कांद्याच्या बाजारपेठेच्या किंमती ४१% खाली आल्या आहेत कारण ताजी पीके आली आहेत.",
-    "why": "बातमीत कारण नाही",
-    "effect": "नवीन पीके येण्यामुळे बाजारात कांद्याचे प्रमाण वाढते, ज्यामुळे किंमती खाली येतात."
-   },
-   "auto": true,
-   "addedAt": "2026-12-04T13:28:26.714Z"
-  },
-  {
-   "id": "a-9564f6967d27",
-   "date": "2026-12-03",
-   "crops": [
-    "rice"
-   ],
-   "type": "export",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOanpKenlsLWpSczJVci1YNi1zRjQ0bXZMYkdaSmNKYUhNa2x0SXBfSVVWWVMwdTFjR2gxd21wM3FsMEhGN1RTNXZxY21XR0pHY2tBXzAyUFloUUFnNktDMk1vR2dmTFlManQ5dkZ0X0RoSmZ2WE9lbktmMFdlTk5sRkVxZG5Lb2NRd2p4TFIwdmpKMlVCZml4QXdDT3puRWJidXRxbFpJaHBTZnBFbGhXaUhyTVQ2OUZDQnd2QW9xdGlfdw?oc=5",
-   "source_name": "AgroSpectrum India",
-   "headline": "India disputes GMO claims as rice export rejections mount in Chinese market - AgroSpectrum India",
-   "hi": {
-    "title": "भारत चीनी बाजार में चावल निर्यात अस्वीकृति पर जीएमओ दावों का विवाद करता है",
-    "what": "चीनी बाजार में चावल निर्यात अस्वीकृति बढ़ रही है और भारत जीएमओ दावों का विवाद कर रहा है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चावल के निर्यात में कमी से किसानों को नुकसान हो सकता है, क्योंकि देश से बाहर माल कम जा रहा है जिससे देश में माल ज्यादा हो जाएगा और चावल का भाव गिर सकता है।"
-   },
-   "mr": {
-    "title": "भारत चीनी बाजारातील तांदूळ निर्यात नाकारण्यावर जीएमओ दाव्यांवर विवाद करतो",
-    "what": "चीनी बाजारातील तांदूळ निर्यात नाकारणे वाढत आहे आणि भारत जीएमओ दाव्यांवर विवाद करत आहे.",
-    "why": "बातमीत कारण नाही सांगितले",
-    "effect": "तांदूळ निर्यात कमी होण्यामुळे शेतकऱ्यांना नुकसान होऊ शकते, कारण देशातून बाहेर माल कमी जातो ज्यामुळे देशात माल जास्त होतो आणि तांदूळची किंमत घटू शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-12-06T00:20:02.869Z"
-  },
-  {
-   "id": "a-ff59f1abcf81",
-   "date": "2026-12-03",
-   "crops": [
-    "wheat"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "150,000 tonnes",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbDh2a3gyN1cya3NGTzduY3lQTkhKbHVrcGRjVVRWOU9fSUxoYUdfS0IxZDlwOHNPYnBoRkVUSXBEb2wxOXd2M2w5SW1scWVWcV9ubTAteFRfUjJ0UTF6eENfeFZaUHBPNXpRT3k1YjZKNEoxcjNWeXZjNUJTQi1mNQ?oc=5",
-   "source_name": "ARYnews.tv",
-   "headline": "Sindh approves additional 150,000 tonnes of wheat imports - ARYnews.tv",
-   "hi": {
-    "title": "सिंध में 1.5 लाख टन गेहूं के अतिरिक्त आयात को मंजूरी",
-    "what": "सिंध सरकार ने 1.5 लाख टन गेहूं के अतिरिक्त आयात को मंजूरी दी है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "गेहूं की कीमतें गिर सकती हैं क्योंकि देश में गेहूं की अधिक आपूर्ति होगी।"
-   },
-   "mr": {
-    "title": "सिंधमध्ये १.५ लाख टन गव्हाच्या अतिरिक्त आयातला मान्यता",
-    "what": "सिंध सरकारने १.५ लाख टन गव्हाच्या अतिरिक्त आयातला मान्यता दिली आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "गव्हाच्या किमती कमी होऊ शकतात कारण देशात गव्हाची अधिक पुरवठा होईल।"
-   },
-   "auto": true,
-   "addedAt": "2026-12-06T00:19:51.570Z"
-  },
-  {
-   "id": "a-fd71afadfbe2",
-   "date": "2026-12-03",
-   "crops": [
-    "cotton"
-   ],
-   "type": "intl",
-   "dir": "pos",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWFNyZjRCMEZfOEQzX1NXZU1aMThNdnFlOTdLVDJjQ1BsbU8xX2tSLW9QS21fRFMzWldYa3NHZVdqQXRFUHlGNGVuSDBkZWIyTHp0algwdTFhMTU2eXI3aTByWWV3MlBvSklxdFRsZXdQNnFiT0JsZlQ3RDFHOU13bG1rdEw0OWt0eXVLekhwSnJOdU5SUkJLcFF3cnB3LVh6WXplMWhaQ2liZmw0czZjeVJDSWJEWjNBQWxCNmFYei1xcHlpTDE1a1U5amhScjRaZDljY1NrdXFMdEVMRlkzdllZMA?oc=5",
-   "source_name": "Fibre2Fashion",
-   "headline": "| North India's cotton yarn gains as Bangladesh eases import curbs - Fibre2Fashion",
-   "hi": {
-    "title": "उत्तर भारत के कपास के धागे में तेजी क्योंकि बांग्लादेश ने आयात प्रतिबंधों में ढील दी",
-    "what": "बांग्लादेश ने आयात प्रतिबंधों में ढील दी है, जिससे उत्तर भारत के कपास के धागे की कीमतें बढ़ गई हैं।",
-    "why": "बांग्लादेश द्वारा आयात प्रतिबंधों में ढील देने से भारत से कपास के धागे का निर्यात बढ़ सकता है।",
-    "effect": "कपास के धागे की कीमतें बढ़ेंगी क्योंकि बांग्लादेश से मांग बढ़ रही है।"
-   },
-   "mr": {
-    "title": "उत्तर भारतातील कापूस धाग्याची किंमत वाढली कारण बांगलादेशने आयात निर्बंध शिथिल केले",
-    "what": "बांगलादेशने आयात निर्बंध शिथिल केल्यामुळे उत्तर भारतातील कापूस धाग्याची किंमत वाढली आहे.",
-    "why": "बांगलादेशने आयात निर्बंध शिथिल केल्यामुळे भारतातून कापूस धाग्याचा निर्यात वाढू शकतो.",
-    "effect": "कापूस धाग्याची किंमत वाढेल कारण बांगलादेशमधून मागणी वाढत आहे."
-   },
-   "auto": true,
-   "addedAt": "2026-12-06T00:18:50.271Z"
-  },
-  {
-   "id": "a-076b93b805c4",
-   "date": "2026-12-03",
-   "crops": [
-    "wheat"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "150,000 tonnes",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNlJxdzZmQzR5THFySHhWNVFXYUp5MkVabHBwQnUtLXR1aEtVUXRvbHdrdGx1ZmkzcWNFQWkxR29BUHhUTHk1QmotRUx6cnJHd19lWTBid3hCcTVlMjE4cWVEbjR3RHdHM3JwQjRCMGlFYzd2UUI2QWlhajZSWDNLV2Vpa1RBbklLZFc2VDNueTB3U2hOak9hTGpZSThFYmNUREhZ0gFWQVVfeXFMUHFORHdzR0h1NEdpcHVpX1F3aXE4NTVPTk1SckJDakdaVWZCeW9DWXIxYk9TOGdfaHUzaGs2NjExeWo4blB2RE1jS1JUS0JKaWhlMWlHT0E?oc=5",
-   "source_name": "Business Recorder",
-   "headline": "Sindh CM approves additional import of 150,000 tonnes of wheat - Business Recorder",
-   "hi": {
-    "title": "सिंध के मुख्यमंत्री ने 1.5 लाख टन गेहूं के अतिरिक्त आयात को मंजूरी दी",
-    "what": "सिंध के मुख्यमंत्री ने 1.5 लाख टन गेहूं के अतिरिक्त आयात को मंजूरी दी है। यह आयात देश में गेहूं की उपलब्धता बढ़ाने के लिए किया जा रहा है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "गेहूं की कीमतें गिर सकती हैं क्योंकि देश में गेहूं की अधिक उपलब्धता होगी"
-   },
-   "mr": {
-    "title": "सिंधचे मुख्यमंत्री १.५ लाख टन गव्हाच्या अतिरिक्त आयातला मान्यता देतात",
-    "what": "सिंधचे मुख्यमंत्री १.५ लाख टन गव्हाच्या अतिरिक्त आयातला मान्यता देतात. हा आयात देशात गव्हाची उपलब्धता वाढवण्यासाठी केला जात आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "गव्हाच्या किमती कमी होऊ शकतात कारण देशात गव्हाची अधिक उपलब्धता असेल"
-   },
-   "auto": true,
-   "addedAt": "2026-12-05T15:49:48.024Z"
   }
  ],
  "seen": [
@@ -5188,8 +5189,16 @@
   "a-d225e5f3b2f7",
   "a-7c99f5fe65a5",
   "a-4412316ab025",
-  "a-8003d5f7a463"
+  "a-8003d5f7a463",
+  "a-d857cb7341ce",
+  "a-6ffce464d8a0",
+  "a-ed70a4d0b1e4",
+  "a-751e01539b16",
+  "a-fb361d0e2dd8",
+  "a-1448cffaf918",
+  "a-e414cba7ab50",
+  "a-8c83dbaf36b4"
  ],
- "updated": "2026-12-18T05:40:33.242Z",
+ "updated": "2026-12-18T13:04:58.894Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
