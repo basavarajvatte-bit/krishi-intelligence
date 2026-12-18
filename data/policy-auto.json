@@ -1,6 +1,161 @@
 {
  "items": [
   {
+   "id": "a-3cef0278dc7f",
+   "date": "2026-12-18",
+   "crops": [
+    "rice"
+   ],
+   "type": "export",
+   "dir": "pos",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "13",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQaGFNV1ZKTW9Qdlo1SDFyNkQ3OXNFLUtXQTRmV3dhbDd1RXY3N01IaGlRdGtrS0J2QWt6V2FFbE5mYlhZbnlrbWlyZHVjRkdYS3dkX3BnWFhnNThPcWpqanZlNXJLRUY0cEFKbUtkNVlxSkhVQnFxa3JydFB6TFFSVUJRd3NNVEtPZkZsc2MyaXFUcWtyTDhHR3hJc2l3Vk5SVDQ2Ty1kRFVDbzJDRFoyVEw0U1lwNGJaUTFxS1lTd1RKdXE2aXNVd2UyaEkxN05TcERSbW9SbzNqT0JtNlBpUkhtUV9RN0F4a1dUbGVMUGJnN3VZMEF0djFaSDR4eU0?oc=5",
+   "source_name": "India Shipping News",
+   "headline": "APEDA facilitates first-ever export of 5 MT of GI-tagged Tulaipanji Rice and 8 MT of Gobindabhog Rice from West Bengal to USA - India Shipping News",
+   "hi": {
+    "title": "पश्चिम बंगाल से अमेरिका को पहली बार 5 एमटी जीआई-टैग्ड तुलाईपानजी चावल और 8 एमटी गोबिंदभोग चावल का निर्यात",
+    "what": "पश्चिम बंगाल से अमेरिका को पहली बार 5 एमटी जीआई-टैग्ड तुलाईपानजी चावल और 8 एमटी गोबिंदभोग चावल का निर्यात हुआ है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "चावल की कीमतें बढ़ सकती हैं क्योंकि देश से चावल का निर्यात हो रहा है।"
+   },
+   "mr": {
+    "title": "पश्चिम बंगालमधून अमेरिकेला प्रथमच ५ एमटी जीआय टॅग केलेल्या तुलाईपानजी तांदूळ आणि ८ एमटी गोबिंदभोग तांदूळ निर्यात",
+    "what": "पश्चिम बंगालमधून अमेरिकेला प्रथमच ५ एमटी जीआय टॅग केलेल्या तुलाईपानजी तांदूळ आणि ८ एमटी गोबिंदभोग तांदूळ निर्यात झाले आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "तांदूळाच्या किमती वाढू शकतात कारण देशातून तांदूळ निर्यात होत आहे."
+   },
+   "auto": true,
+   "addedAt": "2026-12-18T05:39:45.032Z"
+  },
+  {
+   "id": "a-a042011c86b1",
+   "date": "2026-12-18",
+   "crops": [
+    "rice"
+   ],
+   "type": "export",
+   "dir": "pos",
+   "when": "short",
+   "conf": "medium",
+   "priority": "high",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYjUtZ2ZSM0VvWjFNeFFRMk1WM3ljZXE4aThzTHVleGY2MzNwbGJGaW5SN0VPVDJLSUZ0cFdxejM0SGRmdGhOM3kxWmZZdkVwQ3lEM0tJcjk1bUxSS3FWTnJWN0d3bERlZXUyYlJ2R1lZQXpmNC1SZVdCXzBCSHdZSHctaUMwMVh2RzVPWHVWbXJDZmNGUXVsN1Awcy1DNlBpME1BOdIBVkFVX3lxTE9rclNySGNGNF8ydnM5SnFYSEJuUktWcmNRV0U2WHo5Y0Y0d2p2d3RSOXBHNjRlMkZDSGNNcDAyTzR0ZmhWTG1nMVZRcUlzdHppbWdzcmlB?oc=5",
+   "source_name": "Business Recorder",
+   "headline": "Indian rice export curbs fears push prices to near 2-year high - Business Recorder",
+   "hi": {
+    "title": "भारतीय चावल निर्यात प्रतिबंध के डर से कीमतें लगभग 2 साल के उच्चतम स्तर पर",
+    "what": "भारतीय चावल निर्यात प्रतिबंध के डर से कीमतें लगभग 2 साल के उच्चतम स्तर पर पहुंच गई हैं।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "चावल की कीमतें बढ़ेंगी क्योंकि निर्यात प्रतिबंध से देश में चावल की कमी हो सकती है"
+   },
+   "mr": {
+    "title": "भारतीय चावल निर्यात निर्बंधाच्या भीतीने किंमती जवळजवळ २ वर्षांच्या उच्चतम स्तरावर",
+    "what": "भारतीय चावल निर्यात निर्बंधाच्या भीतीने किंमती जवळजवळ २ वर्षांच्या उच्चतम स्तरावर गेल्या आहेत.",
+    "why": "बातमीत कारण नाही",
+    "effect": "चावलाच्या किंमती वाढतील कारण निर्यात निर्बंधामुळे देशात चावलाची कमी होऊ शकते"
+   },
+   "auto": true,
+   "addedAt": "2026-12-18T05:39:32.329Z"
+  },
+  {
+   "id": "a-240e15e5e731",
+   "date": "2026-12-18",
+   "crops": [
+    "rice"
+   ],
+   "type": "export",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "13 MT",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaWc1aG9nNnJfdWJvNktBWWVGVEtDaVRsd2VvRzUwb2FzeFdEajFxQmwtbkRHTGVoTi1mZ3VSRHZ3cUR3bXR4N3kzc2NkdW10WHlHVnRCUmwxMllVZXlCbEZUMnR4UGNFeEJWeUxUYXJ4dEc5bGVpVlcwUHRBdnQ5LUxzVFF6RlNQcWdtdXAzemVzVTVmdVhXdVBZXzNRM0JnV3Jua2lGdTA?oc=5",
+   "source_name": "connectedtoindia.com",
+   "headline": "India hits export milestone; sends 13 MT of GI-tagged premium rice to US - connectedtoindia.com",
+   "hi": {
+    "title": "भारत ने निर्यात में मील का पत्थर हासिल किया; अमेरिका को 13 एमटी जीआई-टैग वाले प्रीमियम चावल का निर्यात किया",
+    "what": "भारत ने अमेरिका को 13 एमटी जीआई-टैग वाले प्रीमियम चावल का निर्यात किया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "चावल की कीमतें गिर सकती हैं क्योंकि देश में चावल की मात्रा कम हो रही है"
+   },
+   "mr": {
+    "title": "भारताने निर्यातात मैलाचा दगड गाठला; अमेरिकेला १३ एमटी जीआय-टॅग केलेल्या प्रीमियम तांदूळाचा निर्यात केला",
+    "what": "भारताने अमेरिकेला १३ एमटी जीआय-टॅग केलेल्या प्रीमियम तांदूळाचा निर्यात केला आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "तांदूळाच्या किमती कमी होऊ शकतात कारण देशात तांदूळाचे प्रमाण कमी होत आहे"
+   },
+   "auto": true,
+   "addedAt": "2026-12-18T05:39:23.309Z"
+  },
+  {
+   "id": "a-7c99f5fe65a5",
+   "date": "2026-12-17",
+   "crops": [
+    "rice"
+   ],
+   "type": "export",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaGJ1UWNkX3hheV9VbjZJWkxvM1M3M204TURIdHMzQ2NPWTRock9ROUpuaVFwRHhVZF9jSFlnd2syTUdsZWV5UlFPOVNqWlZwd1hBZkVxUFRsaFFpT0pBeXo0N3dzenlaMWpDSTlJSlFxdXZKcGotTWdxcGU0X2lHU2U2c1hTUzcxdi1XYlN1WFlOS24zam5ZbFZidGRVV1RfNDFxNkpOeE1QWUxEODZBTTZLaVgzV0dPbTZ2TDZST2dJYXBrYU5CYlQ5cnJYU2JaN0ZfblJpR3dvczTSAd8BQVVfeXFMTmxzWHBVWnJTbFVBS2FOT3g2QmxoSVVGeGlPMHR2SDMzZjE2Z1B3SEZEMHBrc01ndlJYdk9HX0dRX2xGREF3MHZlSzlGbThfeHkwaUVyZ2RFS1hHcWxUYUJ1cHV0ZURvX001eHFrUlRidV9HdlllaDFaWS0yUmRVbjFmeGtodTVWaUlwXy1PZDFuOXBaSDJHcnpiWHFEZ19xRnI1eGdfUlZ5Q0RLX1dZRkhQTUMwRGVwaGFGVzlGTnV0WkZMdDlxczRJblotM1A1Qm9zS25KQ3NveU13SjVnOA?oc=5",
+   "source_name": "The Tribune",
+   "headline": "APEDA facilitates first-ever export of GI-tagged Tulaipanji, Gobindabhog rice from West Bengal to US - The Tribune",
+   "hi": {
+    "title": "पश्चिम बंगाल से अमेरिका को पहली बार जीआई टैग वाले तुलाईपानजी और गोबिंदभोग चावल का निर्यात",
+    "what": "पश्चिम बंगाल से अमेरिका को जीआई टैग वाले तुलाईपानजी और गोबिंदभोग चावल का निर्यात किया गया है। यह पहली बार है जब इन चावलों का निर्यात किया गया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "चावल की कीमतें बढ़ सकती हैं क्योंकि निर्यात से चावल की मांग बढ़ेगी और घरेलू बाजार में चावल की उपलब्धता कम होगी।"
+   },
+   "mr": {
+    "title": "पश्चिम बंगालमधून अमेरिकेला प्रथमच जीआय टॅग असलेल्या तुलाईपानजी आणि गोबिंदभोग तांदूळाचा निर्यात",
+    "what": "पश्चिम बंगालमधून अमेरिकेला जीआय टॅग असलेल्या तुलाईपानजी आणि गोबिंदभोग तांदूळाचा निर्यात करण्यात आला आहे. ही पहिलीच वेळ आहे जेव्हा या तांदूळाचा निर्यात करण्यात आला आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "तांदूळाच्या किमती वाढू शकतात कारण निर्यातमुळे तांदूळाची मागणी वाढेल आणि घरगुती बाजारपेठेत तांदूळाचा पुरवठा कमी होईल।"
+   },
+   "auto": true,
+   "addedAt": "2026-12-18T05:40:07.311Z"
+  },
+  {
+   "id": "a-516642e879b3",
+   "date": "2026-12-17",
+   "crops": [
+    "wheat"
+   ],
+   "type": "import",
+   "dir": "pos",
+   "when": "short",
+   "conf": "medium",
+   "priority": "high",
+   "qty": "500,000",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdXI2Um00OGdyRkh1X0E0WTMwbWNZekFnSzd3UjkyQjdsYml6dUYzZUZZeTRPb1UwQTVDblRCR0QzSjlsUFdNRElwTzVGSW5IV0s3SkZodFVXc0s5X0pXQUZlYjNVLTBYWmctaUFCNDQ1SFdXeGZBc3dsMm5FRGhFNmh4T3NCNnlSU29oSDZoTnI1c0dudDY4Q2NqSGR1dnBTYVRIWmk3MXhIMXc4WjQwbNIBtgFBVV95cUxPcTJOMEgwTWV2UzgwNTJxQ19idmZCWGxyMkhfYWxhQS1UVnBuZGUtdHJLdENJNEQzMl9uQS1nczYzWVBNYUs3Y1NzQzVESGY2MlFvLXRIeUlPWWJ3eFBrbUxhOU1DVnJmSEFLRkhCcGVFZk1YSE9DODlYVGRhSzdjNlctSlpSZU9veG9qMUc3MjNJOEcyeGtQZXBzZU5EdEJHUC1yMjBpZzF5SEUxN3NOYUw3UUhOUQ?oc=5",
+   "source_name": "ProPakistani",
+   "headline": "Pakistan to Import Another 500,000 Tons of Wheat as Flour Prices Keep Rising - ProPakistani",
+   "hi": {
+    "title": "पाकिस्तान 5 लाख टन गेहूं का आयात करेगा",
+    "what": "पाकिस्तान ने गेहूं की कीमतें बढ़ने के कारण 5 लाख टन गेहूं का आयात करने का फैसला किया है।",
+    "why": "पाकिस्तान में गेहूं की कीमतें बढ़ रही हैं",
+    "effect": "भारतीय किसानों के लिए गेहूं की कीमतें बढ़ सकती हैं क्योंकि पाकिस्तान के आयात से वैश्विक बाजार में गेहूं की मांग बढ़ेगी"
+   },
+   "mr": {
+    "title": "पाकिस्तान ५ लाख टन गव्हाचा आयात करणार",
+    "what": "पाकिस्तानने गव्हाच्या किमती वाढत असल्याने ५ लाख टन गव्हाचा आयात करण्याचा निर्णय घेतला आहे.",
+    "why": "पाकिस्तानमध्ये गव्हाच्या किमती वाढत आहेत",
+    "effect": "भारतीय शेतकऱ्यांसाठी गव्हाच्या किमती वाढू शकतात कारण पाकिस्तानच्या आयातमुळे जागतिक बाजारपेठेत गव्हाची मागणी वाढेल"
+   },
+   "auto": true,
+   "addedAt": "2026-12-18T05:39:13.305Z"
+  },
+  {
    "id": "a-407bd2ed34b9",
    "date": "2026-12-17",
    "crops": [
@@ -247,6 +402,37 @@
    },
    "auto": true,
    "addedAt": "2026-12-17T06:12:17.031Z"
+  },
+  {
+   "id": "a-8003d5f7a463",
+   "date": "2026-12-16",
+   "crops": [
+    "rice"
+   ],
+   "type": "export",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVFhRM2poYWdMNHVOWEw1c0VSTXBaR0xiNjR4R1dOeDRHTmFadTRfSEZZS1BYbzU4VlRPYmd0endVUlUtSjZKWWI2VlBIb1B3VV9CbzRRZFlMajFVN3pWMVFMclNEMUthVVJrX093ejBaVUlUOHMyQlBFWXRGaHRhSXVLc3pfUjZ3NFl4cUVlWFRNTmVEeDVJT1pNcEJfNzhI?oc=5",
+   "source_name": "Business News This Week",
+   "headline": "West Bengal GaI-Tagged Rice Exported to US for First Time - Business News This Week",
+   "hi": {
+    "title": "पश्चिम बंगाल का जीआई-टैग्ड चावल पहली बार अमेरिका को निर्यात किया गया",
+    "what": "पश्चिम बंगाल का जीआई-टैग्ड चावल पहली बार अमेरिका को निर्यात किया गया है। यह एक महत्वपूर्ण निर्यात समझौता है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "चावल के निर्यात से किसानों को फायदा हो सकता है, क्योंकि इससे चावल की मांग बढ़ेगी और कीमतें बढ़ सकती हैं।"
+   },
+   "mr": {
+    "title": "पश्चिम बंगालचा जीआय टॅग केलेला तांदूळ अमेरिकेला प्रथमच निर्यात",
+    "what": "पश्चिम बंगालचा जीआय टॅग केलेला तांदूळ अमेरिकेला प्रथमच निर्यात केला गेला आहे. हा एक महत्त्वाचा निर्यात करार आहे.",
+    "why": "बातमीत कारण नाही सांगितले",
+    "effect": "तांदूळ निर्यातामुळे शेतकऱ्यांना फायदा होऊ शकतो, कारण तांदूळची मागणी वाढेल आणि किंमती वाढू शकतात."
+   },
+   "auto": true,
+   "addedAt": "2026-12-18T05:40:29.232Z"
   },
   {
    "id": "a-3cd63ba555fb",
@@ -592,6 +778,68 @@
    },
    "auto": true,
    "addedAt": "2026-12-16T08:44:00.764Z"
+  },
+  {
+   "id": "a-4412316ab025",
+   "date": "2026-12-15",
+   "crops": [
+    "other"
+   ],
+   "type": "import",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "high",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcTZJV0taSXAzcXBoMUlZdUY2M2RUWndObmVYNWtlSF93eDNleXdWNmI2SkFBTmR6cmJYeFdkajRuNHhzTUQyRE1kS0hUYXgwemhSX3JXNlBTRHNvcUt6Nk5VQkFuak4xb252ZlpwM29xN0c2eE9JV3pIY0Z0dS12Z3NaTGRrazFidnMtNmxXdzFscVI5dmJsLXNFdjl2QzRiaHUzdTRZUnVRbmIzbVJNdE1KNUgzaWtuU0FPYUZyeExVZw?oc=5",
+   "source_name": "The Chenab Times",
+   "headline": "US Agrees to Zero-Duty Basmati Rice Imports, Boosting Farmers in Punjab, Uttarakhand, UP - The Chenab Times",
+   "hi": {
+    "title": "अमेरिका ने बासमती चावल पर शून्य शुल्क आयात की मंजूरी दी",
+    "what": "अमेरिका ने बासमती चावल पर शून्य शुल्क आयात की मंजूरी दी है। यह फैसला पंजाब, उत्तराखंड और उत्तर प्रदेश के किसानों के लिए फायदेमंद होगा।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "इस फैसले से बासमती चावल की कीमतें बढ़ सकती हैं क्योंकि अमेरिका में इसकी मांग बढ़ेगी और भारत से आयात बढ़ेगा।"
+   },
+   "mr": {
+    "title": "अमेरिकेने बासमती तांदूळावर शून्य कर आयात मान्य केली",
+    "what": "अमेरिकेने बासमती तांदूळावर शून्य कर आयात मान्य केली आहे. हा निर्णय पंजाब, उत्तराखंड आणि उत्तर प्रदेशातील शेतकऱ्यांसाठी फायदेशीर ठरेल.",
+    "why": "बातमीत कारण नाही",
+    "effect": "या निर्णयामुळे बासमती तांदूळाच्या किमती वाढू शकतात कारण अमेरिकेत त्याची मागणी वाढेल आणि भारतातून आयात वाढेल."
+   },
+   "auto": true,
+   "addedAt": "2026-12-18T05:40:17.867Z"
+  },
+  {
+   "id": "a-d225e5f3b2f7",
+   "date": "2026-12-15",
+   "crops": [
+    "other"
+   ],
+   "type": "policy",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "high",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNTXZBNi1tSGkyeDR3U05rYjgtRDZZczJVZHAyQWtURVFZQ3JOZHAtZFktbDEtWHJHS21yZ1Fsb0Z5MGEtMWdjS09qc3M5SmpnbHU5UDNwaVJHcWkyUzhCSUpDbUJxTEFNVmtoMTBWdTlxYjFsaWNTTGNOZkNrM3Y4SkR5cWhoeDdtejRkN0ZVSGhRcVpFYXVlUFNZam9aOWtGUjN2TWlZQUNsQ0l0djVqQ3RDSklFNm82ZEtZWTdRTGJvNEtXVm8zZlE0dHEyN1hvRDZia2ZDSUlDcVNwUUxGRWctZERMNlZHankxZDRmOEpxb0MtdVhwTA?oc=5",
+   "source_name": "ANI News",
+   "headline": "India-US trade deal protects dairy, key farm products, offers zero-duty access for basmati rice, spices: Govt sources - ANI News",
+   "hi": {
+    "title": "भारत-अमेरिका व्यापार समझौता डेयरी और कृषि उत्पादों की रक्षा करता है, बासमती चावल और मसालों के लिए शून्य-शुल्क पहुंच प्रदान करता है",
+    "what": "भारत-अमेरिका व्यापार समझौते में डेयरी और कृषि उत्पादों की रक्षा की जाएगी। बासमती चावल और मसालों के लिए शून्य-शुल्क पहुंच प्रदान की जाएगी।",
+    "why": "सरकारी सूत्रों के अनुसार यह समझौता किया गया है।",
+    "effect": "इस समझौते से बासमती चावल और मसालों के निर्यातकों को फायदा होगा क्योंकि उन्हें अमेरिका में शून्य-शुल्क पहुंच मिलेगी।"
+   },
+   "mr": {
+    "title": "भारत-अमेरिका व्यापार करारातील दूध आणि महत्त्वाच्या शेती उत्पादनांचे संरक्षण, बासमती तांदूळ आणि मसाल्यांसाठी शुल्कविरहित प्रवेश",
+    "what": "भारत-अमेरिका व्यापार करारातील दूध आणि महत्त्वाच्या शेती उत्पादनांचे संरक्षण केले जाईल. बासमती तांदूळ आणि मसाल्यांसाठी शुल्कविरहित प्रवेश दिला जाईल.",
+    "why": "सरकारी सूत्रांनुसार हा करार केला गेला आहे.",
+    "effect": "या करारामुळे बासमती तांदूळ आणि मसाल्यांच्या निर्यातदारांना फायदा होईल कारण त्यांना अमेरिकेत शुल्कविरहित प्रवेश मिळेल."
+   },
+   "auto": true,
+   "addedAt": "2026-12-18T05:39:56.110Z"
   },
   {
    "id": "a-7c4f24c1a532",
@@ -4426,255 +4674,6 @@
    },
    "auto": true,
    "addedAt": "2026-12-05T15:49:48.024Z"
-  },
-  {
-   "id": "a-d8b2336b7b04",
-   "date": "2026-12-03",
-   "crops": [
-    "wheat"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "high",
-   "qty": "150,000-tonne",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSjB4R0dpQU1wbzhySkowU2hQel9hSUFwNGtoUU5ZUXpfSXo2Z04xN1lBT3o1QmNibUs4U2VPOElSaEczMnhuUjh1eEJfZXJsMHpkeC13anMtT2Y0OUFaam5Ub3B3YWZUSDNrZHNkdDBPT0hEeHFXYlJxNUdBUm9Rby1HNnVOb2g4V3d5a0htYVNscWJVYjk5ZFVn?oc=5",
-   "source_name": "Daily Times",
-   "headline": "Sindh cabinet approves additional 150,000-tonne wheat import - Daily Times",
-   "hi": {
-    "title": "सिंध कैबिनेट ने 1.5 लाख टन गेहूं के अतिरिक्त आयात को मंजूरी दी",
-    "what": "सिंध कैबिनेट ने 1.5 लाख टन गेहूं के अतिरिक्त आयात को मंजूरी दी है। यह आयात देश में गेहूं की उपलब्धता बढ़ाने के लिए किया जा रहा है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "गेहूं के आयात से देश में गेहूं की अधिकता होगी, जिससे किसानों को गेहूं का दाम गिर सकता है।"
-   },
-   "mr": {
-    "title": "सिंध मंत्रिमंडळाने १.५ लाख टन गव्हाच्या अतिरिक्त आयातला मान्यता दिली",
-    "what": "सिंध मंत्रिमंडळाने १.५ लाख टन गव्हाच्या अतिरिक्त आयातला मान्यता दिली आहे. ही आयात देशात गव्हाच्या पुरवठ्यात वाढ करण्यासाठी केली जात आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "गव्हाच्या आयातमुळे देशात गव्हाची अधिकता होईल, ज्यामुळे शेतकऱ्यांना गव्हाची किंमत कमी होऊ शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-12-05T01:06:55.097Z"
-  },
-  {
-   "id": "a-81b1634443e0",
-   "date": "2026-12-03",
-   "crops": [
-    "wheat"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "high",
-   "qty": "910,000 MT",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbW1nNUpwWWxZT092T2JRenl4eWQ3ZEgtb3lLOHRmVDV3X29ydW5TYl9CZVFDM2lnX3I1bXF5Q3lwcnRLU1U2OEltYTl1M3hsaW5nbG02NzU5aGJzcWRFRmJiQkxPOTQ0V1ZYbVR6UFRnakpqMVR5QVlLdHAwNHRjNlg5czVyYjl0UXZDYkNyeHhzRU5Ec0JFSdIBVkFVX3lxTE1KdkRseW00bEZ4S0NMeElFYThWSEU5YVZwcjJTZmw0aUlqQ1R6NmN2TEpicDNrbXJYWTREb0c2Y3RJZllMWnRjOVRTNHVKT2JuT0pha1dR?oc=5",
-   "source_name": "Business Recorder",
-   "headline": "TCP receives 10 bids for import of 910,000 MT of wheat - Business Recorder",
-   "hi": {
-    "title": "TCP को 910,000 मीट्रिक टन गेहूं के आयात के लिए 10 बोलियाँ मिली",
-    "what": "पाकिस्तान के ट्रेडिंग कॉर्पोरेशन (TCP) को 910,000 मीट्रिक टन गेहूं के आयात के लिए 10 बोलियाँ मिली हैं।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "देश में गेहूं की अधिक आपूर्ति होने से इसकी कीमतों पर दबाव पड़ सकता है और कीमतें गिर सकती हैं।"
-   },
-   "mr": {
-    "title": "टीसीपीला ९१०,००० मेट्रिक टन गव्हाच्या आयातसाठी १० बोली मिळाल्या",
-    "what": "पाकिस्तानच्या ट्रेडिंग कॉर्पोरेशनला (टीसीपी) ९१०,००० मेट्रिक टन गव्हाच्या आयातसाठी १० बोली मिळाल्या आहेत.",
-    "why": "बातमीत कारण नाही",
-    "effect": "देशात गव्हाची अधिक पुरवठा होण्यामुळे त्याच्या किमतीवर दाब पडू शकतो आणि किमती कमी होऊ शकतात."
-   },
-   "auto": true,
-   "addedAt": "2026-12-05T01:06:44.064Z"
-  },
-  {
-   "id": "a-88a2efb61726",
-   "date": "2026-12-03",
-   "crops": [
-    "wheat",
-    "other"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMifEFVX3lxTE95bFd0S2h4WHN1LXBCLVdEM2FPRlYtME9lcUF4ZTlPRENfODIwYmkyUTEwcURCY05SbFF5ZUd6YmRxN20wLXNHMVVTbHFZb0RKcUxRZXJreTdpSUdwTm0xSkMwZVFQU05BR01BWkhtbUpta3NMVS1FNVBfSmk?oc=5",
-   "source_name": "RFD-TV",
-   "headline": "U.S. Corn Gains Could Reduce Thailand Wheat Imports - RFD-TV",
-   "hi": {
-    "title": "अमेरिकी मक्का की वृद्धि थाईलैंड के गेहूं आयात को कम कर सकती है",
-    "what": "अमेरिकी मक्का की वृद्धि से थाईलैंड के गेहूं आयात में कमी आ सकती है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "गेहूं का भाव गिर सकता है क्योंकि थाईलैंड के आयात में कमी से दुनिया में गेहूं की मांग कम होगी।"
-   },
-   "mr": {
-    "title": "अमेरिकन कॉर्नच्या वाढीमुळे थायलंडमधील गव्हाचा आयात कमी होण्याची शक्यता",
-    "what": "अमेरिकन कॉर्नच्या वाढीमुळे थायलंडमधील गव्हाचा आयात कमी होण्याची शक्यता आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "गव्हाची किंमत कमी होण्याची शक्यता आहे कारण थायलंडमधील आयात कमी होण्याने जगभरातील गव्हाची मागणी कमी होईल।"
-   },
-   "auto": true,
-   "addedAt": "2026-12-04T13:29:30.307Z"
-  },
-  {
-   "id": "a-3718095ad0b1",
-   "date": "2026-12-03",
-   "crops": [
-    "other"
-   ],
-   "type": "policy",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOS1BpbTAzWHdWODNxMEM2YV9ONkRlZ0hMRlhhMWhxTTBGcC1RZlhhSk9mVXBpWEhiZUlpMmdaX0lBZktCRnNOLXM3bkxRWGJuV0E3NVFXQkRYaHdqNW1tZDRBLXlwc2xqbHRBRnFwaXZVX2xkOGpzUlpKNGt5ZnY4cXBaamJXRkhueXBRODBaNm5FaC1fb3k5WmViUDVib3FZdV80Qk9pbXpyZFZZZjR3RGpQREJiTkEtTFA2RkNfME9Kc3E3WlZVZm1ocWNpb3I2YWhUStIB2gFBVV95cUxPdnpCMjZTN2hicFVCWV9SSF9YNWhIVTA0YU1kQTQxU2VIMmh0QWNKY1VKQTd4d3NBelM3NlR1WTRCRnhGdFFmUnN4dnRXaU1RQUVwZV83bnZmTE10VG82Vjl1RUN3Zk13d1NBRl83S04tY1gySUxkYmFGbGwwazViRjZHN3FmcFlHeWVsWnJxelZaZWRJQ3N1MmdqMEJtZ2MweFlvelI3ZU1YOEZ2ZDc4TVhvbVNCYndTSzNGc0U2c05XbGk1MWw5NUN6X3FRRGxfUmQ5R3k1RXg3UQ?oc=5",
-   "source_name": "The Economic Times",
-   "headline": "El Nino impact: Pulses industry calls for import duty waiver - The Economic Times",
-   "hi": {
-    "title": "एल नीनो का असर: दाल उद्योग ने आयात शुल्क माफी की मांग की",
-    "what": "दाल उद्योग ने आयात शुल्क माफी की मांग की है क्योंकि एल नीनो के कारण दालों की फसल प्रभावित हो सकती है।",
-    "why": "एल नीनो के कारण दालों की फसल प्रभावित होने की संभावना है।",
-    "effect": "अगर आयात शुल्क माफी दी जाती है, तो दालों की कीमतें कम हो सकती हैं, लेकिन किसानों को इसका नुकसान हो सकता है क्योंकि आयात शुल्क माफी से दालों की आयात बढ़ सकती है।"
-   },
-   "mr": {
-    "title": "एल निनो चे परिणाम: डाळ उद्योगाने आयात कर माफी मागितली",
-    "what": "डाळ उद्योगाने आयात कर माफी मागितली आहे कारण एल निनो मुळे डाळीच्या पिकाचा फायदा होऊ शकतो.",
-    "why": "एल निनो मुळे डाळीच्या पिकाचा फायदा होऊ शकतो.",
-    "effect": "जर आयात कर माफी दिली जाते, तर डाळीच्या किंमती कमी होऊ शकतात, पण शेतकऱ्यांना त्याचा तोटा होऊ शकतो कारण आयात कर माफी मुळे डाळीचा आयात वाढू शकतो."
-   },
-   "auto": true,
-   "addedAt": "2026-12-04T13:29:18.473Z"
-  },
-  {
-   "id": "a-fe74a38403a6",
-   "date": "2026-12-03",
-   "crops": [
-    "cotton"
-   ],
-   "type": "policy",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS3ZXcmZiNDRsTUJIWWpuT3ZmdWc2M2lyYUZ2QUFYNUxiZ3NjSXp3SVA4d05sZlhQVXVKa0hiYTZsZzE5TjRka1psWlJuNmJDRElKd2dtc1plVXVzcUdxVGNmeFF5NUVxQ1hDZDF3VzFLWGZ5azNyZVBpbDFMTDhGcWlaeGk4dS1sWjZGS19DLUpGZjdnSEFYMndIVWljQQ?oc=5",
-   "source_name": "Apparel Views",
-   "headline": "With Cotton Import Duty Continuing Raising Output a Formidable Task - Apparel Views",
-   "hi": {
-    "title": "कपास आयात शुल्क जारी रहने से उत्पादन बढ़ाना मुश्किल",
-    "what": "कपास आयात शुल्क जारी रहने से कपास उत्पादन बढ़ाना मुश्किल हो गया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "कपास आयात शुल्क जारी रहने से देश में कपास की आपूर्ति बढ़ेगी, जिससे कपास के दाम गिर सकते हैं।"
-   },
-   "mr": {
-    "title": "कापूस आयात कर सुरू राहण्याने उत्पादन वाढवणे कठीण",
-    "what": "कापूस आयात कर सुरू राहण्याने कापूस उत्पादन वाढवणे कठीण झाले आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "कापूस आयात कर सुरू राहण्याने देशात कापूसचा पुरवठा वाढेल, ज्यामुळे कापूसच्या भावात घट होऊ शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-12-04T13:29:07.303Z"
-  },
-  {
-   "id": "a-18bde9c3ca61",
-   "date": "2026-12-03",
-   "crops": [
-    "soybean"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQjNIT1dUTGtaQk9DOXA5RUxxOTRVbjJPUHFqejJpYzNYeFFsbm9kOUxiT0JyZ2FnWmJReEhTTGZBN2RVcVNVMUlVQ1N3VGhlNkVySVNRM0picjlUaGEyUE5CTG5HS1Fya3A3bzczazF1bHRhUGQ2NUhxd0I3U3M3eHdqUDVHeE12eThXNzNyMVNmZnNvMUVVUXZmMElhZ0dKTkFta0NIYjJYd3ljRjlfLUI4QUY5Y3VlY2laV20xaE53NGRvWXl2b0EzYUcyUQ?oc=5",
-   "source_name": "TradingView",
-   "headline": "Soybeans Falling on Thursday Despite Export Business, as Meal Leads the Way - TradingView",
-   "hi": {
-    "title": "सोयाबीन की कीमतें गिर रही हैं",
-    "what": "सोयाबीन की कीमतें गुरुवार को निर्यात व्यवसाय के बावजूद गिर रही हैं",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "सोयाबीन की कीमतें गिरने से किसानों को नुकसान हो सकता है क्योंकि दुनिया में इसकी कीमतें कम हो रही हैं"
-   },
-   "mr": {
-    "title": "सोयाबीनची किंमत कमी",
-    "what": "सोयाबीनची किंमत गुरुवारी निर्यात व्यवसाय असूनही कमी होत आहे",
-    "why": "बातमीत कारण नाही सांगितले",
-    "effect": "सोयाबीनची किंमत कमी होण्यामुळे शेतकऱ्यांना नुकसान होऊ शकते कारण जगातील बाजारात त्याची किंमत कमी होत आहे"
-   },
-   "auto": true,
-   "addedAt": "2026-12-04T13:28:46.460Z"
-  },
-  {
-   "id": "a-e552c76ae05b",
-   "date": "2026-12-03",
-   "crops": [
-    "other"
-   ],
-   "type": "import",
-   "dir": "pos",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdjZHN3VvLWYzWGp4bkFvY1hpcnA0bHJFTFd3bUxjM0lrajNndS1FLXFJanRCSVc5aFIwcS1XQS1MZGp2UFBEbUJzS1NjcXpaMWViWXFhVVplNGEwQmJTdWE4YW9TUEhhTFBHWGlyaTN0YzJ0d0t1cEN6MHdEX0Z1b25FVW03cG5kVzRWUHJMNVZYU01uX1NoWkRTZEI3ZEF4YXBfRjRac0xJcGNRTmw0dHkyLVhWUTNTMW1iUlZ4WkxleF9fMGt5UnNyWXNxcldKblVxeUNITnVsd9IB4AFBVV95cUxNNWxURWExSktObGZsOENrTGdRR3pTZmlUa3djMEV4M2tHVWVxNFNmZ2tvd1NrcXkwYXgzVktFc2NYZkZQTFpiZnNETWlQbnlpRVAwOUZqRVowNTdMRk5TSGUtMEEwN25QUXBnY0dISUZvdFBhZXhWQndsMGJTSXNNSGF4RXZFUXdXQnVmTWJTaGhvUmo2RUlQUzRZTXFRYVgtX09MX0NCVFduTWFFM29pX1ZLVkZuWU5EQWYybGFlVkR3cFdUOWlrT2tyOVlxRWdub1d0SVUzbmJGNlAzbmx5bg?oc=5",
-   "source_name": "BusinessLine",
-   "headline": "Dal millers seek duty free imports of pulses amid crop concerns - BusinessLine",
-   "hi": {
-    "title": "दाल मिलर्स ने चिंताओं के बीच दालों के शुल्क-मुक्त आयात की मांग की",
-    "what": "दाल मिलर्स ने दालों के शुल्क-मुक्त आयात की मांग की है। उन्हें फसल की चिंता है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "दालों के आयात पर शुल्क-मुक्त होने से देश में दालों की उपलब्धता बढ़ेगी और कीमतें गिर सकती हैं।"
-   },
-   "mr": {
-    "title": "डॉलर्सने चिंता दरम्यान डॉलर्सची शुल्कविरहित आयात मागितली",
-    "what": "",
-    "why": "",
-    "effect": ""
-   },
-   "auto": true,
-   "addedAt": "2026-12-03T19:45:39.179Z"
-  },
-  {
-   "id": "a-124b5c3ed6ee",
-   "date": "2026-12-03",
-   "crops": [
-    "cotton"
-   ],
-   "type": "policy",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZTlfMF9EX092SGo2UURDUGhKSXdndXA3UnRBMDVSRTJ1SktoTEpWcEY5ejN3b3FaMGFteXpxR1F5c2tzeVBQX2ZXR0ZHTFRta0xNZlVYZnRXa2lDMjIzVVZxSUs1bGN0QURPaU5WRnhCVThXVHRULWtxYXhUR1lCTXBBbUk0LVJoTzBRTmcweUlmbDNNU0NOMTBabnBiSG1PeWZwNEFiNkdmanBybkt4emF0T29UdGNwTU9KcmZtclBuTWlWSWE4OXlRSzVmN3l6Ui1YeHNRalRSYk3SAeABQVVfeXFMTzBCLVZTZG5fZjZLR3NkY2RWRF9uNFdsZzZhWWxMNFpWLTRkVlRMSmEtSjd4T1lYV0ppOGNrUFpLekZnVk85U3Boa3ZZZ200bmRQVUxrR2drM1ZxX2o1TUNkZGhOTVpZOHVyUDhiNHJaVkFJNVY0YWlfVVNzUlN5aW9ETlVDSlZFcnhHY1N6MWFWUm9jaHV2TkxPc2J2ZmUtQ1dCa25MaWhqX0ZZMC1oUGJyU3RtZXBXZmhGOF85TEE2RzVyUjlpQWo1TUxNNmwxSnFiTHpnbVhobGpQbEhybm4?oc=5",
-   "source_name": "Moneycontrol.com",
-   "headline": "CITI urges extension of cotton import duty waiver amid falling domestic output - Moneycontrol.com",
-   "hi": {
-    "title": "कपास आयात शुल्क माफी की अवधि बढ़ाने की मांग",
-    "what": "सिटी ने कपास आयात शुल्क माफी की अवधि बढ़ाने की मांग की है। घरेलू उत्पादन में गिरावट के कारण यह मांग की गई है।",
-    "why": "घरेलू उत्पादन में गिरावट के कारण",
-    "effect": "कपास किसानों को फायदा हो सकता है क्योंकि आयात शुल्क माफी से घरेलू बाजार में कपास की कीमतें बढ़ सकती हैं"
-   },
-   "mr": {
-    "title": "कापूस आयात कर माफी कालावधी वाढवण्याची मागणी",
-    "what": "सिटीने कापूस आयात कर माफी कालावधी वाढवण्याची मागणी केली आहे. देशांतर्गत उत्पादनात घट झाल्यामुळे ही मागणी केली आहे.",
-    "why": "देशांतर्गत उत्पादनात घट झाल्यामुळे",
-    "effect": "कापूस उत्पादक शेतकऱ्यांना फायदा होऊ शकतो कारण आयात कर माफीमुळे देशांतर्गत बाजारात कापूसच्या किमती वाढू शकतात"
-   },
-   "auto": true,
-   "addedAt": "2026-12-03T19:45:19.353Z"
   }
  ],
  "seen": [
@@ -5181,8 +5180,16 @@
   "a-48d3b3c3d7de",
   "a-01b48ec3b0ac",
   "a-488a6559dfae",
-  "a-7c4f24c1a532"
+  "a-7c4f24c1a532",
+  "a-516642e879b3",
+  "a-240e15e5e731",
+  "a-a042011c86b1",
+  "a-3cef0278dc7f",
+  "a-d225e5f3b2f7",
+  "a-7c99f5fe65a5",
+  "a-4412316ab025",
+  "a-8003d5f7a463"
  ],
- "updated": "2026-12-17T22:18:54.712Z",
+ "updated": "2026-12-18T05:40:33.242Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
