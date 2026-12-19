@@ -1,6 +1,131 @@
 {
  "items": [
   {
+   "id": "a-aee633748264",
+   "date": "2026-12-19",
+   "crops": [
+    "rice"
+   ],
+   "type": "export",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSk41dkR6eUxQcTRhcEFXUlFGNFlqa3dmT0g5WnRVM05jQ185bzZoUkZLZGduazlWZ2hPYTk5WWdMOFQxVXd5ZVhEVkJNTThWcTVVVVBTUHdydEpQUDJ0SENHYU9xOE1TVFJVYlNsWHBjNUVBV0FCQWpHeTRMcUJfNjhxVTRBb0JmZ21JUkFvOTdVcnhuT2NjV0ptRVIxX202WDhMb1JocVdXZWZPWWpJVDRDNmRnRVpyNHJjeTNTWUgyY0p0M0JkaUxyeWszZjdJZjJvMUdiMDBYNDlfcFdzbDFFWVVuQQ?oc=5",
+   "source_name": "PSU Connect",
+   "headline": "Adani Logistics & Wan Hai Launch First Dedicated Rice Export Train from ICD Patli to Mundra - PSU Connect",
+   "hi": {
+    "title": "अदानी लॉजिस्टिक्स और वान हाई ने आईसीडी पटली से मुंद्रा के लिए पहली समर्पित चावल निर्यात ट्रेन शुरू की",
+    "what": "अदानी लॉजिस्टिक्स और वान हाई ने आईसीडी पटली से मुंद्रा के लिए पहली समर्पित चावल निर्यात ट्रेन शुरू की है। यह ट्रेन चावल के निर्यात को बढ़ावा देने में मदद करेगी।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "चावल के निर्यात में वृद्धि से किसानों को बेहतर मूल्य मिल सकता है क्योंकि देश में चावल की मांग कम होगी और निर्यात से चावल की अधिक मात्रा बाहर जाएगी।"
+   },
+   "mr": {
+    "title": "अदानी लॉजिस्टिक्स आणि वान हाईने आयसीडी पटली ते मुंद्रा येथे पहिली विशेष चावल निर्यात रेल्वे शुरू केली",
+    "what": "अदानी लॉजिस्टिक्स आणि वान हाईने आयसीडी पटली ते मुंद्रा येथे पहिली विशेष चावल निर्यात रेल्वे शुरू केली आहे. ही रेल्वे चावल निर्यात वाढवण्यास मदत करेल.",
+    "why": "बातमीत कारण नाही",
+    "effect": "चावल निर्यात वाढल्याने शेतकऱ्यांना चांगले भाव मिळू शकतात कारण देशात चावलाची मागणी कमी होईल आणि निर्यातून चावलाची जास्त प्रमाणात बाहेर जाईल।"
+   },
+   "auto": true,
+   "addedAt": "2026-12-19T12:34:44.991Z"
+  },
+  {
+   "id": "a-422ef323dafa",
+   "date": "2026-12-18",
+   "crops": [
+    "maize"
+   ],
+   "type": "intl",
+   "dir": "pos",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZEtBWjVITW9oajB5SGJzSWxNdWlNNExOMEh2QUVMbUk0Wl9rN1BUV2FCdElaeGRHallycE1pQ0lIOVZQXzZDWF9BcURJblNFYjBZTE01N1pTMEpEOFdQcEN6WDhvWVJtc0hPdGlrdzdjeFhsSUxMeGFLQkpEVFFaVk1yRDBMR2g5NmxjTk9fQUFYUTlRY3Rj?oc=5",
+   "source_name": "CMB News",
+   "headline": "Corn Prices Rise for EU Feed Buyers, 18 Dec 2026 - CMB News",
+   "hi": {
+    "title": "यूरोपीय संघ के चारा खरीदारों के लिए मक्का की कीमतें बढ़ी",
+    "what": "यूरोपीय संघ के चारा खरीदारों के लिए मक्का की कीमतें बढ़ गई हैं।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "दुनिया में मक्का की कीमतें बढ़ने से भारतीय किसानों को भी मक्का की कीमतें बढ़ने की संभावना है।"
+   },
+   "mr": {
+    "title": "युरोपीयन युनियनच्या चारा घेणाऱ्यांसाठी मक्याच्या किमती वाढल्या",
+    "what": "युरोपीयन युनियनच्या चारा घेणाऱ्यांसाठी मक्याच्या किमती वाढल्या आहेत.",
+    "why": "बातमीत कारण नाही",
+    "effect": "जगात मक्याच्या किमती वाढल्यामुळे भारतीय शेतकऱ्यांना देखील मक्याच्या किमती वाढण्याची शक्यता आहे."
+   },
+   "auto": true,
+   "addedAt": "2026-12-19T12:35:36.178Z"
+  },
+  {
+   "id": "a-880b5072e8e5",
+   "date": "2026-12-18",
+   "crops": [
+    "other",
+    "maize"
+   ],
+   "type": "policy",
+   "dir": "pos",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOOE1wWkhlSlFmYVVJbnJXTFBfNkhQZUNpaklUTmhLbE5yckgxZHFUVTZna2Y2WnJ4OEUxZDBFcldMS09lMmdhNmxOYi1vTzh6NU1ZU191a0Jsczd4VU81Rl9QVkxwaFp4bF96a0pPQWJQdXVtUjQzOFV0M2Z2alE2UWVMcjFQYXloelRSZU12YU1IU09CMzRSYkp4bVU4ejg2N19Ka3NhX0pUbWtyN1lsakd6RHVETjVXV28tNUNRMTQ2bW83blRfSXJyZkh0WWZkNk1iU2hheVdpNkI4RzljdEc1TmY1NFhNRk43a1poUzBZZnl3MW1QMVdNOWZFR1AxQm4wV1R6SknSAY4CQVVfeXFMTmt3M0FIOGNZMDZtZUFzTjkyTWExN0Q5VURwb21CLWxkbGVqV2UtSTBIaGVrMGt0WXY3QUFMczZEcWxsLU5uRUYyaDBySXBFX0t1bFRvbWlQQUpBTzNvR3VVLU82TVR4TjIxaUlnTXdRRC1YbGZpSHJ6cWF2czVKdlNCemNiWEQzQW91V21iMVZzRjZCMnBvMkNCVlRNUHlpX1VwbXZQWWlMNUk5T29jWndCQ2x6ejF2MUxfcG9nSG9VWDdnZWNGUGZkRE05R25tazFaT2gyRnlFSHltTzAwV3lsVHZLWHVYSzlKUXNDaERheGFEZmJ1aGd0cHBPNG8tdjJjSWw5Zm5vSFVIbWpn?oc=5",
+   "source_name": "Hindustan Times",
+   "headline": "'No duty concessions given on dairy, GM food, maize': Piyush Goyal refutes Rahul Gandhi's claims on agricultural imports | India News - Hindustan Times",
+   "hi": {
+    "title": "पियूष गोयल ने राहुल गांधी के दावों का खंडन किया",
+    "what": "केंद्रीय मंत्री पियूष गोयल ने कहा है कि डेयरी, जीएम फूड और मक्का पर कोई शुल्क छूट नहीं दी गई है।",
+    "why": "राहुल गांधी ने कृषि आयात पर दावे किए थे",
+    "effect": "किसानों को फायदा हो सकता है क्योंकि आयात पर शुल्क छूट नहीं दी गई है, जिससे घरेलू उत्पादों की मांग बढ़ सकती है और कीमतें बढ़ सकती हैं"
+   },
+   "mr": {
+    "title": "पियुष गोयल यांनी राहुल गांधींच्या दाव्यांचा खंडन केला",
+    "what": "केंद्रीय मंत्री पियुष गोयल म्हणाले आहेत की दुग्ध, जीएम अन्न आणि मक्यावर कोणतीही कर सवलत दिलेली नाही.",
+    "why": "राहुल गांधींनी शेती आयातवर दावे केले होते",
+    "effect": "शेतकऱ्यांना फायदा होऊ शकतो कारण आयातवर कर सवलत दिलेली नाही, ज्यामुळे देशांतर्गत उत्पादनांची मागणी वाढू शकते आणि किंमती वाढू शकतात"
+   },
+   "auto": true,
+   "addedAt": "2026-12-19T12:35:26.548Z"
+  },
+  {
+   "id": "a-513b687b18eb",
+   "date": "2026-12-18",
+   "crops": [
+    "rice"
+   ],
+   "type": "policy",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "40 lakh tonnes",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR1VMN2xORTJicTJuRU1lMmd4el9NZ0JYM1ZsRXFhMEdhVnpJelFOclNSZWsxWnJMUFZVcUthQUdrc1VBNEJWWDNzaHRCbkdIVVI3QnR1bTBCZm5CU0ZjSDhraWRYNGZHem9LQTRxVENPelZNc3huMDBwUkwyc1NLYk83NTFtZWdmR0xuREc2UUpicEZDUmd3UFpNM2VFODdnWVBVa3VSRV9FT1Bn?oc=5",
+   "source_name": "Sahi",
+   "headline": "Ethanol Makers Seek Broken Rice Export Ban And 40 Lakh Tonnes Feedstock Allocation - Sahi",
+   "hi": {
+    "title": "तोड़लेल्या तांदूळाच्या निर्यातवर निर्बंध आणि 40 लाख मेट्रिक टनचे फीडस्टॉक वाटप करण्याची इथेनॉल उत्पादकांची मागणी",
+    "what": "इथेनॉल उत्पादकांनी तोड़लेल्या तांदूळाच्या निर्यातवर निर्बंध आणि 40 लाख मेट्रिक टनचे फीडस्टॉक वाटप करण्याची मागणी केली आहे.",
+    "why": "खबरीत कारण नाही",
+    "effect": "यामुळे तांदूळ उत्पादकांना फायदा होऊ शकतो कारण तोड़लेल्या तांदूळाची निर्यात कमी होणार आहे आणि त्याचा वापर इथेनॉल उत्पादनासाठी होणार आहे."
+   },
+   "mr": {
+    "title": "ब्रोकन राइस निर्यातवर बंदी आणि 40 लाख मेट्रिक टन फीडस्टॉक वाटप करण्याची इथेनॉल उत्पादकांची मागणी",
+    "what": "इथेनॉल उत्पादकांनी ब्रोकन राइस निर्यातवर बंदी आणि 40 लाख मेट्रिक टन फीडस्टॉक वाटप करण्याची मागणी केली आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "यामुळे तांदूळ उत्पादकांना फायदा होऊ शकतो कारण ब्रोकन राइस निर्यात कमी होणार आहे आणि त्याचा वापर इथेनॉल उत्पादनासाठी होणार आहे."
+   },
+   "auto": true,
+   "addedAt": "2026-12-19T12:34:33.263Z"
+  },
+  {
    "id": "a-4f285be669c4",
    "date": "2026-12-18",
    "crops": [
@@ -684,6 +809,132 @@
    },
    "auto": true,
    "addedAt": "2026-12-18T05:39:23.309Z"
+  },
+  {
+   "id": "a-19f5b7501da5",
+   "date": "2026-12-17",
+   "crops": [
+    "rice"
+   ],
+   "type": "policy",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "one-year",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5qV2pZRkloT0phTk1waDVlRzhpUWUtakJFeHE4VUNIb3Z4d09Idi1jNkhYRER4S2t0T2h0ZU1JZno2SzdScjNhdmh1dDVaZS1sVkxOUmd4NHVCNld3VDktNlVqSEZUQjFVNXdRWFR3bERTOVc1Q095X1l3?oc=5",
+   "source_name": "Urban Acres",
+   "headline": "Ethanol makers seek one-year halt to broken rice exports - Urban Acres",
+   "hi": {
+    "title": "टूटे चावल के निर्यात पर एक साल के लिए रोक की मांग",
+    "what": "इथेनॉल निर्माता टूटे चावल के निर्यात पर एक साल के लिए रोक की मांग कर रहे हैं",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "टूटे चावल के निर्यात पर रोक लगने से देश में चावल की उपलब्धता बढ़ेगी, जिससे चावल की कीमतें बढ़ सकती हैं"
+   },
+   "mr": {
+    "title": "तुटलेल्या तांदूळाच्या निर्यातवर एक वर्षासाठी थांबवण्याची मागणी",
+    "what": "इथेनॉल उत्पादक तुटलेल्या तांदूळाच्या निर्यातवर एक वर्षासाठी थांबवण्याची मागणी करत आहेत",
+    "why": "बातमीमध्ये कारण नमूद केलेले नाही",
+    "effect": "तुटलेल्या तांदूळाच्या निर्यातवर थांबवण्यामुळे देशात तांदूळाची उपलब्धता वाढेल, ज्यामुळे तांदूळाच्या किमती वाढू शकतात"
+   },
+   "auto": true,
+   "addedAt": "2026-12-19T12:36:02.218Z"
+  },
+  {
+   "id": "a-cfce0f7c692d",
+   "date": "2026-12-17",
+   "crops": [
+    "wheat",
+    "rice",
+    "maize"
+   ],
+   "type": "policy",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "high",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaUZGY3NpY0F0OHJxekwxdTYxNFZrLVQ5RGNrdGJrdVB5Rm5XU3dhdnc0T08yX2dBM0NIRmgtN0otSUlqTEF2MUpGbHk3dm1JaFFydWl0RFVFLS11ZThJUnRqLTNqS1RwZER6aE4zdm9DTTZLQmVwbGNaN2tHWW8zaE40S1VGU1pqSnY5VkdsMlk2STV0TlE?oc=5",
+   "source_name": "Times Bull",
+   "headline": "India-US Trade Deal – No Import Concessions on Milk, Wheat, Rice, Maize, Chicken, Eggs - Times Bull",
+   "hi": {
+    "title": "भारत-अमेरिका व्यापार समझौता - दूध, गेहूं, चावल, मक्का, चिकन, अंडे पर कोई आयात रियायत नहीं",
+    "what": "भारत-अमेरिका व्यापार समझौते में दूध, गेहूं, चावल, मक्का, चिकन और अंडे पर आयात रियायत नहीं दी जाएगी।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "भारत में इन फसलों का भाव बढ़ने की संभावना है क्योंकि आयात रियायत नहीं होने से घरेलू बाजार में मांग बढ़ेगी।"
+   },
+   "mr": {
+    "title": "भारत-अमेरिका व्यापार करार - दूध, गेहू, तांदूळ, मका, कोंबडी, अंडी वर कोणताही आयात सवलत नाही",
+    "what": "भारत-अमेरिका व्यापार करारात दूध, गेहू, तांदूळ, मका, कोंबडी आणि अंडी वर आयात सवलत दिली जाणार नाही.",
+    "why": "बातमीत कारण नाही",
+    "effect": "या पिकांच्या भावात वाढ होण्याची शक्यता आहे कारण आयात सवलत नसल्यामुळे देशांतर्गत बाजारपेठेत मागणी वाढेल।"
+   },
+   "auto": true,
+   "addedAt": "2026-12-19T12:35:47.233Z"
+  },
+  {
+   "id": "a-42c62d5a1122",
+   "date": "2026-12-17",
+   "crops": [
+    "rice"
+   ],
+   "type": "export",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ0dsTm90UGNaMHFoNlhHVGJ3MHlwYnFwRExqRDVaVGNnU1NJUUMwT2NmaHF0c1hmUFhWajY4c0xuY1RTQVpkOGtsM20tRzR1OHQ0VmN1NFJBOE1ybVdWbmRiTFo0bktYdzVsb3VITzZGTlE2WE5XV0ZNRkJjT2tHTGI1NnJlN2x0dmR3cnhNdGN6Y2NXUjk0MlI4Wm9BazVoM0VuSWJVNm9KQ1lMMm0yUTJ2dWRDQjhsQVdVTNIBwgFBVV95cUxPbXRoRlAxUWh0MUhDTlRFMXk3YlRna2FfRnp3SG1MRnotaTR6ZUtPX1dnSDhVXzEzNU5mUVRKTUdmbmV3R0tJZUVtVFN2OHZ6eENwSUhKOUFHY3I2NTBiNWRnVURpc3ppRUVaZVo3LWdmbDdLd2dPV1ZfdkxHVExqT2RHN1JteGFMOXltN0ZZMFZyUXJ5VDY0clhDaHNMQjN0UlhkcnhZcGFROUt6NEIwQXdCeXEzZ3g4Q1dFaVV3bnJrUQ?oc=5",
+   "source_name": "The Economic Times",
+   "headline": "Ethanol makers seek ban on broken rice exports - The Economic Times",
+   "hi": {
+    "title": "निर्यात पर प्रतिबंध की मांग",
+    "what": "तोड़ी हुई चावल के निर्यात पर प्रतिबंध लगाने की मांग की जा रही है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "चावल की कीमतें बढ़ सकती हैं क्योंकि निर्यात पर प्रतिबंध से घरेलू बाजार में चावल की उपलब्धता कम हो जाएगी।"
+   },
+   "mr": {
+    "title": "निर्यातवर निर्बंधाची मागणी",
+    "what": "तोडलेल्या तांदूळाच्या निर्यातवर निर्बंध लागू करण्याची मागणी करण्यात आली आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "तांदूळाच्या किमती वाढू शकतात कारण निर्यातवर निर्बंधामुळे देशांतर्गत बाजारात तांदूळाचा पुरवठा कमी होईल।"
+   },
+   "auto": true,
+   "addedAt": "2026-12-19T12:35:15.879Z"
+  },
+  {
+   "id": "a-0aba181075d8",
+   "date": "2026-12-17",
+   "crops": [
+    "rice"
+   ],
+   "type": "policy",
+   "dir": "pos",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPX3psZFpwTmo3WlEtT20yX2pCZ0k5RmxLMEhxWG1rNkFNMkQ2QzYwTTJ5NzBJRDZSVUpCRDRxWkg4dXR3SjM4MnYxNGNZbkVvM1FRdXZ2Q0NVWkhheW41YmVVTG1PRC1VX1ZVODgzMllILTVSa2d6V05LdDlDTUNFMGVacEsxV25FZDhQbm5tSXFUbFA5Nlc3ejJBQkpIT3V5T0pkMEozMWdqRmJvS2xyRnZHUGtkSk1UZzVLX2JJeDB6UU82SGppOWdvNjI3dDdDb1JibXY1X2t0dHBTSFRfTGJR0gHoAUFVX3lxTE8xNWpYZ2FCcm0xQVk3d1ppSEgxbjE2ZnFyenpodGpmMjZtblVCMHUyOXB4bWItSnZTU0JkU0R4dVhkLUZBUGQtTTE0ZG9qd3JtOVk0dEw1WWVkU0swMWVjY1B5Ynd2NWlxbjJUN0ZuWTdUSk9rTklwZFdQcmVRR3g2WUdJdGUwTWVpWVlYYl9BN24wV1BWUkVTSkxDUlc0RzMxcXhqaDVxNkc4aWJVVjZWX0ktaEFBcnBabVh6aXVhQjF6ZnNQbHlVaERpNjRlMXVRcklHSEZKdmxoNElRVEVjTHBHemhiVEk?oc=5",
+   "source_name": "BusinessLine",
+   "headline": "Grain-based ethanol producers seek one-year export ban on broken rice - BusinessLine",
+   "hi": {
+    "title": "टूटे चावल पर एक साल के लिए निर्यात प्रतिबंध की मांग",
+    "what": "भारत में अनाज से इथेनॉल बनाने वाले उत्पादकों ने टूटे चावल पर एक साल के लिए निर्यात प्रतिबंध की मांग की है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "निर्यात प्रतिबंध से देश में चावल की उपलब्धता बढ़ेगी और इसका दाम बढ़ने की संभावना है।"
+   },
+   "mr": {
+    "title": "तुटलेल्या तांदूळावर एक वर्षाची निर्यात बंदीची मागणी",
+    "what": "भारतातील अन्नधान्यापासून इथेनॉल तयार करणार्‍या उत्पादकांनी तुटलेल्या तांदूळावर एक वर्षाची निर्यात बंदीची मागणी केली आहे.",
+    "why": "बातमीमध्ये कारण नमूद केलेले नाही",
+    "effect": "निर्यात बंदीमुळे देशात तांदूळाचा पुरवठा वाढेल आणि त्याच्या किमती वाढण्याची शक्यता आहे."
+   },
+   "auto": true,
+   "addedAt": "2026-12-19T12:34:56.373Z"
   },
   {
    "id": "a-4fff4a40ee52",
@@ -4427,254 +4678,6 @@
    },
    "auto": true,
    "addedAt": "2026-12-06T20:45:20.592Z"
-  },
-  {
-   "id": "a-c39d4ee7ed7c",
-   "date": "2026-12-06",
-   "crops": [
-    "cotton"
-   ],
-   "type": "policy",
-   "dir": "pos",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdzJLNXRRUnloVU95aEhHUXgtcGRhcXhDN3Q5N2xFLTRFaTZDakxQdUlHdzdVQnZJZzRJczBvZUtGY0o3dVd3RVpBOHZXOURvQzlRMUY0djlycTVubVhtUGEzRjJfQVJsVXZwZkg1MjFYZ0xXQWg4aS1pVWhPMGJ3WlEzRmJkaGEzc254ajRYZ3FCbjVhRFR2Q2IwbC1MRHBOTkZjY1lDVFFhWFBJWGdUajhIeXVTU2M3UEVQa2Q4aFhwSE5XcU1yVXY1WGlrd9IB0wFBVV95cUxNSERqT2NBX2pKV3JQUXJEeGR6VWtLOHpYMFd4ZUJsR01Da0xna2VxMXBWaWZGSnNCaEZXbG8tTzlmOTVIU0cyNEZNQWtTVEhGZktfU09BMUJTbzg2SXBwUDVDdkxYcFFKSzlmV0ExWGRORzZvOFFXTGgxbkxFU0FnZmt3RndHbURsR0JKaldBNUhlS1RDMUZQR1o2N1RWX1dJZlR4SmtzOUZ5VUc3VjFXZUU4WFd6MnAzY0tLUXAwai1TUUpucEdCeF9ZdTZVQkFJZzh3?oc=5",
-   "source_name": "The Times of India",
-   "headline": "SIMA seeks extension of cotton duty waiver beyond December - The Times of India",
-   "hi": {
-    "title": "SIMA ने दिसंबर के बाद कपास पर शुल्क माफी की अवधि बढ़ाने की मांग की",
-    "what": "कपास उद्योग संघ (SIMA) ने दिसंबर के बाद कपास पर शुल्क माफी की अवधि बढ़ाने की मांग की है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "अगर शुल्क माफी बढ़ाई जाती है, तो कपास किसानों को फायदा हो सकता है क्योंकि इससे कपास का निर्यात बढ़ सकता है और किसानों को बेहतर मूल्य मिल सकता है।"
-   },
-   "mr": {
-    "title": "एसआईएमएने डिसेंबरनंतर कापूसवरील कर माफी कालावधी वाढविण्याची मागणी केली",
-    "what": "कापूस उद्योग संघ (एसआईएमए) ने डिसेंबरनंतर कापूसवरील कर माफी कालावधी वाढविण्याची मागणी केली आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "कर माफी वाढवली तर कापूस शेतकऱ्यांना फायदा होऊ शकतो, कारण कापूस निर्यात वाढेल आणि शेतकऱ्यांना चांगले मूल्य मिळेल."
-   },
-   "auto": true,
-   "addedAt": "2026-12-06T20:44:58.590Z"
-  },
-  {
-   "id": "a-9019f38aefa8",
-   "date": "2026-12-06",
-   "crops": [
-    "sugar"
-   ],
-   "type": "export",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "additional",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM3h1eEJxdThRalAyb1c2RkZSZzE2MlJINVVEMVZWbk5uUXZhbTlMQk5VSXRuelBtck45YWhTbENILWVkX21CdEV5Qk90elFuRUl0YkRBQzd0elhfYW1MNG1ZYnlkcXV1eVN1OF9MOFBjV3hqdGlac21hWkY3ZGVHazZha2VIUUJhT1hpVTRlS1RUSHRx?oc=5",
-   "source_name": "Traders Union",
-   "headline": "Pakistan banks clear additional sugar export quota after cabinet approval - Traders Union",
-   "hi": {
-    "title": "पाकिस्तान में चीनी के अतिरिक्त निर्यात कोटा को कैबिनेट की मंजूरी के बाद बैंकों ने स्वीकृति दी",
-    "what": "पाकिस्तान में चीनी के अतिरिक्त निर्यात कोटा को कैबिनेट की मंजूरी मिली है। बैंकों ने इसे स्वीकृति दे दी है।",
-    "why": "कैबिनेट की मंजूरी के बाद",
-    "effect": "भारतीय किसानों के लिए चीनी का भाव गिर सकता है, क्योंकि पाकिस्तान से अधिक चीनी का निर्यात होगा"
-   },
-   "mr": {
-    "title": "पाकिस्तानमध्ये साखरेच्या अतिरिक्त निर्यात कोट्याला मंत्रिमंडळाच्या मान्यतेनंतर बँकांनी मान्यता दिली",
-    "what": "पाकिस्तानमध्ये साखरेच्या अतिरिक्त निर्यात कोट्याला मंत्रिमंडळाची मान्यता मिळाली आहे. बँकांनी त्याला मान्यता दिली आहे.",
-    "why": "मंत्रिमंडळाच्या मान्यतेनंतर",
-    "effect": "भारतीय शेतकऱ्यांसाठी साखरेच्या भावात घट होऊ शकते, कारण पाकिस्तानमधून अधिक साखरेचा निर्यात होईल"
-   },
-   "auto": true,
-   "addedAt": "2026-12-06T07:52:37.277Z"
-  },
-  {
-   "id": "a-0f27eb9a1694",
-   "date": "2026-12-06",
-   "crops": [
-    "cotton"
-   ],
-   "type": "policy",
-   "dir": "pos",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYnMtc1JPcFNBakN2Snd0dFVrZnVkbFZ5bzN3SVJZUTlETUVsLXZGbk9Ta2phcE9EVDI2LUdXeGFQc0l0VVdfUFNOMTFtWU9fTUszQXlhVG5RQkxac2NaVDdXbDk4Y2NsbmE0aG1YbVpPNmptdjJPcU5oUFJqaVFaekg1eEJ6QUU4Z0M0MVhCLXo?oc=5",
-   "source_name": "CMB News",
-   "headline": "Cotton Price India, 6 Dec 2026: Supply Squeezed, Imports Key - CMB News",
-   "hi": {
-    "title": "कपास की कीमतें बढ़ सकती हैं",
-    "what": "कपास की आपूर्ति कम हो गई है, जिससे आयात की जरूरत है",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "कपास की कीमतें बढ़ सकती हैं क्योंकि आपूर्ति कम होने से मांग को पूरा करने के लिए आयात करना पड़ सकता है"
-   },
-   "mr": {
-    "title": "कापूसची किंमत वाढू शकते",
-    "what": "कापूसची पुरवठा कमी झाली आहे, ज्यामुळे आयात करणे आवश्यक आहे",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "कापूसची किंमत वाढू शकते कारण पुरवठा कमी होण्यामुळे मागणी पूर्ण करण्यासाठी आयात करावी लागेल"
-   },
-   "auto": true,
-   "addedAt": "2026-12-06T07:52:06.008Z"
-  },
-  {
-   "id": "a-63c118551ec0",
-   "date": "2026-12-05",
-   "crops": [
-    "other"
-   ],
-   "type": "intl",
-   "dir": "neu",
-   "when": "short",
-   "conf": "low",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOcXBTZDYycHBFcDZPUDlUWTRxbVZhZmtSd3RERG1pZ1dYcVpmTWhXcG5VQkozd0txenhMN0FfQWhCQ1ZMbzBpUnp5QVpqeDZNWm92UWRxMW12cU9DcTJsb0h3S0podkNPSElEVEpLdFB1YVVtdUM0WmlxazhzSXM3Sm42UlZtbjB1N0M5M2VxTXl4MHlxS181UmFSeFlQUktDTk9SSEdieE5vU1pibFNrVzZMeDd4QS04RWI1N0xTR0VLY1YzbEhOeHZrM1hSYkJvcHhzS0VQLXN5VWFXMlpfLXh2RFRsdFdUek1GeA?oc=5",
-   "source_name": "Vietnam.vn",
-   "headline": "Coffee prices today, December 5th, fluctuated due to supply and demand pressures; exports of 'black gold' reached a new high; Is the US using tariffs for this purpose? - Vietnam.vn",
-   "hi": {
-    "title": "कॉफी की कीमतें आज, 5 दिसंबर को सप्लाई और मांग के दबाव के कारण उतार-चढ़ाव करती हैं; 'काले सोने' का निर्यात एक नए उच्च स्तर पर पहुंच गया; क्या अमेरिका इस उद्देश्य",
-    "what": "कॉफी की कीमतें आज, 5 दिसंबर को सप्लाई और मांग के दबाव के कारण उतार-चढ़ाव करती हैं। 'काले सोने' का निर्यात एक नए उच्च स्तर पर पहुंच गया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "कॉफी की कीमतें उतार-चढ़ाव कर रही हैं, लेकिन इसका कारण स्पष्ट नहीं है।"
-   },
-   "mr": {
-    "title": "कॉफी चे भाव आज, ५ डिसेंबर रोजी पुरवठा आणि मागणी दबावामुळे उतार-चढाव करत आहेत; 'काळे सोने' चा निर्यात नवीन उच्च स्तरावर पोहोचला आहे; अमेरिका हेतूने शुल्क वापरत आ",
-    "what": "कॉफी चे भाव आज, ५ डिसेंबर रोजी पुरवठा आणि मागणी दबावामुळे उतार-चढाव करत आहेत. 'काळे सोने' चा निर्यात नवीन उच्च स्तरावर पोहोचला आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "कॉफी चे भाव उतार-चढाव करत आहेत, परंतु त्याचे कारण स्पष्ट नाही"
-   },
-   "auto": true,
-   "addedAt": "2026-12-06T20:45:54.459Z"
-  },
-  {
-   "id": "a-f2b67a17d8d2",
-   "date": "2026-12-05",
-   "crops": [
-    "wheat"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "high",
-   "qty": "1.5 million tonnes",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPd0ZtZFFaZHYtU2Q4QUdQOXY5WUJqWTBfU3B5SHEwdmF2MVUtYWRmLWdPODF4RFo5MXJjQTRnZVZ3X2gzVU9IY1RvQk9ydmVPaWFid012anhFREVETXRELW05U1hkZHh2eWVGY2hfemtVTUFaRjVFWHNvZ0R4WDF0ZHhiQ19wSHFPbXM3OTFDaV83MTA1RFFHVEFTdE1lLUw3Y1Rzdjc2MG1ua3pfWms5amdseEE4aXpnNHh3Tmh0R01LUnBib0gzM1d2ZG8?oc=5",
-   "source_name": "Investify",
-   "headline": "Pakistan receives lowest bid of $333.33 per tonne in 1.5 million-tonne wheat import tender - Investify",
-   "hi": {
-    "title": "पाकिस्तान में 1.5 मिलियन टन गेहूं आयात निविदा में प्रति टन $333.33 की सबसे कम बोली मिली",
-    "what": "पाकिस्तान में 1.5 मिलियन टन गेहूं आयात निविदा में सबसे कम बोली $333.33 प्रति टन मिली है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "भारतीय किसानों के लिए गेहूं का भाव गिरने की संभावना है क्योंकि पाकिस्तान में गेहूं की आयात बढ़ने से दुनिया में गेहूं की कीमतें कम हो सकती हैं।"
-   },
-   "mr": {
-    "title": "पाकिस्तानला १.५ मिलियन टन गव्हाच्या आयातीच्या तेंडरमध्ये प्रति टन $३३३.३३ ची सर्वात कमी बोली मिळाली",
-    "what": "पाकिस्तानला १.५ मिलियन टन गव्हाच्या आयातीच्या तेंडरमध्ये सर्वात कमी बोली $३३३.३३ प्रति टन मिळाली आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "भारतीय शेतकऱ्यांसाठी गव्हाच्या भावात घट होण्याची शक्यता आहे कारण पाकिस्तानमध्ये गव्हाच्या आयातीत वाढ होण्यामुळे जगभरातील गव्हाच्या किमती कमी होऊ शकतात."
-   },
-   "auto": true,
-   "addedAt": "2026-12-06T20:45:10.894Z"
-  },
-  {
-   "id": "a-9d26201da51d",
-   "date": "2026-12-05",
-   "crops": [
-    "rice"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "high",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT1owZkxfWVBITWlFdm1iQjlGNWx0aFF0VFdYYTFpNElMbW5pckhVQldMMUhHdUU3V3lTLU80Um5telVBMjhqVXRxR2VPdGxTTExTUXlPSGsyZllZdkhCLXVzSEJ5TFQ0Y0FqdnBaWjNpSlFRemY5YW1oMUhIZkhvTllxLTF3eGRQcWxxdlFUb2ZPRmFHVVE0cnRWdnk2bWVNTkEtMnBOdXFKNGZJaDhpRmFDMEJMeG4yS1h3bw?oc=5",
-   "source_name": "The Financial Express",
-   "headline": "Bangladesh faces import cost risks as global rice prices hit near-two-year high - The Financial Express",
-   "hi": {
-    "title": "वैश्विक चावल कीमतें लगभग दो साल के उच्चतम स्तर पर",
-    "what": "वैश्विक चावल कीमतें लगभग दो साल के उच्चतम स्तर पर पहुंच गई हैं। बांग्लादेश को आयात लागत के जोखिम का सामना करना पड़ रहा है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "भाव बढ़ने से बांग्लादेश को आयात पर अधिक खर्च करना पड़ सकता है, जिससे किसानों को नुकसान हो सकता है।"
-   },
-   "mr": {
-    "title": "जगातील भाताच्या किमती जवळजवळ दोन वर्षांच्या उच्चतम स्तरावर",
-    "what": "जगातील भाताच्या किमती जवळजवळ दोन वर्षांच्या उच्चतम स्तरावर पोहोचल्या आहेत. बांगलादेशला आयात खर्चाच्या जोखिमाचा सामना करावा लागत आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "किमती वाढल्यामुळे बांगलादेशला आयातवर अधिक खर्च करावा लागेल, ज्यामुळे शेतकऱ्यांना नुकसान होऊ शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-12-06T07:53:09.352Z"
-  },
-  {
-   "id": "a-9c19b03032af",
-   "date": "2026-12-05",
-   "crops": [
-    "wheat"
-   ],
-   "type": "policy",
-   "dir": "pos",
-   "when": "short",
-   "conf": "medium",
-   "priority": "high",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5FVlFpVWF0WnIyaXJxSS1pQ0NMQ0VtTjUxMXgtTlROdThlelprM1I0YlNnUjA1Um1rLXpvVllRSHFxZkVlcG52Ug?oc=5",
-   "source_name": "Dawn",
-   "headline": "Analysis: Policy missteps, import delays fuel wheat crisis - Dawn",
-   "hi": {
-    "title": "गेहूं संकट: नीतिगत गलतियाँ और आयात में देरी",
-    "what": "पाकिस्तान में गेहूं संकट की स्थिति है, जिसके लिए नीतिगत गलतियाँ और आयात में देरी जिम्मेदार है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "गेहूं की कीमतें बढ़ सकती हैं क्योंकि देश में गेहूं की कमी है"
-   },
-   "mr": {
-    "title": "गव्हाचा संकट: धोरणात्मक चुका आणि आयातीतील विलंब",
-    "what": "पाकिस्तानमध्ये गव्हाचे संकट निर्माण झाले आहे, ज्यास धोरणात्मक चुका आणि आयातीतील विलंब कारणीभूत आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "गव्हाच्या किमती वाढू शकतात कारण देशात गव्हाची कमी आहे"
-   },
-   "auto": true,
-   "addedAt": "2026-12-06T07:52:25.776Z"
-  },
-  {
-   "id": "a-c8b866ba9421",
-   "date": "2026-12-05",
-   "crops": [
-    "sugar"
-   ],
-   "type": "export",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "416,000 tonnes",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5QQXhBZFFPczRvcUJoaTRuUHA0dGE2dVg0bGtpN2hlWlk4VV90UzZrTGlsZTFfYlhibGFuUmRSYUpIcFI0ei1Sb280a2k0OWFC0gFWQVVfeXFMTjlzVUFzeG1MVnFCT295ZEwyUk4yaFhuZ0FlZTNqeWxZWG9QR0hwVTVPdHRjTFB3LUZTRnFhM2RBVG04cGpCX0RIRWZJMk82eEx1QXcxNWc?oc=5",
-   "source_name": "Business Recorder",
-   "headline": "SBP allows export of additional 416,000 tonnes of sugar - Business Recorder",
-   "hi": {
-    "title": "एसबीपी ने 4,16,000 टन चीनी के अतिरिक्त निर्यात की अनुमति दी",
-    "what": "पाकिस्तान के स्टेट बैंक ने 4,16,000 टन चीनी के अतिरिक्त निर्यात की अनुमति दी है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चीनी का निर्यात बढ़ने से देश में चीनी की कमी हो सकती है, जिससे किसानों को चीनी का भाव बढ़ सकता है।"
-   },
-   "mr": {
-    "title": "एसबीपीने ४,१६,००० टन साखरेच्या अतिरिक्त निर्यातीची परवानगी दिली",
-    "what": "पाकिस्तानच्या स्टेट बँकेने ४,१६,००० टन साखरेच्या अतिरिक्त निर्यातीची परवानगी दिली आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "साखरेच्या निर्यातीत वाढ झाल्याने देशात साखरेची कमी होऊ शकते, ज्यामुळे शेतकऱ्यांना साखरेच्या भावात वाढ होऊ शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-12-06T00:19:42.094Z"
   }
  ],
  "seen": [
@@ -5213,8 +5216,16 @@
   "a-4fff4a40ee52",
   "a-5f823c7e0bb0",
   "a-4781dbef7e65",
-  "a-4f285be669c4"
+  "a-4f285be669c4",
+  "a-513b687b18eb",
+  "a-aee633748264",
+  "a-0aba181075d8",
+  "a-42c62d5a1122",
+  "a-880b5072e8e5",
+  "a-422ef323dafa",
+  "a-cfce0f7c692d",
+  "a-19f5b7501da5"
  ],
- "updated": "2026-12-19T05:30:47.848Z",
+ "updated": "2026-12-19T12:36:06.227Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
