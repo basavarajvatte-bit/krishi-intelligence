@@ -1,6 +1,131 @@
 {
  "items": [
   {
+   "id": "a-41957185d386",
+   "date": "2026-12-19",
+   "crops": [
+    "rice"
+   ],
+   "type": "export",
+   "dir": "pos",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSk41dkR6eUxQcTRhcEFXUlFGNFlqa3dmT0g5WnRVM05jQ185bzZoUkZLZGduazlWZ2hPYTk5WWdMOFQxVXd5ZVhEVkJNTThWcTVVVVBTUHdydEpQUDJ0SENHYU9xOE1TVFJVYlNsWHBjNUVBV0FCQWpHeTRMcUJfNjhxVTRBb0JmZ21JUkFvOTdVcnhuT2NjV0ptRVIxX202WDhMb1JocVdXZWZPWWpJVDRDNmRnRVpyNHJjeTNTWUgyY0p0M0JkaUxyeWszZjdJZjJvMUdiMDBYNDlfcFdzbDFFWVVuQQ?oc=5",
+   "source_name": "PSU Connect",
+   "headline": "Adani Logistics and Wan Hai Lines Launch First Dedicated Rice Export Train from ICD Patli to Mundra Port - PSU Connect",
+   "hi": {
+    "title": "अदानी लॉजिस्टिक्स और वान हाई लाइन्स ने आईसीडी पटली से मुंद्रा बंदरगाह के लिए पहली समर्पित चावल निर्यात ट्रेन शुरू की",
+    "what": "अदानी लॉजिस्टिक्स और वान हाई लाइन्स ने आईसीडी पटली से मुंद्रा बंदरगाह के लिए पहली समर्पित चावल निर्यात ट्रेन शुरू की है। यह ट्रेन चावल के निर्यात को बढ़ावा देने में मदद करेगी।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "चावल के निर्यात में वृद्धि से किसानों को बेहतर मूल्य मिल सकता है क्योंकि देश में चावल की मांग कम होगी और निर्यात से चावल की अधिक मांग होगी।"
+   },
+   "mr": {
+    "title": "अदानी लॉजिस्टिक्स आणि वान हाई लाइन्सने आयसीडी पटली ते मुंद्रा बंदरगाहासाठी पहिली विशेष चावल निर्यात रेल्वे शुरू केली",
+    "what": "अदानी लॉजिस्टिक्स आणि वान हाई लाइन्सने आयसीडी पटली ते मुंद्रा बंदरगाहासाठी पहिली विशेष चावल निर्यात रेल्वे शुरू केली आहे. ही रेल्वे चावल निर्यात वाढवण्यास मदत करेल.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "चावल निर्यात वाढल्याने शेतकऱ्यांना चांगले भाव मिळू शकतात कारण देशात चावलाची मागणी कमी होईल आणि निर्यातीमुळे चावलाची अधिक मागणी होईल।"
+   },
+   "auto": true,
+   "addedAt": "2026-12-19T21:31:23.762Z"
+  },
+  {
+   "id": "a-31c0665d84e9",
+   "date": "2026-12-19",
+   "crops": [
+    "oilseed",
+    "other"
+   ],
+   "type": "export",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQUnhfU2poYUFNSnJ3MmdtTzBuSUtWX2lKcVAtNGpFUXAxN29MUXBETGR3TGE0dk82cW51eFR2bFhzTm5iQVl1SDdQZ3BENHNOU1dwMjBpdDRpM2pWdVJsMlczOUxlcnZfWnlnYnJnbWd6ZmlYamdUQnZ0SE1FS1hpQTBDMENIWFhHNVF1VFA2LXBKaDZQQkU5NkRxeFUtWWhuUTB6U0VSdEQzbU9ZYzI5SFQ3YnpuWGtfajMyWGNrQkt6YndRdDVCR2hfTFNmc0JfZGhKNXgwbzBpNU9jVnh3MVdFczM0RWpTdEhaWENqX2ZYNllvUFNqeUh6NkxLSWZZb1lYa21QN1ZTZ0YySmpQdNIBlgJBVV95cUxQLWZCbThPM3h0VjMyMnRTMzQydXhKMUY1WEpNdXRSUEQyRHlvY1c3OW5KbFdsNDJvTmFKWlY0d2RrT1paZktEVHJrSW9KQThxUUpEbnJMeWtqQ2VPeG5mZkJqTDVhV0hoX0VPMDhnUDNIOHdxUHRZVE5PSU8yc1F2TGFRbF9HZTZFSWZZSnUwOUlldExjLW5rQ3dvbVU0SV96Q0VBdnlJZkVYYm05bURnRU9VSVlDaXZidGo0TXRnM2VxeUp1ZGZfMEJIc3JWX1FCMVJLSEp3OEFPZG9Xb2tzUTBYenRMVG1OU2ZqaFBhRTVMMXRTSTdhb3pYTGg5RHZyMXFqdjlTRGNGZFdrZ3J0V0dMTnJxUQ?oc=5",
+   "source_name": "The Economic Times",
+   "headline": "India’s trade deals with US, EU, Canada to boost groundnut, sesame seed, processed oilseed products export - The Economic Times",
+   "hi": {
+    "title": "भारत के अमेरिका, यूरोपीय संघ, कनाडा के साथ व्यापार समझौते मूंगफली, तिल, प्रसंस्कृत तेल बीज उत्पादों के निर्यात को बढ़ावा देंगे",
+    "what": "भारत ने अमेरिका, यूरोपीय संघ और कनाडा के साथ व्यापार समझौते किए हैं जो मूंगफली, तिल और प्रसंस्कृत तेल बीज उत्पादों के निर्यात को बढ़ावा देंगे",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "निर्यात बढ़ने से किसानों को बेहतर मूल्य मिलेगा क्योंकि उनके उत्पादों की मांग विदेशी बाजारों में बढ़ेगी"
+   },
+   "mr": {
+    "title": "भारताच्या अमेरिका, युरोपियन युनियन, कॅनडासोबतच्या व्यापार करारांमुळे मूग, तीळ, प्रसंस्कृत तेलबिया उत्पादनांच्या निर्यातीत वाढ होईल",
+    "what": "भारताने अमेरिका, युरोपियन युनियन आणि कॅनडासोबत व्यापार करार केले आहेत ज्यामुळे मूग, तीळ आणि प्रसंस्कृत तेलबिया उत्पादनांच्या निर्यातीत वाढ होईल",
+    "why": "बातमीत कारण नाही",
+    "effect": "निर्यात वाढल्याने शेतकऱ्यांना चांगले मूल्य मिळेल कारण त्यांच्या उत्पादनांची मागणी परदेशी बाजारपेठेत वाढेल"
+   },
+   "auto": true,
+   "addedAt": "2026-12-19T21:31:10.370Z"
+  },
+  {
+   "id": "a-ddf55fc768c6",
+   "date": "2026-12-19",
+   "crops": [
+    "cotton"
+   ],
+   "type": "policy",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5QcUFNb2k3ZkUyTjlIZmRwT3BmTGhpdkk4WUR6cGdiQkVsLW5jWFJUa3hHOGc3NW5QblZF?oc=5",
+   "source_name": "Howl.link",
+   "headline": "NITMA seeks zero cotton duty to tap EU, US, Canada trade deals - Howl.link",
+   "hi": {
+    "title": "निटमा ने यूरोपीय संघ, अमेरिका, कनाडा के व्यापार समझौतों को बढ़ावा देने के लिए कॉटन पर शून्य शुल्क की मांग की",
+    "what": "निटमा ने कॉटन पर शून्य शुल्क की मांग की है ताकि यूरोपीय संघ, अमेरिका, कनाडा के साथ व्यापार समझौतों का लाभ उठाया जा सके।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "कॉटन पर शून्य शुल्क होने से कॉटन का निर्यात बढ़ेगा और किसानों को बेहतर मूल्य मिलेगा क्योंकि देश में माल कम होगा और निर्यात बढ़ेगा।"
+   },
+   "mr": {
+    "title": "एनआयटीएमएने युरोपियन युनियन, अमेरिका, कॅनडा सोबतच्या व्यापार करारांना चालना देण्यासाठी कापूसवरील कर शून्य करण्याची मागणी केली आहे",
+    "what": "एनआयटीएमएने कापूसवरील कर शून्य करण्याची मागणी केली आहे जेणेकरून युरोपियन युनियन, अमेरिका, कॅनडा सोबतच्या व्यापार करारांचा लाभ घेता येईल.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "कापूसवरील कर शून्य असल्याने कापूस निर्यात वाढेल आणि शेतकऱ्यांना चांगले मूल्य मिळेल कारण देशात माल कमी होईल आणि निर्यात वाढेल।"
+   },
+   "auto": true,
+   "addedAt": "2026-12-19T21:30:58.808Z"
+  },
+  {
+   "id": "a-d66a139dc386",
+   "date": "2026-12-19",
+   "crops": [
+    "other"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNMDBTOERYOTJRcERXdi1uUFRPcmRhXzRWamhLN2Jwb1JxNHZ4SDFieF9CMGx1RlVKanpjbnNfWFg2XzktMnU0T2d5YnZmSW1yS2xybDNZNE5Zcl9YcWJvOGV2dk5meWtic2RmQm1LcVZwMkFuMFFVbGtiMU1WMlFVMHVPMmJLU2stN0F5TkhZcHRldzVORDBXeUhBZDhRU0RRWDcxYWQtSGRCeElsdGRWTVpnbDBMOE5tVy1LNlNETS1tN0ExVE1wV0xoQ1RWanR6RXJZMGVwRGtkQ3d2U3VScFFxRVlneWFSNGVZbjJ6LTF3Rl9kd2E0X1h30gH_AUFVX3lxTFBGTmpHVnc4UjN5RXluUlZyNzBXY2x6blNnS3VXWTE4UXA2SWdnM3NzODBfQ0xKM0ZvRHhGbGlqRDBjYVlQVUV3U0RMN1FDYzctV2xxaURpeEk4RjFzQjNaTlpDUG5TVk9ZMWdvUkpjX0ktNEtVMUtoVFVjN1hNbkxMcUItV0czbjlSZ2ZvUzMtM1V1QVRVSmJqbWJqZ1p5SkU4eUU4eTkwZ1BocXVUeElzLURWN21WN01Ud29hRW1IZXd2Nk80aHlQdmpUZWZGRzRrbXJBNERRU0EyQ0hKRGt1d2d4Vjd4RlVqbGxRT2o5amxBemJxbTcwRTE4aGM0UQ?oc=5",
+   "source_name": "Livemint",
+   "headline": "Apples, soya oil and animal feed: India offers tariff cuts on US farm products it already imports. What does it mean? - Livemint",
+   "hi": {
+    "title": "भारत ने अमेरिकी कृषि उत्पादों पर टैरिफ में कटौती की पेशकश की",
+    "what": "भारत ने अमेरिकी कृषि उत्पादों जैसे सेब, सोया तेल और पशु चारा पर टैरिफ में कटौती की पेशकश की है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "इसका मतलब है कि इन उत्पादों की कीमतें कम हो सकती हैं, जो आयातकों के लिए फायदेमंद होगा लेकिन घरेलू उत्पादकों के लिए नुकसानदेह हो सकता है।"
+   },
+   "mr": {
+    "title": "भारताने अमेरिकेच्या शेती उत्पादनांवर टॅरिफ कमी केली आहे",
+    "what": "भारताने सेब, सोयाबीन तेल आणि पशु खाद्य यासारख्या अमेरिकेच्या शेती उत्पादनांवर टॅरिफ कमी केली आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "याचा अर्थ असा की या उत्पादनांच्या किमती कमी होऊ शकतात, जे आयातदारांसाठी फायदेशीर असेल परंतु देशांतर्गत उत्पादकांसाठी नुकसानकारक ठरू शकते."
+   },
+   "auto": true,
+   "addedAt": "2026-12-19T21:30:47.157Z"
+  },
+  {
    "id": "a-aee633748264",
    "date": "2026-12-19",
    "crops": [
@@ -30,6 +155,68 @@
    },
    "auto": true,
    "addedAt": "2026-12-19T12:34:44.991Z"
+  },
+  {
+   "id": "a-f7a0abe0cc7b",
+   "date": "2026-12-18",
+   "crops": [
+    "soybean"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWENnZG1QVEtpMEpmQzZpQlBTekpOZlhodExTdzN2REdOd0YxWHozSzhHYmtEMnJUdkpYR0toeWkxSU51MTlydWdEMzNIQUd6RXlVdFE4b0pDU2UzLVdXakdGS2kxcTl2ZU5aUWNhbGdEZ2t0RHZRNDBrQWl6NHZ3a05sMnREZE9mXzFaVlowT0ZSNERuVDluc2RfUlB5dGtMVHQ4Y0hVWQ?oc=5",
+   "source_name": "УкрАгроКонсалт",
+   "headline": "Indonesia maintains private companies’ access to soybean meal imports - УкрАгроКонсалт",
+   "hi": {
+    "title": "इंडोनेशिया ने सोयाबीन मील आयात पर निजी कंपनियों की पहुंच बनाए रखी",
+    "what": "इंडोनेशिया ने सोयाबीन मील आयात पर निजी कंपनियों की पहुंच बनाए रखी है। इससे सोयाबीन मील की आयात बढ़ सकती है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "सोयाबीन का भाव गिर सकता है क्योंकि आयात बढ़ने से बाजार में सोयाबीन मील की अधिकता हो सकती है।"
+   },
+   "mr": {
+    "title": "इंडोनेशियाने सोयाबीन मील आयातावर खाजगी कंपन्यांचा प्रवेश ठेवला",
+    "what": "इंडोनेशियाने सोयाबीन मील आयातावर खाजगी कंपन्यांचा प्रवेश ठेवला आहे. यामुळे सोयाबीन मील आयात वाढू शकते.",
+    "why": "बातमीत कारण नाही",
+    "effect": "सोयाबीनची किंमत कमी होऊ शकते कारण आयात वाढल्याने बाजारात सोयाबीन मीलची अधिकता होऊ शकते."
+   },
+   "auto": true,
+   "addedAt": "2026-12-19T21:32:06.838Z"
+  },
+  {
+   "id": "a-8c349b000741",
+   "date": "2026-12-18",
+   "crops": [
+    "soybean"
+   ],
+   "type": "intl",
+   "dir": "pos",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdkk0SVU3bjNzV0EzNzJsMGhqRDB3a1JtTFpoUEtQRVgzQnd3azdCSTdOb0VFUG5hNk54R2NLRUh5a1FfYVNrazRhOGg5a0ZxeU8xT1NqeExpRHdaNTBOcDFoVk05X1d2REFoVWNCODBqTTExMEVPbFlOWW1nYVVTODFDakFGVWhwMFN2c3J2cm9ZTTNsWFU2cVdPc2NCQV9POFZCbDQ0Wk9aUzNidDJ4a1RkOU0yOGhIdUo4alg5OU1fY3dFSFYtdGxJbHpqMWhPMjFJYVl5RU8?oc=5",
+   "source_name": "kalkine.com",
+   "headline": "A US-China Truce Lifts Soybeans Despite a Record Brazil Crop, a Crush Watch for ADM (NYSE:ADM) and Deere (NYSE:DE) - kalkine.com",
+   "hi": {
+    "title": "अमेरिका-चीन समझौते से सोयाबीन की कीमतें बढ़ीं",
+    "what": "अमेरिका और चीन के बीच समझौते के बाद सोयाबीन की कीमतें बढ़ गई हैं। ब्राजील में सोयाबीन की रिकॉर्ड फसल के बावजूद यह बढ़ोतरी हुई है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "दुनिया में सोयाबीन की कीमतें बढ़ने से भारतीय किसानों को नुकसान हो सकता है, क्योंकि दुनिया में सोयाबीन की अधिक कीमतें होने से भारतीय सोयाबीन की मांग कम हो सकती है।"
+   },
+   "mr": {
+    "title": "अमेरिका-चीन सुलहामुळे सोयाबीनच्या किमती वाढल्या",
+    "what": "अमेरिका आणि चीन यांच्यातील सुलहानंतर सोयाबीनच्या किमती वाढल्या आहेत. ब्राझीलमध्ये सोयाबीनच्या रेकॉर्ड उत्पादनाच्या विपरीत ही वाढ झाली आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "जगात सोयाबीनच्या किमती वाढल्यामुळे भारतीय शेतकऱ्यांना नुकसान होऊ शकते, कारण जगात सोयाबीनच्या जास्त किमती असल्यामुळे भारतीय सोयाबीनची मागणी कमी होऊ शकते."
+   },
+   "auto": true,
+   "addedAt": "2026-12-19T21:31:44.227Z"
   },
   {
    "id": "a-422ef323dafa",
@@ -4491,193 +4678,6 @@
    },
    "auto": true,
    "addedAt": "2026-12-07T08:38:24.083Z"
-  },
-  {
-   "id": "a-cfce19b386d2",
-   "date": "2026-12-06",
-   "crops": [
-    "wheat",
-    "sugar"
-   ],
-   "type": "policy",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOb29nd2kwdS1scUlLZmJ1Vy1IOWpWbHVyNWMwYk91T1JPY0tSTG5xNDNQRmlIVmQtc0E1cnU4QWFwSDN1T185OGppaEctUXVPX3h0QVY2UDlNVkxGWG1wQV9GR0V3dElIelVmNS1kQnhqLVJWSGl5TFY4aVhfZGNfMW5LU25MdkZLajJYRE52ZUJEaWN6NE40anNDMzU3SGx3U0tUZnZ3?oc=5",
-   "source_name": "Daily Times",
-   "headline": "Dar reviews wheat import plan; directs smooth export of surplus sugar - Daily Times",
-   "hi": {
-    "title": "डार ने गेहूं आयात योजना की समीक्षा की; अधिशेष चीनी के निर्यात के निर्देश दिए",
-    "what": "पाकिस्तान के वित्त मंत्री डार ने गेहूं आयात योजना की समीक्षा की है और अधिशेष चीनी के निर्यात के निर्देश दिए हैं।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "गेहूं आयात से देश में गेहूं की अधिकता हो सकती है, जिससे किसानों को गेहूं का दाम गिर सकता है।"
-   },
-   "mr": {
-    "title": "दर यांनी गव्हाच्या आयात योजनेचे पुनरावलोकन केले; अधिशेष साखर निर्यातीचे निर्देश दिले",
-    "what": "पाकिस्तानचे अर्थमंत्री दर यांनी गव्हाच्या आयात योजनेचे पुनरावलोकन केले आहे आणि अधिशेष साखर निर्यातीचे निर्देश दिले आहेत.",
-    "why": "बातमीत कारण नाही",
-    "effect": "गव्हाच्या आयातमुळे देशात गव्हाची अधिकता होऊ शकते, ज्यामुळे शेतकऱ्यांना गव्हाची किंमत कमी होऊ शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-12-09T11:44:56.440Z"
-  },
-  {
-   "id": "a-a32cbcdbf5db",
-   "date": "2026-12-06",
-   "crops": [
-    "cotton"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "76.8%",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TVUdhb19JNkNKbkNRd0V4Ri1jQ2pBWFdMbDczS2FCRE44aUNELU1lV1VZUTgwTTBmWGN1REU2N1NNUUliQWZPamViZ0FXZmRvbkhpclFCcG1mUF8yYUZ6bHF1MnVlU04wdUFZS3BSRFJMdGN5bEYtbUpVOHd3SHc?oc=5",
-   "source_name": "Bénin Web TV",
-   "headline": "Benin: Cotton drives exports up 76.8% year-on-year - Bénin Web TV",
-   "hi": {
-    "title": "बेनिन: कपास ने निर्यात 76.8% बढ़ा दिया",
-    "what": "बेनिन में कपास के निर्यात में 76.8% की वृद्धि हुई है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "कपास के दाम गिर सकते हैं क्योंकि देश में कपास का निर्यात बढ़ गया है।"
-   },
-   "mr": {
-    "title": "बेनिन: कापूसने निर्यात ७६.८% वाढवले",
-    "what": "बेनिनमध्ये कापूसच्या निर्यातीत ७६.८% ची वाढ झाली आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "कापूसच्या किमती कमी होऊ शकतात कारण देशात कापूसचा निर्यात वाढला आहे."
-   },
-   "auto": true,
-   "addedAt": "2026-12-08T18:51:22.620Z"
-  },
-  {
-   "id": "a-4a8c14769ea6",
-   "date": "2026-12-06",
-   "crops": [
-    "rice"
-   ],
-   "type": "export",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "25%",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRzdIM1FvWjNQMFU0Xzc5eUJOa0U3b21JS3N4WW9qcmRNODZDNHZLZUZVS3BWbEhVRTJaQ1MwMHdTVFRYQUJVblpXSW1obktmNUstLUdDVmdOc2F4WnVTY04xcDBfTjQzcVAxUk5XWVdCZHdCUzk5d2g3UFl4eVFLWnk5R0EtMEQ4eGwySg?oc=5",
-   "source_name": "The Daily Star",
-   "headline": "BTTC for 25% duty on rice bran oil export - The Daily Star",
-   "hi": {
-    "title": "चावल के चोकर तेल पर 25% निर्यात शुल्क की सिफारिश",
-    "what": "बांग्लादेश ट्रेड एंड टैरिफ कमिटी (BTTC) ने चावल के चोकर तेल पर 25% निर्यात शुल्क लगाने की सिफारिश की है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चावल के चोकर तेल का निर्यात महंगा हो जाएगा, जिससे इसकी घरेलू कीमतें बढ़ सकती हैं।"
-   },
-   "mr": {
-    "title": "तांदूळाच्या कोळशाच्या तेलावर 25% निर्यात कर सुचवला",
-    "what": "बांग्लादेश ट्रेड अँड टॅरिफ कमिटी (BTTC) ने तांदूळाच्या कोळशाच्या तेलावर 25% निर्यात कर सुचवला आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "तांदूळाच्या कोळशाच्या तेलाचा निर्यात महाग होईल, ज्यामुळे त्याच्या देशांतर्गत किंमती वाढू शकतात."
-   },
-   "auto": true,
-   "addedAt": "2026-12-08T02:21:59.716Z"
-  },
-  {
-   "id": "a-70dc63bd0050",
-   "date": "2026-12-06",
-   "crops": [
-    "rice"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "$3.68 billion",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMickFVX3lxTE43ajh0V293Tkx4YWdhVDJNb0ItZjNQRG9MZ3BMa3pnY1ZMOXFwcFNDVFFLcC0tR01HeURYZ0tQaER2VWpyY0h0RnVpZzJPTjQ1VGdUdjNYNmRydnVZazRSTE9mNldUQTVNT1NCQzliQVpkUQ?oc=5",
-   "source_name": "Vietnam.vn",
-   "headline": "Vietnam's rice exports reached $3.68 billion. - Vietnam.vn",
-   "hi": {
-    "title": "वियतनाम के चावल निर्यात में $3.68 बिलियन की वृद्धि",
-    "what": "वियतनाम के चावल निर्यात में $3.68 बिलियन की वृद्धि हुई है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "वियतनाम के चावल निर्यात में वृद्धि से दुनिया में चावल की अधिक उपलब्धता होगी, जिससे भारतीय किसानों के लिए चावल का भाव गिर सकता है।"
-   },
-   "mr": {
-    "title": "व्हिएतनामच्या भात निर्यातित $३.६८ अब्ज डॉलर्सपर्यंत पोहोचले",
-    "what": "व्हिएतनामच्या भात निर्यातित $३.६८ अब्ज डॉलर्सपर्यंत पोहोचले आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "व्हिएतनामच्या भात निर्यातित वाढीमुळे जगभरात भाताची अधिक उपलब्धता होईल, ज्यामुळे भारतीय शेतकऱ्यांसाठी भाताची किंमत कमी होऊ शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-12-07T08:39:27.691Z"
-  },
-  {
-   "id": "a-2989ad35d5ab",
-   "date": "2026-12-06",
-   "crops": [
-    "rice"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "5%",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qRWJhYXJxZUg4S2VoWkhYTzVWeEJCVjgzWllrOWEyZUppWjlUdWsxZHVYWkR5eFZRQWJabzBza3RoYVkyeHJzNTV3RzdxZ3paSEd2bGlrMGNSUFRjZUhzeVdEU2xpTkdQWllZT2pLOEhPTnc3VWc?oc=5",
-   "source_name": "Vietnam.vn",
-   "headline": "Vietnam's rice export prices have fallen by nearly 5%. - Vietnam.vn",
-   "hi": {
-    "title": "वियतनाम के चावल निर्यात मूल्य में लगभग ५% की गिरावट",
-    "what": "वियतनाम के चावल निर्यात मूल्य में लगभग ५% की गिरावट आई है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "भारतीय किसानों के लिए चावल का मूल्य गिर सकता है क्योंकि वियतनाम के चावल निर्यात मूल्य में गिरावट आई है"
-   },
-   "mr": {
-    "title": "व्हिएतनामच्या भात निर्यात किंमतीत ५% च्या आसपास घट",
-    "what": "व्हिएतनामच्या भात निर्यात किंमतीत ५% च्या आसपास घट झाली आहे.",
-    "why": "बातमीत कारण नाही सांगितले",
-    "effect": "व्हिएतनामच्या भात निर्यात किंमतीत घट झाल्यामुळे भारतीय शेतकऱ्यांसाठी भाताची किंमत घटू शकते"
-   },
-   "auto": true,
-   "addedAt": "2026-12-06T20:45:30.699Z"
-  },
-  {
-   "id": "a-8f11d9f30e4b",
-   "date": "2026-12-06",
-   "crops": [
-    "sugar"
-   ],
-   "type": "policy",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "high",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdWxfUUFMVXd6M2Q2cldJc2gzc0wtWDdLczd4emRTWjZjU0ljSTBKSFZNSzNlLTh0al9Jdk5HRXVENUZweGlWYTZNTU1TV1puQ0d1Z054cFUybjg0ZUhZNEJFQldkUHB4YjFYVVZaUjkwajI1czkyN2lFeENlZUdNQjMxdEJYcnA3Slp0cURsZ0ZvMTE2MS1KdzQ1WQ?oc=5",
-   "source_name": "CMB News",
-   "headline": "Sugar Price India, 6 Dec 2026: Tight Stocks Spur Import Push - CMB News",
-   "hi": {
-    "title": "चीनी की कीमतें भारत में 6 दिसंबर 2026: कम स्टॉक के कारण आयात बढ़ाने का दबाव",
-    "what": "भारत में चीनी की कीमतें बढ़ सकती हैं क्योंकि देश में चीनी का स्टॉक कम हो गया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चीनी की कीमतें गिरने की संभावना है क्योंकि आयात बढ़ने से बाजार में चीनी की उपलब्धता बढ़ जाएगी।"
-   },
-   "mr": {
-    "title": "साखरची किंमत भारतात ६ डिसेंबर २०२६: कम स्टॉकमुळे आयात वाढवण्याची हालचाल",
-    "what": "भारतात साखरची किंमत वाढू शकते कारण देशात साखरचा स्टॉक कमी झाला आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "साखरची किंमत खाली येण्याची शक्यता आहे कारण आयात वाढल्याने बाजारात साखरची उपलब्धता वाढेल."
-   },
-   "auto": true,
-   "addedAt": "2026-12-06T20:45:20.592Z"
   }
  ],
  "seen": [
@@ -5224,8 +5224,16 @@
   "a-880b5072e8e5",
   "a-422ef323dafa",
   "a-cfce0f7c692d",
-  "a-19f5b7501da5"
+  "a-19f5b7501da5",
+  "a-d66a139dc386",
+  "a-ddf55fc768c6",
+  "a-31c0665d84e9",
+  "a-41957185d386",
+  "a-34acd0fe8dfd",
+  "a-8c349b000741",
+  "a-1b51eb7f841e",
+  "a-f7a0abe0cc7b"
  ],
- "updated": "2026-12-19T12:36:06.227Z",
+ "updated": "2026-12-19T21:32:10.846Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
