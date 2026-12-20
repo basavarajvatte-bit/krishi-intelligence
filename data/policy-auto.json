@@ -1,6 +1,163 @@
 {
  "items": [
   {
+   "id": "a-1c307fb66675",
+   "date": "2026-12-20",
+   "crops": [
+    "maize"
+   ],
+   "type": "policy",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8yUklvTGxqWjNiR01JbXhrVDFibGhEMFlBMlRncU8xZldMcndsc2tmV0Ywd1FhSjJiN2FHYnhLN044bjlIT3ROMFB2cmVYeHlNektTMVpqOVM5dnUwUG9KeDVIbml5d3FuTWxYT21xT1NpZ3NHNnI2STVn?oc=5",
+   "source_name": "Urban Acres",
+   "headline": "Maize Costs Pressure India’s Grain-Based Ethanol Sector - Urban Acres",
+   "hi": {
+    "title": "मक्का की लागत भारत के अनाज आधारित इथेनॉल क्षेत्र पर दबाव डाल रही है",
+    "what": "भारत में मक्का की बढ़ती लागत अनाज आधारित इथेनॉल क्षेत्र पर दबाव डाल रही है। यह बढ़ती लागत इथेनॉल उत्पादन को प्रभावित कर सकती है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "मक्का की बढ़ती लागत के कारण अनाज आधारित इथेनॉल क्षेत्र पर दबाव पड़ सकता है, जिससे मक्का किसानों को कम दाम मिल सकते हैं।"
+   },
+   "mr": {
+    "title": "मक्क्याची किंमत भारताच्या धान्य आधारित इथेनॉल क्षेत्रावर दबाव आणत आहे",
+    "what": "भारतात मक्क्याची वाढती किंमत धान्य आधारित इथेनॉल क्षेत्रावर दबाव आणत आहे. ही वाढती किंमत इथेनॉल उत्पादनाला प्रभावित करू शकते.",
+    "why": "बातमीत कारण नाही",
+    "effect": "मक्क्याची वाढती किंमत धान्य आधारित इथेनॉल क्षेत्रावर दबाव आणत आहे, ज्यामुळे मक्का शेतकऱ्यांना कमी दर मिळू शकतो."
+   },
+   "auto": true,
+   "addedAt": "2026-12-20T12:41:32.880Z"
+  },
+  {
+   "id": "a-f9401b201cdb",
+   "date": "2026-12-20",
+   "crops": [
+    "rice"
+   ],
+   "type": "export",
+   "dir": "pos",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMm1XWHlVVFE5U1NwSVVMMzZiVFZ3NmdHWm1nQ05VOG16RmtsLTZmLVpCcldOYnJXY3laa1VMaXlmY1VDT1MtMVBRVXNJR2VtVjZZenIxRmM1QTFWM2p5Yl9TT2xpSjlEWHhqLWNLZUkwQmp6blBSZVE2VTVfOFNrQnR3?oc=5",
+   "source_name": "Vietnam.vn",
+   "headline": "India plans to restrict rice exports, creating an opportunity for Vietnamese rice? - Vietnam.vn",
+   "hi": {
+    "title": "भारत चावल निर्यात पर प्रतिबंध लगाने की योजना बना रहा है, वियतनामी चावल के लिए अवसर पैदा हो सकता है",
+    "what": "भारत चावल निर्यात पर प्रतिबंध लगाने की योजना बना रहा है। यह वियतनामी चावल के लिए अवसर पैदा कर सकता है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "भारत से चावल की कमी होने पर वियतनामी चावल की मांग बढ़ सकती है, जिससे इसका भाव बढ़ सकता है क्योंकि देश में माल कम होने से भाव बढ़ने की संभावना होती है"
+   },
+   "mr": {
+    "title": "भारत तांदूळ निर्यातवर निर्बंध लागू करण्याची योजना करत आहे, व्हिएतनामी तांदूळसाठी संधी निर्माण होऊ शकते",
+    "what": "भारत तांदूळ निर्यातवर निर्बंध लागू करण्याची योजना करत आहे. हे व्हिएतनामी तांदूळसाठी संधी निर्माण करू शकते.",
+    "why": "बातमीत कारण नाही",
+    "effect": "भारतातून तांदूळची कमी झाल्यास व्हिएतनामी तांदूळची मागणी वाढू शकते, ज्यामुळे त्याची किंमत वाढू शकते कारण देशात माल कमी झाल्यास किंमत वाढण्याची शक्यता असते"
+   },
+   "auto": true,
+   "addedAt": "2026-12-20T12:41:11.566Z"
+  },
+  {
+   "id": "a-fbc6f9795a39",
+   "date": "2026-12-20",
+   "crops": [
+    "sugar",
+    "wheat"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZExzczB4S3UzTnRfZTljV0FzZzF5amlnQmg0WmRUalE0alZudmNfVlpiXzRwM0owRWM0NVJtQXpLLUtJc3p4dV9JUlUtdVp5ajZHMTVFS0VuendpYTIzTG5HOTVDb1JtMXRHb3hMSUV3SmRwQkFNS1M4YTAxLWpnX3FVaWEyeUJBR2dGcW1fcXZsVFU?oc=5",
+   "source_name": "Minute Mirror",
+   "headline": "Pakistan’s sugar exports triple as wheat imports surge - Minute Mirror",
+   "hi": {
+    "title": "पाकिस्तान के चीनी निर्यात में तीन गुना वृद्धि",
+    "what": "पाकिस्तान के चीनी निर्यात में तीन गुना वृद्धि हुई है, जबकि गेहूं के आयात में भी वृद्धि हुई है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "भारतीय किसानों के लिए चीनी का भाव गिर सकता है, क्योंकि दुनिया में चीनी की अधिक आपूर्ति हो रही है।"
+   },
+   "mr": {
+    "title": "पाकिस्तानच्या साखर निर्यातीत तिपटीने वाढ",
+    "what": "पाकिस्तानच्या साखर निर्यातीत तिपटीने वाढ झाली आहे, तर गव्हाच्या आयातीतही वाढ झाली आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "भारतीय शेतकऱ्यांसाठी साखरच्या भावात घट होऊ शकते, कारण जगात साखरचा पुरवठा वाढत आहे."
+   },
+   "auto": true,
+   "addedAt": "2026-12-20T12:40:48.262Z"
+  },
+  {
+   "id": "a-2ffd347c0580",
+   "date": "2026-12-20",
+   "crops": [
+    "other",
+    "rice"
+   ],
+   "type": "intl",
+   "dir": "neu",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBHWDZHcnhaN2hOeGVWVUlObXRCUVVtR1VaLTFsT3pSSjg5UXNRR2lhYlZsZzM3QXFhckdxMFQ4WXBqNFN4dXNKTHhrelV6VlBUeXlOTXl6QnFWb05fSU9FWFpnQU96SkdWNEtjTEU3dWpGcVBVUGdib2RFOV8zdw?oc=5",
+   "source_name": "Vietnam.vn",
+   "headline": "Coffee prices rebound strongly, rice exports decline slightly. - Vietnam.vn",
+   "hi": {
+    "title": "कॉफी की कीमतें मजबूती से बढ़ी, चावल के निर्यात में थोड़ी गिरावट",
+    "what": "वियतनाम में कॉफी की कीमतें बढ़ गई हैं और चावल के निर्यात में थोड़ी गिरावट आई है",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "कॉफी किसानों के लिए कीमतें बढ़ने से फायदा होगा, लेकिन चावल किसानों के लिए निर्यात में गिरावट से नुकसान हो सकता है"
+   },
+   "mr": {
+    "title": "कॉफीच्या किमती मजबूतपणे वाढल्या, भात निर्यात थोडा घटला",
+    "what": "व्हिएतनाममध्ये कॉफीच्या किमती वाढल्या आहेत आणि भात निर्यात थोडा घटला आहे",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "कॉफी शेतकऱ्यांसाठी किमती वाढण्याने फायदा होईल, परंतु भात शेतकऱ्यांसाठी निर्यात घटण्याने नुकसान होऊ शकते"
+   },
+   "auto": true,
+   "addedAt": "2026-12-20T12:40:38.710Z"
+  },
+  {
+   "id": "a-3e6be94c45c2",
+   "date": "2026-12-20",
+   "crops": [
+    "onion"
+   ],
+   "type": "policy",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "1950",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNeURqdTR6YURkU2RrQlRhM0Zsd3NjLUpVRUxpdlBEQjhyMXJuRzcwZHMtZC1lNnVHdllRdnJXbTJtem1qUktWQ3dmZUlzSXFNM3dOcm90QXhIdHlJaDN1VW00TVU0UzVOUXMxS3NIaWxuaEpmeTY1YVN5M0ZBMURhTjN0TzhUWWpEbUVaZGIwRFZtcHVuOXFIZWl5NGNfc21yTUhpaDZ6d192cUI5UWNNYUFMMmFRMzNJaFM0dHNHZWcxS2RYeUc2V1Bzc9IB0AFBVV95cUxNdHJrdmhQR052S25sZU1sdk5ycEh5Sk9fVXl3NE1NTVJDM3hHd1Etc213TXpyd1RJNlJtQjhubDhjLWlIUUNudXlMUGtTWDVaMGNfNjlCMmt3Slg5Y21xLUFNTFVpd2JKMzVNNC1PUjAtc2JnMWlyMUpYMWFqNG55RldLcVhmY3Vzemx4RGFNUUw3eEpTRF9SZl9pYWk5aktfU0t4Q3dILUdrTjFYZ0NiZWpGOGptWm5ReWxiOGswMlRLY015QW55LU5yTjhqeE5i?oc=5",
+   "source_name": "Free Press Journal",
+   "headline": "Nashik: Onion Prices Fall To Rs 1,950 Per Quintal At Lasalgaon APMC; Farmers Seek Rs 2,000 Subsidy - Free Press Journal",
+   "hi": {
+    "title": "नाशिक: लासलगाव एपीएमसी में प्याज की कीमतें 1,950 रुपये प्रति क्विंटल पर आ गईं; किसान 2,000 रुपये की सब्सिडी की मांग कर रहे हैं",
+    "what": "लासलगाव एपीएमसी में प्याज की कीमतें 1,950 रुपये प्रति क्विंटल पर आ गई हैं। किसान 2,000 रुपये की सब्सिडी की मांग कर रहे हैं।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "प्याज की कीमतें गिरने से किसानों को नुकसान होगा, क्योंकि देश में प्याज की अधिक आपूर्ति होने से कीमतें कम हो जाती हैं"
+   },
+   "mr": {
+    "title": "नाशिक : लासळगाव एपीएमसी मध्ये कांद्याची किंमत १,९५० रुपये प्रति क्विंटलवर येऊन ठेपली आहे; शेतकऱ्यांनी २,००० रुपयांची सब्सिडी मागणी केली आहे",
+    "what": "लासळगाव एपीएमसी मध्ये कांद्याची किंमत १,९५० रुपये प्रति क्विंटलवर येऊन ठेपली आहे. शेतकऱ्यांनी २,००० रुपयांची सब्सिडी मागणी केली आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "कांद्याची किंमत कमी होण्यामुळे शेतकऱ्यांना नुकसान होईल, कारण देशात कांद्याची अधिक पुरवठा होण्यामुळे किंमत कमी होते"
+   },
+   "auto": true,
+   "addedAt": "2026-12-20T12:40:23.817Z"
+  },
+  {
    "id": "a-5672e7b6351f",
    "date": "2026-12-20",
    "crops": [
@@ -30,6 +187,37 @@
    },
    "auto": true,
    "addedAt": "2026-12-20T05:21:58.178Z"
+  },
+  {
+   "id": "a-642ca942f37c",
+   "date": "2026-12-19",
+   "crops": [
+    "soybean"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOGRmQU91cktkVzlacnlzeVlPcndZTFgxNkwwSnBMNERKeVZzMm9aTS1sSDNFTXlpRkNNazdXMzVDWkx1V19MWXlCWWhPNFZOcEplVG1MTEtJdkZ0eHdSTmZJSFNnajhCN1k1S3d1UnFCeEkzd2tEanJjeUxGRWYxdDBod1ZqbEdaOTd2T2t4SlNHTlUtVnhHUjdVVnk?oc=5",
+   "source_name": "Yeni Safak English",
+   "headline": "Importers snap up cheap US soybeans as China stops buying - Yeni Safak English",
+   "hi": {
+    "title": "चीन ने खरीदना बंद किया, सस्ते अमेरिकी सोयाबीन को आयातक खरीद रहे हैं",
+    "what": "चीन ने अमेरिकी सोयाबीन की खरीद बंद कर दी है, जिससे आयातक सस्ते दामों पर अमेरिकी सोयाबीन खरीद रहे हैं।",
+    "why": "चीन के खरीदना बंद करने से अमेरिकी सोयाबीन की कीमतें गिर गई हैं।",
+    "effect": "भारतीय सोयाबीन किसानों के लिए यह खबर नकारात्मक हो सकती है, क्योंकि सस्ते अमेरिकी सोयाबीन की वजह से उनकी फसल की मांग कम हो सकती है।"
+   },
+   "mr": {
+    "title": "चीनने ग्राहकी बंद केल्याने स्वस्त अमेरिकन सोयाबीन आयातक विकत घेत आहेत",
+    "what": "चीनने अमेरिकन सोयाबीनची ग्राहकी बंद केल्याने आयातक स्वस्त दरात अमेरिकन सोयाबीन विकत घेत आहेत.",
+    "why": "चीनने ग्राहकी बंद केल्याने अमेरिकन सोयाबीनच्या किमती खाली आल्या आहेत.",
+    "effect": "भारतीय सोयाबीन शेतकऱ्यांसाठी ही बातमी नकारात्मक असू शकते, कारण स्वस्त अमेरिकन सोयाबीनमुळे त्यांच्या पिकाची मागणी कमी होऊ शकते."
+   },
+   "auto": true,
+   "addedAt": "2026-12-20T12:41:51.408Z"
   },
   {
    "id": "a-9599afcb3717",
@@ -217,6 +405,38 @@
    },
    "auto": true,
    "addedAt": "2026-12-19T12:34:44.991Z"
+  },
+  {
+   "id": "a-d8f31ea6d589",
+   "date": "2026-12-18",
+   "crops": [
+    "maize",
+    "rice"
+   ],
+   "type": "policy",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNc215ck45R05IQUNqWWpieFM0cjhlUjhWcFJ2cFFGYUtsSWJNVjRCTHJ4YV9VTVpza0pPbkhMcFc3UEoyQmdGY3JCc2MyMy1mQldPc2NiTU9raHF6a3d0aVZRUzJSODN2SVR5WG45SXBWVm5DSE1UUkV6Uk9kV2YwZHVQZzF0LW5hZ1lhdmluNTZUZXdUOEJGUGduT0xabFEyTnRTMkRPRndUUE5MWGIwZGk4QlRYZnpmR3RZYS1yenZxSDBkamR6M3UtRjRZX2tpVVJCeHhpN0hqU1lqSTkyRHdCZEc?oc=5",
+   "source_name": "Informist",
+   "headline": "Industry body seeks duty-free maize imports, rice allocation for ethanol manufacturing - Informist",
+   "hi": {
+    "title": "मक्का के आयात पर शुल्क मुक्त करने की मांग",
+    "what": "उद्योग संघ ने मक्का के आयात पर शुल्क मुक्त करने और एथेनॉल उत्पादन के लिए चावल आवंटन की मांग की है",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "मक्का के आयात पर शुल्क मुक्त करने से देश में मक्का की अधिक आपूर्ति हो सकती है, जिससे मक्का के दाम गिर सकते हैं"
+   },
+   "mr": {
+    "title": "मक्का आयात शुल्कमुक्त करण्याची मागणी",
+    "what": "उद्योग संघाने मक्का आयात शुल्कमुक्त करण्याची व ईथेनॉल उत्पादनासाठी तांदूळ वाटपाची मागणी केली आहे",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "मक्का आयात शुल्कमुक्त केल्यास देशात मक्का पुरवठा वाढेल, ज्यामुळे मक्का दर कमी होऊ शकतो"
+   },
+   "auto": true,
+   "addedAt": "2026-12-20T12:41:21.460Z"
   },
   {
    "id": "a-dd042a279fd8",
@@ -4461,223 +4681,6 @@
    },
    "auto": true,
    "addedAt": "2026-12-10T03:23:38.246Z"
-  },
-  {
-   "id": "a-22dd74e2ef06",
-   "date": "2026-12-07",
-   "crops": [
-    "cotton"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "high",
-   "qty": "record high",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOUh0Zm5lQlZ1Y1dJR080dWg0YnJ4UWVZLWlKTmJ0Z291R0VPd1BCSENMNEcxcjBENHJJakxxXzNXNjRZUG5zenRfSHlzWXoxRVRkU3RPeXVQeWZRMzhKblpZQU05OGRpT2lzVTZ3c0R4UG5uQjJQVXY0b0FvWWRFS045Q3ljOGJ20gGIAUFVX3lxTFA5SHRmbmVCVnVjV0lHTzR1aDRicnhRZVktaUpOYnRnb3VHRU93UEJIQ0w0RzFyMEQ0cklqTHFfM1c2NFlQbnN6dF9IeXNZejFFVGRTdE95dVB5ZlEzOEpuWllBTTk4ZGlPaXNVNndzRHhQbm5CMlBVdjRvQW9ZZEVLTjlDeWM4YnY?oc=5",
-   "source_name": "The Pioneer",
-   "headline": "India’s cotton imports set to hit record high as domestic output falls - The Pioneer",
-   "hi": {
-    "title": "भारत के कपास आयात में रिकॉर्ड वृद्धि की संभावना",
-    "what": "भारत में कपास का घरेलू उत्पादन कम होने से आयात बढ़ रहा है।",
-    "why": "कपास का घरेलू उत्पादन कम होने के कारण आयात बढ़ रहा है।",
-    "effect": "कपास के दाम गिरने की संभावना है क्योंकि देश में कपास की अधिकता होगी।"
-   },
-   "mr": {
-    "title": "भारताच्या कापूस आयातीत विक्रमी वाढ",
-    "what": "भारतातील कापूस उत्पादन कमी झाल्याने आयात वाढत आहे.",
-    "why": "कापूस उत्पादन कमी झाल्याने आयात वाढत आहे.",
-    "effect": "कापूसच्या किमती कमी होण्याची शक्यता आहे कारण देशात कापूसची अधिकता होईल।"
-   },
-   "auto": true,
-   "addedAt": "2026-12-09T11:44:32.427Z"
-  },
-  {
-   "id": "a-7069ea9ed85a",
-   "date": "2026-12-07",
-   "crops": [
-    "cotton"
-   ],
-   "type": "policy",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZU9CN0d4bnpUVGh2MmxYTWhhRkhidGY4LS1ZVVBmWERoUjFGTDRRczdiQlhyR1VoemVXcDE0X3JPbW92bkZQZ1VoQzZ1VnB4ODVCd19xV3h0c2daWHMtUEJJTDFlOUFHZHJGZ0NScHlheG93dl9SZjZVak9jVE51SjFkOWNYYm9jemY1MmlEQ0VndnhTVkZMRHRzWVJ6S2FZLTFDek0zQWUwbTduR09oM3E1UXpNcHM?oc=5",
-   "source_name": "УкрАгроКонсалт",
-   "headline": "India to increase cotton production but maintain substantial import requirements - УкрАгроКонсалт",
-   "hi": {
-    "title": "भारत में कपास उत्पादन बढ़ेगा, लेकिन आयात की आवश्यकता बनी रहेगी",
-    "what": "भारत में कपास उत्पादन बढ़ने की उम्मीद है, लेकिन आयात की आवश्यकता बनी रहेगी।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "कपास का भाव गिर सकता है क्योंकि देश में कपास की अधिक उपलब्धता होगी"
-   },
-   "mr": {
-    "title": "भारतात कापूस उत्पादन वाढेल, पण आयातीची गरज कायम राहील",
-    "what": "भारतात कापूस उत्पादन वाढण्याची शक्यता आहे, पण आयातीची गरज कायम राहील.",
-    "why": "बातमीत कारण नाही सांगितले",
-    "effect": "कापूसची किंमत कमी होऊ शकते कारण देशात कापूसची अधिक उपलब्धता असेल"
-   },
-   "auto": true,
-   "addedAt": "2026-12-09T11:44:22.012Z"
-  },
-  {
-   "id": "a-ae9ecf19bb4f",
-   "date": "2026-12-07",
-   "crops": [
-    "cotton"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "9.5 million tonnes",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaWNXcnh1clRPalM3M3phcjVCVDBxbThBUXlMQ2wzZUppWlIxcl91MFNOSVR2SjRMa0VsMkZNODRkV2NTOW9tUWwwNjVtd2YtUjZsMU1ra3NQeHhZdTg2ZEpWUV9kMWVkNTRLX283UHA0YUQ0dVlGbF9GZEkxcFhVMXB3eU44VWdqS0NVVllQNktiaGhDTzZIM0ZJLXlSQWF1Yi1OS1RTcEtXY1pPdXZDN2E4NmxEaDNpWDJGaW5QNGNwTm5CcVE?oc=5",
-   "source_name": "KNN India",
-   "headline": "India’s Cotton Imports May Hit Record 9.5 Million Tonnes As Domestic Output Falls - KNN India",
-   "hi": {
-    "title": "भारत में कपास का आयात रिकॉर्ड 9.5 मिलियन टन तक पहुंच सकता है",
-    "what": "भारत में कपास का आयात रिकॉर्ड 9.5 मिलियन टन तक पहुंच सकता है क्योंकि घरेलू उत्पादन में गिरावट आई है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "कपास किसानों के लिए भाव गिरने का दबाव हो सकता है क्योंकि देश में कपास की अधिक आपूर्ति होगी"
-   },
-   "mr": {
-    "title": "भारतात कापूस आयात ९.५ मिलियन टनपर येईल",
-    "what": "भारतात कापूस आयात ९.५ मिलियन टनपर येईल कारण देशातील उत्पादनात घट झाली आहे.",
-    "why": "बातमीत कारण नाही सांगितले",
-    "effect": "कापूस उत्पादक शेतकऱ्यांसाठी भाव कमी होण्याचा दबाव असू शकतो कारण देशात कापूसची अधिक पुरवठा होईल"
-   },
-   "auto": true,
-   "addedAt": "2026-12-08T18:51:57.693Z"
-  },
-  {
-   "id": "a-393c8102dc90",
-   "date": "2026-12-07",
-   "crops": [
-    "cotton"
-   ],
-   "type": "policy",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTkF3cXUtNjFqLU94SElXTVphOUx6Y096WVN3dVlpSG1FTE9Oa1ZkcERyMUQ5U0pVT1hqeHNsRWtDaUJkcXhhbzdld045T01hOENmSU9FdU94bXM2Mi1nbE94cVdLTkRKOUhSWDhKM2Y0Um50b1Qyak9ZNmNsV0xMVEJXRTBKVzRHeXpyOTBsbmZZWmFzUW5fNXNxZG4zc2tmSXYtSXlTeEQ2VzFPalZJU0Z0SXN2Y0tJNElMaTRHa0MwQktRZTdMTlVZaXpRcjdTRnBj?oc=5",
-   "source_name": "Fibre2Fashion",
-   "headline": "El Nino to hit India's cotton crop; industry seeks duty-free imports - Fibre2Fashion",
-   "hi": {
-    "title": "एल नीनो से भारत की कपास फसल पर असर पड़ेगा; उद्योग ने शुल्क-मुक्त आयात की मांग की",
-    "what": "एल नीनो के कारण भारत की कपास फसल पर असर पड़ने की संभावना है। उद्योग ने शुल्क-मुक्त आयात की मांग की है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "कपास की फसल पर असर पड़ने से इसकी कीमतें गिर सकती हैं क्योंकि देश में कपास की अधिक उपलब्धता होगी।"
-   },
-   "mr": {
-    "title": "एल निनो भारतातील कापूस पीकवर परिणाम करेल; उद्योग शुल्क-मुक्त आयात करण्याची मागणी करतो",
-    "what": "एल निनो मुळे भारतातील कापूस पीकवर परिणाम होण्याची शक्यता आहे. उद्योग शुल्क-मुक्त आयात करण्याची मागणी करतो.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "कापूस पीकवर परिणाम होण्यामुळे त्याच्या किमती कमी होऊ शकतात कारण देशात कापूसची अधिक उपलब्धता असेल।"
-   },
-   "auto": true,
-   "addedAt": "2026-12-08T18:51:34.546Z"
-  },
-  {
-   "id": "a-d183a6a0c320",
-   "date": "2026-12-07",
-   "crops": [
-    "soybean"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTGFzQThTWmQ1aVBvdVdyRHk2Q1lGSFVVSnR6TWR0UVBVNncyN2QxMkJuWEhkMzNmeTcyT1FrRmxCS0p1N2FpMlBiQU9rS1BEUDl3SGJQelVsVVJDUXVLTjA5aGxyOUVDa0YtV1VrMW1aUW5LWFM2ZFd6SDV0SVFOOHJTVVFXcDlYSTMyQjRqX0VRTS1iQkpiOVgzdmMzSlZXWGp0Ui1LNkc?oc=5",
-   "source_name": "УкрАгроКонсалт",
-   "headline": "US-China soybean trade recovers amid risks of new tariff restrictions - УкрАгроКонсалт",
-   "hi": {
-    "title": "अमेरिका-चीन सोयाबीन व्यापार में सुधार, नए टैरिफ प्रतिबंधों के जोखिम के बीच",
-    "what": "अमेरिका और चीन के बीच सोयाबीन व्यापार में सुधार हुआ है, लेकिन नए टैरिफ प्रतिबंधों के जोखिम के बीच",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "दुनिया में सोयाबीन की अधिक आपूर्ति के कारण भारतीय किसानों के लिए सोयाबीन का भाव गिर सकता है"
-   },
-   "mr": {
-    "title": "अमेरिका-चीन सोयाबीन व्यापारात सुधारणा, नवीन टॅरिफ निर्बंधांच्या धोक्यात",
-    "what": "",
-    "why": "",
-    "effect": ""
-   },
-   "auto": true,
-   "addedAt": "2026-12-08T18:50:59.725Z"
-  },
-  {
-   "id": "a-9ddaa5359170",
-   "date": "2026-12-07",
-   "crops": [
-    "onion"
-   ],
-   "type": "policy",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQU5vaUF4RlFHdVBYQVBLcktFQ1FQSktLNnBTNm9la2Z6dFQwMW9WOEdtSVRVZTdyN2JzOXVMdEhoLTUxdWhxVkN4RENmTXc0NmtYclpMV25jaXhVTzM0S3otVUdRRWdOYW5KNkRlS3oyYjlOVFdrM1k5V2s0elFBak10WDE0NVlTdGFtU3FpWWowd3dWYl9mLTdZeUt4bU53Qm5xX2dzNklnZU5DTWVod1RQYnppQ3FWRFd6ZWZ0bjM2SXo3cE1wdTJ5bw?oc=5",
-   "source_name": "AgroSpectrum India",
-   "headline": "Onion mandi prices decline as Kharif arrivals increase from major producing states - AgroSpectrum India",
-   "hi": {
-    "title": "कहरीफ प्याज की आवक बढ़ने से मंडी की कीमतें गिरी",
-    "what": "कहरीफ प्याज की आवक बढ़ने से मंडी की कीमतें गिर गई हैं। यह बढ़ोतरी प्रमुख उत्पादक राज्यों से हो रही है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "प्याज की कीमतें गिरने से किसानों को नुकसान हो सकता है क्योंकि देश में प्याज की अधिक आवक हो रही है।"
-   },
-   "mr": {
-    "title": "खरीप प्याजच्या आवकीमुळे बाजारातील भाव खाली",
-    "what": "खरीप प्याजच्या आवकीमुळे बाजारातील भाव खाली आले आहेत. ही वाढ मुख्य उत्पादक राज्यांतून होत आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "प्याजच्या भावात घट होण्यामुळे शेतकऱ्यांना नुकसान होऊ शकते कारण देशात प्याजची अधिक आवक होत आहे."
-   },
-   "auto": true,
-   "addedAt": "2026-12-08T02:21:50.140Z"
-  },
-  {
-   "id": "a-b4f9dc15e67c",
-   "date": "2026-12-07",
-   "crops": [
-    "other"
-   ],
-   "type": "policy",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdWZDUVkzZW1wcFFZMDMyTWZWS0JnRVNGa19MQ21tS21oa1ZRZGxaVDcxSGd0NXFKRVVzNkozR0xhMnRXcnpGaFY2X1BabkQ3QjJZVXZpaUtwdTk2WjhFeWpjVlJ6YjFwcC1jcVNJWHg1YUhEZnFkaGhRUTNWb0JuTHZOZGdUYVJtcHA3d2h1U2ZtNVdrWjRMa1FEUlhNNW5Sd0xIZUQyTERPeFVQc21iTXJLR0VOUVF1N240XzlqbngtRmxFVmZFVkdOUUhpWUh1cWplV1ZQNzgtZUFRbmI5Smx5WXJteFhT0gHvAUFVX3lxTE1KdlB0S3hoMVF1ZHozamo1WmptdnhPYkQ0aHNpNkx0Z1g1QlhTVkZJUG5qSWpZUkwtYjRkX3lQM095alJNTDR5R09FelpuMnJxLXBWYk9xbmRhR2k4bHpPU2trX3otZ2lKTjBhQ2c2WFNQZmF5eWhKNGJkQnc3c0lwaTB1WDRhMVRzMk9zNE9rbjZyWDFVazNUZHExNksyeUdRaGljd1k3SFJlTTBpQWRkOGphT1BTQ240N0FuRjRWckRKNWxzY1NWMGZBQUN3ZlNfMkYtdWg2YzhFQVg3cm9IWHl2YzhBN1cxME1jb3Z3?oc=5",
-   "source_name": "BusinessLine",
-   "headline": "India Basmati survey: Govt & Trade differ on acreage, agree on higher crop - BusinessLine",
-   "hi": {
-    "title": "भारतीय बासमती सर्वेक्षण: सरकार और व्यापार में क्षेत्रफल पर असहमति, फसल में वृद्धि पर सहमत",
-    "what": "सरकार और व्यापार बासमती के क्षेत्रफल पर असहमत हैं, लेकिन फसल में वृद्धि पर सहमत हैं।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "बासमती की फसल में वृद्धि से किसानों को बेहतर मूल्य मिलने की संभावना है, क्योंकि फसल की अधिक मांग होगी और सरकार की नीतियों से समर्थन मिलेगा।"
-   },
-   "mr": {
-    "title": "भारतीय बासमती सर्वेक्षण: सरकार आणि व्यापार क्षेत्रफलावर असहमत, फसल वाढीवर सहमत",
-    "what": "",
-    "why": "",
-    "effect": ""
-   },
-   "auto": true,
-   "addedAt": "2026-12-07T08:39:18.221Z"
   }
  ],
  "seen": [
@@ -5238,8 +5241,16 @@
   "a-28c40d854189",
   "a-dd042a279fd8",
   "a-b558af86c8fc",
-  "a-9599afcb3717"
+  "a-9599afcb3717",
+  "a-3e6be94c45c2",
+  "a-2ffd347c0580",
+  "a-fbc6f9795a39",
+  "a-9c73e781402d",
+  "a-f9401b201cdb",
+  "a-d8f31ea6d589",
+  "a-1c307fb66675",
+  "a-642ca942f37c"
  ],
- "updated": "2026-12-20T05:22:39.780Z",
+ "updated": "2026-12-20T12:41:55.415Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
