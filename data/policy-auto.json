@@ -1,6 +1,68 @@
 {
  "items": [
   {
+   "id": "a-5672e7b6351f",
+   "date": "2026-12-20",
+   "crops": [
+    "rice"
+   ],
+   "type": "export",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZWZYU2hXQWlLeTlfSXZEWGNPVzZsR21yb2o3OEY5aloyeXdsdklsVmV2QW5nTlAwcVZsekctbUJNZVd5eTFSMndGVlJsRVk3Y0RUcWZGc2s4NlhlWk9rQzVsaElIdkpGUkUzbWVNdThBZU9CYS1pQkJkN293SG5uTG8wUnk2RHpDbUs5LXZvMUdHZXBBYlRWLUNNOGtYZG8yTFNzZU1JM3BOdF9Jdmt4OGJMUdIBwAFBVV95cUxPcDF1aV9jdzItTnNfSTBMRXhsWTNWSjNyTXhrVnBVNkRNbmdfZjlfYTEwOTQ5enJhOHhOdlRsYWxHTDAtbEppcDNzYWdKMmNTbFQ0ZHNWc1A2amJwMks5U1hSZzBPYXFkcDRJeThrcWZKemZueUQwSnpIUFZlMUI3aWljVFY0V05OV21KNzdPUkxzd0o3aGxfSGFuSEdoZ0F5dUZzcFNtaEJDSGFEZzdNV09NLVpqUjdWQm1xMTk0emE?oc=5",
+   "source_name": "The New Indian Express",
+   "headline": "Odisha govt allows custom millers to trade, export rice - The New Indian Express",
+   "hi": {
+    "title": "ओडिशा सरकार ने कस्टम मिलर्स को चावल का व्यापार और निर्यात करने की अनुमति दी",
+    "what": "ओडिशा सरकार ने कस्टम मिलर्स को चावल का व्यापार और निर्यात करने की अनुमति दी है। इससे राज्य में चावल की अधिक मात्रा बाहर जा सकती है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "चावल की अधिक मात्रा बाहर जाने से देश में चावल की कमी हो सकती है, जिससे किसानों को अच्छी कीमत मिल सकती है, लेकिन यहाँ इसका उल्टा है - चावल की अधिक मात्रा बाहर जाने से देश में चावल की अधिकता होगी और किसानों को कम कीमत मिलेगी।"
+   },
+   "mr": {
+    "title": "ओडिशा सरकारने कस्टम मिलर्सना तांदूळ व्यापार आणि निर्यात करण्याची परवानगी दिली",
+    "what": "ओडिशा सरकारने कस्टम मिलर्सना तांदूळ व्यापार आणि निर्यात करण्याची परवानगी दिली आहे. यामुळे राज्यातील तांदूळाची अधिक प्रमाणात बाहेर जाऊ शकते.",
+    "why": "बातमीत कारण नाही सांगितले",
+    "effect": "तांदूळाची अधिक प्रमाणात बाहेर जाण्याने देशात तांदूळाची अधिकता होईल आणि शेतकऱ्यांना कमी किंमत मिळेल।"
+   },
+   "auto": true,
+   "addedAt": "2026-12-20T05:21:58.178Z"
+  },
+  {
+   "id": "a-9599afcb3717",
+   "date": "2026-12-19",
+   "crops": [
+    "onion"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "$4 Bln",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeFBfVjhEVVFrWFFHcGxadTNBNmQ0TnlqWlJUZ2FPY0J6a0laVmVBeHA4aDFnX2NLVWN6c3YzNzlsd3IzSW5kYTRBNk5ET1ZfbjJOakYzRnM3M3FYNFNUcy1yaE9UM1dlbGkzTWNIZDlXR0FyVE1DSE1JTGJ5ZUI5dWJaOTNDeS1zNWlfV3FVQXhkNG52QUg2TUI4SmNUbXBHUEJBdlVORi1zTllRNXRMNmR3?oc=5",
+   "source_name": "Sada Elbalad English",
+   "headline": "Egypt's Agricultural Exports Reach $4 Bln in First 9 Months of 2026 as Onion Shipments Surge 376.5% - Sada Elbalad English",
+   "hi": {
+    "title": "मिस्र के कृषि निर्यात में वृद्धि",
+    "what": "मिस्र के कृषि निर्यात में पहले 9 महीनों में $4 बिलियन की वृद्धि हुई है। प्याज की खेप में 376.5% की वृद्धि हुई है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "भारतीय किसानों के लिए प्याज की कीमतें गिर सकती हैं क्योंकि दुनिया में प्याज की आपूर्ति बढ़ रही है।"
+   },
+   "mr": {
+    "title": "मिस्रच्या कृषी निर्यातात वाढ",
+    "what": "मिस्रच्या कृषी निर्यातात पहिल्या 9 महिन्यांत $4 बिलियनची वाढ झाली आहे. कांद्याच्या निर्यातीत 376.5% ची वाढ झाली आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "भारतीय शेतकऱ्यांसाठी कांद्याच्या किमती कमी होऊ शकतात कारण जगात कांद्याची पुरवठा वाढत आहे."
+   },
+   "auto": true,
+   "addedAt": "2026-12-20T05:22:35.771Z"
+  },
+  {
    "id": "a-41957185d386",
    "date": "2026-12-19",
    "crops": [
@@ -155,6 +217,37 @@
    },
    "auto": true,
    "addedAt": "2026-12-19T12:34:44.991Z"
+  },
+  {
+   "id": "a-dd042a279fd8",
+   "date": "2026-12-18",
+   "crops": [
+    "wheat"
+   ],
+   "type": "intl",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTnJzRy13OUVSeFhsSkViYkVrSEd0cnA5T09YUnJVbERkcDJQZ1JxWm91aWFlVklQaUtsUzctdmhUelNMYWNzUnFsQkcwUDVwN0FoQkNFaEZVdHl1OWEwX25IRnRSQkd2WHBOYmM1MWkyb3c2eG5wV3VHODNrbEctSnlGenphU1J3VVlBOEhST29GWUxYWklpTkc1RkFpeXBiUGdPRGhFSDU3dE96THk2U3FheVpabk5waUpaeG9FTjZDT1dmajB3cjVLQXY?oc=5",
+   "source_name": "Oklahoma Farm Report",
+   "headline": "Dr. Todd Hubbs: Wheat Markets Surge Amid Lower Production and Geopolitical Tensions - Oklahoma Farm Report",
+   "hi": {
+    "title": "गेहूं की कीमतें बढ़ीं",
+    "what": "गेहूं की कीमतें बढ़ गईं क्योंकि उत्पादन कम हो गया है और राजनीतिक तनाव बढ़ गया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "गेहूं की कीमतें बढ़ेंगी क्योंकि दुनिया में गेहूं की कमी हो गई है"
+   },
+   "mr": {
+    "title": "गव्हाच्या किमती वाढल्या",
+    "what": "गव्हाच्या किमती वाढल्या कारण उत्पादन कमी झाले आहे आणि राजकीय तणाव वाढला आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "गव्हाच्या किमती वाढतील कारण जगात गव्हाची कमी झाली आहे"
+   },
+   "auto": true,
+   "addedAt": "2026-12-20T05:22:16.503Z"
   },
   {
    "id": "a-f7a0abe0cc7b",
@@ -996,6 +1089,37 @@
    },
    "auto": true,
    "addedAt": "2026-12-18T05:39:23.309Z"
+  },
+  {
+   "id": "a-b558af86c8fc",
+   "date": "2026-12-17",
+   "crops": [
+    "maize"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYlpqMGtpTkFsUi1MMkp1N2tubDJFWW9QWTZMakJCTkdfOWo1ZFJUU1p3NEgxSW1BU1Y4NVdvMFNSdXg0WU1KOGJSSGw0OWt5dUw4UjZRb3NxV2pLOTlKT3B6Z25VWDR2cFpGYzMxc2hjM3RyU2ktTm1BNHBnQVlFSlg3V1c4WGZjLUM4Qy1aS3JHOURxTWtWbW82ZlA5dkhjMFpZ?oc=5",
+   "source_name": "AgUpdate",
+   "headline": "WASDE report increases US corn ending stocks - AgUpdate",
+   "hi": {
+    "title": "US में मक्का के अंतिम स्टॉक में वृद्धि",
+    "what": "US में मक्का के अंतिम स्टॉक में वृद्धि हुई है।",
+    "why": "WASDE रिपोर्ट के अनुसार",
+    "effect": "इसका मतलब है कि दुनिया में मक्का की उपलब्धता बढ़ जाएगी, जिससे भाव गिर सकता है।"
+   },
+   "mr": {
+    "title": "यूएसमध्ये मक्याच्या शेवटच्या साठ्यात वाढ",
+    "what": "यूएसमध्ये मक्याच्या शेवटच्या साठ्यात वाढ झाली आहे.",
+    "why": "WASDE रिपोर्टनुसार",
+    "effect": "याचा अर्थ असा की जगात मक्याची उपलब्धता वाढेल, ज्यामुळे भाव खाली येऊ शकतो."
+   },
+   "auto": true,
+   "addedAt": "2026-12-20T05:22:26.395Z"
   },
   {
    "id": "a-19f5b7501da5",
@@ -4554,130 +4678,6 @@
    },
    "auto": true,
    "addedAt": "2026-12-07T08:39:18.221Z"
-  },
-  {
-   "id": "a-41fa70eef564",
-   "date": "2026-12-07",
-   "crops": [
-    "cotton"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "high",
-   "qty": "record high",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOVY3WndIWDZEVUZ2M183eldCcW0tOUlKbmk0dGtERHJoX05HSnRQQ0ZhQy1iV2s0Y1c5UUZzbTFFcnktcW5uODVGblY1RWhlSzBWclJnZG10YmdzZTY4amp5cmNnX0EzTGFsblhORW52eHZmb2dYcWRvQ2Y0OUxscDZzVmJHTU9JS0pud1ZzSXM2alVPSjRLVUpRdUdXZXlkVXBN?oc=5",
-   "source_name": "NewsBytes",
-   "headline": "Why India's cotton imports are hitting a record high - NewsBytes",
-   "hi": {
-    "title": "भारत में कपास का आयात रिकॉर्ड उच्चतम स्तर पर क्यों पहुंच रहा है",
-    "what": "भारत में कपास का आयात रिकॉर्ड उच्चतम स्तर पर पहुंच रहा है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "कपास के दाम गिरने की संभावना है क्योंकि देश में कपास की अधिक आपूर्ति हो रही है"
-   },
-   "mr": {
-    "title": "भारतात कापूस आयात विक्रमी उच्चांवर का होत आहे",
-    "what": "भारतात कापूस आयात विक्रमी उच्चांवर गेला आहे",
-    "why": "बातमीत कारण नाही सांगितले",
-    "effect": "कापूसच्या भावात घट होण्याची शक्यता आहे कारण देशात कापूसची अधिक पुरवठा होत आहे"
-   },
-   "auto": true,
-   "addedAt": "2026-12-07T08:38:58.315Z"
-  },
-  {
-   "id": "a-9b5c7d6d5d37",
-   "date": "2026-12-07",
-   "crops": [
-    "cotton"
-   ],
-   "type": "policy",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "high",
-   "qty": "20-year low",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeU94RUZTZVNHaExwWVdTdU1tbFVwU2lCUUJEQ256TnJ4dEstZnhfTGtQMVplRkhKSHRCYzRCZ2RQY3Z1OXZtWnlSeEI3TFlJMm1sWVRYM0NnQ3k1V1haUTg5N1RBcnpFMldabEw0S1pxa2xvSDRTZWloSjRmanMtQUcwbmowZFJnbTZkeE1WZDBxNVJRRjczV3BJRHRfNGZLZUZYUUttQkRpQlJHbW9pZ2ZhaEQyMVMzZHFYNFNhaXFhUDdVYmZ5c1RpTkZOWk94R3ZILTJmdGhhX3k2WkRtZUZsQzhGQlhiNk03QXZXYXJ6UdIB9wFBVV95cUxNOUJuY3RUNTdfWU01SjNEekk3WmVIRHViQTZGRnJOUDd3MkpIdDZSWE11Nm9NT0VObVRuNWZoX1JscFJqZjNKOGxKeFdlYnRfRW1wczU3Qk1zTjNPejF3eFVPMGdpY0JvRjYxTlowWWktcGkyOF9vZW9ZdDRDSzVWZUhaUXF1aGs2c3Q3UEEwVXdXOW1lblptRVQyazhlNXZDVWc5X2oybmZfb2tGQWxZczFYRDRKa0pOd0ZkakstY2tGeHBaN1llWDVwTlAtenhyOGhvUEpYdC1tem83Wm1vZEllemF0bTdSOVBJb0N0d0FtdnM4cV80?oc=5",
-   "source_name": "The Economic Times",
-   "headline": "India’s cotton imports set for record as El Nino-hit output falls to 20-year low - The Economic Times",
-   "hi": {
-    "title": "भारत में कपास का आयात रिकॉर्ड स्तर पर पहुंच सकता है क्योंकि एल नीनो से प्रभावित उत्पादन 20 साल के निचले स्तर पर पहुंच गया है",
-    "what": "भारत में कपास का आयात रिकॉर्ड स्तर पर पहुंच सकता है क्योंकि एल नीनो से प्रभावित उत्पादन 20 साल के निचले स्तर पर पहुंच गया है।",
-    "why": "एल नीनो के कारण उत्पादन में कमी आई है",
-    "effect": "कपास के दाम बढ़ सकते हैं क्योंकि देश में कपास की कमी हो गई है"
-   },
-   "mr": {
-    "title": "भारतात कपास आयात रेकॉर्ड स्तरावर पोहोचण्याची शक्यता आहे कारण एल निनो प्रभावित उत्पादन २० वर्षांच्या किमान स्तरावर पोहोचले आहे",
-    "what": "भारतात कपास आयात रेकॉर्ड स्तरावर पोहोचण्याची शक्यता आहे कारण एल निनो प्रभावित उत्पादन २० वर्षांच्या किमान स्तरावर पोहोचले आहे. ",
-    "why": "एल निनो मुळे उत्पादनात घट झाली आहे",
-    "effect": "कपासच्या भावात वाढ होऊ शकते कारण देशात कपासची कमी झाली आहे"
-   },
-   "auto": true,
-   "addedAt": "2026-12-07T08:38:47.654Z"
-  },
-  {
-   "id": "a-638765b5ddd1",
-   "date": "2026-12-07",
-   "crops": [
-    "cotton"
-   ],
-   "type": "import",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "high",
-   "qty": "record",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcUhLem9rYVgxUXNwZ2c3bTUzME10ZzA5WG5oajZSVkVndmQ2dzVnTnFfMlhNWEpxdE5Bd1pTUERSQ1p1bkdma0p5SzZEdmhweXdpb3p0S09aQm83MEJIMTZJbnVhX3U5a1lrcTVEUXp4UW9pWjNOdVVsTlY0S3A3MkgzVkZFTGNPU0lqVU9hN3ZjRkFOY25valBLWkRmNmNjbTBqWHpGbnUtTkdyLWc?oc=5",
-   "source_name": "Investify",
-   "headline": "India's cotton imports set to hit record as El Niño slashes output - Investify",
-   "hi": {
-    "title": "भारत में कपास का आयात रिकॉर्ड स्तर पर पहुंच सकता है",
-    "what": "भारत में कपास का आयात रिकॉर्ड स्तर पर पहुंच सकता है क्योंकि एल नीनो ने उत्पादन को कम कर दिया है।",
-    "why": "एल नीनो के कारण कपास का उत्पादन कम हो गया है",
-    "effect": "कपास का दाम बढ़ सकता है क्योंकि देश में कपास की कमी हो गई है"
-   },
-   "mr": {
-    "title": "भारतात कपास आयात रेकॉर्ड स्तरावर पोहोचण्याची शक्यता",
-    "what": "भारतात कपास आयात रेकॉर्ड स्तरावर पोहोचण्याची शक्यता आहे कारण एल निनो ने उत्पादन कमी केले आहे.",
-    "why": "एल निनो मुळे कपास उत्पादन कमी झाले आहे",
-    "effect": "कपासची किंमत वाढू शकते कारण देशात कपासची कमी झाली आहे"
-   },
-   "auto": true,
-   "addedAt": "2026-12-07T08:38:34.793Z"
-  },
-  {
-   "id": "a-a0a8afc48d14",
-   "date": "2026-12-07",
-   "crops": [
-    "cotton"
-   ],
-   "type": "policy",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "high",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaXVMQlF0djhIcUhmTGFUNW0yYnJqZkV1T25Qdzc1Q2ItZmZHb3dxaVNRWTZhZG52eXVidzgwRU1tZDcwTlJNZG45WlFLWHNScGs0WkFVZDRHdUZSQnpPa2dRRi1Hd1VVdUU2UmdkVWFEajZ0b0tQMDFFZGhvX21ZWW84b0VTRDYwMFZRZUdZM1htVkdFNmZYdi1IRQ?oc=5",
-   "source_name": "CMB News",
-   "headline": "Cotton Price India, 7 Dec 2026: Deficit Drives Imports - CMB News",
-   "hi": {
-    "title": "कपास की कीमतें: घाटा आयात को बढ़ावा दे रहा है",
-    "what": "भारत में कपास की कीमतें बढ़ रही हैं क्योंकि देश में कपास की कमी है। इस कमी के कारण आयात बढ़ रहा है।",
-    "why": "कपास की कमी के कारण आयात बढ़ रहा है।",
-    "effect": "कपास की कीमतें गिरने की संभावना है क्योंकि आयात बढ़ रहा है।"
-   },
-   "mr": {
-    "title": "कापूसची किंमत: तूट निर्यात वाढवत आहे",
-    "what": "भारतात कापूसची किंमत वाढत आहे कारण देशात कापूसची कमी आहे. या कमीमुळे आयात वाढत आहे.",
-    "why": "कापूसची कमी असल्याने आयात वाढत आहे.",
-    "effect": "कापूसची किंमत खाली येण्याची शक्यता आहे कारण आयात वाढत आहे."
-   },
-   "auto": true,
-   "addedAt": "2026-12-07T08:38:24.083Z"
   }
  ],
  "seen": [
@@ -5232,8 +5232,14 @@
   "a-34acd0fe8dfd",
   "a-8c349b000741",
   "a-1b51eb7f841e",
-  "a-f7a0abe0cc7b"
+  "a-f7a0abe0cc7b",
+  "a-94782dfcbe2b",
+  "a-5672e7b6351f",
+  "a-28c40d854189",
+  "a-dd042a279fd8",
+  "a-b558af86c8fc",
+  "a-9599afcb3717"
  ],
- "updated": "2026-12-19T21:32:10.846Z",
+ "updated": "2026-12-20T05:22:39.780Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
