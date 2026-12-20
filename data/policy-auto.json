@@ -1,6 +1,130 @@
 {
  "items": [
   {
+   "id": "a-f49a31ed7839",
+   "date": "2026-12-20",
+   "crops": [
+    "soybean"
+   ],
+   "type": "intl",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUV9BdEtRNExlX0JrcFJEdkVhZVFHNXdKMEhZWDJiY1FjSzVMb0lTb1FNb3AtdVl0MHNNcFVhcEw5dVMyQkVnU0VHZkd5RnpwMktGT1hQZEJ1NlZPLTdsREczaTJqcWEzSzJzUHo1emwzMDlPOVVYSGJYNFZuY3kySkY4cmpmTHdEYmtYTmw1SkxfYmxERXluTFRZdTVtMDZWaFo0RkZURTAyNXgzdFE?oc=5",
+   "source_name": "Investify",
+   "headline": "China's November soybean imports from Brazil fall amid weak demand - Investify",
+   "hi": {
+    "title": "चीन के ब्राज़ील से सोयाबीन आयात में नवंबर में गिरावट",
+    "what": "चीन के ब्राज़ील से सोयाबीन आयात में नवंबर में गिरावट आई है। यह गिरावट कमजोर मांग के कारण हुई है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "भारतीय सोयाबीन किसानों के लिए दुनिया में सोयाबीन की कमी होने से भाव बढ़ने की संभावना है"
+   },
+   "mr": {
+    "title": "ब्राझीलमधून चीनच्या सोयाबीन आयातीत नोव्हेंबरमध्ये घट",
+    "what": "ब्राझीलमधून चीनच्या सोयाबीन आयातीत नोव्हेंबरमध्ये घट झाली आहे. ही घट कमजोर मागणीमुळे झाली आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "जगात सोयाबीनच्या कमतरतेमुळे भारतीय सोयाबीन शेतकऱ्यांसाठी भाव वाढण्याची शक्यता आहे"
+   },
+   "auto": true,
+   "addedAt": "2026-12-20T21:48:52.129Z"
+  },
+  {
+   "id": "a-893723cc0221",
+   "date": "2026-12-20",
+   "crops": [
+    "maize"
+   ],
+   "type": "policy",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5kZEdLU2thWHlhS3ZDZDk0d0xSVm95VlM4Q19UYkFiaUo0ZTlrZ2ZtRDlWN3JiSzRES2dqX2k5OEtnZ0phNDd3SlllVHRVLTA5QTlaN1lpS3dQX0NzcGdINXFvLS00R0ZVLVhTSzJkcnA2T3FCdHVxN0Vn?oc=5",
+   "source_name": "Urban Acres",
+   "headline": "Grain-Based Ethanol Plants Face Maize Cost Squeeze - Urban Acres",
+   "hi": {
+    "title": "अनाज आधारित इथेनॉल संयंत्रों को मक्का लागत का सामना करना पड़ रहा है",
+    "what": "अनाज आधारित इथेनॉल संयंत्रों को मक्का की बढ़ती लागत का सामना करना पड़ रहा है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "मक्का की बढ़ती लागत के कारण अनाज आधारित इथेनॉल संयंत्रों को नुकसान हो सकता है, जिससे मक्का किसानों को कम भाव मिल सकता है।"
+   },
+   "mr": {
+    "title": "धान्य आधारित इथेनॉल प्लांट्सना मका व्यय दाबाचा सामना करावा लागतो",
+    "what": "धान्य आधारित इथेनॉल प्लांट्सना मका व्यय वाढत्या किमतीचा सामना करावा लागतो.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "मका व्यय वाढत्या किमतीमुळे धान्य आधारित इथेनॉल प्लांट्सना नुकसान होऊ शकते, ज्यामुळे मका शेतकऱ्यांना कमी भाव मिळू शकतो."
+   },
+   "auto": true,
+   "addedAt": "2026-12-20T21:48:34.998Z"
+  },
+  {
+   "id": "a-c15c828eebe1",
+   "date": "2026-12-20",
+   "crops": [
+    "maize"
+   ],
+   "type": "policy",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOaXc0dVRBZi1KOXFVMzRHODVPbnRweVJOdHl0azl1UHpMb2pRQ2N5cHR4U1c3NjdpaFgwR2JmelpJQkJsMGo4ZmlscUxjZ2NVYVlnVlNFaGpmcHBUZHZsYjZROEdOTGxzcW92c1YxVkZobldvbFdSMHpZM3B6akYxdFppbVluYWs0STBzQnI4OWlxTlh4WGtXMldfXzl2WUZtWjFiQ0pCcW05aTM2dmNXalh3eXVIcmZmdFlBTks2NXJROGY3X2REd05BUjg3LXdFNjIzY2t1djU4MTVFc0RCYXFLcGwyTlQ4NzEtWl9uRTEtS1VmUjlvemd4TGdtUmpRbWhvcVdNQkM2UdIBjwJBVV95cUxPZ2xaNy1heGlLTWpMWWVUd0E0U21iTkFVMEJmUnZPbzEzTlZ3akN5cUkydl9WZW12WkxfTXlFeU4teXYtWmlNR0QwdGVTbjYzMTJxb3ZyUHN1UEU0MnJ6M2paSVY1ZFFHVlVCRXQwR3RPN0ZENGp5di1WUmIxUk5CcFU4YWM4NzRsZ2x3RnhWS1hZVmh6cjJzVFk5Xy1NeFROS0FqRnNfMVJQZGU1bXczLUswNDlEZmdTa0lldVBfREwtQUhuU2pYSXpkYUhnN1NwbjM2eEYySzM0dG15eHlwR1BzYnFMWU1qYW9FNXRxQ0RLeHpETnctNW9EbnNxQ1RIbTBhcmJSWmtwVHc4aDA0?oc=5",
+   "source_name": "The Times of India",
+   "headline": "Ethanol makers face shutdown risk as maize prices rise and government procurement rates fall - The Times of India",
+   "hi": {
+    "title": "मक्का की कीमतें बढ़ने से इथेनॉल उत्पादकों को बंद होने का खतरा",
+    "what": "इथेनॉल उत्पादकों को मक्का की बढ़ती कीमतों और सरकारी खरीद दरों में गिरावट के कारण बंद होने का खतरा है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "मक्का की कीमतें बढ़ने से इथेनॉल उत्पादकों को नुकसान होगा क्योंकि उनकी लागत बढ़ जाएगी और सरकारी खरीद दरें कम होने से उन्हें अपना उत्पाद बेचने में परेशानी होगी।"
+   },
+   "mr": {
+    "title": "मका दर वाढल्याने आणि सरकारी खरेदी दर कमी झाल्याने इथेनॉल उत्पादकांना बंद होण्याचा धोका",
+    "what": "मका दर वाढल्याने आणि सरकारी खरेदी दर कमी झाल्याने इथेनॉल उत्पादकांना बंद होण्याचा धोका आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "मका दर वाढल्याने इथेनॉल उत्पादकांना नुकसान होईल कारण त्यांचा खर्च वाढेल आणि सरकारी खरेदी दर कमी झाल्याने त्यांना त्यांचा उत्पादन विकण्यात अडचण येईल"
+   },
+   "auto": true,
+   "addedAt": "2026-12-20T21:48:13.405Z"
+  },
+  {
+   "id": "a-b04773ebe213",
+   "date": "2026-12-20",
+   "crops": [
+    "rice"
+   ],
+   "type": "policy",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdGJqam5TTEEyRFhGSFFJelVrQ1FxRHZEb3Z4Y2lTRGlTVEZBcGl1MnI2VG5IbWpsUjFrRUprZlgxM2hZNk0tWEJZYWVBS2xmY1ZmbWp2NUVIM19NYlJVQXhTMS1qOGN0ZnZrYWE1RUZfOV9WT3gzUDlXN1BpYlZjVw?oc=5",
+   "source_name": "Daily Times Of Bangladesh",
+   "headline": "Asian rice markets brace for possible Indian restrictions - Daily Times Of Bangladesh",
+   "hi": {
+    "title": "एशियाई चावल बाजार भारतीय प्रतिबंधों के लिए तैयार",
+    "what": "एशियाई चावल बाजार भारतीय प्रतिबंधों के लिए तैयार हो रहे हैं।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "भारत से चावल निर्यात पर संभावित प्रतिबंधों के कारण चावल की कीमतें बढ़ सकती हैं।"
+   },
+   "mr": {
+    "title": "एशियाई तांदूळ बाजार भारतीय निर्बंधांसाठी तयार",
+    "what": "एशियाई तांदूळ बाजार भारतीय निर्बंधांसाठी तयार होत आहेत.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "भारतातून तांदूळ निर्यातवर संभाव्य निर्बंधांमुळे तांदूळच्या किमती वाढू शकतात."
+   },
+   "auto": true,
+   "addedAt": "2026-12-20T21:48:02.505Z"
+  },
+  {
    "id": "a-1c307fb66675",
    "date": "2026-12-20",
    "crops": [
@@ -405,6 +529,37 @@
    },
    "auto": true,
    "addedAt": "2026-12-19T12:34:44.991Z"
+  },
+  {
+   "id": "a-fb93b72af800",
+   "date": "2026-12-18",
+   "crops": [
+    "other"
+   ],
+   "type": "intl",
+   "dir": "pos",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQd242S3JHMGN4R29rT3hma0JfSDJ6a18tR1liRG9wQ1U3bnQ1MUNyc1pHekxhX212V1lnQk9hMzdBSmdHVDNVLTNOdm8zdEZmQU5kQXltM3NNQXUxMWtXZV9aeW5tYVpwSWZlNHZGSUhlWnFsWXhtY3NqUDROY2ktelZsR1NTQmJYUnJaTFp5bG51OUdVbTV1Wm1BZzEtOXd0WU02akhKSWYwYnlzVWlvTDg0UEZuR0V6UEVzandqZmhnNjJZajdmNUVaNXJ2NVBmQ2JtQ3kzbDIyRUd3X1BJV09qSjh1d2Y4Z0huN2l0RHhVZmhtZWNOd19QSHVfUQ?oc=5",
+   "source_name": "Vietnam.vn",
+   "headline": "Coffee prices recovered across the board today, December 18th, despite strong supply pressure; Pepper prices continued to fall; Brazil, Canada, and Mexico 'join forces' against US tariffs. - Vietnam.vn",
+   "hi": {
+    "title": "कॉफी की कीमतें बढ़ीं",
+    "what": "कॉफी की कीमतें 18 दिसंबर को बढ़ गईं, इसके बावजूद कि सप्लाई का दबाव बहुत ज्यादा था। मिर्च की कीमतें गिरती रहीं। ब्राजील, कनाडा, और मेक्सिको अमेरिकी टैरिफ के खिलाफ एकजुट हुए।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "कॉफी किसानों के लिए कीमतें बढ़ने की संभावना है, क्योंकि दुनिया में कॉफी की कीमतें बढ़ रही हैं।"
+   },
+   "mr": {
+    "title": "कॉफीच्या किमती वाढल्या",
+    "what": "कॉफीच्या किमती १८ डिसेंबर रोजी वाढल्या, जरी पुरवठ्याचा दबाव जास्त होता तरीही। मिरचीच्या किमती खाली येत राहिल्या. ब्राझील, कॅनडा आणि मेक्सिको युनायटेड स्टेट्सच्या टॅरिफ विरुद्ध एकत्र आले आहेत।",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "कॉफी उत्पादक शेतकऱ्यांसाठी किमती वाढण्याची शक्यता आहे, कारण जगभरातील कॉफीच्या किमती वाढत आहेत।"
+   },
+   "auto": true,
+   "addedAt": "2026-12-20T21:47:54.025Z"
   },
   {
    "id": "a-d8f31ea6d589",
@@ -4525,162 +4680,6 @@
    },
    "auto": true,
    "addedAt": "2026-12-08T18:51:45.841Z"
-  },
-  {
-   "id": "a-d16114207710",
-   "date": "2026-12-08",
-   "crops": [
-    "soybean",
-    "oilseed"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "90.35%",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVTFpb1F4bFJidkRDRi14bGhNT1l0clNfTzBwRjNaOWd4WVU4WDQxRE1XdHVzYmVCYUZmQ2Y4NUF1SUNhRTRUS0dKWlhRRTVETUVFd3ROYTZGTVFUTmRhVEFRY2dtOXgzM19rSDRvSm1xMUprbllneHBpSUJaaDJCTXlpV2p2OVZwMHZvQlQ3cmJtaVc2Ynd3Qw?oc=5",
-   "source_name": "UrduPoint",
-   "headline": "Pakistan’s Soybean Oil Imports Fall 90.35% as Palm Oil Imports Rise 1.44% - UrduPoint",
-   "hi": {
-    "title": "पाकिस्तान में सोयाबीन तेल का आयात 90.35% घटा",
-    "what": "पाकिस्तान में सोयाबीन तेल का आयात 90.35% घटा है, जबकि पाम ऑयल का आयात 1.44% बढ़ा है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "सोयाबीन किसानों के लिए भाव गिरने का दबाव हो सकता है क्योंकि पाम ऑयल का आयात बढ़ने से सोयाबीन तेल की मांग घट सकती है।"
-   },
-   "mr": {
-    "title": "पाकिस्तानमध्ये सोयाबीन तेल आयात ९०.३५% घटले",
-    "what": "पाकिस्तानमध्ये सोयाबीन तेल आयात ९०.३५% घटले आहे, तर पाम ऑयल आयात १.४४% वाढले आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "सोयाबीन शेतकऱ्यांसाठी भाव खाली येण्याचा दबाव असू शकतो कारण पाम ऑयल आयात वाढल्याने सोयाबीन तेलची मागणी कमी होऊ शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-12-08T18:51:11.183Z"
-  },
-  {
-   "id": "a-5dbc80684563",
-   "date": "2026-12-08",
-   "crops": [
-    "soybean"
-   ],
-   "type": "intl",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "November",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPN1g1NVFUazI2d3lKSFYwLW1CSDd3eVhScUsyMVZmX1pLXy1jd2RhM0tBNDduZDVBMzdsNEJVcTUxcS1BSlhPcHlrV01BVWwxdm16alNLc0FwdElHd2lpbWpNLXBETjAweWlJRmE3NUk4R1FRSzA1MEJ3UGRRZUw3bFdMT0R3Z0dIWkNZUFplQk51emNFYXlYQTZVcmtRampBZ2NEckxQaVZxWjQyVXNIOWln?oc=5",
-   "source_name": "Investing.com India",
-   "headline": "China’s November Soybean Imports Hit Eight-Year Monthly Low By Kedia Advisory - Investing.com India",
-   "hi": {
-    "title": "चीन के नवंबर में सोयाबीन आयात आठ साल के मासिक निम्न स्तर पर",
-    "what": "चीन के नवंबर में सोयाबीन आयात आठ साल के मासिक निम्न स्तर पर पहुंच गया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "भारतीय सोयाबीन किसानों के लिए दाम बढ़ने की संभावना है क्योंकि दुनिया में सोयाबीन की मांग कम होने से दाम बढ़ सकते हैं।"
-   },
-   "mr": {
-    "title": "चीनच्या नोव्हेंबरमध्ये सोयाबीन आयात आठ वर्षांच्या मासिक निम्न स्तरावर",
-    "what": "चीनच्या नोव्हेंबरमध्ये सोयाबीन आयात आठ वर्षांच्या मासिक निम्न स्तरावर पोहोचली आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "भारतीय सोयाबीन शेतकऱ्यांसाठी किंमत वाढण्याची शक्यता आहे कारण जगभरातील सोयाबीनची मागणी कमी होण्यामुळे किंमत वाढू शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-12-08T18:50:50.889Z"
-  },
-  {
-   "id": "a-ff3386f14232",
-   "date": "2026-12-08",
-   "crops": [
-    "soybean"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQkxMTW9YVTQzSHhlV0xRVWl1QUJTUERTeDRfN3VwM0E4VU1jS3NkcGRnX2xXM3U1OGVxZXAxNTVzZFdGeDhJdnN3andwbW5FWGdNcmY4dGFHSC1yNTJnaC05bENDbUhuekY2LVlCLTFGYmJnc1JEMjk0Y3QxcEYwR0dfeDExdw?oc=5",
-   "source_name": "CMB News",
-   "headline": "Soybean Prices China, 8 Dec 2026: Demand Hit by Weak Imports - CMB News",
-   "hi": {
-    "title": "चीन में सोयाबीन की कीमतें 8 दिसंबर 2026: कमजोर आयात से मांग प्रभावित",
-    "what": "चीन में सोयाबीन की मांग कमजोर आयात के कारण प्रभावित हुई है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चीन में सोयाबीन की कीमतें गिर सकती हैं, जिससे भारतीय सोयाबीन किसानों को नुकसान हो सकता है।"
-   },
-   "mr": {
-    "title": "चीनमध्ये सोयाबीनच्या किमती ८ डिसेंबर २०२६: कमजोर आयातमुळे मागणी प्रभावित",
-    "what": "चीनमध्ये सोयाबीनच्या मागणी कमजोर आयातमुळे प्रभावित झाली आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "चीनमध्ये सोयाबीनच्या किमती खाली येऊ शकतात, ज्यामुळे भारतीय सोयाबीन शेतकऱ्यांना नुकसान होऊ शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-12-08T18:50:40.391Z"
-  },
-  {
-   "id": "a-5930e2a6c39c",
-   "date": "2026-12-07",
-   "crops": [
-    "sugar"
-   ],
-   "type": "policy",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "1 LMT",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaEg0dnhwVnJuMlZoeHo5cmY3ZlExeTVtTUFGQVdTUVZOWURWb3dlZm9RNUwzbFV6Wjh5Z2piQlJrMUk3YUFRMEp6VWwtUFBoY0RsWk9MUDlEV1M5MlItZUlEa0gyTVZ5OUZqQURzZk41aFhydTktRDZCckY2R1lITkc3OXRFX01lWkhsMGVnZzBVS0pFRmRnV0NjSm40bFhwNjNpMg?oc=5",
-   "source_name": "ChiniMandi",
-   "headline": "Centre allots additional 1 LMT December sugar quota to Uttar Pradesh mills - ChiniMandi",
-   "hi": {
-    "title": "केंद्र ने उत्तर प्रदेश की चीनी मिलों को अतिरिक्त 1 लाख मीट्रिक टन दिसंबर चीनी कोटा आवंटित किया",
-    "what": "केंद्र सरकार ने उत्तर प्रदेश की चीनी मिलों को अतिरिक्त 1 लाख मीट्रिक टन दिसंबर चीनी कोटा आवंटित किया है। यह निर्णय चीनी मिलों के लिए लाभकारी हो सकता है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "इसका सीधा असर चीनी की कीमतों पर पड़ेगा, जो कम हो सकती है क्योंकि बाजार में चीनी की अधिक उपलब्धता होगी।"
-   },
-   "mr": {
-    "title": "केंद्राने उत्तर प्रदेशातील साखर कारखान्यांना डिसेंबर साखर कोटा 1 लाख मेट्रिक टन वाढवला",
-    "what": "केंद्र सरकारने उत्तर प्रदेशातील साखर कारखान्यांना डिसेंबर साखर कोटा 1 लाख मेट्रिक टन वाढवला आहे. हा निर्णय साखर कारखान्यांसाठी फायदेशीर ठरू शकतो.",
-    "why": "बातमीत कारण नाही",
-    "effect": "याचा थेट परिणाम साखरच्या किमतीवर होईल, जी कमी होऊ शकते कारण बाजारात साखरची अधिक उपलब्धता असेल।"
-   },
-   "auto": true,
-   "addedAt": "2026-12-10T03:24:14.744Z"
-  },
-  {
-   "id": "a-082b3299bace",
-   "date": "2026-12-07",
-   "crops": [
-    "cotton"
-   ],
-   "type": "policy",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "38%",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUW5ZbTZhTGk5R1lxaFRQMUYwMnN5WmYyek94VEJMQVhHN18waUFSbWppLWtONFcyNlVqRzRHZFlxYmZjUHg5SmlYT283SjJMVllWbHhnaVZXeTlTNmNIaFVvOGptY3NUSUt6dHU4WmQtTEVrOEdBbnJrNGFMSU1RQTk3TTc3UTVtNVoySUZFc3RxWVcxLTE4VGZKbm80T29SWXNvLXNRSE5wVFl5RFFqSU90YWZuRkQ0eFRyTkxTU3ZPZ2FfeVNsNUV4QzJYTDRDYVdWOTlpWHdHZkhxTGplLXNvS1k0UGw5MUU1Qg?oc=5",
-   "source_name": "Apparel Views",
-   "headline": "Cotton Season 2026-27 – CoCPC projects 38% cotton shortage - SIMA urges continuation of import duty exemption to prevent job losses - Apparel Views",
-   "hi": {
-    "title": "कपास की कमी की संभावना",
-    "what": "कपास की कमी की संभावना 38% है, इसलिए SIMA ने आयात शुल्क छूट जारी रखने का आग्रह किया है",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "कपास की कमी के कारण कपास का दाम बढ़ सकता है क्योंकि देश में कपास की कमी होगी"
-   },
-   "mr": {
-    "title": "कापूसची कमी",
-    "what": "कापूसची कमी 38% असण्याची शक्यता आहे, म्हणून SIMA ने आयात कर छूट चालू ठेवण्याची मागणी केली आहे",
-    "why": "बातमीत कारण नाही",
-    "effect": "कापूसची कमी असल्याने कापूसची किंमत वाढू शकते कारण देशात कापूसची कमी असेल"
-   },
-   "auto": true,
-   "addedAt": "2026-12-10T03:23:38.246Z"
   }
  ],
  "seen": [
@@ -5249,8 +5248,14 @@
   "a-f9401b201cdb",
   "a-d8f31ea6d589",
   "a-1c307fb66675",
-  "a-642ca942f37c"
+  "a-642ca942f37c",
+  "a-fb93b72af800",
+  "a-b04773ebe213",
+  "a-c15c828eebe1",
+  "a-97914268b76c",
+  "a-893723cc0221",
+  "a-f49a31ed7839"
  ],
- "updated": "2026-12-20T12:41:55.415Z",
+ "updated": "2026-12-20T21:48:56.138Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
