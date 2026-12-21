@@ -1,6 +1,161 @@
 {
  "items": [
   {
+   "id": "a-d9e766317adf",
+   "date": "2026-12-21",
+   "crops": [
+    "rice"
+   ],
+   "type": "policy",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYkUxaXJLSFJBQk9LTWR0TGRzQWpmRVJQcm1TQnRRZk8xQUVXVHpwLUg0Y1pXa0dXaEJ5U3g2NjFjMlg0VFpTYmxMN2xCcTJweXBPQjJaMEFFZEIzeGRPOUFyQWkxZVliYm1MTzF0cHVPcDM0TmI1eV9vR1B4TllHcjE2WXNVcFRDN08xVV8xVFhsYWRrajcycjFVbHZXaXVm?oc=5",
+   "source_name": "NYOOOZ",
+   "headline": "Odisha policy gives eligible rice millers room to trade and export - NYOOOZ",
+   "hi": {
+    "title": "ओडिशा की नीति चावल मिलर्स को व्यापार और निर्यात की अनुमति देती है",
+    "what": "ओडिशा सरकार ने चावल मिलर्स को व्यापार और निर्यात की अनुमति देने के लिए एक नीति बनाई है। यह नीति पात्र चावल मिलर्स को अपने उत्पादों को बेचने और निर्यात करने का अवसर प्रदान करती है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "इस नीति से चावल मिलर्स को अपने उत्पादों को बेचने और निर्यात करने का अवसर मिलेगा, जिससे उनकी आय बढ़ सकती है और चावल की कीमतें बढ़ सकती हैं।"
+   },
+   "mr": {
+    "title": "ओडिशाची धोरणे पात्र तांदूळ गिरण्यांना व्यापार आणि निर्यात करण्याची संधी देते",
+    "what": "ओडिशा सरकारने पात्र तांदूळ गिरण्यांना व्यापार आणि निर्यात करण्याची संधी देण्यासाठी एक धोरण तयार केले आहे. हे धोरण तांदूळ गिरण्यांना त्यांच्या उत्पादनांची विक्री आणि निर्यात करण्याची संधी देते.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "या धोरणामुळे तांदूळ गिरण्यांना त्यांच्या उत्पादनांची विक्री आणि निर्यात करण्याची संधी मिळेल, ज्यामुळे त्यांची उत्पादने वाढू शकतात आणि तांदूळच्या किमती वाढू शकतात."
+   },
+   "auto": true,
+   "addedAt": "2026-12-21T15:51:58.510Z"
+  },
+  {
+   "id": "a-b7eb5dbe4363",
+   "date": "2026-12-21",
+   "crops": [
+    "rice"
+   ],
+   "type": "export",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "12",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZFlZUnZueER1WUFadnFHa0F6cmU4NHVVNVJ3RWpjSWxXbi1XYjBLVWQwalJxTEZQQkJELVR5ZVVtNzVRSlpUUHZsX0NlSnRaaHNGZlBUaElmcTdxXzNUWVcwUzdzdlExYmVsdFRfT3dQMm5DbmUyZDVHWTBRaVdqRkRlRURPTllpaDM2b2x1cnp0T0FOaGRpUUhkTGZnbDlfbHBSU1BhU1lGN1N4ajdPQ1BMdDBqcE1yYWtMTXp2alctZ1hRdDNzbg?oc=5",
+   "source_name": "AgroSpectrum India",
+   "headline": "Kandla Port loading 12 rice vessels simultaneously, says exporters’ apex body IREF - AgroSpectrum India",
+   "hi": {
+    "title": "कंडला पोर्ट पर 12 चावल के जहाजों को एक साथ लोड किया जा रहा है",
+    "what": "कंडला पोर्ट पर 12 चावल के जहाजों को एक साथ लोड किया जा रहा है। यह जानकारी निर्यातकों के शीर्ष संगठन आईआरईएफ ने दी है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "चावल का निर्यात बढ़ने से देश में चावल की कमी हो सकती है, जिससे किसानों को बेहतर मूल्य मिल सकता है। लेकिन यहां देश में चावल की अधिकता होने से इसका भाव गिर सकता है।"
+   },
+   "mr": {
+    "title": "कांडला बंदरगाहावर 12 तांदूळ वाहने एकाच वेळी लोड केली जात आहे",
+    "what": "कांडला बंदरगाहावर 12 तांदूळ वाहने एकाच वेळी लोड केली जात आहे. ही माहिती निर्यातदारांच्या सर्वोच्च संघटनेने दिली आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "तांदूळ निर्यात वाढल्याने देशात तांदूळ कमी होऊ शकतो, ज्यामुळे शेतकऱ्यांना चांगले मूल्य मिळू शकते. पण इथे देशात तांदूळ अधिक असल्याने त्याची किंमत कमी होऊ शकते."
+   },
+   "auto": true,
+   "addedAt": "2026-12-21T15:51:45.746Z"
+  },
+  {
+   "id": "a-d676806d1f8d",
+   "date": "2026-12-21",
+   "crops": [
+    "other"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "high",
+   "qty": "28%",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iVWRoQjhZYWQ1bmxpTHR4MzB2RDNjMjRCeVl6Q1VDWEM2Mi1kWVdBME5HQ2d5XzNzb1lEc2VDZUwxMndpc2gyN2tZeE1FUlNLX3dFcWZPaWJZXzduSkJ6ZThKVmHSAXdBVV95cUxQb1M4YmZqX19obWZjVXhFYXBTZWRSQlZiY2E4d0dnWWhWYXRfMGV0MWt2dHh5RktQSEtTQ0ZxdDl3aWw0c1lxUkRpUG9RQmxaZzN6NXlIOEk4d0twM3ZIbUh3b3pvcHU5MFZTWXoxd3l0NWREc1dybw?oc=5",
+   "source_name": "TheWire.in",
+   "headline": "Pulses Imports Increase by 28% Amid Poor Crop Yield Due to Deficient Rainfall - TheWire.in",
+   "hi": {
+    "title": "दालों के आयात में 28% की वृद्धि",
+    "what": "दालों के आयात में 28% की वृद्धि हुई है। इसका कारण कम वर्षा के कारण फसल की कम पैदावार है।",
+    "why": "कम वर्षा के कारण फसल की कम पैदावार",
+    "effect": "दालों के दाम गिर सकते हैं क्योंकि देश में दालों की अधिक आपूर्ति हो रही है।"
+   },
+   "mr": {
+    "title": "डाळींच्या आयातीत २८% वाढ",
+    "what": "डाळींच्या आयातीत २८% वाढ झाली आहे. कम वर्षा मुळे कमी पीक येण्यामुळे ही वाढ झाली आहे.",
+    "why": "कम वर्षा मुळे कमी पीक येणे",
+    "effect": "डाळींच्या भावात घट होऊ शकते कारण देशात डाळींची अधिक पुरवठा होत आहे।"
+   },
+   "auto": true,
+   "addedAt": "2026-12-21T15:51:25.381Z"
+  },
+  {
+   "id": "a-9c7c4297e573",
+   "date": "2026-12-21",
+   "crops": [
+    "oilseed"
+   ],
+   "type": "intl",
+   "dir": "pos",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "RM4,350-RM4,650",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRlpfcmpVYXNTbTlhVFlUMWhEQ2M5YkJLdS1ZUzVka1VHSm9zcFF4UHBuQmJMMEEyY2Y5UDQwVlZiSnMyZVI4akYyRE85aEJHcm5LbmVRTTF3UUxvUHVyMUlQN0JPV1BhUHozX3ZycERXNVc0Q1Ffa1ZsUmtYeXEyQ1E1ZlpuVGxJSEoxTWpaNTBDcGJrSm9TRmkxajdBc2pOZlJJRnNtOTZmcXZoeldFRkpvMnkxc01CT01JSU5NM1g2MURH?oc=5",
+   "source_name": "BusinessToday Malaysia",
+   "headline": "MPOC Sees Palm Oil Prices At RM4,350-RM4,650 In January 2027 As Production Declines - BusinessToday Malaysia",
+   "hi": {
+    "title": "पाम ऑयल की कीमतें जनवरी 2027 में बढ़ सकती हैं",
+    "what": "मलेशिया में पाम ऑयल की कीमतें जनवरी 2027 में बढ़ सकती हैं क्योंकि उत्पादन में कमी आई है।",
+    "why": "उत्पादन में कमी के कारण",
+    "effect": "भारतीय तेल उत्पादक किसानों के लिए पाम ऑयल की कीमतें बढ़ने से उनकी फसल की मांग कम हो सकती है, जिससे उनकी कीमतें गिर सकती हैं।"
+   },
+   "mr": {
+    "title": "पाम ऑयलच्या किमती जानेवारी 2027 मध्ये वाढू शकतात",
+    "what": "मलेशियामध्ये पाम ऑयलच्या किमती जानेवारी 2027 मध्ये वाढू शकतात कारण उत्पादनात कमी आली आहे.",
+    "why": "उत्पादनात कमी येण्यामुळे",
+    "effect": "भारतीय तेल उत्पादक शेतकऱ्यांसाठी पाम ऑयलच्या किमती वाढल्याने त्यांच्या पिकाची मागणी कमी होऊ शकते, ज्यामुळे त्यांच्या किमती खाली येऊ शकतात."
+   },
+   "auto": true,
+   "addedAt": "2026-12-21T15:51:15.040Z"
+  },
+  {
+   "id": "a-d9acb62c5e3b",
+   "date": "2026-12-21",
+   "crops": [
+    "onion"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "376.5%",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVFNRblRpYWNFaXZ2RmFGcDJfV2tTd21iYXZMWmNlU0RvYUhkWDdsVFRDa3F1NS1WRnhLaDFDLWtPM3ZVNmF6NmRHcFo5SG5BYTU1aGtaVktxSVVqaU9qTXE5cENiYWdiX05uS0s4RmVXRk9QRWtZVVdzeTJ2cWNCdnZIRkloQVpYcmRiN1ZOVFhiMjY2elZtakg3NUtMOV9HdzQzX201YlJ0b0Fhb3c?oc=5",
+   "source_name": "FreshPlaza",
+   "headline": "Egypt's onion export value increases by 376.5% in September - FreshPlaza",
+   "hi": {
+    "title": "मिस्र के प्याज निर्यात मूल्य में सितंबर में 376.5% की वृद्धि",
+    "what": "मिस्र के प्याज निर्यात मूल्य में सितंबर में 376.5% की वृद्धि हुई है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "दुनिया में प्याज की अधिक आपूर्ति के कारण भारतीय किसानों के लिए प्याज का भाव गिर सकता है।"
+   },
+   "mr": {
+    "title": "इजिप्तच्या कांद्याच्या निर्यात मूल्यात सप्टेंबरमध्ये 376.5% वाढ",
+    "what": "इजिप्तच्या कांद्याच्या निर्यात मूल्यात सप्टेंबरमध्ये 376.5% वाढ झाली आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "जगात कांद्याच्या अधिक पुरवठ्यामुळे भारतीय शेतकऱ्यांसाठी कांद्याची किंमत कमी होऊ शकते."
+   },
+   "auto": true,
+   "addedAt": "2026-12-21T15:50:47.042Z"
+  },
+  {
    "id": "a-cf1266a3d031",
    "date": "2026-12-21",
    "crops": [
@@ -435,6 +590,37 @@
    },
    "auto": true,
    "addedAt": "2026-12-20T05:21:58.178Z"
+  },
+  {
+   "id": "a-6198e5b904a7",
+   "date": "2026-12-19",
+   "crops": [
+    "sugar"
+   ],
+   "type": "intl",
+   "dir": "neu",
+   "when": "short",
+   "conf": "low",
+   "priority": "normal",
+   "qty": "0.92–1.09 USD/kg",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xRzFEeFI5RGhlWXBBdmQ1TzluLW9kbHNuNVBwanFkNE1vTk14anNWOEhZbkhzR2VBOEQ2b3ZjSmw4ZHZfWndDVWRhOE04UGt3RE12eEhnOFZtNURLR3Zn?oc=5",
+   "source_name": "Tridge",
+   "headline": "White Sugar Price & Exporters: 0.92–1.09 USD/kg (Dec 2026) - Tridge",
+   "hi": {
+    "title": "चीनी की कीमतें: 0.92-1.09 USD/किग्रा (दिसंबर 2026)",
+    "what": "दिसंबर 2026 में चीनी की कीमतें 0.92-1.09 USD/किग्रा हैं",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "चीनी की कीमतों में कोई खास बदलाव नहीं हुआ है"
+   },
+   "mr": {
+    "title": "साखरेची किंमत: ०.९२-१.०९ यूएसडी/किग्रा (डिसेंबर २०२६)",
+    "what": "डिसेंबर २०२६ मध्ये साखरेची किंमत ०.९२-१.०९ यूएसडी/किग्रा आहे",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "साखरेच्या किमतीत काही खास बदल झाला नाही"
+   },
+   "auto": true,
+   "addedAt": "2026-12-21T15:51:33.871Z"
   },
   {
    "id": "a-2cf27f725029",
@@ -4492,192 +4678,6 @@
    },
    "auto": true,
    "addedAt": "2026-12-10T03:24:37.158Z"
-  },
-  {
-   "id": "a-54cfefede95a",
-   "date": "2026-12-09",
-   "crops": [
-    "sugar"
-   ],
-   "type": "policy",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaW55ZWZRUjZETV9HSDZieVZpV1pod1F2YjdQWDkyYnhnYnowYXJibGZMY2RtekNjZ0czc3hLdEJYU3VUTEtXWGo2ZUhKWjI1d0hqSi04LTA1SERNOEswSUVKaXY1VHEzSXlnd3hDZXlmeHdNa0ViS051enU5Nnh6ZHgyVW1NNjMzNUFsMFZ6WlJDYlZLbDkxUktSS1FWVEgxOVltQ1dUSUR5WFo2Tkl1RE9FSGoyUFhFd3RXY2NheUtMYk54Yi0wWWp0S3hHZTRVd1VtcGNLc9IB1wFBVV95cUxOaW55ZWZRUjZETV9HSDZieVZpV1pod1F2YjdQWDkyYnhnYnowYXJibGZMY2RtekNjZ0czc3hLdEJYU3VUTEtXWGo2ZUhKWjI1d0hqSi04LTA1SERNOEswSUVKaXY1VHEzSXlnd3hDZXlmeHdNa0ViS051enU5Nnh6ZHgyVW1NNjMzNUFsMFZ6WlJDYlZLbDkxUktSS1FWVEgxOVltQ1dUSUR5WFo2Tkl1RE9FSGoyUFhFd3RXY2NheUtMYk54Yi0wWWp0S3hHZTRVd1VtcGNLcw?oc=5",
-   "source_name": "India Today",
-   "headline": "Sugar production to beat estimates, but why is India still looking at imports? - India Today",
-   "hi": {
-    "title": "चीनी उत्पादन अनुमान से अधिक होने की संभावना, लेकिन भारत अभी भी आयात क्यों देख रहा है?",
-    "what": "चीनी उत्पादन अनुमान से अधिक होने की संभावना है, लेकिन भारत अभी भी आयात देख रहा है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चीनी का आयात होने से देश में चीनी की मात्रा बढ़ेगी, जिससे चीनी के दाम गिरने की संभावना है।"
-   },
-   "mr": {
-    "title": "साखर उत्पादन अंदाजांपेक्षा जास्त होण्याची शक्यता, पण भारत अजूनही आयात का बघत आहे?",
-    "what": "साखर उत्पादन अंदाजांपेक्षा जास्त होण्याची शक्यता आहे, पण भारत अजूनही आयात बघत आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "साखरचा आयात होण्याने देशात साखरचे प्रमाण वाढेल, ज्यामुळे साखरच्या भावात घट होण्याची शक्यता आहे."
-   },
-   "auto": true,
-   "addedAt": "2026-12-10T03:24:03.081Z"
-  },
-  {
-   "id": "a-3cb4a3c5245c",
-   "date": "2026-12-09",
-   "crops": [
-    "cotton"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "30%",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYVVLWFpRSll3WUtqbmxJSmVDWGRWLWdPb1pkYUU0YlZNMnFoRlZVYlpsVzlFM1NneldteHlhcXdfTXVkWUFlRFl0TGZybVdHVzllYVBEWFNFRXgyYVFtWWZnMzgwRXR2NzJMNlVYdFY3dllneTQ0LU5Tb2pkRE9YaDlZdldGV1lUQ09nS0N2SEZQbmFwT0tmblkzRmNMbURXTE43WDVHczQzTEw0MjRYZ25mTTBhQ0V2R2xZazNIOFBzOEstYVQ2bjctWUbSAdIBQVVfeXFMTUY3aHpiYlNMLVdlY3l2MXZJRTBfWXI4M01pdzZoVmFQNXpMamFxcldJbTNjdHlhaklnUFpHQUp3c21wNWs0S3dteFgxY0VmWnhXLWNOWUFrOW5fSzNYUEluWjVJNF9KcnMydi1ic0EtbE9KOWJaT01KQWI0d2xiRFo5Q0FNTDRHckdpYlJ0RlhEdEpvdi03dm15UlVzQm9RTXduQzBFNVV4UDJPVnN6OTd5b0lRSWpJUWV1T3JYeVJseTBtRXpjZVM4cGRmbHoxOFBB?oc=5",
-   "source_name": "The Economic Times",
-   "headline": "Cotton imports may rise 30% as output hits 20-year low - The Economic Times",
-   "hi": {
-    "title": "कपास के आयात में 30% की वृद्धि संभव",
-    "what": "कपास का उत्पादन 20 साल के निम्न स्तर पर पहुंच गया है, जिसके कारण आयात में 30% की वृद्धि हो सकती है।",
-    "why": "कपास का उत्पादन कम होने से आयात बढ़ने की संभावना है",
-    "effect": "कपास के दाम गिर सकते हैं क्योंकि आयात बढ़ने से बाजार में कपास की अधिकता हो सकती है"
-   },
-   "mr": {
-    "title": "कापूस आयात 30% वाढू शकतो",
-    "what": "कापूस उत्पादन 20 वर्षांतील निम्न स्तरावर पोहोचले आहे, ज्यामुळे आयात 30% वाढू शकते.",
-    "why": "कापूस उत्पादन कमी झाल्यामुळे आयात वाढण्याची शक्यता आहे",
-    "effect": "कापूसच्या भावात घट होऊ शकते कारण आयात वाढल्यामुळे बाजारात कापूसची अधिकता होऊ शकते"
-   },
-   "auto": true,
-   "addedAt": "2026-12-10T03:23:49.496Z"
-  },
-  {
-   "id": "a-7557a782f995",
-   "date": "2026-12-09",
-   "crops": [
-    "sugar"
-   ],
-   "type": "policy",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": true,
-   "source": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYTBQQms5ZHJJaExoNW1WNnNxRnJxRFlReko5NEpXNDZPUktFRlR0d1NiWWtpLUF4WVhOV3pPcm1BYzNHbmgtSDdieVpRWUs3c3lfMEd2WUhGQTdKaHhGTy02ZDJkSi1Fa2x3cmdsMlYyTW5MVWs0clhjQ2c3UGFjVjQwczNSOGxPTklyT1NCNmZSMF9BWHdOQWFLajBxX3hweldjTnlPdm9KUG04TVJiQ2JOOFdzUkI2T1FuVGdEVGFJZlpqbUtlSg?oc=5",
-   "source_name": "DD News",
-   "headline": "India’s sugar sector strengthens as production, ethanol diversification and farmer payments gain momentum - DD News",
-   "hi": {
-    "title": "भारत का चीनी क्षेत्र मजबूत होता है",
-    "what": "भारत में चीनी उत्पादन, एथेनॉल विविधीकरण और किसानों के भुगतान में तेजी आई है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चीनी किसानों को फायदा होगा क्योंकि उत्पादन और भुगतान में वृद्धि से उनकी आय बढ़ेगी"
-   },
-   "mr": {
-    "title": "भारताचा साखर क्षेत्र बळकट होत आहे",
-    "what": "भारतात साखर उत्पादन, इथेनॉल वैविध्यीकरण आणि शेतकऱ्यांच्या पेमेंटमध्ये वाढ झाली आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "साखर उत्पादक शेतकऱ्यांना फायदा होईल कारण उत्पादन आणि पेमेंट वाढून त्यांची उत्पन्न वाढेल"
-   },
-   "auto": true,
-   "addedAt": "2026-12-10T03:23:29.104Z"
-  },
-  {
-   "id": "a-9185a926a169",
-   "date": "2026-12-09",
-   "crops": [
-    "sugar"
-   ],
-   "type": "policy",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "full December quota",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVTVDYW5yS3pCSWY4d3ZJNGw2VUtlNEdwd2lLY3A0UjJNT1Bpb212Mm1scGlEUWFVbU41YjRlc3ZUQkNkTWcwWmk3MTNWVzNCQ3dHN29QRjFyYnFuQkxveEduODEzbDNCMS13aFdrQkotR0Y2aVcxVlFvTElxLTNBeUl2VXdjVmlvaXRRTGdZS0dZSHJ1bTRIT2E1VHNuVmtO?oc=5",
-   "source_name": "BW Businessworld",
-   "headline": "Centre Mandates Sugar Mills To Sell Full December Quota - BW Businessworld",
-   "hi": {
-    "title": "केंद्र ने चीनी मिलों को पूरा दिसंबर कोटा बेचने का निर्देश दिया",
-    "what": "केंद्र सरकार ने चीनी मिलों को दिसंबर का पूरा कोटा बेचने का निर्देश दिया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "इसका मतलब है कि चीनी की बिक्री बढ़ेगी, जिससे चीनी के दाम गिर सकते हैं।"
-   },
-   "mr": {
-    "title": "केंद्र सरकारने साखर कारखान्यांना डिसेंबरचा पूर्ण कोटा विकण्याचे निर्देश दिले",
-    "what": "केंद्र सरकारने साखर कारखान्यांना डिसेंबरचा पूर्ण कोटा विकण्याचे निर्देश दिले आहेत.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "याचा अर्थ असा की साखरची विक्री वाढेल, ज्यामुळे साखरच्या भावात घट होऊ शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-12-09T11:45:06.836Z"
-  },
-  {
-   "id": "a-e8a129e2eb43",
-   "date": "2026-12-09",
-   "crops": [
-    "cotton"
-   ],
-   "type": "policy",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "95 lakh bale",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeXR2VkREbXVoRW12VWxpZWN5LW0tUHBnUkZjNXoteUlnZVF4eUd0cEhpSmdxaFh2YjFWRzJKc1gyRFpjVjdmQzRQR19LMHpQT2pEeWtUUV9pRTl6ZmZiaUx0WkJuc1pOZU5DWFRrQVNkQkZfZFJKNkZudHdZanV2bWQwSUc4N2tYN25SNDFWbHYtQy1qX0gtWjhqV0hVX291UUZFaUdHc1dXTlV4MW0tcEJOWUQwOV9vR0hCVlY1Y0tsajJJUHhERm83R0hDeVVm?oc=5",
-   "source_name": "Fibre2Fashion",
-   "headline": "| 95 lakh bale cotton shortfall: Can India afford an 11% import duty? - Fibre2Fashion",
-   "hi": {
-    "title": "कपास में 95 लाख बेल की कमी: क्या भारत 11% आयात शुल्क का खर्च उठा सकता है?",
-    "what": "भारत में कपास की कमी है, जिसकी वजह से आयात करना पड़ सकता है। आयात पर 11% शुल्क लगा हुआ है।",
-    "why": "कपास की कमी की वजह से आयात करना पड़ सकता है।",
-    "effect": "कपास की कीमतें गिर सकती हैं क्योंकि आयात शुल्क की वजह से आयात महंगा हो जाएगा और घरेलू उत्पादन की मांग कम हो सकती है।"
-   },
-   "mr": {
-    "title": "कापूसच्या उत्पादनात ९५ लाख गाठींची कमी: भारत ११% आयात कर आकारणी सह सहज राहू शकतो का?",
-    "what": "भारतात कापूसच्या उत्पादनात कमी आली आहे, ज्यामुळे आयात करावी लागेल. आयातवर ११% कर आकारला आहे.",
-    "why": "कापूसच्या उत्पादनात कमी आल्यामुळे आयात करावी लागेल.",
-    "effect": "कापूसच्या किमती कमी होऊ शकतात कारण आयातवरील करामुळे आयात महाग होईल आणि देशांतर्गत उत्पादनाची मागणी कमी होऊ शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-12-09T11:44:12.352Z"
-  },
-  {
-   "id": "a-64da99602ad7",
-   "date": "2026-12-09",
-   "crops": [
-    "onion"
-   ],
-   "type": "policy",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "15%",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORWdVSmVnZ1czYkFWWHlVY3JqWmpoNTJDRG9PQUtrdTVqQmgxVUt5M1NZY2ZEU3BSdnBuZXZYZ3FlR1YwNGt3bkRwNjVJOUdnTXdJX2NGNWM5RHpnb2JIUlZqRk5fbGpiVzllNm9lYWVXZG9wVzFTZFF6NFVrZUlIQkxESXJBX2M0WHFhRU1lQm9TNUZtX1N6emJvb202ak9kWmFLYXFDZ3BIQWdxbHhSTU9oYVZlam5YZlprZUtjY0hMS0nSAcgBQVVfeXFMTU1OMTZMeGlZclhwVTRleU1BZGN3cFBnY1BndzVsVEhidUhoSXJ4cThZOEdnREM4QXhTSVNWTkV1cERDLTZhR3U3TWd3OXdtR0w3aUVFNmF2M25BZVRFdnRseGRqU2FUWUF6eGNUZ0QzckNfVlhVblNOX1dPUl9zbGQ1UkxzVno5OU5qQUltYUQwaUlMZWhCUUJQdEJXN0xVYUJhZF82WFJNbFYxMzNfaVpMMEpRWXp0UHF4V1hsaXdlNnljN2o0RHE?oc=5",
-   "source_name": "The Times of India",
-   "headline": "Avg wholesale price of onions at Lasalgaon drops 15% - The Times of India",
-   "hi": {
-    "title": "लासलगाव में प्याज की औसत थोक कीमत 15% गिरी",
-    "what": "लासलगाव में प्याज की औसत थोक कीमत 15% गिर गई है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "प्याज की कीमत में गिरावट के कारण किसानों को कम दाम मिलेंगे।"
-   },
-   "mr": {
-    "title": "लासळगावात प्याजच्या सरासरी थोक भावात १५% घट",
-    "what": "",
-    "why": "",
-    "effect": ""
-   },
-   "auto": true,
-   "addedAt": "2026-12-09T11:43:56.435Z"
   }
  ],
  "seen": [
@@ -5258,8 +5258,16 @@
   "a-d73e684b4d89",
   "a-cf1266a3d031",
   "a-68bd78402fe2",
-  "a-2cf27f725029"
+  "a-2cf27f725029",
+  "a-d9acb62c5e3b",
+  "a-62e4c01a84ce",
+  "a-0377a41b4e33",
+  "a-9c7c4297e573",
+  "a-d676806d1f8d",
+  "a-6198e5b904a7",
+  "a-b7eb5dbe4363",
+  "a-d9e766317adf"
  ],
- "updated": "2026-12-21T05:57:10.948Z",
+ "updated": "2026-12-21T15:52:02.518Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
