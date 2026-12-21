@@ -1,6 +1,130 @@
 {
  "items": [
   {
+   "id": "a-cf1266a3d031",
+   "date": "2026-12-21",
+   "crops": [
+    "other"
+   ],
+   "type": "policy",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNV3VCWTBUUDJQNk5TYXd2U01obE90YkhJY0VYVTlEbmJxOTV6LXc3eGRySzZmRWJCeFR4djIyenp3S09zR3UyX1Y4NlhBZm1uWGVBanhCSmdYS3J6TUdIT1RVSWtjQ3Q2TDRkQW0tVEEyVUxfNHhFOUlacjN5d1ExS1FGTkxDYVdqQU9vR0d5NndHYkFtRmVwX3doTUo4d2dPS0ZkUjVTcVRaZ1BqQUxoMG5SdHpmSFMzVVJwT09MdFlPVjJzNEtWYkMzRU1xWl9iQzg0UUVB0gHbAUFVX3lxTE9kOTJ2UThZMWlfSVVOSmtLblhTRkszUjFidE1jLW1IVkltQVdfRFFRQk43dExQa3N6OXF3TXBjVEUzTXE4dmlyUEZGUFlYS2JQZE9JRnlKTEpXUEpXRUl5NDVFdlRhNkdoQTZoMmllcjhvMFg3bDFFUS1sY3FiUWZ2bWZJYXd4MVRmOFgyZkpUalI0MTJfRWREWFowWng5aHJZZFFZVXBxd1NhNm1SSjNEVDZMaTlWbmptbU85NnZYc09nbjdfZENVdTBpMXlXNjlWQnZxRjhsMXZGRQ?oc=5",
+   "source_name": "Business Today",
+   "headline": "From Texmati to FFNS Act 2026: How India's basmati battle with the US has returned - Business Today",
+   "hi": {
+    "title": "भारत और अमेरिका के बीच बासमती की लड़ाई फिर से शुरू",
+    "what": "भारत और अमेरिका के बीच बासमती की लड़ाई फिर से शुरू हो गई है। अमेरिका ने बासमती चावल के उत्पादन के लिए एक नया कानून पारित किया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "इसका भारतीय बासमती उत्पादकों पर नकारात्मक प्रभाव पड़ सकता है, क्योंकि अमेरिकी बाजार में उनकी पहुंच कम हो सकती है।"
+   },
+   "mr": {
+    "title": "भारत व अमेरिका यांच्यामधील बासमती लढाई पुन्हा सुरू",
+    "what": "भारत व अमेरिका यांच्यामधील बासमती लढाई पुन्हा सुरू झाली आहे. अमेरिकेने बासमती तयार करण्यासाठी एक नवीन कायदा मंजूर केला आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "याचा भारतीय बासमती उत्पादकांवर नकारात्मक परिणाम होऊ शकतो, कारण अमेरिकन बाजारात त्यांची पोहोच कमी होऊ शकते."
+   },
+   "auto": true,
+   "addedAt": "2026-12-21T05:56:46.608Z"
+  },
+  {
+   "id": "a-d73e684b4d89",
+   "date": "2026-12-21",
+   "crops": [
+    "other"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "high",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcDBLcWliaFZ2TERPNkRZWlJib0gwX0tGMko4OEE0UWxPWUZaSmcxRGZLZHhZUW9ZcXpDakYwenRiT042WmRpRkJfN2FjSWNjZG1HMnpmbHBXTnNqWU5HSDB4c3Y1WjJRYk1FZTM1cjZaejNKdzl4dXVMdlNzVEVaZDA3YVlLQWdZMHdKU1VlUU1vTTFncVZoTlBUQkwycEVxMTdyTGkyUDdIbEZIMlpRc2pjbHlsck0wLVBZUkhGRzlmNkpwTnhtZk12REtrbFNTdUY1R3R3YXBJcURvOGpsX05XZ9IB6gFBVV95cUxQa0pTSUxaSkZPbmhpY3pld2Z4R1o0aHVWcmJ3WHd0OXZGYjZ1Zm00bl9rUlBlQW1UdFJFcHY0ZGlGd0lCZU15bkNZTjVMNzJMZ0EwbmtyUmdsZFR3bW9MSFBLellPclVZalVKOHRWbWt0Q2xfVUVPdTdmcnBMQzR1elkwdFVnanIxSlJPYzU5d2ZEV3dzSkU5S2tKMk5HOEE2d0V6OUVaVWdkZWhEeXpOT3ZDdVlycDQ1X1BQNnl6WVJNX1BkMGZfR3pJbEtCWFpCUGFTSUlMVTRSNDFmeThRMG5PcVZSdk5IYUE?oc=5",
+   "source_name": "BusinessLine",
+   "headline": "New US Farm Act revives Texmati ghost, threatens India’s Basmati exports - BusinessLine",
+   "hi": {
+    "title": "नया अमेरिकी फार्म एक्ट: भारत के बासमती निर्यात पर खतरा",
+    "what": "अमेरिका के नए फार्म एक्ट ने भारत के बासमती निर्यात को खतरे में डाल दिया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "भारत के बासमती निर्यात पर नकारात्मक प्रभाव पड़ेगा, जिससे इसकी कीमतें गिर सकती हैं।"
+   },
+   "mr": {
+    "title": "नवीन अमेरिकन शेती कायदा : भारताच्या बासमती निर्यातवर धोका",
+    "what": "अमेरिकेच्या नवीन शेती कायद्यामुळे भारताच्या बासमती निर्यातवर धोका निर्माण झाला आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "भारताच्या बासमती निर्यातवर नकारात्मक परिणाम होईल, ज्यामुळे त्याच्या किमती कमी होऊ शकतात."
+   },
+   "auto": true,
+   "addedAt": "2026-12-21T05:56:36.560Z"
+  },
+  {
+   "id": "a-f69c883977b9",
+   "date": "2026-12-21",
+   "crops": [
+    "rice"
+   ],
+   "type": "export",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON2x2OVc4dlIwVW1NNXYxTkU1d19wMDFEMnNubkstVzNpVlh4dUNrNGF1STFsMFFKVHVYNWtjck5fcFQ2eFVnWUltNDZIb2x3OF9USzI2MVpfT0JfekRrYUp2SnM1V09yWG8xV0xHUFN3TjhWRnl3SGVsN21HR1BaRVMtM3hhQi1taXJBOHRrcUFSZU54ellxb0M3UGFtdklLMkd3LTdKMW5UcC1qcjZaM21R?oc=5",
+   "source_name": "Maritime Gateway",
+   "headline": "Odisha opens rice exports to custom millers, widens scope for agricultural trade - Maritime Gateway",
+   "hi": {
+    "title": "ओडिशा ने चावल निर्यात को कस्टम मिलर्स के लिए खोला, कृषि व्यापार के अवसर बढ़े",
+    "what": "ओडिशा ने चावल निर्यात को कस्टम मिलर्स के लिए खोल दिया है, जिससे कृषि व्यापार के अवसर बढ़ गए हैं।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "चावल की कीमतें बढ़ सकती हैं क्योंकि निर्यात बढ़ने से देश में चावल की मांग बढ़ेगी और आपूर्ति कम होगी।"
+   },
+   "mr": {
+    "title": "ओडिशाने चावल निर्यात कस्टम मिलर्ससाठी उघडले, शेती व्यापाराच्या संधी वाढल्या",
+    "what": "ओडिशाने चावल निर्यात कस्टम मिलर्ससाठी उघडले आहे, ज्यामुळे शेती व्यापाराच्या संधी वाढल्या आहेत.",
+    "why": "बातमीत कारण नाही",
+    "effect": "चावलाच्या किमती वाढू शकतात कारण निर्यात वाढल्याने देशात चावलाची मागणी वाढेल आणि पुरवठा कमी होईल।"
+   },
+   "auto": true,
+   "addedAt": "2026-12-21T05:56:27.084Z"
+  },
+  {
+   "id": "a-ed7a81dcaa59",
+   "date": "2026-12-21",
+   "crops": [
+    "other"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWE1SX2dVdm9NRWFWU3pRYV9kU1NjbHJRZjJudV9zcHZiaDNpZVhubTlNa0VEdHhFRDhUNFRPNGN0T3NERVo4N0g0dW4taF81c1dYSXhoNVAyelJiU0dQY1hCbnliQ05WNTVuZ2cxdzlqV2ptTHkySzJCeGZJM09ValBUelpyUXdib05Pb2Q5WWdyVUplMTYtMXRwTnp5OS0tNzlrbVZJV2d1QTRa?oc=5",
+   "source_name": "The Western Producer",
+   "headline": "Canada, India trade deal includes tariff-free access for some Canadian pulses - The Western Producer",
+   "hi": {
+    "title": "कनाडा और भारत के बीच व्यापार समझौते में कुछ कनाडाई दालों के लिए शुल्क-मुक्त पहुंच शामिल है",
+    "what": "कनाडा और भारत के बीच एक व्यापार समझौता हुआ है, जिसमें कुछ कनाडाई दालों के लिए शुल्क-मुक्त पहुंच शामिल है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "इसका भारतीय दाल उत्पादकों पर नकारात्मक प्रभाव पड़ सकता है, क्योंकि कनाडाई दालों के लिए शुल्क-मुक्त पहुंच से भारतीय बाजार में प्रतिस्पर्धा बढ़ सकती है।"
+   },
+   "mr": {
+    "title": "कॅनडा आणि भारत यांच्यातील व्यापार करारात काही कॅनेडियन डाळींसाठी शुल्क-मुक्त प्रवेश समाविष्ट आहे",
+    "what": "कॅनडा आणि भारत यांच्यातील एक व्यापार करार झाला आहे, ज्यामध्ये काही कॅनेडियन डाळींसाठी शुल्क-मुक्त प्रवेश समाविष्ट आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "याचा भारतीय डाळ उत्पादकांवर नकारात्मक परिणाम होऊ शकतो, कारण कॅनेडियन डाळींसाठी शुल्क-मुक्त प्रवेशामुळे भारतीय बाजारातील स्पर्धा वाढू शकते."
+   },
+   "auto": true,
+   "addedAt": "2026-12-21T05:56:17.063Z"
+  },
+  {
    "id": "a-f49a31ed7839",
    "date": "2026-12-20",
    "crops": [
@@ -311,6 +435,37 @@
    },
    "auto": true,
    "addedAt": "2026-12-20T05:21:58.178Z"
+  },
+  {
+   "id": "a-2cf27f725029",
+   "date": "2026-12-19",
+   "crops": [
+    "onion"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lbWpFc2J5bDVKTzNsOWllcGtkcHZrRkZnQjJOSmNGeG9ROVR3M3VfV3hGUmtiTXNPSUNjMG9OcndyUVJVMmppc1N0MDZFc2drUnRsRHh1YnBqLTJibXIxUWV1MmFQX2ZqX2QtXw?oc=5",
+   "source_name": "New Age BD",
+   "headline": "Tariff commission for onion import - New Age BD",
+   "hi": {
+    "title": "प्याज आयात पर शुल्क आयोग",
+    "what": "बांग्लादेश में प्याज आयात पर शुल्क आयोग की स्थापना की गई है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "प्याज की आयात पर शुल्क लगने से देश में प्याज की कीमतें बढ़ सकती हैं, जिससे किसानों को फायदा हो सकता है।"
+   },
+   "mr": {
+    "title": "कांदा आयातवर कर आकारणी आयोग",
+    "what": "बांग्लादेशमध्ये कांदा आयातवर कर आकारणी आयोगाची स्थापना करण्यात आली आहे.",
+    "why": "बातमीमध्ये कारण नमूद केलेले नाही",
+    "effect": "कांद्यावर कर आकारणी होण्याने देशात कांद्याच्या किमती वाढू शकतात, ज्यामुळे शेतकऱ्यांना फायदा होऊ शकतो."
+   },
+   "auto": true,
+   "addedAt": "2026-12-21T05:57:06.942Z"
   },
   {
    "id": "a-642ca942f37c",
@@ -4523,163 +4678,6 @@
    },
    "auto": true,
    "addedAt": "2026-12-09T11:43:56.435Z"
-  },
-  {
-   "id": "a-da748d4c8566",
-   "date": "2026-12-09",
-   "crops": [
-    "onion"
-   ],
-   "type": "policy",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "high",
-   "qty": "41%",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMGZBcVJIQTVEaURXUjRFSDVneThMNTNoakM0UVdyb0dQak9OaDF4NWdNU2U1X0lGZDdMU0JjS1djMHlNZXp3eU5oR2FWNFAyYmRHeV9EUVpaUi1KMUdubDMzVkJ2Q09QQ2pjdkFuaWR6dmF3aS1UekFUQ3FQdVVMbmpzeWozSndMal96aTBYYjhuVHFjMFpSQ3VXNkZhd0RIbVVIQ29SYjlTUC1rcHc?oc=5",
-   "source_name": "Global Agriculture",
-   "headline": "India’s Onion Prices Fall 41% as Kharif Harvest Floods Markets - Global Agriculture",
-   "hi": {
-    "title": "भारत में प्याज की कीमतें 41% गिरी",
-    "what": "खरीफ की फसल बाजार में आई है, जिससे प्याज की कीमतें 41% गिर गई हैं",
-    "why": "खरीफ की फसल की अधिकता के कारण",
-    "effect": "प्याज की कीमतें गिरने से किसानों को नुकसान होगा"
-   },
-   "mr": {
-    "title": "भारतात प्याजच्या किमती ४१% खाली आल्या",
-    "what": "खरीप हंगामातील पीक बाजारात आल्याने प्याजच्या किमती ४१% खाली आल्या आहेत",
-    "why": "खरीप हंगामातील पीकची अधिकता यामुळे",
-    "effect": "प्याजच्या किमती खाली येण्याने शेतकऱ्यांना नुकसान होईल"
-   },
-   "auto": true,
-   "addedAt": "2026-12-09T11:43:48.996Z"
-  },
-  {
-   "id": "a-c4a0a9c9aef8",
-   "date": "2026-12-08",
-   "crops": [
-    "tomato",
-    "onion",
-    "other"
-   ],
-   "type": "export",
-   "dir": "pos",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcTVoakg1Tnh0bkRWNXJPM2tUcjZfR3U4MUdxZ0tPZ0xMUm1wcGNnMDVZYW83VWFzT2o4dVB5N3RubnR3Wklqb09WRUl5YWRaRnJyaDJrMVpVb1QzanBNNkhSRzV5dTdCOEtOWk5UejAtNVRDcVc3RDlXdERrYUF0NUoweGdpT01PWTVncGUtajQ1aVVaZGRBTmEtRUdyOFdyZFFuSnhmR3QtOXh2YV80anZiekFhY1BLeG1teXdQb0xFUzVBVjE0?oc=5",
-   "source_name": "FreshPlaza",
-   "headline": "Morocco delays resumption of tomato, onion, and potato exports ahead of Ramadan - FreshPlaza",
-   "hi": {
-    "title": "मोरक्को ने रमजान से पहले टमाटर, प्याज और आलू के निर्यात की फिर से शुरुआत में देरी की",
-    "what": "मोरक्को ने टमाटर, प्याज और आलू के निर्यात की फिर से शुरुआत में देरी की है। यह रमजान से पहले की गई है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "भारतीय किसानों के लिए टमाटर, प्याज और आलू के दाम बढ़ने की संभावना है क्योंकि मोरक्को के निर्यात में देरी से दुनिया में इन फसलों की कमी हो सकती है"
-   },
-   "mr": {
-    "title": "मोरोक्कोने रमजानपूर्व टोमॅटो, कांदा आणि बटाट्याच्या निर्यातीच्या पुनर्सुरू करण्यात विलंब केला",
-    "what": "मोरोक्कोने टोमॅटो, कांदा आणि बटाट्याच्या निर्यातीच्या पुनर्सुरू करण्यात विलंब केला आहे. ही रमजानपूर्व घडली आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "भारतीय शेतकऱ्यांसाठी टोमॅटो, कांदा आणि बटाट्याच्या किमती वाढण्याची शक्यता आहे कारण मोरोक्कोच्या निर्यातीतील विलंबामुळे जगभरात या पिकांच्या कमतरतेची शक्यता आहे"
-   },
-   "auto": true,
-   "addedAt": "2026-12-11T15:26:59.158Z"
-  },
-  {
-   "id": "a-c1a1ae0a7bdf",
-   "date": "2026-12-08",
-   "crops": [
-    "sugar"
-   ],
-   "type": "policy",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "14.3%",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcXhoUDgzcTR4WGxuNHBsZ1FqYm1yMWlRNlQ2X2tJaG9TLWEyOUlFYjlYVVgxbjEwcGhtbDZ3TlZSVVBaQ2VPcXRpWGdtRUlSM1dlNlBvcDhvVTNGZzRnUWN4SjhLWTJ1UjFNejJfbEtVVXN4U2hoUjJCWEQ2V1BJaWExWThmNXpSVWpSMXlXOTNWM01vMnFvZlpQalhiQ3BRMkMzdDJoUVBPcFpPSE1DWkp3anNramVKTVJxZ1RrTlBEdWdhZE1z0gHMAUFVX3lxTFBWOVFzSFE2V0ZESGNydjM0ZjUtOWhpS00xUzNocWx3eVpqT0xSd1BiNXlBOXk5U01ocjF5UmpOMkpLRjNDLWFqM21YQWwxVUdNdmhMX055S0xJcGdQVG5DcldXRnA5MS0wX0tBeUVka0YtbXdWV202WGEzdDZmejhVeGVZZEdLWmFzRi1Da1Z3UmlxQ2M2N3pFY3kwSFZ5WWJrdzlXbm9aT3RHdm1OaVNPamhOS1cwWE5tTlBqMndQb0xWUzliRDRGdmZFNw?oc=5",
-   "source_name": "Free Press Journal",
-   "headline": "Centre Raises UP Sugar Sales Quota By 14.3%, Will Higher Supply Keep Sugar Prices In Check? - Free Press Journal",
-   "hi": {
-    "title": "केंद्र ने यूपी में चीनी की बिक्री कोटा 14.3% बढ़ाया, क्या अधिक आपूर्ति से चीनी की कीमतें नियंत्रित रहेंगी?",
-    "what": "केंद्र सरकार ने उत्तर प्रदेश में चीनी की बिक्री कोटा 14.3% बढ़ा दिया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चीनी की अधिक आपूर्ति होने से इसकी कीमतें नियंत्रित रह सकती हैं क्योंकि बाजार में अधिक माल होगा जिससे कीमतें गिर सकती हैं।"
-   },
-   "mr": {
-    "title": "केंद्राने यूपीमध्ये साखर विक्री कोटा १४.३% वाढवले",
-    "what": "केंद्र सरकारने उत्तर प्रदेशमध्ये साखर विक्री कोटा १४.३% वाढवले आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "साखरचा पुरवठा वाढल्याने त्याच्या किमती नियंत्रणात राहू शकतात कारण बाजारात अधिक माल असेल ज्यामुळे किमती कमी होऊ शकतात."
-   },
-   "auto": true,
-   "addedAt": "2026-12-10T03:24:24.990Z"
-  },
-  {
-   "id": "a-2c0192cdf14c",
-   "date": "2026-12-08",
-   "crops": [
-    "cotton"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "11%",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTFdqbzNUaUhPUUluVmZFZ25kbFpoWXBVU1l2WS0xQWtDdm5BWmlUekE4VmJIZmU4SkVmanBTZDEtSU5VRTB3bmU4RmN1dDI0R29WYy1mME0xMXB0VEV6cnNqUGFLb1h2M1luRk5BeWZKclhGV3hveDVDVkc4MGtzN9IBjgFBVV95cUxPc2x0MXNyd1Z6RzVIZkVxeUhIMmswV0J1NThKX1dvZjJON3BTLXdVLTNoT290a29DMUpWdW1RMDhTVTgyNmZLVGNCZEMyT3RIRG84aWhZd0ZGTW5mNWtJQ0p6LWxxazBvazF4cXQ0QnBOUjh0M1U3VFc2Vl96TDdPR3ZRX0wwdmZEd2NCVmhR?oc=5",
-   "source_name": "DT Next",
-   "headline": "SIMA hails 11% cotton import duty relief - DT Next",
-   "hi": {
-    "title": "SIMA ने 11% कपास आयात शुल्क राहत का स्वागत किया",
-    "what": "कपास आयात पर 11% शुल्क राहत दी गई है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "कपास किसानों के लिए कपास का भाव गिरने की संभावना है क्योंकि आयात शुल्क कम होने से देश में कपास की आपूर्ति बढ़ सकती है।"
-   },
-   "mr": {
-    "title": "एसआईएमएने ११% कापूस आयात कर राहतेचे स्वागत केले",
-    "what": "",
-    "why": "",
-    "effect": ""
-   },
-   "auto": true,
-   "addedAt": "2026-12-09T11:44:41.471Z"
-  },
-  {
-   "id": "a-7ee764645bdf",
-   "date": "2026-12-08",
-   "crops": [
-    "cotton"
-   ],
-   "type": "policy",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNXQ5dFA0MnJjTVRhRTg2NkdiYTlaTlY3REZhZXRQemhZaVcwampaNTk0TDNDTWlxM0l4NXV1alVETzZidkUzb05aWW5XMU1NLUpsa3ZMTmd4dHlVQWZ3ZVEtN2ExbGxQajZwZTFtOHVrOG0wekMxYnVsSVc3VHJ1N1BjX3g4em1RV3JzRGF0YjVZOVpYYk5zVzJB?oc=5",
-   "source_name": "CMB News",
-   "headline": "Cotton Prices India, 8 Dec 2026: Imports to Rise on Weak Crop - CMB News",
-   "hi": {
-    "title": "कपास की कीमतें भारत, 8 दिसंबर 2026: कमजोर फसल के कारण आयात बढ़ने की संभावना",
-    "what": "कपास की फसल कमजोर होने के कारण आयात बढ़ने की संभावना है।",
-    "why": "कपास की फसल कमजोर होने से आयात बढ़ने की संभावना है।",
-    "effect": "कपास की कीमतें गिर सकती हैं क्योंकि आयात बढ़ने से बाजार में कपास की मात्रा बढ़ जाएगी।"
-   },
-   "mr": {
-    "title": "कापूसच्या किंमती भारत, ८ डिसेंबर २०२६: कमजोर पीक कारण आयात वाढण्याची शक्यता",
-    "what": "कापूसच्या पीक कमजोर होने कारण आयात वाढण्याची शक्यता आहे.",
-    "why": "कापूसच्या पीक कमजोर होने मुळे आयात वाढण्याची शक्यता आहे.",
-    "effect": "कापूसच्या किंमती खाली येऊ शकतात कारण आयात वाढल्याने बाजारात कापूसची मात्रा वाढेल।"
-   },
-   "auto": true,
-   "addedAt": "2026-12-08T18:51:45.841Z"
   }
  ],
  "seen": [
@@ -5254,8 +5252,14 @@
   "a-c15c828eebe1",
   "a-97914268b76c",
   "a-893723cc0221",
-  "a-f49a31ed7839"
+  "a-f49a31ed7839",
+  "a-ed7a81dcaa59",
+  "a-f69c883977b9",
+  "a-d73e684b4d89",
+  "a-cf1266a3d031",
+  "a-68bd78402fe2",
+  "a-2cf27f725029"
  ],
- "updated": "2026-12-20T21:48:56.138Z",
+ "updated": "2026-12-21T05:57:10.948Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
