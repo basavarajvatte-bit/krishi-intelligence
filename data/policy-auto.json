@@ -1,6 +1,255 @@
 {
  "items": [
   {
+   "id": "a-b159ea3c9b61",
+   "date": "2026-12-22",
+   "crops": [
+    "other"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "28% more",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeHRwMDh0TnVtZ1VtVkpKSnN1MllIaUw3VE1nYUE2aDd2c3NONUFxT2h0WFlCMkxUZzVENUQ3dElUM0Z1NUthQWpFSlc2VExzSTg1OXdTbTBGUldRWi1xdUxvUjVHVGREREZVX1hwNjdMcFFHWnU5c3Nzalp4VjEtOFBWWjZwdUJlTmtzSVRzWERxaWc2NWdnWG9fVnFhb3fSAaQBQVVfeXFMT0RCODRibk5SVEZ6OXFLM1lyRkpJanYyOWstSzNIeWNWclJYNGstM0llQzJydVFjRXFGeXl3cEpSRGpDMk1SLWFyYWtFMlFwWXdrOERWZGNQbi04ajhfWkRFSy1nRlYtdEhGMmVwZmZ6YVYtdjc4dlZraGZKZnNjX2hSWWdtX1RRaWI1cURTem15Qzc4cjlPMUpWVXU4S2s4TXlGZEs?oc=5",
+   "source_name": "ABP Live English",
+   "headline": "India Imports 28% More Pulses, But Dal Prices Remain High: Whats Driving The Gap? - ABP Live English",
+   "hi": {
+    "title": "भारत में 28% ज्यादा दालों का आयात, लेकिन दाल की कीमतें अभी भी ऊंची: अंतर क्यों?",
+    "what": "भारत में दालों का आयात 28% बढ़ा है, लेकिन दाल की कीमतें अभी भी ऊंची हैं।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "दाल की कीमतें गिरने की संभावना है क्योंकि देश में दालों की उपलब्धता बढ़ गई है"
+   },
+   "mr": {
+    "title": "भारतात २८% जास्त डाळी आयात, पण डाळीच्या भावात घट नाही: यामागे काय आहे?",
+    "what": "भारतात डाळीचा आयात २८% वाढला आहे, पण डाळीचे भाव अजूनही जास्त आहेत.",
+    "why": "बातमीत कारण नाही सांगितले",
+    "effect": "डाळीचे भाव कमी होण्याची शक्यता आहे कारण देशात डाळीची उपलब्धता वाढली आहे"
+   },
+   "auto": true,
+   "addedAt": "2026-12-22T14:25:51.514Z"
+  },
+  {
+   "id": "a-05092f3afc1a",
+   "date": "2026-12-22",
+   "crops": [
+    "soybean"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObFRIQWpEVnk1M3B3M05ZOFlaZTEzbzltdW80UG0zOXdleVp2NUJnOG42OS1OQ2EteVFEczdIY3JLMHcybExFNi1ic2t5NkhMMXNidlRzMHJQeWxfVW9Bd0hFckdmanNSc0RIUW1QWmFvRjBSS0ZPRWJNUFQ3bjU3cWpobURpZWJqclNIaXYxNVlwVTU5Vk9YZnJscHRvOW1UWmZ1a1A4NWsyanFfcTRiNUVoVHJLYzB4OVY5WVJn?oc=5",
+   "source_name": "Kalkine",
+   "headline": "Philippine Export Demand Lifts Soybean Meal as ADM (NYSE:ADM) Reports Crushing Gains - Kalkine",
+   "hi": {
+    "title": "फिलिपींस की निर्यात मांग से सोयाबीन भोजन में तेजी",
+    "what": "फिलिपींस की निर्यात मांग से सोयाबीन भोजन में तेजी आई है। ADM ने पीसने में लाभ की सूचना दी है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "दुनिया में सोयाबीन की मांग बढ़ने से भारतीय किसानों को नुकसान हो सकता है क्योंकि दुनिया का भाव नीचे जा सकता है"
+   },
+   "mr": {
+    "title": "फिलिपिन्सच्या निर्यात मागणीमुळे सोयाबीन भोजनात वाढ",
+    "what": "फिलिपिन्सच्या निर्यात मागणीमुळे सोयाबीन भोजनात वाढ झाली आहे. ADM ने पीठ केलेल्या नफ्याची माहिती दिली आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "जगात सोयाबीनची मागणी वाढल्याने भारतीय शेतकऱ्यांना नुकसान होऊ शकते कारण जगाच्या भावात घट होऊ शकते"
+   },
+   "auto": true,
+   "addedAt": "2026-12-22T14:25:40.969Z"
+  },
+  {
+   "id": "a-0650e427e491",
+   "date": "2026-12-22",
+   "crops": [
+    "soybean"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "18.1 mln tons",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNejJIblpINV84SFBrTFIwaENKVURoLS1ocm5rd3pmUlJTejN5V2tobEtILWNubDdqWWJTQnU1ZVpobHJoQ29Kbnk4akhPclI2WWpIYXJ3WHZkV1loVU8yMWlVMmQtSUhqU1dhUEJscGxTMHZ2akltN1cwa3JSVkRHUzRsQURXb1hsWEEwc3ZFbUR3Zw?oc=5",
+   "source_name": "УкрАгроКонсалт",
+   "headline": "US soybean meal exports reach a record 18.1 mln tons - УкрАгроКонсалт",
+   "hi": {
+    "title": "US में सोयाबीन भोजन का निर्यात रिकॉर्ड 18.1 मिलियन टन पर पहुंचा",
+    "what": "US में सोयाबीन भोजन का निर्यात रिकॉर्ड 18.1 मिलियन टन पर पहुंचा",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "दुनिया में सोयाबीन की अधिक आपूर्ति के कारण भाव गिरने की संभावना है"
+   },
+   "mr": {
+    "title": "यूएसमध्ये सोयाबीन भोजनाचा निर्यात विक्रमी 18.1 दशलक्ष टनवर पोहोचला",
+    "what": "यूएसमध्ये सोयाबीन भोजनाचा निर्यात विक्रमी 18.1 दशलक्ष टनवर पोहोचला",
+    "why": "बातमीमध्ये कारण नमूद केले नाही",
+    "effect": "जगात सोयाबीनच्या पुरवठ्यात वाढ झाल्यामुळे भाव कमी होण्याची शक्यता आहे"
+   },
+   "auto": true,
+   "addedAt": "2026-12-22T14:25:29.264Z"
+  },
+  {
+   "id": "a-0d9758e9be79",
+   "date": "2026-12-22",
+   "crops": [
+    "oilseed",
+    "other"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPYXQxNjBDb0JIVTktdDFxOTV2SXY5Zzh1dzM2cWdzZFVrV2ttaXZ6Y0xhRnItVXZwVkhrWjlJVkUtNDdOVjZaTGhGV1NySHFHcVpGU3dvSnUteF9rczF4clA4VGlCcm9MTURfNldBOXJadlE4VGF1M3E0NGEteXc2UEgzWjFqSzBIV0JEbHQwTGVDa3NhQjhOOU4wOFA2YlFoZHZvTEJWN0hyV2VoeEJiVTUtYjdQRV9PZ2JSOGFpMzFVQ0tmclM1WG1kVEd1SE1TaHFWV1ZjdkhUS1FRN2s0eGpjZXBBYTRGMm40WGhiRkRBZ1ZQaF9jZm530gH_AUFVX3lxTE1FTDdsUm5PT2VOTTdZS0xudEJCTmZTUmFmT29QNXNib1VQaFhJaHdDVGxEYnROSzltNVF2RjFjTVRyMVhJejJqNE5wN042Nm5KTzFsYnlieUtUckcyTlBvYklRei0tQXQ2dkV6Sm1GemxpempnZjZnakJuSl9WaDV1MFFBTXRrcG1WRVN0TEJFZFJvNVJUckxVcmduSzZENEctZXFzZUZ5UTg5WUx6cl95eGxxa244eDh2NXdxUktXMFBHOFNzSWg4MGVzLUw0bThLVVZhX2MtMUJ1Ui1jNHZBZUxpVi1pVEpHcFJoczc3UU9fdmdRTXFkaFlPakU0UQ?oc=5",
+   "source_name": "The Economic Times",
+   "headline": "Edible oil import bill jumps 24% in a year of volatility; the road ahead for 2027 - The Economic Times",
+   "hi": {
+    "title": "खाद्य तेल का आयात बिल एक साल में 24% बढ़ा",
+    "what": "भारत का खाद्य तेल आयात बिल एक साल में 24% बढ़ गया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "खाद्य तेल के आयात में वृद्धि से तेल उत्पादक किसानों के लिए भाव गिरने का दबाव हो सकता है क्योंकि आयात बढ़ने से बाजार में तेल की अधिकता हो जाती है।"
+   },
+   "mr": {
+    "title": "खाद्यतेल आयात बिल एका वर्षात २४% वाढले",
+    "what": "भारताचा खाद्यतेल आयात बिल एका वर्षात २४% वाढला आहे.",
+    "why": "बातमीत कारण नाही सांगितले",
+    "effect": "खाद्यतेल आयात वाढल्यामुळे तेल उत्पादक शेतकऱ्यांसाठी भाव कमी होण्याचा दबाव येऊ शकतो कारण आयात वाढल्याने बाजारात तेलाची अधिकता होते."
+   },
+   "auto": true,
+   "addedAt": "2026-12-22T14:25:11.775Z"
+  },
+  {
+   "id": "a-de494feb135f",
+   "date": "2026-12-22",
+   "crops": [
+    "onion"
+   ],
+   "type": "policy",
+   "dir": "pos",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRTNsdlNSUkhsZVc1MEVkQUM0dW1RLTloRF9FbmhvM05kQlhVNy1NUGZ4bVBXcDBMWndySElHNmQ2SGRMdHl6ZEZvZDNJMjhoSi04Z3JMUE9xN3kyMUhEeV9mQ0UxcmJ3QzR6S0xzYnNvalRxR2dhVkJ0b09ocFpjTzRBOEhIMmhGRjlpcWhoMDRoYWxCYjlvZnVRbGJOb3ZqUDlBNlNQRWdNdGJpUjN6LUprQzZPLUY0enNOcExfWjI1QdIBxwFBVV95cUxORGN3NFBOc3p1amlHeWJDcWVRREF5XzhfNzlvdEFaTnV1dWcyaENtclBpU25VMUE1RmlEdGhNRXBfSS1BaGhoWXlKaXJ0OG5HUXlSZFdlX1Zzc2hqNXozM0RFOXA0c3B2NzNWcVBPbGY0X1NYSDZiaG5LWkd5cVVXbVRTVU1xTmlRTWZ2dnpMR0ZzWm9FY2ZXdnNGRHBTcllDdTdILUpMQWdNa2VfNEdsZE5WNzNkT1hXRTNONXU1YzZicE9GUk9Z?oc=5",
+   "source_name": "Free Press Journal",
+   "headline": "Maharashtra MPs Protest At Lok Sabha Over Onion Price Crash, Seek MSP And Higher Exports - Free Press Journal",
+   "hi": {
+    "title": "महाराष्ट्र के सांसदों ने लोकसभा में प्याज की कीमतों में गिरावट के खिलाफ विरोध किया",
+    "what": "महाराष्ट्र के सांसदों ने लोकसभा में प्याज की कीमतों में गिरावट के खिलाफ विरोध किया और एमएसपी की मांग की।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "प्याज की कीमतें बढ़ सकती हैं क्योंकि एमएसपी और निर्यात बढ़ने से किसानों को फायदा होगा और प्याज की कीमतें बढ़ सकती हैं।"
+   },
+   "mr": {
+    "title": "महाराष्ट्राच्या खासदारांनी लोकसभेत प्याजच्या किमती घसरणीवर निदर्शने केली",
+    "what": "महाराष्ट्राच्या खासदारांनी लोकसभेत प्याजच्या किमती घसरणीवर निदर्शने केली आणि एमएसपीची मागणी केली।",
+    "why": "बातमीत कारण नाही सांगितले",
+    "effect": "प्याजच्या किमती वाढू शकतात कारण एमएसपी आणि निर्यात वाढल्याने शेतकऱ्यांना फायदा होईल आणि प्याजच्या किमता वाढू शकतात।"
+   },
+   "auto": true,
+   "addedAt": "2026-12-22T14:25:00.881Z"
+  },
+  {
+   "id": "a-8d234b3d79d4",
+   "date": "2026-12-22",
+   "crops": [
+    "onion"
+   ],
+   "type": "policy",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSFJZa0piRk04aXVLQi0zc0NKM1RKNWFqbGo3R2JNVXp1ckZhVjNMUG0tN2hWUTNjTFpBREhPcDhwNlZwN3hZbEEzM2phd1dkVjVRU2F6ZmFSUklyZHp5NXlROU9ZY1E2bjRtTkQwVkJhNGdXclFEOEpBbXMtRUlsQ1ExS2hMaEtJUHc?oc=5",
+   "source_name": "Voice of Nigeria",
+   "headline": "Onion Prices Drop Nationwide as NADF Boosts Production – NOPPMAN - Voice of Nigeria",
+   "hi": {
+    "title": "प्याज की कीमतें राष्ट्रव्यापी गिरावट के साथ उत्पादन में वृद्धि",
+    "what": "नाडीएफ ने उत्पादन बढ़ाया है, जिससे प्याज की कीमतें गिर गई हैं",
+    "why": "नाडीएफ द्वारा उत्पादन में वृद्धि के कारण",
+    "effect": "प्याज की कीमतें गिरेंगी क्योंकि देश में प्याज की अधिक आपूर्ति होगी"
+   },
+   "mr": {
+    "title": "कांद्याच्या किमती राष्ट्रव्यापी घटल्या आहेत",
+    "what": "एनएडीएफने उत्पादन वाढवले आहे, ज्यामुळे कांद्याच्या किमती घटल्या आहेत",
+    "why": "एनएडीएफने उत्पादन वाढवल्यामुळे",
+    "effect": "कांद्याच्या किमती घटतील कारण देशात कांद्याची अधिक पुरवठा होईल"
+   },
+   "auto": true,
+   "addedAt": "2026-12-22T14:24:47.061Z"
+  },
+  {
+   "id": "a-06ce6ab933cf",
+   "date": "2026-12-22",
+   "crops": [
+    "onion"
+   ],
+   "type": "export",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "2340 tons",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5YTHZXTHpZRzFsdXI2d2ZWdkkzaDNsVnVSSUxXUFlVSUgxQnpXWG1Ubk5nVEZsc1ZRdkpDa3lmNUVWeHFhRGQyTS1HRkY?oc=5",
+   "source_name": "TOLOnews",
+   "headline": "Kandahar Exports 2,340 Tons of Onions Worth $3.26 Million to UAE - TOLOnews",
+   "hi": {
+    "title": "कंधार ने यूएई को 2,340 टन प्याज का निर्यात किया",
+    "what": "कंधार ने यूएई को 2,340 टन प्याज का निर्यात किया है, जिसकी कीमत $3.26 मिलियन है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "देश से प्याज का निर्यात बढ़ने से भाव गिरने का दबाव हो सकता है क्योंकि देश में प्याज की मात्रा कम हो जाएगी।"
+   },
+   "mr": {
+    "title": "कंदहारने यूएईला २,३४० टन कांद्याचा निर्यात केला",
+    "what": "कंदहारने यूएईला २,३४० टन कांद्याचा निर्यात केला आहे, ज्याची किंमत $३.२६ मिलियन आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "देशातून कांद्याचा निर्यात वाढल्याने कांद्याची किंमत कमी होण्याचा दबाव येऊ शकतो कारण देशात कांद्याची मात्रा कमी होईल।"
+   },
+   "auto": true,
+   "addedAt": "2026-12-22T14:24:37.873Z"
+  },
+  {
+   "id": "a-769a0b484eeb",
+   "date": "2026-12-21",
+   "crops": [
+    "wheat"
+   ],
+   "type": "export",
+   "dir": "neg",
+   "when": "short",
+   "conf": "high",
+   "priority": "high",
+   "qty": "25 LMT",
+   "official": true,
+   "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONHdMMHpzVTdWUWdZUEJtSVRkTDVWN2JfaS16YzlLaGoxc093Ti1yLWc1Q25BMjNyeHNNOTB6QVRvOXZSSVl0YkExR0pvZ2ttanVYcFdpQ01lbnRCVG04dTdGd0NISnM1NTlUa0I4NDNSYnY1MUNmZ1hHZ2tQOTgwWHRDLXl5Um02aTdzNG5WM2t3bEdmaU9xek9QYlIwMFFHOHZIWUtYa3VNZ1RyVDQxWlFLTQ?oc=5",
+   "source_name": "DD News",
+   "headline": "Government approves additional 25 LMT wheat exports to support farmers, stabilise prices - DD News",
+   "hi": {
+    "title": "सरकार ने किसानों को समर्थन देने और कीमतों को स्थिर करने के लिए अतिरिक्त 25 लाख मीट्रिक टन गेहूं के निर्यात को मंजूरी दी",
+    "what": "सरकार ने अतिरिक्त 25 लाख मीट्रिक टन गेहूं के निर्यात को मंजूरी दी है। यह किसानों को समर्थन देने और कीमतों को स्थिर करने के लिए किया गया है।",
+    "why": "किसानों को समर्थन देने और कीमतों को स्थिर करने के लिए",
+    "effect": "गेहूं की कीमतें गिर सकती हैं क्योंकि देश में गेहूं की मात्रा कम होगी"
+   },
+   "mr": {
+    "title": "शासनाने शेतकऱ्यांना समर्थन देण्यासाठी आणि किंमती स्थिर करण्यासाठी अतिरिक्त 25 लाख मेट्रिक टन गव्हाच्या निर्यातला मंजुरी दिली",
+    "what": "शासनाने अतिरिक्त 25 लाख मेट्रिक टन गव्हाच्या निर्यातला मंजुरी दिली आहे. हे शेतकऱ्यांना समर्थन देण्यासाठी आणि किंमती स्थिर करण्यासाठी केले आहे.",
+    "why": "शेतकऱ्यांना समर्थन देण्यासाठी आणि किंमती स्थिर करण्यासाठी",
+    "effect": "गव्हाच्या किंमती कमी होऊ शकतात कारण देशात गव्हाची मात्रा कमी होईल"
+   },
+   "auto": true,
+   "addedAt": "2026-12-22T14:24:26.888Z"
+  },
+  {
    "id": "a-f5793c8b49c8",
    "date": "2026-12-21",
    "crops": [
@@ -4431,256 +4680,6 @@
    },
    "auto": true,
    "addedAt": "2026-12-11T15:27:59.566Z"
-  },
-  {
-   "id": "a-6e5cb07fb3e3",
-   "date": "2026-12-11",
-   "crops": [
-    "soybean"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRXhvalJkOHJWaUc4c2ZyMTVDSzhheXc2dGFTT2lSOTlxakFmaktrUlNVd1Zlb3lzSHAwUzZmTVZUZWtsU1Q4Z3pJd0N1cE10ekdseGhuMVc4bEFtenkwdzU1ckhmbUh3VDNNRkdXbG5YVGRwZThMcVF0MmFtUWxEM3o0VVlLS3V3WlFWdmtHODM1dUtYZ0thNU5TMFRvdVdfZGdJUjZXYWlSaDBrRDE5UmlIOWx1Zw?oc=5",
-   "source_name": "CMB News",
-   "headline": "Soybean Prices Rise in US and China, 11 Dec 2026: EUR 0.83/kg FOB - CMB News",
-   "hi": {
-    "title": "सोयाबीन की कीमतें बढ़ीं",
-    "what": "अमेरिका और चीन में सोयाबीन की कीमतें बढ़ गई हैं। इसकी कीमत 0.83 यूरो प्रति किलोग्राम हो गई है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "भारतीय किसानों के लिए सोयाबीन की कीमतें गिर सकती हैं क्योंकि दुनिया में सोयाबीन की कीमतें बढ़ रही हैं।"
-   },
-   "mr": {
-    "title": "सोयाबीनच्या किमती वाढल्या",
-    "what": "अमेरिका आणि चीनमध्ये सोयाबीनच्या किमती वाढल्या आहेत. त्याची किंमत ०.८३ युरो प्रति किलोग्राम झाली आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "जगातील सोयाबीनच्या किमती वाढत असल्याने भारतीय शेतकऱ्यांसाठी सोयाबीनची कीमत कमी होऊ शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-12-11T15:27:27.834Z"
-  },
-  {
-   "id": "a-2efe21bff597",
-   "date": "2026-12-11",
-   "crops": [
-    "soybean"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "record",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdUtmc29NT0ZqQUQwYllGeUN6VDRZLXNEQVRhVElrYnJnQmcyRk9rZk9hR1dCZmJQdUJXZ1ZORUJZYTMwbzBRQVg5NDM2ejJRakRLeEpEVUZLM2VyQTZTTXRfVDVJbFNiNnNRbktHU3piSnMydEd0TmFweTR2UVJ1cWFBTXMyRE51QXc3TDBVc1ZNWk90ZlBfTWgyLS1qME5ObGMwTw?oc=5",
-   "source_name": "УкрАгроКонсалт",
-   "headline": "Brazil could end 2026 with record soybean and soybean meal exports - УкрАгроКонсалт",
-   "hi": {
-    "title": "ब्राजील 2026 में रिकॉर्ड सोयाबीन और सोयाबीन मील निर्यात के साथ समाप्त हो सकता है",
-    "what": "ब्राजील 2026 में रिकॉर्ड सोयाबीन और सोयाबीन मील निर्यात कर सकता है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "दुनिया में सोयाबीन की अधिक आपूर्ति होने से भाव गिर सकता है"
-   },
-   "mr": {
-    "title": "ब्राझील २०२६ मध्ये रेकॉर्ड सोयाबीन आणि सोयाबीन मील निर्यातीने समाप्त होऊ शकते",
-    "what": "ब्राझील २०२६ मध्ये रेकॉर्ड सोयाबीन आणि सोयाबीन मील निर्यात करू शकते.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "जगात सोयाबीनच्या पुरवठ्यामुळे भाव कमी होऊ शकतो"
-   },
-   "auto": true,
-   "addedAt": "2026-12-11T15:27:17.939Z"
-  },
-  {
-   "id": "a-914b8e481d00",
-   "date": "2026-12-11",
-   "crops": [
-    "soybean"
-   ],
-   "type": "intl",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNS1F3Ym5XRjQxZEItQ1ZsRVM0ejhBQ3hGNU5UcFpGb2tFOFRKZG1OMTNOX2RqSDM1RUVqdVBMTGY2RnNDUlRiMl9zcU9fbllackRUd3duUVdXeHlzaUNZY0ZOQ0tKNVpaVTVUMXk4Tk9IZ2hRRHVQamVXRzNWN2dSTjFXQ3hTRHpESUUzUHVwTG05X0Y3OUp4OGt4T0pOYVRGc0pzT2tnZ05ONURpNVk0cURUaF9zc3hDbXhFRk5qazFSSTB3dGVWb0FreXp1bGZWNEE?oc=5",
-   "source_name": "Investment Guru",
-   "headline": "Global Soybean Stocks Decline as Export Demand Strengthens by Amit Gupta, Kedia Advisory - Investment Guru",
-   "hi": {
-    "title": "वैश्विक सोयाबीन स्टॉक में कमी",
-    "what": "वैश्विक सोयाबीन स्टॉक में कमी आई है क्योंकि निर्यात मांग मजबूत हो रही है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "सोयाबीन के दाम बढ़ सकते हैं क्योंकि वैश्विक स्टॉक में कमी से मांग को पूरा करने के लिए कम सोयाबीन उपलब्ध होगा।"
-   },
-   "mr": {
-    "title": "जगातील सोयाबीन साठा कमी झाला",
-    "what": "निर्यात मागणी मजबूत होत असल्याने जगातील सोयाबीन साठा कमी झाला आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "सोयाबीनच्या किमती वाढू शकतात कारण जगातील साठ्यात घट झाल्याने मागणी पूर्ण करण्यासाठी कमी सोयाबीन उपलब्ध असेल."
-   },
-   "auto": true,
-   "addedAt": "2026-12-11T15:27:08.381Z"
-  },
-  {
-   "id": "a-1e991cad016a",
-   "date": "2026-12-10",
-   "crops": [
-    "wheat"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNmhVSmdYSjdDWmZ5QWlsQjVNMzNEU0cxOUF6dmVlQkdNd3VZYTR5Mml1U2ZDTGZFQmN0VkF3NVA1VHdCbUdZZHU5dVRsODl2MGlpMFh6ZmRsZzc0X2lBYU5nSzJzNTFUTFRsMG1GVWNpQm4xNFhrd3VORkxJUDVrQ1JxcjVtaVE5clJpUzhfUFd0Rm5xWGpGMUJiRzTSAaoBQVVfeXFMTjFONG9adDJ4ZlY0MDhXc2dRYklXdFpoMmZUdXRQVkZfcFEyckQtcjBFSjRVLTJOdmxVamYxVjFNSnc2VjZxQWw1RENDcXZMenFrbXhrdDM3MVBjc2JBd21GOEM5SkZwOUVLRm5sUFBrc1lCc3ZDZ21oXzQyMjQyUGF4S2RnS0MxNDRDeUZ0WjhfVmRRNEM0S3c5MEc2bHAtS0pDVEFDMXFFa3c?oc=5",
-   "source_name": "Outlook India",
-   "headline": "Bigger Harvest, Costlier Flour: The Policy Missteps Behind Pakistan's Wheat Crisis - Outlook India",
-   "hi": {
-    "title": "पाकिस्तान में गेहूं संकट के पीछे की नीतिगत गलतियाँ",
-    "what": "पाकिस्तान में गेहूं की बड़ी फसल होने के बावजूद आटे की कीमतें बढ़ गई हैं",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "भारतीय किसानों के लिए दुनिया में गेहूं की अधिक फसल होने से गेहूं की कीमतें गिर सकती हैं"
-   },
-   "mr": {
-    "title": "पाकिस्तानातील गव्हाच्या संकटामागची धोरणात्मक चुका",
-    "what": "पाकिस्तानात गव्हाची मोठी पीक येत असतानाही गव्हाच्या पिठाच्या किंमती वाढल्या आहेत",
-    "why": "बातमीत कारण नाही",
-    "effect": "जगात गव्हाची अधिक पीक येण्यामुळे भारतीय शेतकऱ्यांसाठी गव्हाच्या किंमती कमी होऊ शकतात"
-   },
-   "auto": true,
-   "addedAt": "2026-12-12T09:48:25.251Z"
-  },
-  {
-   "id": "a-39a026064720",
-   "date": "2026-12-10",
-   "crops": [
-    "soybean"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMHpWZ1IyOUEtQ2RuRzJfNVd6b2lxbF9FVDh6clhZbDFOZnBlS3hPdTQ0VHplS3RoRzNJSGlsTHNoZXFtek54bDFVR0VCeDQxSlFmSFdCNXVhQmFNNVVHMkJhR1AxR1J5b0pTZnlwTm5CSmtlV3FhYmd1Y0lRRFAzQVRSd2RFbUhwbjkwRG1vNjAwdkk?oc=5",
-   "source_name": "Hoosier Ag Today",
-   "headline": "December WASDE Delivers a 'Snoozer' for Grain Futures, but Soybean Crush Cut Raises Red Flags - Hoosier Ag Today",
-   "hi": {
-    "title": "दिसंबर WASDE में अनाज भविष्य के लिए 'स्नूज़र' लाया है, लेकिन सोयाबीन क्रश कट से लाल झंडे उठ रहे हैं",
-    "what": "दिसंबर WASDE रिपोर्ट में सोयाबीन क्रश में कटौती की गई है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "सोयाबीन की कीमतें गिर सकती हैं क्योंकि सोयाबीन क्रश में कटौती से सोयाबीन की मांग कम हो सकती है।"
-   },
-   "mr": {
-    "title": "डिसेंबर WASDE मध्ये अनाज भविष्यासाठी 'स्नूजर' आणला आहे, परंतु सोयाबीन क्रश कात रेड फ्लॅग्स उभे करत आहे",
-    "what": "डिसेंबर WASDE रिपोर्टमध्ये सोयाबीन क्रशमध्ये कपात केली गेली आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "सोयाबीनच्या किमती कमी होऊ शकतात कारण सोयाबीन क्रशमध्ये कपातीमुळे सोयाबीनची मागणी कमी होऊ शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-12-12T09:48:15.406Z"
-  },
-  {
-   "id": "a-044a1dd95256",
-   "date": "2026-12-10",
-   "crops": [
-    "oilseed",
-    "other"
-   ],
-   "type": "intl",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQM1RIWVBGczFYVGlFUzlkd2g0c1EzMzJ5MkxjbExlY0hKcWF2X1VDQ0YtbzZzaDBwWmJtU3RlUWVLZ1duOVFjRGxRNW1xS2YwN1gya253cUlTS0dqZEs4WGtsNVFZNElQQ25VNUQ0dWhiZTNIdmprdHhuLUJxdUQ3dGFVQVI0VVBFWmphREE2ZUVjNzQ0endzd25BVW13eURGZ0JvYUlGbHAwUEFLMFpSdE44TmE3VElNcTFwRFRUd3JCSm8?oc=5",
-   "source_name": "УкрАгроКонсалт",
-   "headline": "USDA lowers global oilseed production forecast and raises Ukraine’s sunseed export outlook - УкрАгроКонсалт",
-   "hi": {
-    "title": "USDA ने वैश्विक तेल बीज उत्पादन के अनुमान को घटाया और यूक्रेन के सूरजमुखी निर्यात के दृष्टिकोण को बढ़ाया",
-    "what": "USDA ने वैश्विक तेल बीज उत्पादन के अनुमान को घटाया है और यूक्रेन के सूरजमुखी निर्यात के दृष्टिकोण को बढ़ाया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "दुनिया में तेल बीज की कमी होने से भारतीय किसानों को फायदा हो सकता है क्योंकि उनकी फसल की मांग बढ़ सकती है और दाम बढ़ सकते हैं।"
-   },
-   "mr": {
-    "title": "यूएसडीएने जागतिक तेल बियाणे उत्पादनाचा अंदाज कमी केला आणि युक्रेनच्या सूर्यफुलाच्या निर्यात दृष्टिकोनात वाढ केली",
-    "what": "यूएसडीएने जागतिक तेल बियाणे उत्पादनाचा अंदाज कमी केला आहे आणि युक्रेनच्या सूर्यफुलाच्या निर्यात दृष्टिकोनात वाढ केली आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "जगात तेल बियाण्याच्या कमतरतेमुळे भारतीय शेतकऱ्यांना फायदा होऊ शकतो कारण त्यांच्या पिकाची मागणी वाढू शकते आणि किंमती वाढू शकतात."
-   },
-   "auto": true,
-   "addedAt": "2026-12-10T23:12:36.028Z"
-  },
-  {
-   "id": "a-e556c8a78e35",
-   "date": "2026-12-10",
-   "crops": [
-    "other",
-    "cotton"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeHQxVWZUN3JRcDRjRE91VmpiaEduUFFad0tqcnZvNlZwVC1Rc3Q1b3UyZUR1ckFYeHRBNjk1SHBuNHNTOUpoY2hxcC1LZTd4ZXFqRmoyd3BMZ3E1eElVMjl0al9yMFo4WjloUjBCSmZrclpyeFNZWGx5aHd5VzJuRV90dGRJajlnTDJiVFR5Q2pqWHQxZTZValk2RjJoVlNGaFMzR2lFOXR6RE9qQnB6NDBjQQ?oc=5",
-   "source_name": "American Ag Network",
-   "headline": "December WASDE: Corn Stocks Climb as Exports Trimmed, Cotton Tightens - American Ag Network",
-   "hi": {
-    "title": "दिसंबर WASDE: मक्का के स्टॉक बढ़े, निर्यात कम हुए, कपास की स्थिति सख्त",
-    "what": "अमेरिकी कृषि विभाग की रिपोर्ट के अनुसार, मक्का के स्टॉक बढ़ गए हैं और निर्यात कम हो गए हैं। कपास की स्थिति सख्त हो गई है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "भारतीय किसानों के लिए मक्का का भाव गिरने की संभावना है, क्योंकि दुनिया में मक्का की अधिक उपलब्धता होगी।"
-   },
-   "mr": {
-    "title": "डिसेंबर वासडीई: मका साठे वाढले, निर्यात कमी झाले, कापूस तंग",
-    "what": "",
-    "why": "",
-    "effect": ""
-   },
-   "auto": true,
-   "addedAt": "2026-12-10T23:12:12.646Z"
-  },
-  {
-   "id": "a-546906480ca8",
-   "date": "2026-12-10",
-   "crops": [
-    "other"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRVRTaGl6NGRZRUd3VFUxNGkyLWRIRnd1Ml9XSjE5SWR3LVpvSGxuQ1N4Rnl6UE5ueDRrRlJxQzdjN3RnbnlxczBqTW9Ob1pBcUI5UU5hLTYyRFprWHRQNE9GSl9od3hRT0pIZEE1NWlNelhyUzdhVGlwMkk4OFlwMHRUQ1JQN0J2U3pTUlF4V0JRYTl2VHBGaWItMDB1VmxzR0k2WFRn?oc=5",
-   "source_name": "Michigan Farm News",
-   "headline": "WASDE: Corn suffers from ‘lackluster’ exports, while soybeans thrive - Michigan Farm News",
-   "hi": {
-    "title": "WASDE: मक्का को निर्यात में कमी का सामना करना पड़ रहा है, जबकि सोयाबीन की मांग बढ़ रही है",
-    "what": "अमेरिका में मक्का के निर्यात में कमी आई है, जबकि सोयाबीन की मांग बढ़ रही है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "इसका भारतीय किसानों पर नकारात्मक प्रभाव पड़ सकता है, क्योंकि दुनिया में मक्का की अधिक उपलब्धता के कारण इसकी कीमतें गिर सकती हैं।"
-   },
-   "mr": {
-    "title": "WASDE: मका निर्यात कमी असल्याने निराश झाले आहे, तर सोयाबीनची मागणी वाढत आहे",
-    "what": "अमेरिकेत मका निर्यात कमी झाली आहे, तर सोयाबीनची मागणी वाढत आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "याचा भारतीय शेतकऱ्यांवर नकारात्मक परिणाम होऊ शकतो, कारण जागतिक स्तरावर मका अधिक उपलब्ध असल्याने त्याच्या किमती कमी होऊ शकतात."
-   },
-   "auto": true,
-   "addedAt": "2026-12-10T23:12:01.959Z"
   }
  ],
  "seen": [
@@ -5277,8 +5276,16 @@
   "a-37fb5be87ad0",
   "a-4b9e125ad5aa",
   "a-f5793c8b49c8",
-  "a-a5a78b75bc44"
+  "a-a5a78b75bc44",
+  "a-769a0b484eeb",
+  "a-06ce6ab933cf",
+  "a-8d234b3d79d4",
+  "a-de494feb135f",
+  "a-0d9758e9be79",
+  "a-0650e427e491",
+  "a-05092f3afc1a",
+  "a-b159ea3c9b61"
  ],
- "updated": "2026-12-22T00:52:34.081Z",
+ "updated": "2026-12-22T14:25:55.523Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
