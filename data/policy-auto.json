@@ -1,6 +1,133 @@
 {
  "items": [
   {
+   "id": "a-f5793c8b49c8",
+   "date": "2026-12-21",
+   "crops": [
+    "soybean"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWnVnbV9yUkJGdWhvbzVacEZrU3B4ZHZxdmlhSE1pMlJybzMtYm1KcGFpSFhzNlV5WTBmMFFTQUhZVDhERkxLSkppQmNVb29sUmFRa2prYVNKMHZMYnZWNTRUdUduYmN2RS1YbmJ0TEdSNFNPNnhhR2kxMWt6WlV0bHVYQk55T1Vkb1Ewb0hsTWZ5aks5SW5faGV2NzY?oc=5",
+   "source_name": "IndexBox",
+   "headline": "Soybean Futures Rise on Brazil Weather Risks and Export Demand - News and Statistics - IndexBox",
+   "hi": {
+    "title": "सोयाबीन फ्यूचर्स में वृद्धि",
+    "what": "ब्राजील में मौसम के जोखिम और निर्यात मांग के कारण सोयाबीन फ्यूचर्स में वृद्धि हुई है।",
+    "why": "ब्राजील में मौसम के जोखिम और निर्यात मांग के कारण",
+    "effect": "दुनिया में सोयाबीन की कीमतें बढ़ने से भारतीय किसानों को नुकसान हो सकता है क्योंकि दुनिया की कीमतें हमारे देश में कीमतों को प्रभावित करती हैं।"
+   },
+   "mr": {
+    "title": "सोयाबीन फ्यूचर्समध्ये वाढ",
+    "what": "ब्राझीलमधील हवामान धोका आणि निर्यात मागणी मुळे सोयाबीन फ्यूचर्समध्ये वाढ झाली आहे.",
+    "why": "ब्राझीलमधील हवामान धोका आणि निर्यात मागणी मुळे",
+    "effect": "जगातील सोयाबीनच्या किमती वाढल्यामुळे भारतीय शेतकऱ्यांना नुकसान होऊ शकते कारण जगाच्या किमती आमच्या देशातील किमतींवर परिणाम करतात."
+   },
+   "auto": true,
+   "addedAt": "2026-12-22T00:52:12.676Z"
+  },
+  {
+   "id": "a-37fb5be87ad0",
+   "date": "2026-12-21",
+   "crops": [
+    "soybean",
+    "other"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "record",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbG5DTFQ5RUFLaGlXS1gxcjcwUTJSN2s4Y09ZLVRmRDI2ZHdlNVA3ZUdzR0NJam1leHBrM213SHdpajEteE5VX0JvWlJZdkRGTWwzVDZYdUprU1A3SDhpbzB5N0l6ZXNaNEdKOHpwN1huMUFFbGJCT2tBTEtBcHJQWVlyTHVvUy1pV3hqR1FzeUc3ZmpVSnNJUDFMT21vMUxpalpJNzBXeGNOaHhyeXIxMVUyTUdrTHFwYmd0NA?oc=5",
+   "source_name": "AgroLatam",
+   "headline": "Brazil Eyes Record Soybean and Corn Crops in 2027: What It Means for American Farmers - AgroLatam",
+   "hi": {
+    "title": "ब्राजील 2027 में रिकॉर्ड सोयाबीन और मक्का फसल की उम्मीद कर रहा है",
+    "what": "ब्राजील 2027 में सोयाबीन और मक्का की रिकॉर्ड फसल की उम्मीद कर रहा है। यह अमेरिकी किसानों के लिए क्या मतलब रखता है",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "दुनिया में सोयाबीन और मक्का की अधिक फसल होने से दुनिया का भाव नीचे आ सकता है, जिससे भारतीय किसानों को नुकसान हो सकता है"
+   },
+   "mr": {
+    "title": "ब्राझील २०२७ मध्ये रेकॉर्ड सोयाबीन आणि मका पीक निर्मिती करण्याची आशा करत आहे",
+    "what": "ब्राझील २०२७ मध्ये सोयाबीन आणि मका पीक निर्मिती रेकॉर्ड करण्याची आशा करत आहे. हे अमेरिकन शेतकऱ्यांसाठी काय अर्थ आहे",
+    "why": "बातमीत कारण नाही",
+    "effect": "जगात सोयाबीन आणि मक्याचे पीक जास्त असल्याने जगाच्या भावात घट होऊ शकते, ज्यामुळे भारतीय शेतकऱ्यांना नुकसान होऊ शकते"
+   },
+   "auto": true,
+   "addedAt": "2026-12-22T00:51:53.577Z"
+  },
+  {
+   "id": "a-cc4af3fb1123",
+   "date": "2026-12-21",
+   "crops": [
+    "soybean"
+   ],
+   "type": "intl",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM2VGS3JqdlNNRmhRRlR0WmNWT0lrWHVTMU4zM1Zxb01YNHdCc1J2cHc3YzJFaDF4VTJVU3VKZjlDRmx2T1NWTkFaOHVNZ2FOblNkdXIydWxQSVBueHRWeWRQN2Z2Szlic0ZGTmh0OHhubExTdnhaNVJYOHlRUEpXeWVNT0p6VU00OUxIUzVHOWtaNGpydWZQZTYyUE5aVXNQSHp2TXRFWDZIVnc?oc=5",
+   "source_name": "Pro Farmer",
+   "headline": "Evening Report | Brazil soybean crop sees another cut - Pro Farmer",
+   "hi": {
+    "title": "ब्राज़ील में सोयाबीन की फसल में फिर से कटौती",
+    "what": "ब्राज़ील में सोयाबीन की फसल में फिर से कटौती हुई है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "भारतीय सोयाबीन किसानों के लिए भाव बढ़ने की संभावना है क्योंकि दुनिया में सोयाबीन की कमी होगी।"
+   },
+   "mr": {
+    "title": "ब्राझिलमध्ये सोयाबीनच्या पिकात आणखी कपात",
+    "what": "ब्राझिलमध्ये सोयाबीनच्या पिकात आणखी कपात झाली आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "भारतीय सोयाबीन शेतकऱ्यांसाठी किंमत वाढण्याची शक्यता आहे कारण जगात सोयाबीनची कमी होईल।"
+   },
+   "auto": true,
+   "addedAt": "2026-12-22T00:51:43.020Z"
+  },
+  {
+   "id": "a-d26fac4394b3",
+   "date": "2026-12-21",
+   "crops": [
+    "rice",
+    "wheat",
+    "other"
+   ],
+   "type": "policy",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOUGd4UmtteWtUS1VQdHI4LVFmMmhCNXlxVHJ1M0JrOUx6alI5aEFjZ01yLUE5UHgyeWppYXh5VmdpVFBRdC05UEpCSTllNS1GbVl5ZGVFSlA2ZVJHZmRYeklQNXo2RFZVT1NESll6WkpjeEVESnpndjZuYWZTUVFoMnRjLVZDMGxUOXRIS25zMkk1U1pUY0wyeGhUSmJuUlNua2ZmLVlGajZjV2VRZ3RtMzdwMGZEVVEybG9RVWtac0EzS0MzVFhXTjJtaklEcV9CNTA4VHpTT01SWTA1eTdMWnUwOVNGeVZFVVlhVkxBczFQbHQ5OHR5by1sY1hYeDdN0gGAAkFVX3lxTE5QZ3hSa215a1RLVVB0cjgtUWYyaEI1eXFUcnUzQms5THpqUjloQWNnTXItQTlQeDJ5amlheHlWZ2lUUFF0LTlQSkJJOWU1LUZtWXlkZUVKUDZlUkdmZFh6SVA1ejZEVlVPU0RKWXpaSmN4RURKemd2Nm5hZlNRUWgydGMtVkMwbFQ5dEhLbnMySTVTWlRjTDJ4aFRKYm5SU25rZmYtWUZqNmNXZVFndG0zN3AwZkRVUTJsb1FVa1pzQTNLQzNUWFdOMm1qSURxX0I1MDhUelNPTVJZMDV5N0xadTA5U0Z5VkVVWWFWTEFzMVBsdDk4dHlvLWxjWFh4N00?oc=5",
+   "source_name": "Business Today",
+   "headline": "FTAs could boost ‘AGRI’ exports through value addition; Goyal flags opportunities in rice, wheat, fruits - Business Today",
+   "hi": {
+    "title": "FTAs से 'AGRI' निर्यात में वृद्धि हो सकती है; गोयल ने चावल, गेहूं, फलों में अवसरों को रेखांकित किया",
+    "what": "वाणिज्य मंत्री पीयूष गोयल ने कहा है कि मुक्त व्यापार समझौतों (FTAs) से कृषि उत्पादों के निर्यात में वृद्धि हो सकती है। उन्होंने चावल, गेहूं और फलों में अवसरों को रेखांकित किया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "कृषि उत्पादों के निर्यात में वृद्धि से किसानों को बेहतर मूल्य मिल सकता है क्योंकि देश में उत्पादों की मांग बढ़ेगी और निर्यात से आय बढ़ेगी।"
+   },
+   "mr": {
+    "title": "FTAs मुळे 'AGRI' निर्यात वाढू शकते; गोयल यांनी तांदूळ, गव्हा, फळांमध्ये संधी रेखांकित केल्या",
+    "what": "व्यापार मंत्री पीयूष गोयल म्हणाले आहेत की मुक्त व्यापार करारांमुळे (FTAs) कृषी उत्पादनांच्या निर्यातीत वाढ होऊ शकते. त्यांनी तांदूळ, गव्हा आणि फळांमध्ये संधी रेखांकित केल्या आहेत.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "कृषी उत्पादनांच्या निर्यातीत वाढ झाल्याने शेतकऱ्यांना चांगले मूल्य मिळू शकते कारण देशात उत्पादनांची मागणी वाढेल आणि निर्यातीतून उत्पन्न वाढेल।"
+   },
+   "auto": true,
+   "addedAt": "2026-12-22T00:51:32.846Z"
+  },
+  {
    "id": "a-d9e766317adf",
    "date": "2026-12-21",
    "crops": [
@@ -590,6 +717,38 @@
    },
    "auto": true,
    "addedAt": "2026-12-20T05:21:58.178Z"
+  },
+  {
+   "id": "a-7aac6bd93259",
+   "date": "2026-12-19",
+   "crops": [
+    "other",
+    "rice"
+   ],
+   "type": "policy",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPekIyLUNFWjB5UV9Mc3NWbFM3a09KS2NCLXV0VWc1ckh3eVFFcmY3RFJoWHlPcHpvNFF1LV9oTFN4TVdGYkdFbGdXckpMV0l6N1VWNS1kMGRaTFh2dHRGajhwTVdlSklDM0s4M0NUb3Vkd25xeXdnbjRPdldOU0xCeEtDWjN3NUNjbzh5Q0dpdHA3ZF8zay1XY3JDdGsxX3g0NHdIUU9yWlNScjDSAVZBVV95cUxQQWxFSWhmTWxkRW9GcXU3a05UcWtnOUFYRmNPS205cWsyM29CU1ZXb1dxWXBoQ0taeER1cXdkZy1jTXc5dFRtcEVrLW9GT2VZMzY1eFJKdw?oc=5",
+   "source_name": "Business Recorder",
+   "headline": "India’s ethanol makers urge duty-free corn imports, rice export curbs - Business Recorder",
+   "hi": {
+    "title": "भारत के इथेनॉल निर्माता शुल्क-मुक्त मक्का आयात और चावल निर्यात पर प्रतिबंध की मांग करते हैं",
+    "what": "भारत के इथेनॉल निर्माता शुल्क-मुक्त मक्का आयात और चावल निर्यात पर प्रतिबंध की मांग कर रहे हैं।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "इसका मतलब है कि मक्का की कीमतें गिर सकती हैं और चावल की कीमतें बढ़ सकती हैं क्योंकि मक्का आयात शुल्क-मुक्त होगी और चावल निर्यात पर प्रतिबंध लगेगा।"
+   },
+   "mr": {
+    "title": "भारतातील इथेनॉल उत्पादक शुल्कविरहित मका आयात आणि तांदूळ निर्यातवर निर्बंधांची मागणी करत आहेत",
+    "what": "भारतातील इथेनॉल उत्पादक शुल्कविरहित मका आयात आणि तांदूळ निर्यातवर निर्बंधांची मागणी करत आहेत.",
+    "why": "बातमीत कारण नाही",
+    "effect": "याचा अर्थ असा की मक्याच्या किमती कमी होऊ शकतात आणि तांदूळच्या किमती वाढू शकतात कारण मका आयात शुल्कविरहित असेल आणि तांदूळ निर्यातवर निर्बंध असतील।"
+   },
+   "auto": true,
+   "addedAt": "2026-12-22T00:51:07.822Z"
   },
   {
    "id": "a-6198e5b904a7",
@@ -4522,162 +4681,6 @@
    },
    "auto": true,
    "addedAt": "2026-12-10T23:12:01.959Z"
-  },
-  {
-   "id": "a-45c9c6a466b9",
-   "date": "2026-12-10",
-   "crops": [
-    "soybean"
-   ],
-   "type": "export",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "73.5%",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNc3lTbzUxRGlYS0xCN3BhUTNBU3JHMDNlT09SbFhxZmFiTjZMd1pGMHRaZ2d4elZJem9DX0ZzRGFuMFNNMjlFanE1SnF6TFdGODNsV3pUMjlmN25mRGNkRHZGWUwySlEwenBWWFU4dWZObTlOUjJCNEFMWW0xT0x0clhjTGdFUk9hQ1MwX3RTeFZjMmgyR2FTYS1mZFBGbFdWak9iQXlxVkZFZVJlQXo2d1o0cHU1cU52VzFXd0FlOU5LRUo1OFVjR0Z1cHpQREpqZTlHMy0yN19WeE1yYWdnNnU1RlB4ZkE5YUtqU0N0U0V5V0nSAfoBQVVfeXFMTVd1Y0RaTHg4c1czVlVJTklua1Jsak9WeTJUSGJhSW1RM2NjUGMzd0t5T1FYS1FLbHlWWERhSHVsNmhwbDgtZ0JMZmFJQUxYekZkUjFpVlRUWF9aZGJqUzJSUmtEaG50RmJ3eGd4ZDhNaFRKZkQ3TU5FamgzZ1Z2czRvdlFkT2RVMjBpbnlBQkxScDFyZGhlY0hJeWE5dE5IQ3ZlbnZPYXhSSDlHTnpoTG9OcGlJQnRuZUpSTUI0N1piY0hQdUNCUWkxTHBjTnZvQThYMnJtUUpWa3FzZzd5aDh3aHMzV2xVeW9sWU5uMlRjNVYyUnpyeGZvUQ?oc=5",
-   "source_name": "BusinessLine",
-   "headline": "Indian soymeal exports plunge 73.5%, dragging down H1 overall oilmeal shipments by 29% - BusinessLine",
-   "hi": {
-    "title": "भारतीय सोयामील निर्यात में 73.5% की गिरावट",
-    "what": "भारतीय सोयामील निर्यात में 73.5% की गिरावट आई है, जिससे पहली छमाही में तेल के निर्यात में 29% की कमी आई है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "सोयाबीन किसानों के लिए सोयामील की निर्यात में कमी से दाम गिरने का दबाव होगा"
-   },
-   "mr": {
-    "title": "भारतीय सोयामील निर्यात ७३.५% ने खाली केले",
-    "what": "भारतीय सोयामील निर्यात ७३.५% ने खाली केले आहे, ज्यामुळे पहिल्या सहामाहीत तेलाच्या निर्यातीत २९% ची कमी आली आहे.",
-    "why": "बातमीत कारण नाही सांगितले",
-    "effect": "सोयाबीन शेतकऱ्यांसाठी सोयामीलच्या निर्यातीत घटमाणामुळे भाव खाली येण्याचा दबाव असेल"
-   },
-   "auto": true,
-   "addedAt": "2026-12-10T23:11:33.536Z"
-  },
-  {
-   "id": "a-78bbfc5044c8",
-   "date": "2026-12-10",
-   "crops": [
-    "soybean",
-    "oilseed"
-   ],
-   "type": "export",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "29%",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQlJsQVk1RlV1VzNYYXVxdEdGTmFDaERPTVROcUxhS1JDWlBKajdCRVpNek5FekdrNDdkUjVfOWl5TGxLdWNtTjFDVzlUQnppcWd3aE1GaFJjVThuMVpoV2NMaGswWHJJbmVCckVSa3dnbTJFRzVMc0JPV3FCVkVlSnNCTFM5aVlMY1dvdU9FMW1YbnJiTnFpMkdaYmdEY3VkX2JwdVdR?oc=5",
-   "source_name": "Rediff MoneyWiz",
-   "headline": "India Oilmeal Exports Fall 29% on Soybean Meal Slump - Rediff MoneyWiz",
-   "hi": {
-    "title": "भारत का तेलबीज निर्यात 29% गिरा",
-    "what": "भारत का तेलबीज निर्यात 29% गिर गया है, जो मुख्य रूप से सोयाबीन भोजन की मांग में कमी के कारण है।",
-    "why": "सोयाबीन भोजन की मांग में कमी के कारण",
-    "effect": "सोयाबीन किसानों के लिए भाव गिरने की संभावना है क्योंकि निर्यात में कमी से देश में तेलबीज की अधिकता हो सकती है"
-   },
-   "mr": {
-    "title": "भारताचा तेलबियाणे निर्यात २९% खाली",
-    "what": "भारताचा तेलबियाणे निर्यात २९% खाली गेला आहे, हे मुख्यतः सोयाबीन भोजनाच्या मागणीतील घटामुळे आहे.",
-    "why": "सोयाबीन भोजनाच्या मागणीतील घटामुळे",
-    "effect": "सोयाबीन शेतकऱ्यांसाठी भाव खाली येण्याची शक्यता आहे कारण निर्यातीतील घटामुळे देशात तेलबियाणे अधिकता होऊ शकते"
-   },
-   "auto": true,
-   "addedAt": "2026-12-10T23:11:23.767Z"
-  },
-  {
-   "id": "a-f46d78ced23c",
-   "date": "2026-12-09",
-   "crops": [
-    "cotton"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "high",
-   "qty": "12 million bales",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd1pDR3FCRGI5TXhCNDZzSjQyeXNWVUtrOUFxX09obFVzUmFuUnJnbGhCMGJVYUM4eEpIRTd5cEVoMktQV2RoWXNlNXotTkhYN0QwVHpobUt3LUVLRWU4REF2amJLN0pna1hZUzZNYXdrTUYzbzFPVlpDYWZVZ3k5SHpxTUJnOUhCbjhGNVUyUkdHdzJrLTlQTUJzVlYybzhhNFU5OTVINlFqenpPV2c?oc=5",
-   "source_name": "Industry Odisha",
-   "headline": "Cotton shortage: India's imports could reach 12 million bales this season - Industry Odisha",
-   "hi": {
-    "title": "कपास की कमी: इस सीजन में भारत के आयात 12 मिलियन बेल तक पहुंच सकते हैं",
-    "what": "भारत में कपास की कमी के कारण आयात बढ़ सकता है। इस सीजन में आयात 12 मिलियन बेल तक पहुंच सकता है।",
-    "why": "कपास की कमी के कारण",
-    "effect": "कपास के दाम गिर सकते हैं क्योंकि देश में कपास की अधिक उपलब्धता होगी"
-   },
-   "mr": {
-    "title": "कापूसच्या कमतरतेमुळे: या हंगामात भारताचा आयात १२ दशलक्ष गाठीपर्यंत पोहोचेल",
-    "what": "भारतात कापूसच्या कमतरतेमुळे आयात वाढू शकतो. या हंगामात आयात १२ दशलक्ष गाठीपर्यंत पोहोचेल.",
-    "why": "कापूसच्या कमतरतेमुळे",
-    "effect": "कापूसच्या किमती कमी होऊ शकतात कारण देशात कापूसची अधिक उपलब्धता असेल"
-   },
-   "auto": true,
-   "addedAt": "2026-12-11T15:28:09.725Z"
-  },
-  {
-   "id": "a-45c0ea938a2a",
-   "date": "2026-12-09",
-   "crops": [
-    "rice"
-   ],
-   "type": "export",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ0wyTlNxQUhDcnpydlVjMW5XRHUyZVNTUk55ektxWUJ1SEFzcGFPQ1c2WElfT2VDekVuclhfaW5QaFdja3hzX2VvX2xlV2FaTFozcmRVdmVTaXdMNnNRSkdPSEtQZUFhT3BwSERtdndpdHBTejg5MGRURERvalFfRndJdl9ScDk4MW1tRHFSRmEzcVFBRmw3cnVDZGsxY2ZwbExr?oc=5",
-   "source_name": "Container News",
-   "headline": "Wan Hai and Adani Logistics launch rice export train from Patli to Mundra - Container News",
-   "hi": {
-    "title": "वान हाई और अदानी लॉजिस्टिक्स ने पटली से मुंद्रा तक चावल निर्यात ट्रेन शुरू की",
-    "what": "वान हाई और अदानी लॉजिस्टिक्स ने पटली से मुंद्रा तक चावल निर्यात ट्रेन शुरू की है। यह ट्रेन चावल को निर्यात करने में मदद करेगी।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चावल के निर्यात में वृद्धि से किसानों को बेहतर मूल्य मिल सकता है क्योंकि देश में चावल की मात्रा कम होगी।"
-   },
-   "mr": {
-    "title": "वान हाई आणि अदानी लॉजिस्टिक्सने पटली ते मुंद्रा येथे बासमती निर्यात रेल्वे सुरू केली",
-    "what": "वान हाई आणि अदानी लॉजिस्टिक्सने पटली ते मुंद्रा येथे बासमती निर्यात रेल्वे सुरू केली आहे. ही रेल्वे बासमती निर्यात करण्यात मदत करेल.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "बासमती निर्यात वाढल्याने शेतकऱ्यांना चांगले भाव मिळू शकतात कारण देशात बासमतीचे प्रमाण कमी होईल।"
-   },
-   "auto": true,
-   "addedAt": "2026-12-10T03:24:53.861Z"
-  },
-  {
-   "id": "a-b696c5cd6dd8",
-   "date": "2026-12-09",
-   "crops": [
-    "rice"
-   ],
-   "type": "export",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNREowT08wdWY1ZV9RUFNkeTQ5V2pKWWtFaFlFT3pyM3JwdjFac2NiT1AzS20xSWRJaTZjcmVySEc5dW5yc2RtSGF2WHdiMTJra3FpUUdtQU9YeFdQVEdNVFdTdnJLbWhsU214WlpkczkwSFVTbkpJVXNfTWxFOEN4NEd3b2JmRVlFb0ZOZVhEXzJMTWhxY3JEZHhrTDI2blRtMmfSAacBQVVfeXFMT19Dcjhta2ljd3EtTS1zR0htWHNweExVcWlGa3ZaMk1mQ2dwNDZxWTIyM2w0czRBU0p3UGdfcTRvVlR0RkpQaEduVV9lVDVVX2JCOHBUZ1B2bG8zVXZrQzU2UGxRbVIyakN0QWo0eUh0UjU4M2NydVdVQmpkaU9SQW1FNkc0YU92bFBRRzBLWEUweHV5NXhwM2ZVMk9LRW40czJxbk5Eck0?oc=5",
-   "source_name": "Indian Transport & Logistics News",
-   "headline": "Wan Hai Lines launches export rice block train service in India - Indian Transport & Logistics News",
-   "hi": {
-    "title": "वान हाई लाइन्स ने भारत में निर्यात चावल ब्लॉक ट्रेन सेवा शुरू की",
-    "what": "वान हाई लाइन्स ने भारत में निर्यात चावल ब्लॉक ट्रेन सेवा शुरू की है। यह सेवा चावल के निर्यात को बढ़ावा देने में मदद करेगी।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चावल के निर्यात में वृद्धि से किसानों को बेहतर मूल्य मिल सकता है क्योंकि देश में चावल की मांग बढ़ेगी और इसका निर्यात बढ़ेगा।"
-   },
-   "mr": {
-    "title": "वान हाय लाइन्सने भारतात निर्यात तांदूळ ब्लॉक ट्रेन सेवा सुरू केली",
-    "what": "वान हाय लाइन्सने भारतात निर्यात तांदूळ ब्लॉक ट्रेन सेवा सुरू केली आहे. ही सेवा तांदूळ निर्यात वाढवण्यास मदत करेल.",
-    "why": "बातमीत कारण नाही सांगितले",
-    "effect": "तांदूळ निर्यात वाढल्याने शेतकऱ्यांना चांगले भाव मिळू शकतात कारण देशात तांदूळची मागणी वाढेल आणि त्याचा निर्यात वाढेल."
-   },
-   "auto": true,
-   "addedAt": "2026-12-10T03:24:37.158Z"
   }
  ],
  "seen": [
@@ -5266,8 +5269,16 @@
   "a-d676806d1f8d",
   "a-6198e5b904a7",
   "a-b7eb5dbe4363",
-  "a-d9e766317adf"
+  "a-d9e766317adf",
+  "a-c8fd479e6c03",
+  "a-7aac6bd93259",
+  "a-d26fac4394b3",
+  "a-cc4af3fb1123",
+  "a-37fb5be87ad0",
+  "a-4b9e125ad5aa",
+  "a-f5793c8b49c8",
+  "a-a5a78b75bc44"
  ],
- "updated": "2026-12-21T15:52:02.518Z",
+ "updated": "2026-12-22T00:52:34.081Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
