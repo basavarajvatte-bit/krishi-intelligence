@@ -1,6 +1,193 @@
 {
  "items": [
   {
+   "id": "a-669da1d82532",
+   "date": "2026-12-23",
+   "crops": [
+    "rice"
+   ],
+   "type": "intl",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYUdiY1lvX05UU2ZkWXJCeVlINUU1U2phVmtjZGVhNVNWY21EWGFGY1U2aXVXTkdNRWt3Y2d2UnVJNzhIN0kzLUZPUUpyN3FBLU1mT3NvVzN1SDNiZXJ1Qk9VVHF5WjRsM2tXdGZLdkNVQUtucUxRREJqOGx3SkdsWXktM1Yxb0QwRGNsXzhGZE5DTWc?oc=5",
+   "source_name": "AsiaOne.com",
+   "headline": "Indonesia may need rice imports in 2027 as drought hits production, Asia News - AsiaOne.com",
+   "hi": {
+    "title": "इंडोनेशिया को 2027 में चावल आयात की आवश्यकता हो सकती है क्योंकि सूखा उत्पादन पर असर डाल रहा है",
+    "what": "इंडोनेशिया में सूखे के कारण चावल उत्पादन प्रभावित हो रहा है, जिससे 2027 में चावल आयात की आवश्यकता हो सकती है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "दुनिया में चावल की कमी होने से भारतीय किसानों के लिए चावल का भाव बढ़ने की संभावना है"
+   },
+   "mr": {
+    "title": "इंडोनेशियाला २०२७ मध्ये भात आयात करावा लागेल कारण सुक्ष्मतेमुळे उत्पादनावर परिणाम होत आहे",
+    "what": "इंडोनेशियामध्ये सुक्ष्मतेमुळे भात उत्पादन प्रभावित होत आहे, ज्यामुळे २०२७ मध्ये भात आयात करावा लागेल.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "जगात भाताची कमी होण्यामुळे भारतीय शेतकऱ्यांसाठी भाताच्या भावात वाढ होण्याची शक्यता आहे"
+   },
+   "auto": true,
+   "addedAt": "2026-12-23T14:05:58.164Z"
+  },
+  {
+   "id": "a-5d08bb070dcc",
+   "date": "2026-12-23",
+   "crops": [
+    "rice"
+   ],
+   "type": "export",
+   "dir": "pos",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "18",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRUE3ZzBSMnVYX3ljYWZMZEVjUGdyUGNVREVONnVWR3I1emxzc0otU0d4ZFdYN2EtZk01Wk4yRFlBVUppRG1FUVNfakFFSU9XZEQ3cVRYeVkyb1h4ek5iMlVzUG9xbUtMbExyZzJKaXdvdzVITEtEUWk4WHVGcGlDM25LRlhKejZncWV2MXpFdHVob3F6YlQ2emktQXRINmQ1RnVWeEdSWGhWWnRuc044MHhPUTBoRkhUdkluZXJn?oc=5",
+   "source_name": "BigMint",
+   "headline": "India: Kandla Port faces rice export congestion as 18 vessels await berthing - BigMint",
+   "hi": {
+    "title": "कांडला बंदरगाह पर चावल निर्यात में भीड़भाड़, 18 जहाजों को बेर्थिंग का इंतजार",
+    "what": "कांडला बंदरगाह पर चावल निर्यात में भीड़भाड़ हो गई है, क्योंकि 18 जहाजों को बेर्थिंग का इंतजार है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "चावल की कीमतें बढ़ सकती हैं, क्योंकि निर्यात में देरी से घरेलू बाजार में चावल की कमी हो सकती है।"
+   },
+   "mr": {
+    "title": "कांडला बंदर में भात निर्यातातील गैरसोयी, १८ जहाजांना बेर्थिंगची वाट पाहावी लागली आहे",
+    "what": "कांडला बंदरावर भात निर्यातातील गैरसोयी निर्माण झाली आहे, कारण १८ जहाजांना बेर्थिंगची वाट पाहावी लागली आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "भाताच्या किमती वाढू शकतात, कारण निर्यातातील विलंबामुळे देशांतर्गत बाजारपेठेत भाताची कमतरता होऊ शकते."
+   },
+   "auto": true,
+   "addedAt": "2026-12-23T14:05:47.168Z"
+  },
+  {
+   "id": "a-3a817d0954e9",
+   "date": "2026-12-23",
+   "crops": [
+    "oilseed"
+   ],
+   "type": "policy",
+   "dir": "neu",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "9%",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSUdvc3ZORGt3Y1RIOG1JNXJjOUhzQmhqS05LN0Fza2F3cF9laG00Nm1qWThzbDZKUkFia0NmOGFGR1gzMHZzNktFLWF4NDJwZ3Vxal9tYVZDR09HMHNGVGkzM2Zqbmd0SmV0QlE1dk5sQ0doQ05FeFoxQTF2YTBwU2Nrc3JURFgwLWJWaWs3VGZhMXpoWVdxaVdJaWdsbWRuUkxGajU5cVhhSmZwQ2tVM3M4MHI5bXZIZnEw0gHAAUFVX3lxTE84RmdHVXlhWmEyRWRtRmpTVmJlOG1GM0tvZElxb1hmWXNaS2h6YkFOd1ZEX0FLWm8wVnhQdjl2QVFQS29zN3BvLUtGeW8zZmppYkNmTmRqdXdGLVpGUjhwR3hkTDcyREZTVHZ3VHZRYk9rRXFsTjY0ZTBWbVloc295LUpOZGhqc2J1MzhzQWh4Y01pdjk5Rkd2QVVUcGNOSlg4MkUwUXZrczhwV19JUmk3SGo3ZXRjT1NEbnQ1Y3FuRA?oc=5",
+   "source_name": "Business Standard",
+   "headline": "Oilseed output rises 9% in two years, but import dependence persists - Business Standard",
+   "hi": {
+    "title": "तेल बीजों का उत्पादन दो साल में 9% बढ़ा",
+    "what": "तेल बीजों का उत्पादन दो साल में 9% बढ़ा है, लेकिन आयात पर निर्भरता बनी हुई है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "उत्पादन में वृद्धि से तेल बीजों के दाम पर कुछ दबाव कम हो सकता है, लेकिन आयात पर निर्भरता बने रहने से कुल मिलाकर कोई खास असर नहीं पड़ेगा।"
+   },
+   "mr": {
+    "title": "तेलबियांच्या उत्पादनात दोन वर्षांत ९% वाढ",
+    "what": "तेलबियांच्या उत्पादनात दोन वर्षांत ९% वाढ झाली आहे, परंतु आयातवर अवलंबित्व कायम आहे.",
+    "why": "बातमीत कारण नाही सांगितले",
+    "effect": "उत्पादनातील वाढीमुळे तेलबियांच्या दरांवर थोडा दाब कमी होऊ शकतो, परंतु आयातवर अवलंबित्व कायम राहिल्याने एकूणच काही खास परिणाम होणार नाही।"
+   },
+   "auto": true,
+   "addedAt": "2026-12-23T14:05:35.570Z"
+  },
+  {
+   "id": "a-08b482d80e74",
+   "date": "2026-12-23",
+   "crops": [
+    "other",
+    "onion"
+   ],
+   "type": "policy",
+   "dir": "pos",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN2tzZ28tZ0g5bVpCUEM4cEhCelRuLVl4eFZ5SzFEckRVV0VJNDItNmpHcl9PRnFZNVJyc0s2RlZBYmhJOFV6TjBIb1I3TmFva21jTW5nYXA1NEsza1JVb2Y3Q2M1aG1IaFpVQ2dGLTNSYTlEcjgtSXZqa2ZzZERpQVAzdjBrZkdCcE1zb2I0cklDX3FIX3BTRllpU2NsMXVjNDdUR1JoN2lHTmVVMm1FOG5n?oc=5",
+   "source_name": "tennews.in",
+   "headline": "Centre keeping close watch on essential commodities, maintaining buffer stock of pulses, onion - tennews.in",
+   "hi": {
+    "title": "केंद्र आवश्यक वस्तुओं पर नजर रखे हुए है, दालों और प्याज का बफर स्टॉक बनाए हुए है",
+    "what": "केंद्र सरकार आवश्यक वस्तुओं पर नजर रखे हुए है और दालों और प्याज का बफर स्टॉक बनाए हुए है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "इससे दालों और प्याज के दाम बढ़ने की संभावना है क्योंकि बफर स्टॉक से बाजार में इनकी कमी नहीं होगी।"
+   },
+   "mr": {
+    "title": "केंद्र आवश्यक वस्तूवर नज़र ठेवत आहे, डाळी आणि कांद्याचा बफर स्टॉक तयार ठेवत आहे",
+    "what": "केंद्र सरकार आवश्यक वस्तूवर नज़र ठेवत आहे आणि डाळी आणि कांद्याचा बफर स्टॉक तयार ठेवत आहे।",
+    "why": "बातमीत कारण नाही",
+    "effect": "यामुळे डाळी आणि कांद्याच्या किमती वाढण्याची शक्यता आहे कारण बफर स्टॉकमुळे बाजारात त्यांची कमी होणार नाही।"
+   },
+   "auto": true,
+   "addedAt": "2026-12-23T14:05:25.362Z"
+  },
+  {
+   "id": "a-aa2a6a124fdf",
+   "date": "2026-12-22",
+   "crops": [
+    "onion"
+   ],
+   "type": "export",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "2340",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT05BM0JPNWtEdUIxMC1RY0xmaXlMVXpyMXg2ZVRmbzVyT2pHYmF0ZW12TGNCWTN0b2pGc2F2UTlpNjJHZnUtU1pJek5Oa1ZWelhHNlZyYmlpMTFvVHVudHZDVDJVNWlRTkxMSEtmRWE2eVRtT1ZYQVBFbmZON0Iya2EwVEhta2NqMzBKQjMzWVlGMWllMHJWR2NOb09RRjVDUnc?oc=5",
+   "source_name": "FreshPlaza",
+   "headline": "Afghanistan exports 2,340 tons of onions to the UAE - FreshPlaza",
+   "hi": {
+    "title": "अफगानिस्तान ने यूएई को 2,340 टन प्याज निर्यात किया",
+    "what": "अफगानिस्तान ने यूएई को 2,340 टन प्याज निर्यात किया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "भारतीय किसानों के लिए प्याज का भाव गिरने का दबाव हो सकता है क्योंकि दुनिया में प्याज की अधिक आपूर्ति हो रही है।"
+   },
+   "mr": {
+    "title": "अफगाणिस्तानने यूएईला २,३४० टन कांदे निर्यात केले",
+    "what": "अफगाणिस्तानने यूएईला २,३४० टन कांदे निर्यात केले आहेत.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "भारतीय शेतकऱ्यांसाठी कांद्याची किंमत कमी होण्याचा दबाव असू शकतो कारण जगभरात कांद्याचा पुरवठा वाढत आहे."
+   },
+   "auto": true,
+   "addedAt": "2026-12-23T14:06:40.655Z"
+  },
+  {
+   "id": "a-7e389c82b2b0",
+   "date": "2026-12-22",
+   "crops": [
+    "cotton"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "90 Cents",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTDR2aXJFbGtWbEwyX1RZUmx4b3hPNDktYVNJSktyc3pPN2JuT3lrWWd5RUthU21PRTdtTWN6M25KT19Sa2JxS3Q1MW0wQmtGSWJYalgwZkNUdW8zRE5LYTAyX0ZEZDViTVh2Rk9GdHJ0TElRSEcxaml2NDdleTE5YVo3MEt3Rjd5UDVWZUdSS0pCRU5YbnpwbWlVTkNSaFZOa1NrUC1sQnBxZXB3TF8tXw?oc=5",
+   "source_name": "Kalkine",
+   "headline": "Cotton Slips Below 90 Cents as US Export Sales and Crop Forecasts Shift - Kalkine",
+   "hi": {
+    "title": "कपास की कीमत 90 सेंट से नीचे गिरी",
+    "what": "अमेरिकी निर्यात बिक्री और फसल के अनुमान में बदलाव के कारण कपास की कीमत 90 सेंट से नीचे गिर गई है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "कपास की कीमत में गिरावट से भारतीय किसानों को नुकसान हो सकता है क्योंकि दुनिया में कपास की कीमतें कम हो रही हैं।"
+   },
+   "mr": {
+    "title": "कापूसची किंमत ९० सेंटच्या खाली गेली",
+    "what": "अमेरिकेतील निर्यात विक्री आणि पीक अंदाजातील बदलामुळे कापूसची किंमत ९० सेंटच्या खाली गेली आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "कापूसच्या किंमतीतील घटामुळे भारतीय शेतकऱ्यांना नुकसान होऊ शकते कारण जगातील कापूसच्या किंमती कमी होत आहेत."
+   },
+   "auto": true,
+   "addedAt": "2026-12-23T14:06:30.556Z"
+  },
+  {
    "id": "a-249ce7fb9fa1",
    "date": "2026-12-22",
    "crops": [
@@ -4493,192 +4680,6 @@
    },
    "auto": true,
    "addedAt": "2026-12-13T21:59:27.732Z"
-  },
-  {
-   "id": "a-80ef134c9e53",
-   "date": "2026-12-13",
-   "crops": [
-    "other"
-   ],
-   "type": "policy",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcm42YnozMGpuUU1hcUNDRE9NNmVVVVY1Smw3cEo3NFRseUVudV9QUk8zMlNDM2lRUVpCS1R6dlJSTHd5eVVic2FoR1pXLXlJUDJrcVg4d0xuWHRiMmJWdzdFUUllbHJDdmJEVGtidzZJWU9wS2kzTVo3UVhJLTNhZ3d1Ty1qTTlxa3RtbFd0bXNwNVBkOExReTJTTnFyYkdFUjRYTXNFREo3WDdKclRIdDFoTmtmUkhYQVV1SS15M0RKdDloVHZNX0NkbFdVei1wM2pHODVTYkpZR0hxQ3fSAeMBQVVfeXFMTy1UMXRPem9uV1ZKZXYwSlBHeUtKSjZiSEh4akFNb3NuclNkU1ZjMWlpRkk4Q0dVNzdZUmdFOC1yUUNyOXZrd0FmbVpHdDVuZDl5aGdlWEx5a3NDbTRrY0RKYkx2RDNnWDJ1N0k3V084RGxrN19FTFZDUEVxMjBrams0Nlp1aXVJdGVrcUo5ZzVwUmVBcXhRdVBqQU1BemwwVno1dGR2VEJuc3FyUG5zU2c0NTZKcHpWQkdobW1DaEpTWDFEeGVUeUh5bU1QWWxCdlZ5cTlRcm1LdzYxNE90SXZ4cTA?oc=5",
-   "source_name": "The Economic Times",
-   "headline": "India to offer Canada quota-based yellow pea concession under CEPA - The Economic Times",
-   "hi": {
-    "title": "भारत कनाडा को सीपीईपीए के तहत पीले मटर के लिए कोटा-आधारित रियायत देगा",
-    "what": "भारत कनाडा को पीले मटर के लिए कोटा-आधारित रियायत देने जा रहा है। यह रियायत सीपीईपीए के तहत दी जाएगी।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "इसका मतलब है कि कनाडा से पीले मटर का आयात बढ़ सकता है, जिससे घरेलू बाजार में पीले मटर की कीमतें कम हो सकती हैं। लेकिन कोटा-आधारित रियायत होने के कारण आयात पर नियंत्रण रहेगा, जिससे घरेलू उत्पादकों को फायदा हो सकता है।"
-   },
-   "mr": {
-    "title": "भारत कनाडाला सीपीईपीए अंतर्गत पिवळ्या वाटाण्यासाठी कोटा-आधारित सूट देणार आहे",
-    "what": "भारत कनाडाला पिवळ्या वाटाण्यासाठी कोटा-आधारित सूट देणार आहे. ही सूट सीपीईपीए अंतर्गत दिली जाणार आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "याचा अर्थ असा आहे की कनाडातून पिवळ्या वाटाण्याचा आयात वाढू शकतो, ज्यामुळे देशांतर्गत बाजारपेठेत पिवळ्या वाटाण्याच्या किमती कमी होऊ शकतात. परंतु कोटा-आधारित सूट असल्याने आयातवर नियंत्रण राहील, ज्यामुळे देशांतर्गत उत्पादकांना फायदा होऊ शकतो."
-   },
-   "auto": true,
-   "addedAt": "2026-12-13T04:44:15.927Z"
-  },
-  {
-   "id": "a-c39f77af232a",
-   "date": "2026-12-13",
-   "crops": [
-    "soybean"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "10.3 Million Tons",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVDJJQnBaV2l2aFFHbk9TVE5YRFgtT1c5WHdtQ3Atb3FMNEEyM3loeDJxT0VPRlpabXB0a3BNSHUzdEthUzBOektBUHlWdE9yUmFjYV9mOVJnRXZkMUROalBWdDBaMzF5UTJTZlJWcHFydWxfS2VzVE9sVk0ydWVFVmhjVzA3QQ?oc=5",
-   "source_name": "Wisevoter",
-   "headline": "US Soybean Exports to China Reach 10.3 Million Tons as Tariff Risks Grow - Wisevoter",
-   "hi": {
-    "title": "US में सोयाबीन का निर्यात 10.3 मिलियन टन पर पहुंचा",
-    "what": "अमेरिका ने चीन को 10.3 मिलियन टन सोयाबीन का निर्यात किया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "भारतीय सोयाबीन किसानों के लिए दाम गिरने का दबाव हो सकता है क्योंकि दुनिया में सोयाबीन की आपूर्ति बढ़ रही है।"
-   },
-   "mr": {
-    "title": "यूएसमध्ये १०.३ मिलियन टन सोयाबीन निर्यात",
-    "what": "अमेरिकेने चीनला १०.३ मिलियन टन सोयाबीन निर्यात केले आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "भारतीय सोयाबीन शेतकऱ्यांसाठी किंमत कमी होण्याचा दबाव असू शकतो कारण जगभरात सोयाबीनचा पुरवठा वाढत आहे."
-   },
-   "auto": true,
-   "addedAt": "2026-12-13T04:43:52.103Z"
-  },
-  {
-   "id": "a-3df2d12380d7",
-   "date": "2026-12-12",
-   "crops": [
-    "sugar"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "high",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNXhBQzFOTHhhS2dMOHB1RDVHOXFkeUNGVGVqYWFzQzltTmQwMTY5WDZZYk8yd2E1Y1hULURBZmRMQXRHRHR5VlBERDJIWmllMjk5U3h1T1Z0TTFpcXRSVng3STJMQVVGckJUYU1sZjBLXzRBZGx2NEluTjVYSk9BdDI5X0pSbU41SlkyZEtFd0F5dUU1REVfNU9DM3Z5ZGw2UGZBd1hoRnIyODdQYTNCcGN4STZaTlZDbkhpN3ZISU9xV0xWbENvOVFSTVpPaEhqNjRCRzln0gHcAUFVX3lxTE9XWDBqelkzSEhmVHFaV19xc3pLRmhkN2R3amVuRU1rM2dpeW5OX2Vhc3VfbG83a2hkaEJuUzRuaFZSWmZSR0lCa1FQVkN5eXB5cmNrWFlybkpUR0VCNTFDT1lmZ2pNN19iTmM0OFpaWGVLcEZDbTRWUFg4Tm1uWEhhTUREb2dSMngxWkVCM0lDQTBWREVsM3I0eGRKaEdSd24xNnlIWVNRaC16YUt0TTl5blFUaFhzSkFxQnFlYU02Sm1HdkhHUHBMSFdNUFQ2Szk2WWxXbWhsMmV3QXI?oc=5",
-   "source_name": "The Hindu",
-   "headline": "Government allows duty-free raw sugar imports without volume cap until July 2027 - The Hindu",
-   "hi": {
-    "title": "सरकार ने जुलाई 2027 तक शुल्क-मुक्त कच्ची चीनी आयात की अनुमति दी",
-    "what": "सरकार ने जुलाई 2027 तक शुल्क-मुक्त कच्ची चीनी आयात की अनुमति दी है। इसके लिए कोई मात्रा सीमा नहीं होगी।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "इसका किसानों के लिए नकारात्मक प्रभाव हो सकता है क्योंकि देश में चीनी की अधिक आयात से बाजार में चीनी की अधिकता हो सकती है, जिससे चीनी के दाम गिर सकते हैं।"
-   },
-   "mr": {
-    "title": "शुल्कविरहित कच्ची साखर आयात करण्यास सरकारने जुलै 2027 पर्यंत मान्यता दिली",
-    "what": "शुल्कविरहित कच्ची साखर आयात करण्यास सरकारने जुलै 2027 पर्यंत मान्यता दिली आहे. यासाठी कोणतीही प्रमाण सीमा नाही.",
-    "why": "बातमीत कारण नाही",
-    "effect": "याचा शेतकऱ्यांवर नकारात्मक परिणाम होऊ शकतो कारण देशात साखरेच्या अधिक आयातमुळे बाजारात साखरेची अधिकता होऊ शकते, ज्यामुळे साखरेच्या भावात घट होऊ शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-12-14T14:35:42.183Z"
-  },
-  {
-   "id": "a-9d402b95a19c",
-   "date": "2026-12-12",
-   "crops": [
-    "sugar"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "high",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRUxncmJiQ0pUQjJCWmZzTmhzVGFldEVWV0haX1JPRlE2NUtZYmxEU2ZfR21BN3lhOHFsQWMxWGdiU1I2WVN5TllOZDVpR3BBQ1VXbm1sYXVGQVI5Q1Y0cTNBVlBFRGZkeFJfMXZNX2JlMFRyU2FGVmJyVU03TWJFLTM3elpHbVY2eE8zOE4tWTdQdWVwSnltY0FHbEhLY3gtUnNtbEdBTTZHakHSAasBQVVfeXFMTUVMZ3JiYkNKVEIyQlpmc05oc1RhZXRFVldIWl9ST0ZRNjVLWWJsRFNmX0dtQTd5YThxbEFjMVhnYlNSNllTeU5ZTmQ1aUdwQUNVV25tbGF1RkFSOUNWNHEzQVZQRURmZHhSXzF2TV9iZTBUclNhRlZiclVNN01iRS0zN3paR21WNnhPMzhOLVk3UHVlcEp5bWNBR2xIS2N4LVJzbWxHQU02R2pB?oc=5",
-   "source_name": "Rediff MoneyWiz",
-   "headline": "India Allows Duty-Free Raw Sugar Imports Until 2027 - Rediff MoneyWiz",
-   "hi": {
-    "title": "भारत ने 2027 तक कच्ची चीनी के ड्यूटी-फ्री आयात की अनुमति दी",
-    "what": "भारत ने 2027 तक कच्ची चीनी के आयात पर शुल्क माफ कर दिया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "इसका मतलब है कि देश में चीनी की अधिक आपूर्ति होगी, जिससे चीनी के दाम गिर सकते हैं।"
-   },
-   "mr": {
-    "title": "भारताने २०२७ पर्यंत कच्ची साखर आयातावर करमुक्त परवानगी दिली",
-    "what": "भारताने २०२७ पर्यंत कच्ची साखर आयातावर करमुक्त परवानगी दिली आहे.",
-    "why": "बातमीमध्ये कारण नमूद केलेले नाही",
-    "effect": "याचा अर्थ असा की देशात साखरेचा पुरवठा वाढेल, ज्यामुळे साखरेच्या भावात घट होऊ शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-12-14T14:35:19.556Z"
-  },
-  {
-   "id": "a-be4dd725736a",
-   "date": "2026-12-12",
-   "crops": [
-    "sugar"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "high",
-   "qty": "until July 2027",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcGg4VGw0ZzVZSG5BQnY0clRPQS1wMW9UWWdDVWd2VXpzVVpIV1pqWFV3R216c3lrUnJQWGRHTHhaTTYwZHFfRlJfZnBxYklXY1J2MzQ0cE1qRUppbXNPSjJmam5wb3Z2VndYYnlySk11UEVxT19LVzdWUm5zMnREXzlpZlA2R01LdU8zV3dNRUtHb0FqUkM3aU5STGRJU25IQm0tbmlEaTI5R1RILXfSAVZBVV95cUxOTkRuRXctUWVvWkJHM0ctRm5DX0ZYZDdLY2JTbGJOa0NMcjBEeldCN0ZTdDh2MkVBX1pYOGU1bFFMenZxdHZUM0NJVzdtZVViS05qSUlsdw?oc=5",
-   "source_name": "Business Recorder",
-   "headline": "India allows unrestricted duty-free raw sugar imports until July 2027 - Business Recorder",
-   "hi": {
-    "title": "भारत ने जुलाई 2027 तक कच्ची चीनी के निर्बाध और शुल्क-मुक्त आयात की अनुमति दी",
-    "what": "भारत ने जुलाई 2027 तक कच्ची चीनी के निर्बाध और शुल्क-मुक्त आयात की अनुमति दी है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "इसका भारतीय किसानों के लिए नकारात्मक प्रभाव पड़ेगा क्योंकि देश में चीनी की अधिक आपूर्ति होने से इसकी कीमतें गिरेंगी।"
-   },
-   "mr": {
-    "title": "भारताने जुलै २०२७ पर्यंत कच्ची साखरेच्या निर्बंधित शुल्कविरहित आयातीला परवानगी दिली",
-    "what": "भारताने जुलै २०२७ पर्यंत कच्ची साखरेच्या निर्बंधित शुल्कविरहित आयातीला परवानगी दिली आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "याचा भारतीय शेतकऱ्यांवर नकारात्मक परिणाम होईल कारण देशात साखरेच्या पुरवठ्यामुळे त्याच्या किमती कमी होतील।"
-   },
-   "auto": true,
-   "addedAt": "2026-12-13T04:44:36.121Z"
-  },
-  {
-   "id": "a-57ec1c377fd0",
-   "date": "2026-12-12",
-   "crops": [
-    "sugar"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "high",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPc0xPSkdUTjMtYVBNLVVoel85Sk9teUtYQjdiMGtmZFFQc1FCVVBTdlluZmtsR0ZJc196MlhmUnlQS0RLbldHUnI3UWtsdjROYnFzczlPODdqOEZjT3lweTlfckEwOXlOdE9LTFJfUUJoc2FYYmg1MU50NktsMDJKSnpwXzZNR3FlS3Q2VDlFLWt4MzM5Y0t2NW1ncGM1cFBrdmM2bnBhSWF1ZHF5aEhPZnltcU1IaUNyQ2ctampuWWZSQVNvZVNQOHZDUHVEOV9pSThGaHhyMEF0cG8?oc=5",
-   "source_name": "Taxscan",
-   "headline": "Centre Extends Customs Duty Exemption on Raw Sugar Imports Till March 2027, Mandates Domestic Sale by Sept. - Taxscan",
-   "hi": {
-    "title": "केंद्र सरकार ने मार्च 2027 तक कच्ची चीनी आयात पर सीमा शुल्क छूट बढ़ाई",
-    "what": "केंद्र सरकार ने मार्च 2027 तक कच्ची चीनी आयात पर सीमा शुल्क छूट बढ़ा दी है। इसके साथ ही घरेलू बिक्री सितंबर तक अनिवार्य की गई है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "इसका मतलब है कि देश में चीनी की अधिक आपूर्ति होगी, जिससे चीनी के दाम गिर सकते हैं।"
-   },
-   "mr": {
-    "title": "केंद्र सरकारने मार्च 2027 पर्यंत कच्च्या साखर आयातावर सीमा शुल्क सूट वाढवला",
-    "what": "केंद्र सरकारने मार्च 2027 पर्यंत कच्च्या साखर आयातावर सीमा शुल्क सूट वाढवला आहे. यासोबतच सप्टेंबरपर्यंत देशांतर्गत विक्री अनिवार्य केली आहे.",
-    "why": "बातमीत कारण नाही सांगितले",
-    "effect": "याचा अर्थ असा की देशात साखरेचा पुरवठा वाढेल, ज्यामुळे साखरेच्या भावात घट होऊ शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-12-13T04:44:26.351Z"
   }
  ],
  "seen": [
@@ -5299,8 +5300,16 @@
   "a-582aca19bbb0",
   "a-c6b93d3b6314",
   "a-249ce7fb9fa1",
-  "a-fcd56647f416"
+  "a-fcd56647f416",
+  "a-08b482d80e74",
+  "a-3a817d0954e9",
+  "a-5d08bb070dcc",
+  "a-669da1d82532",
+  "a-28a3324184ea",
+  "a-1c30d41785da",
+  "a-7e389c82b2b0",
+  "a-aa2a6a124fdf"
  ],
- "updated": "2026-12-23T06:19:44.644Z",
+ "updated": "2026-12-23T14:06:44.666Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
