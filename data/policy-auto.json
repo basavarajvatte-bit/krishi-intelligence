@@ -1,6 +1,163 @@
 {
  "items": [
   {
+   "id": "a-249ce7fb9fa1",
+   "date": "2026-12-22",
+   "crops": [
+    "soybean"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "long",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNS0NyWGhfbmpwbzljNEcyNGJsOGNVY1RZV2FvZkpGdjdzQmpHNzEwcHZHWXpGd2tGbTU2YkNpQlFibE9Mb1lSWVNYU0psUUU5NkZON2FnZlA4ZWZCc3Z1OVlHdnhWM2tRQW91WGtRSHBUVEx3Ni02d1lsOWE4ZVJhNnlCc1NDcDUxUDNiYTZPeWFkXzhNV2ltZm04LXFybzZEVXBSdWRSR1U5MUszNW9LZHhpaE9wbXJRNGl4eTlFZVA5d0R4RFJWajdTN2FzUWdrSHpXc21kUnBzNHNfWTZrYXpR?oc=5",
+   "source_name": "No-Till Farmer",
+   "headline": "We Taught Brazil to No-Till — Now They’re Kicking Our Butt with Their Soybean Exports - No-Till Farmer",
+   "hi": {
+    "title": "ब्राज़ील ने हमें नो-टिल सिखाया, अब वे सोयाबीन निर्यात में हमें पीछे छोड़ रहे हैं",
+    "what": "ब्राज़ील ने सोयाबीन का रिकॉर्ड उत्पादन किया है और अब वे इसका निर्यात कर रहे हैं।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "दुनिया में सोयाबीन की अधिकता के कारण भाव गिरने की संभावना है जो भारतीय किसानों के लिए नकारात्मक होगा।"
+   },
+   "mr": {
+    "title": "ब्राझिलने आम्हाला नो-टिल शिकवले - आता ते सोयाबीन निर्यातीत आमच्या पुढे आहेत",
+    "what": "ब्राझिलने सोयाबीनचे रेकॉर्ड उत्पादन केले आहे आणि आता ते त्याचा निर्यात करत आहेत.",
+    "why": "बातमीत कारण नाही सांगितले",
+    "effect": "जगात सोयाबीनची अधिकता यामुळे किमती कमी होण्याची शक्यता आहे जे भारतीय शेतकऱ्यांसाठी नकारात्मक आहे."
+   },
+   "auto": true,
+   "addedAt": "2026-12-23T06:19:28.922Z"
+  },
+  {
+   "id": "a-c6b93d3b6314",
+   "date": "2026-12-22",
+   "crops": [
+    "soybean"
+   ],
+   "type": "intl",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "8 million tons",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNUc3VWZBMzFmMm5Ybk5SNWIzenYxVERySjhCcUstdVlsNWNEWV9XUTJpR19NYnlSbjMzQTI0TlNES3JTZlhlSkljSHVaSlNJSmRrR2l3MmIzdWZ6ekdQMmFWTmxLVmxFc2hfbWFjSUtDYjVtMFliV1JmSWNHWkMzbUhpWkwxekxrU2NuR3dYeC0xRThueGZ1dnd4UWJQaFF4TTBuNWk4SFNsdnhtWlBVNHlXTkRVcThucG4wNmhR?oc=5",
+   "source_name": "AgroLatam",
+   "headline": "Brazil's soybean crop forecast falls 8 million tons below USDA as weather worsens - AgroLatam",
+   "hi": {
+    "title": "ब्राजील में मौसम की स्थिति बिगड़ने से सोयाबीन की फसल का अनुमान 8 मिलियन टन कम",
+    "what": "ब्राजील में सोयाबीन की फसल का अनुमान 8 मिलियन टन कम हो गया है। यह अनुमान अमेरिकी कृषि विभाग (USDA) के अनुमान से कम है।",
+    "why": "मौसम की स्थिति बिगड़ने के कारण",
+    "effect": "भारतीय सोयाबीन किसानों के लिए भाव बढ़ने की संभावना है क्योंकि दुनिया में सोयाबीन की कमी हो सकती है"
+   },
+   "mr": {
+    "title": "ब्राझीलमध्ये हवामानाची परिस्थिती बिगडल्याने सोयाबीनच्या पीकचा अंदाज ८० लाख टनने कमी",
+    "what": "ब्राझीलमध्ये सोयाबीनच्या पीकचा अंदाज ८० लाख टनने कमी झाला आहे. हा अंदाज अमेरिकन कृषी विभागाच्या (USDA) अंदाजापेक्षा कमी आहे.",
+    "why": "हवामानाची परिस्थिती बिगडल्याने",
+    "effect": "भारतीय सोयाबीन शेतकऱ्यांसाठी भाव वाढण्याची शक्यता आहे कारण जगभरात सोयाबीनच्या कमतरतेची शक्यता आहे"
+   },
+   "auto": true,
+   "addedAt": "2026-12-23T06:19:18.355Z"
+  },
+  {
+   "id": "a-582aca19bbb0",
+   "date": "2026-12-22",
+   "crops": [
+    "rice",
+    "other"
+   ],
+   "type": "policy",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "high",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc2o2SXJsbVlBN0dnREVIUTF5WWJjbFU4UDR2Vk9lYXVwcG9ueGxJcDRxQzlWSUQtMDNYV1B1d09sRWdoNlU2XzZyajZtbFJpakJTRnZROUdya1JxM2JzQXBZSlM1Y2w5ZVA0WmNaWjc1ZmRRWWRFdjY2cHh1LThSRE43c1BOYXJBUmdINEF4MXZONFBsNnJxbXY4R2RBajB6WkpoZG1MeVFhakdqTEZSbVRKUUxfU3RE?oc=5",
+   "source_name": "Business Upturn",
+   "headline": "PM Modi Says Three Trade Deals Will Cut Tariffs on UP Exports, From Carpets to Rice - Business Upturn",
+   "hi": {
+    "title": "प्रधानमंत्री मोदी ने कहा कि तीन व्यापार समझौते यूपी के निर्यात पर शुल्क कम करेंगे",
+    "what": "प्रधानमंत्री मोदी ने कहा कि तीन व्यापार समझौते यूपी के निर्यात पर शुल्क कम करेंगे। इसका फायदा कालीन से लेकर चावल तक के निर्यातकों को होगा।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "इससे यूपी के निर्यातकों को फायदा होगा और चावल जैसी फसलों का भाव बढ़ सकता है क्योंकि निर्यात पर शुल्क कम होने से देश में माल कम होगा और मांग बढ़ेगी।"
+   },
+   "mr": {
+    "title": "पंतप्रधान मोदी म्हणाले की तीन व्यापार करार यूपी निर्यातावरील कर कमी करणार",
+    "what": "पंतप्रधान मोदी म्हणाले की तीन व्यापार करार यूपी निर्यातावरील कर कमी करणार. याचा फायदा गालिचा ते तांदूळ यांच्या निर्यातदारांना होईल.",
+    "why": "बातमीत कारण नाही",
+    "effect": "यामुळे यूपी निर्यातदारांना फायदा होईल आणि तांदूळ सारख्या पिकांची किंमत वाढू शकेल कारण निर्यातीवरील कर कमी होण्यामुळे देशात माल कमी होईल आणि मागणी वाढेल।"
+   },
+   "auto": true,
+   "addedAt": "2026-12-23T06:19:07.034Z"
+  },
+  {
+   "id": "a-24b8bb8e40da",
+   "date": "2026-12-22",
+   "crops": [
+    "rice",
+    "other"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "Rs 12.64 billion",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oUGY2cjk3YnotWk1NZS05RHVkUWotVUtrVjJ5d3E0Ym5ZM2dYOHFFSGRnWVFFN21ZamRqUnJ5Nk9rR1I5bWZoZlRKdkJxVTNTbmU1Vk5qVlgtdVVTbUtINUJWbEVFbVdneGlnYVZFZFpBZw?oc=5",
+   "source_name": "OnlineKhabar English News",
+   "headline": "Nepal imports rice and paddy worth Rs 12.64 billion in five months - OnlineKhabar English News",
+   "hi": {
+    "title": "नेपाल ने पाँच महीनों में 12.64 अरब रुपये का चावल और धान आयात किया",
+    "what": "नेपाल ने पाँच महीनों में 12.64 अरब रुपये का चावल और धान आयात किया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "भारतीय किसानों के लिए चावल का भाव गिर सकता है क्योंकि नेपाल में चावल और धान का आयात बढ़ रहा है।"
+   },
+   "mr": {
+    "title": "नेपाळने पाच महिन्यांत १२.६४ अब्ज रुपयांची भात आणि धान आयात केली",
+    "what": "नेपाळने पाच महिन्यांत १२.६४ अब्ज रुपयांची भात आणि धान आयात केली आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "भारतीय शेतकऱ्यांसाठी भाताची किंमत कमी होऊ शकते कारण नेपाळमध्ये भात आणि धान आयात वाढत आहे."
+   },
+   "auto": true,
+   "addedAt": "2026-12-23T06:18:54.525Z"
+  },
+  {
+   "id": "a-ff9332bcf31f",
+   "date": "2026-12-22",
+   "crops": [
+    "other"
+   ],
+   "type": "export",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "6.52 million tonnes",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaDBKMVpNdnZ5V1k5WEU4aC1NS3hPSnA2eGdHano0NUNZYUJ4UTFaTFNvV0VXUV9UT2ZlSzJzYm40RVZrOV82V25zUFNBZXZGa1drWDlWOTdwMmpYWm5vLVpoRWRTSDJLbGdiZHl2MlhaUTFRNFc1am5yeGx1bjlOZ1VvRkVrLUw0SG9DTExzWUg?oc=5",
+   "source_name": "Multibagg AI",
+   "headline": "India’s FY26 basmati export volume reached 6.52 million tonnes - Multibagg AI",
+   "hi": {
+    "title": "भारत का चावल निर्यात 6.52 मिलियन टन पर पहुंचा",
+    "what": "भारत का चावल निर्यात 6.52 मिलियन टन पर पहुंचा है। यह आंकड़ा वित्त वर्ष 2026 के लिए है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "भारत में चावल की अधिक निर्यात के कारण इसकी कीमतें गिर सकती हैं क्योंकि देश में चावल की मात्रा कम हो जाएगी।"
+   },
+   "mr": {
+    "title": "भारताचा बासमती निर्यात ६.५२ मिलियन टनवर पोहोचला",
+    "what": "भारताचा बासमती निर्यात ६.५२ मिलियन टनवर पोहोचला आहे. हा आकडा आर्थिक वर्ष २०२६ साठी आहे.",
+    "why": "बातमीत कारण नाही सांगितले",
+    "effect": "भारतात बासमती च्या निर्यात वाढल्यामुळे त्याच्या किमती कमी होऊ शकतात कारण देशात बासमती चे प्रमाण कमी होईल।"
+   },
+   "auto": true,
+   "addedAt": "2026-12-23T06:18:34.131Z"
+  },
+  {
    "id": "a-b22435eafbd8",
    "date": "2026-12-22",
    "crops": [
@@ -4522,164 +4679,6 @@
    },
    "auto": true,
    "addedAt": "2026-12-13T04:44:26.351Z"
-  },
-  {
-   "id": "a-ed49d4b1cacb",
-   "date": "2026-12-12",
-   "crops": [
-    "sugar"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "high",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQNW1sVjNoRFdVQ3FhclNqTXFmNEI4QWo4VG1DYUlVOThIdDhPaWpwdEU0U1cxUE5KOV84WjhDNTJlX0t0WjZtRUtpX0FjeTRrVzN1NmpJcGdHVDUwNlhad1VKZkxESjR2RVBzdXo1MXZtOVpuM1FTVlE2S0hiczQxbWxYbURqcTBSNHZpamxGU1Y4ZllxUmdtNUplZDFHczRmUy1aa1llOEJTUGk0QTdhRDV0UGdDWldVT29Ua2U1TjBLd0hvUmxEVHJzU3Fua196WGFpWnNSUjB4U1BrNXdUeEZNX0JpSmRGN3c40gHkAUFVX3lxTE1Ra05XY1U2aXhNNkI0ZGlYWlAzb0pXaUxFLXhnelk5Mkw2Q2dFdkdMU0dRcXVySHQzZWdLeGFQcld6M1RHM2xmSmlTLUJXT3lFbThwUUF6alNzcmExRHNJbDZtRkhDb3BuUUhELXoySWcxT1lfN2xXUVp3LUE3VGRFdkQ1dnhVNDhwWHp0WXZ6VUJkRmJGYzY4cm82bnVpQ1Q4cmMzUTFMMjk2N2lpN19OazgyaXJLdEJId1lfOVhkaG5GbVRDZHpzZWpvSmhTZlp3TllDQ3FmUURfcDJTeExManFXWA?oc=5",
-   "source_name": "The Economic Times",
-   "headline": "Govt allows duty-free raw sugar imports without quantity cap until July 31, 2027 - The Economic Times",
-   "hi": {
-    "title": "सरकार ने 31 जुलाई 2027 तक शुल्क-मुक्त कच्ची चीनी के आयात की अनुमति दी",
-    "what": "सरकार ने 31 जुलाई 2027 तक शुल्क-मुक्त कच्ची चीनी के आयात की अनुमति दी है। इसके लिए कोई मात्रा सीमा नहीं होगी।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "इसका सीधा असर यह होगा कि चीनी का दाम गिर सकता है, क्योंकि देश में चीनी की अधिक आपूर्ति होगी और घरेलू उत्पादकों के लिए प्रतिस्पर्धा बढ़ेगी।"
-   },
-   "mr": {
-    "title": "शुल्कविहीन कच्ची साखर आयातासाठी सरकारने परवानगी दिली",
-    "what": "शुल्कविहीन कच्ची साखर आयातासाठी सरकारने परवानगी दिली आहे. ३१ जुलै २०२७ पर्यंत कोणत्याही प्रमाण मर्यादा न घालता ही परवानगी दिली आहे.",
-    "why": "बातमीमध्ये कारण नमूद केलेले नाही",
-    "effect": "याचा थेट परिणाम असा होईल की साखरेच्या किमती कमी होऊ शकतात, कारण देशात साखरेचा पुरवठा वाढेल आणि घरेलू उत्पादकांसाठी स्पर्धा वाढेल।"
-   },
-   "auto": true,
-   "addedAt": "2026-12-13T04:44:04.439Z"
-  },
-  {
-   "id": "a-f77488292aeb",
-   "date": "2026-12-12",
-   "crops": [
-    "soybean",
-    "oilseed",
-    "other"
-   ],
-   "type": "export",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "29 percent",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaHdmVmhiMnFqc0QxT25UOXE0NklieWhXcXJnN0x0RnRKXzVsaXN3am1vRHhsTWhxeFFZSTNoVzAyc04yc1lNNzZHODdnbmtfNzBLVnhmZTFKOVVHZ0VETnJSV3pfWDFRVUY1dTUtMXl6S3lNSXBGWDlSU1NzMjhzZFk2ZzRITHJZcFBFVXZRNUFvWjJrMmk5Vi1nZTktR2RvdXJPRnRyVzZHXzV1aHVsR0FkTGlPZjh1Z2pQWTgyWkxZSDl3XzY1VWI2QkJDOFNIS0w1ZnFmUXpoaDA5cGVz0gHkAUFVX3lxTE5lbTFEWXo1R1BPQl8wQnJ1TXBWcDJNaWx2X1YwVFctb1V6cGxLeXhHaVR0aV80YkhkLWEyXzRCWEZXV1BGeEM4WFNyNkJmSFpNLS0xRGZINUhhVmJaYzR0YmhsbzdLZjVGZk1zbVZaVU5pRFZWV1JHaUVvNXF5bUswaUVjSTZOOGlXVnRhT2p5MDZ5VXBabnF0V1dCUE1oNnd2dUxJSFdadnZNc29Bdl9SSzlWOTZGMU14NHQtYzUyTE1tczFLUjVrd0hhZ0RhYTQyQXo3cDZtZFdXTGlTWFZsOUtzcw?oc=5",
-   "source_name": "RuralVoice",
-   "headline": "India Oilmeal Exports Fall 29 percent in H1 Amid Global Competition; Soybean Meal Exports Plunge 73 percent - RuralVoice",
-   "hi": {
-    "title": "भारत के तेल केक निर्यात में 29 प्रतिशत की गिरावट",
-    "what": "भारत के तेल केक निर्यात में 29 प्रतिशत की गिरावट दर्ज की गई है। सोयाबीन केक निर्यात में 73 प्रतिशत की गिरावट आई है।",
-    "why": "वैश्विक प्रतिस्पर्धा के कारण",
-    "effect": "सोयाबीन किसानों के लिए भाव गिरने की संभावना है क्योंकि निर्यात में कमी से घरेलू बाजार में अधिक माल उपलब्ध होगा"
-   },
-   "mr": {
-    "title": "भारताच्या तेलबियाणे निर्यातीत २९ टक्क्यांची घट",
-    "what": "भारताच्या तेलबियाणे निर्यातीत २९ टक्क्यांची घट झाली आहे. सोयाबीन केक निर्यातीत ७३ टक्क्यांची घट झाली आहे.",
-    "why": "जागतिक स्पर्धेमुळे",
-    "effect": "सोयाबीन शेतकऱ्यांसाठी भाव खाली येण्याची शक्यता आहे कारण निर्यातीत घटामुळे देशांतर्गत बाजारात अधिक माल उपलब्ध होईल"
-   },
-   "auto": true,
-   "addedAt": "2026-12-13T04:43:30.314Z"
-  },
-  {
-   "id": "a-9b8f37928388",
-   "date": "2026-12-12",
-   "crops": [
-    "sugar"
-   ],
-   "type": "export",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "416,000 tonnes",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMDZSZmpWR2lKQ2puNi1FNUJzUEtQWjB0RlFSTERXRktnUmlXVnB3cTBIQU1wZ2FmQTRLSlBzeWMyVlJ0UnZpcWxFVVI3Vjc2bVVKcGhSY2FwU3VvMnVFZXdGb1Rjc0FKZjlVYWR5QkVvODQ4OG9hS1ItUGJwYldNTlh2Mmp5MzVNdElkSmlwc1lqX3FOaDBEYmxHSjgwZTBNY3hRcWlJejhub3RseEphU29OYTBzSm9KbDRzNXBIaWxZQkZnMDBlT0JSLXZKZw?oc=5",
-   "source_name": "Investify",
-   "headline": "ECC rejects Rs155/kg retail sugar price benchmark, allows additional exports of 416,000 tonnes - Investify",
-   "hi": {
-    "title": "चीनी की खुदरा कीमत के लिए 155 रुपये/किग्रा के बेंचमार्क को ईसीसी ने खारिज कर दिया, 416,000 टन के अतिरिक्त निर्यात की अनुमति दी",
-    "what": "चीनी की खुदरा कीमत के लिए 155 रुपये/किग्रा के बेंचमार्क को ईसीसी ने खारिज कर दिया है। इसके अलावा, 416,000 टन के अतिरिक्त निर्यात की अनुमति दी गई है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चीनी की कीमतें गिर सकती हैं क्योंकि देश में चीनी की अधिक मात्रा होगी"
-   },
-   "mr": {
-    "title": "शेतकऱ्यांसाठी चीनी उत्पादनाच्या किंमतीचे मूल्यांकन",
-    "what": "चीनी उत्पादनाच्या किंमतीचे मूल्यांकन १५५ रुपये/किग्रा असेल, असा निर्णय ईसीसीने घेतला नाही। त्याचबरोबर ४१६,००० टन चीनी निर्यात करण्याची परवानगी देण्यात आली आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "चीनी उत्पादनाच्या किंमती कमी होऊ शकतात कारण देशात चीनी अधिक प्रमाणात असेल"
-   },
-   "auto": true,
-   "addedAt": "2026-12-12T09:48:49.457Z"
-  },
-  {
-   "id": "a-3861383eae95",
-   "date": "2026-12-12",
-   "crops": [
-    "sugar"
-   ],
-   "type": "export",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "616,000",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaDdOOF9YRmgyWWRuS2l0MjMwX1FPNEpoaGQ0aHB4aXZGLTI4UVpHNk5nUW52MkdSNUlNN1ZMd2NsbXlqZTNxSmEzWFZ5NXhwT2VTWHI1S0RBRUtZTE9jM0oydDV0VnBkZDFrSTZtZ2ZtMWhuSWpEeVFHY3ZWUEw5Sjd3UGRJRTV2S25kZko5emwxa3JP?oc=5",
-   "source_name": "Investify",
-   "headline": "ECC raises sugar export quota to 616,000 tonnes - Investify",
-   "hi": {
-    "title": "चीनी निर्यात कोटा 616,000 टन तक बढ़ाया गया",
-    "what": "आर्थिक समन्वय समिति (ईसीसी) ने चीनी निर्यात कोटा 616,000 टन तक बढ़ा दिया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चीनी का निर्यात बढ़ने से देश में चीनी की कमी हो सकती है, जिससे चीनी के दाम बढ़ सकते हैं, लेकिन निर्यात बढ़ने से किसानों को चीनी का दाम गिर सकता है।"
-   },
-   "mr": {
-    "title": "शेतकऱ्यांसाठी साखर निर्यात कोटा ६१६,००० टन पर्यंत वाढवला",
-    "what": "आर्थिक समन्वय समितीने (ईसीसी) साखर निर्यात कोटा ६१६,००० टन पर्यंत वाढवला आहे.",
-    "why": "बातमीत कारण नाही सांगितले",
-    "effect": "साखरची निर्यात वाढल्याने देशात साखरची कमी होऊ शकते, ज्यामुळे साखरच्या भावात वाढ होऊ शकते, पण निर्यात वाढल्याने शेतकऱ्यांना साखरचा भाव खाली येऊ शकतो."
-   },
-   "auto": true,
-   "addedAt": "2026-12-12T09:48:36.988Z"
-  },
-  {
-   "id": "a-027f6c287455",
-   "date": "2026-12-12",
-   "crops": [
-    "oilseed",
-    "other"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "high",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU0VydEJXOFhFeXYzdUFWS3IxYmoyYkIxTERobHFiQ1AyS1NQRFRJMG5lYk9Qdk9PZmEzbmtPVl9maUlUdE0wejZYd0kyMjhHVWJ2SDQ1UkpSaGNvSmxYV3FWTW5pQ2oxT0tNZmUtODFCZ2t2dUVoRnVVcjFsb1VzZGdXLVluNFY2VVMyTHdsZGFqbXZELThWdnhoZWkwamNKbHNSbjNkc3JaSU95?oc=5",
-   "source_name": "Maritime Gateway",
-   "headline": "Hormuz disruption raises costs for India’s edible oil and fertiliser imports - Maritime Gateway",
-   "hi": {
-    "title": "होर्मुज़ बंद के कारण भारत के खाद्य तेल और उर्वरक आयात पर बढ़ती लागत",
-    "what": "होर्मुज़ बंद के कारण भारत के खाद्य तेल और उर्वरक आयात पर लागत बढ़ रही है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "भारत में खाद्य तेल और उर्वरक की कीमतें बढ़ सकती हैं क्योंकि आयात पर लागत बढ़ रही है।"
-   },
-   "mr": {
-    "title": "होर्मुझ बंदामुळे भारताच्या खाद्य तेल आणि खत आयातीचा खर्च वाढतो",
-    "what": "होर्मुझ बंदामुळे भारताच्या खाद्य तेल आणि खत आयातीचा खर्च वाढतो आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "भारतात खाद्य तेल आणि खताच्या किमती वाढू शकतात कारण आयातीचा खर्च वाढतो आहे."
-   },
-   "auto": true,
-   "addedAt": "2026-12-12T09:47:56.165Z"
   }
  ],
  "seen": [
@@ -5292,8 +5291,16 @@
   "a-0ab899bbf814",
   "a-8658dde0b623",
   "a-df750a576b69",
-  "a-b22435eafbd8"
+  "a-b22435eafbd8",
+  "a-0a15467b20d2",
+  "a-ff9332bcf31f",
+  "a-b1410fdf6ae8",
+  "a-24b8bb8e40da",
+  "a-582aca19bbb0",
+  "a-c6b93d3b6314",
+  "a-249ce7fb9fa1",
+  "a-fcd56647f416"
  ],
- "updated": "2026-12-22T23:22:38.974Z",
+ "updated": "2026-12-23T06:19:44.644Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
