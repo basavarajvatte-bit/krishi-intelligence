@@ -1,6 +1,99 @@
 {
  "items": [
   {
+   "id": "a-2f15abd187e4",
+   "date": "2026-12-24",
+   "crops": [
+    "oilseed"
+   ],
+   "type": "policy",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObHd4bHN2bjZJU2cyUzZNTmtEdzU4QTRjTHJGTkdOZktrYW02R2w2WDg5eWpoRGZYTWNpX0M3RVNMay1oQ2hYdGc3aFdjbFJ3LVNkREJfckJyeTZ6VVRlQTNVc01DamQ1SnRBMnowR05GWmUwZm55NGpoRS1KSFV0bXNKYjVsRHJZU1ZUXzdEWWVfdDY0M18xZEsweTVadWxuckRKYU9ORTM1UQ?oc=5",
+   "source_name": "CMB News",
+   "headline": "India Speeds Up Oilseed Mission to Reduce Edible Oil Import Dependence - CMB News",
+   "hi": {
+    "title": "भारत तेल बीज मिशन को तेज करता है",
+    "what": "भारत तेल बीज मिशन को तेज कर रहा है ताकि खाद्य तेल के आयात पर निर्भरता कम की जा सके।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "इससे तेल बीज उत्पादक किसानों को फायदा हो सकता है क्योंकि घरेलू उत्पादन बढ़ने से उनकी मांग बढ़ेगी।"
+   },
+   "mr": {
+    "title": "भारत तेलबियां मिशन वेगवान करतो",
+    "what": "भारत तेलबियां मिशन वेगवान करतो आहे जेणेकरून खाद्य तेल आयातवर अवलंबित्व कमी करण्यात येईल.",
+    "why": "बातमीत कारण नाही सांगितले",
+    "effect": "यामुळे तेलबियां उत्पादक शेतकऱ्यांना फायदा होऊ शकतो कारण देशांतर्गत उत्पादन वाढल्याने त्यांची मागणी वाढेल।"
+   },
+   "auto": true,
+   "addedAt": "2026-12-24T06:26:43.643Z"
+  },
+  {
+   "id": "a-4a68f02911ff",
+   "date": "2026-12-23",
+   "crops": [
+    "soybean"
+   ],
+   "type": "intl",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLUxGT1k1dVRGYTMxNlBqRlUwLTFTTW5USFlDcEJ0ajRvaUxfWTdBeVl5b0JKSzUxMlBBNWF1TjlRMWZacE45UlpIQVdZdjhfZWlwUE1iSGRfeVVOZExuWkZZZzZlcnVCN3hYSDg5ZHpOeVNtVm5zRFEycU0tOFlMYm1zbjUtZDN0X0Q1eE91cDRWUzl0ODlHYVlhOXlEVUFCWW44WkRNenpXWC1GalpucC1Hd1VodkgxbVY1RA?oc=5",
+   "source_name": "Seeking Alpha",
+   "headline": "Soybean futures rise as outlook for South American weather turns adverse for crops (SOYB:NYSEARCA) - Seeking Alpha",
+   "hi": {
+    "title": "दक्षिण अमेरिका में मौसम की स्थिति खराब होने से सोयाबीन की कीमतें बढ़ीं",
+    "what": "दक्षिण अमेरिका में मौसम की स्थिति खराब होने से सोयाबीन की कीमतें बढ़ीं हैं।",
+    "why": "दक्षिण अमेरिका में मौसम की स्थिति खराब होने से सोयाबीन की फसलों को नुकसान होने की संभावना है।",
+    "effect": "दक्षिण अमेरिका में सोयाबीन की फसलों को नुकसान होने से विश्व में सोयाबीन की कमी हो सकती है, जिससे भारतीय किसानों को सोयाबीन की कीमतें बढ़ने से फायदा हो सकता है।"
+   },
+   "mr": {
+    "title": "दक्षिण अमेरिकेतील हवामानाची परिस्थिती वाईट झाल्याने सोयाबीनच्या किमती वाढल्या",
+    "what": "दक्षिण अमेरिकेतील हवामानाची परिस्थिती वाईट झाल्याने सोयाबीनच्या किमती वाढल्या आहेत.",
+    "why": "दक्षिण अमेरिकेतील हवामानाची परिस्थिती वाईट झाल्याने सोयाबीनच्या पिकांना नुकसान होण्याची शक्यता आहे.",
+    "effect": "दक्षिण अमेरिकेतील सोयाबीनच्या पिकांना नुकसान होण्याने जगभरातील सोयाबीनच्या कमतरतेचे प्रमाण वाढेल, ज्यामुळे भारतीय शेतकऱ्यांना सोयाबीनच्या किमती वाढण्याचा फायदा होऊ शकतो."
+   },
+   "auto": true,
+   "addedAt": "2026-12-24T06:27:32.461Z"
+  },
+  {
+   "id": "a-65d334d0a60a",
+   "date": "2026-12-23",
+   "crops": [
+    "rice"
+   ],
+   "type": "intl",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zTW8tTGNubnBSNmM0d0g0UFR1bjlOWE51eXdHRkJTYTNjYTZ4ajUtcnFkclVHb2MwazgydUVTX3MyZld1ODZCX0lHZFRpa3oz0gFWQVVfeXFMT0o5V0F6WDFKbVozVW9FSXRJQm1KVm03c252VktiQmNqMXpmOEV5NDctTDZTUkdId2FhMjJIdDcweVhyZEV5b1NZUFZGeFVvaFgwajlTV2c?oc=5",
+   "source_name": "Business Recorder",
+   "headline": "Indonesia may need rice imports in 2027 - Business Recorder",
+   "hi": {
+    "title": "इंडोनेशिया को 2027 में चावल आयात की आवश्यकता हो सकती है",
+    "what": "इंडोनेशिया को 2027 में चावल आयात की आवश्यकता हो सकती है। यह देश की चावल की मांग को पूरा करने के लिए हो सकता है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "दुनिया में चावल की कीमतें बढ़ सकती हैं, जिससे भारतीय किसानों को फायदा हो सकता है क्योंकि दुनिया में चावल की मांग बढ़ रही है।"
+   },
+   "mr": {
+    "title": "इंडोनेशियाला २०२७ मध्ये भात आयात करणे आवश्यक असू शकते",
+    "what": "इंडोनेशियाला २०२७ मध्ये भात आयात करणे आवश्यक असू शकते. हे देशाची भाताची मागणी पूर्ण करण्यासाठी असू शकते.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "जगातील भाताच्या किमती वाढू शकतात, ज्यामुळे भारतीय शेतकऱ्यांना फायदा होऊ शकतो कारण जगातील भाताची मागणी वाढत आहे."
+   },
+   "auto": true,
+   "addedAt": "2026-12-24T06:27:18.032Z"
+  },
+  {
    "id": "a-06cf661afbf2",
    "date": "2026-12-23",
    "crops": [
@@ -280,6 +373,71 @@
    },
    "auto": true,
    "addedAt": "2026-12-23T14:05:25.362Z"
+  },
+  {
+   "id": "a-6ed7ce3c8b37",
+   "date": "2026-12-22",
+   "crops": [
+    "rice",
+    "wheat",
+    "other"
+   ],
+   "type": "policy",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNWZYd2RnWC0tV3pPaGZmS2JUaFlBSVBIMElWQUswU1NiMkoycHlMTFZhMFgzY3RuQ29NWmN2TWZ2cnh6M1A2dVZOcW5LdVlkWXhyeVZnRnBPYlJEckZqTTBldlZXaHVFMDNweVRXczdqbE1MdG5Wdmhab0VIV3JsNHdCZUVvMk9wTUF6R3VNRkN2VWNJaU9Wa3FwMGJoaGVEdmFjYW96NWJNbjY4QThQT185UlBNY3dSRHpxREZzTzExMmY2cm1ESDQtLU90QkFiZWhkTlBGYXEtMXV60gHiAUFVX3lxTE1JWU0zS01tbHV3Z3psaU5OamRzRVNaVEFVc3VlRW1QdFdxeVBmQkpPVEtlZTVDc21IeDNtR2wxVnlYcDJRd1N1LVZEa1YzcDBqN2YtTVdoSHJacERjbHo3NkZrb1EzYlN6eVZVd3dPMnJ4S0JpaWY4WFZUZ3FYc0g0SFZxOFdjcjFwWUVTZXFMODdqeUpySUZDeGpwSEZSaTlpRHBBeEZoem9TRkVfaWEwVzJ1Vng5TDFRZGJuUThqdURLTTFUX1pwT0ZIN1R2Y21lZDI3bWxSSGowaUYyaEF5S0E?oc=5",
+   "source_name": "The Economic Times",
+   "headline": "Limited kharif procurement raises concerns over food price buffer - The Economic Times",
+   "hi": {
+    "title": "सीमित खरीफ खरीद से खाद्य मूल्य बफर पर चिंता",
+    "what": "सरकार ने खरीफ फसलों की सीमित खरीद की है, जिससे खाद्य मूल्य बफर पर चिंता बढ़ गई है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "इसका किसानों के लिए नकारात्मक प्रभाव हो सकता है, क्योंकि कम खरीद से बाजार में फसलों की अधिकता हो सकती है, जिससे कीमतें गिर सकती हैं।"
+   },
+   "mr": {
+    "title": "मर्यादित खरीप खरेदी करण्यात आली आहे, ज्यामुळे अन्न मूल्य बफरवर चिंता वाढली आहे",
+    "what": "सरकारने खरीप हंगामातील पिकांची मर्यादित खरेदी केली आहे, ज्यामुळे अन्न मूल्य बफरवर चिंता वाढली आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "याचा शेतकऱ्यांवर नकारात्मक परिणाम होऊ शकतो, कारण कमी खरेदीमुळे बाजारात पिकांची अधिकता होऊ शकते, ज्यामुळे किंमती खाली येऊ शकतात."
+   },
+   "auto": true,
+   "addedAt": "2026-12-24T06:28:00.312Z"
+  },
+  {
+   "id": "a-6cd7fd3c38b8",
+   "date": "2026-12-22",
+   "crops": [
+    "soybean",
+    "oilseed"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT3pmN19aNF9aeU1pWG5FYWlLSWk5SG13ZVNLQUJJOTNEMURYQUdOVExyWVpHdzRlYy0wU2stZ3BmS1hsMVc0SzV1clNtRlNfcnZJS2p3ZWtjMTNhbzlHalhmM0xrbGlEZnBlV1dZMnJ0QlNacHMwUFVJOUdxb0FpWE52aHZITmpVY1R0MWstM2tyV2k4dklFNWFMWVF3QQ?oc=5",
+   "source_name": "УкрАгроКонсалт",
+   "headline": "India opens market to US soybean oil under tariff-rate quotas - УкрАгроКонсалт",
+   "hi": {
+    "title": "भारत ने अमेरिकी सोयाबीन तेल के लिए बाजार खोला",
+    "what": "भारत ने अमेरिकी सोयाबीन तेल के लिए बाजार खोल दिया है। यह निर्णय टैरिफ-रेट कोटा के तहत लिया गया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "इसका सोयाबीन और अन्य तेल उत्पादक किसानों के लिए नकारात्मक प्रभाव पड़ सकता है, क्योंकि आयातित तेल की कीमतें कम हो सकती हैं और घरेलू उत्पादकों की मांग कम हो सकती है।"
+   },
+   "mr": {
+    "title": "भारताने अमेरिकन सोयाबीन तेलासाठी बाजार उघडला",
+    "what": "भारताने अमेरिकन सोयाबीन तेलासाठी बाजार उघडला आहे. हा निर्णय टॅरिफ-रेट क्वोटा अंतर्गत घेतला गेला आहे.",
+    "why": "बातमीत कारण नाही सांगितले",
+    "effect": "याचा सोयाबीन आणि इतर तेल उत्पादक शेतकऱ्यांसाठी नकारात्मक परिणाम होऊ शकतो, कारण आयातित तेलाच्या किमती कमी होऊ शकतात आणि देशांतर्गत उत्पादकांची मागणी कमी होऊ शकते."
+   },
+   "auto": true,
+   "addedAt": "2026-12-24T06:26:55.167Z"
   },
   {
    "id": "a-711976a68aed",
@@ -967,6 +1125,37 @@
    },
    "auto": true,
    "addedAt": "2026-12-22T14:24:37.873Z"
+  },
+  {
+   "id": "a-ffb1c5764849",
+   "date": "2026-12-21",
+   "crops": [
+    "onion"
+   ],
+   "type": "export",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPYm5CT3hLYXllZzZkNjJlWmQ3TlUzQ3d4ODdfbC1KYzZ5RGNLcGNSMHVWSVVOaGh4V2lLTUNOR2wwVE05UGlDbnRLVlgzd3AtOFE1a0VvR3hQUnhMQzIzN0dVVnJQX3hUR1RNUkQyektBeTJEQVZWQzhRNGljZkdqcDZQNTI2VE40TGtWc1hEOFVrTlJuYml0MkRaYmswNk95ZGlVYjJWMnk4MTY1UFdFZWV4UVo5dWRVNTdCYVNXN041UTFXNThPZjFQSGhFbkxXcDJUM3JhN0VkTGhuRWxTTXAzbGpRWXF3Z1Rhbmphb0UtbHhjQVRIZEVnd3BtUQ?oc=5",
+   "source_name": "FreshPlaza",
+   "headline": "\"Exceptionally strong red onion exports in the first half of the season, while the shallot market remains subdued\" - FreshPlaza",
+   "hi": {
+    "title": "लाल प्याज के निर्यात में पहले छमाही में असाधारण वृद्धि",
+    "what": "लाल प्याज के निर्यात में पहले छमाही में असाधारण वृद्धि हुई है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "भाव गिरने की संभावना है क्योंकि देश में प्याज की अधिकता होगी"
+   },
+   "mr": {
+    "title": "लाल कांद्याच्या निर्यातीत पहिल्या सहामाहीत अपवादात्मक वाढ",
+    "what": "लाल कांद्याच्या निर्यातीत पहिल्या सहामाहीत अपवादात्मक वाढ झाली आहे.",
+    "why": "बातमीत कारण नमूद केले नाही",
+    "effect": "किंमत कमी होण्याची शक्यता आहे कारण देशात कांद्याची अधिकता होईल"
+   },
+   "auto": true,
+   "addedAt": "2026-12-24T06:27:49.596Z"
   },
   {
    "id": "a-769a0b484eeb",
@@ -4495,192 +4684,6 @@
    },
    "auto": true,
    "addedAt": "2026-12-17T06:12:55.043Z"
-  },
-  {
-   "id": "a-ee52de99762b",
-   "date": "2026-12-14",
-   "crops": [
-    "other"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZ1hlUXVhamV2YlNuOFkteGVQVjBjc2tFNlVadXhSNVFLTjNJck02UGZhVlJGUnhMdEM1WFY2R2ZVRFVmMGhMTjUzM0lWTWVHaWtuRm5naUNteU83MjF3dDBqSEkxWHpsbWhpSl94elJLRWh0VGtHNUlLOEdhUktYX3hSc29zWjUybVZSYVE1UGVmQkNMRmYwT2JWdWpiekFRaVVzZ0pTdnpZTTBKVFFLbnNFaXNDZGJxMWdsbWJiSU1kc1ZicVBQZ0xGNDNIdVFqLVZiTFF4ZFJUOTBVQ1ZjaUNWN2fSAegBQVVfeXFMUHZ1OFdZOE00LVpta2V6Ti1VRWU5UDFVbU1IZmFld2Y3aVhnY2FBOTViX1c4R1ZVN3hWUXFyREl6eW5lX1VHazVKUkRFZW5oUWZNZFExbEpDTjVEMHI1TnpXZHJpVGNSTjF5czc4WjFnTkFVSm5PeEN4VFltbEs1SVp0WkNMX0JSUy1hekxUejRwNVdEdG0yRTRaTzVBR1lSMmxlM1NLSzVDNGpza3lOTGtwSFV0Y0NEWThWekg1eHBSajJaNWRyRG5JczYxbzZ1WjFGZ2NSN1E3S2JseXdJOTdCUy1sc2Y0cA?oc=5",
-   "source_name": "The Tribune",
-   "headline": "Canada to get tariff preference over Russia on yellow pea imports under trade deal, says Commerce Secretary - The Tribune",
-   "hi": {
-    "title": "कैनेडा को रूस के मुकाबले पीले मटर के आयात पर टैरिफ वरीयता मिलेगी",
-    "what": "कैनेडा को रूस के मुकाबले पीले मटर के आयात पर टैरिफ वरीयता मिलेगी। यह फैसला एक व्यापार समझौते के तहत लिया गया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "इसका मतलब है कि पीले मटर का आयात सस्ता होगा, जिससे घरेलू उत्पादकों को नुकसान हो सकता है क्योंकि आयातित मटर सस्ता होगा और घरेलू मटर की मांग कम हो सकती है।"
-   },
-   "mr": {
-    "title": "कॅनडाला पिवळ्या वाटाण्याच्या आयातीवर रशियाच्या तुलनेत टॅरिफ वरीयता मिळेल",
-    "what": "कॅनडाला पिवळ्या वाटाण्याच्या आयातीवर रशियाच्या तुलनेत टॅरिफ वरीयता मिळेल. हा निर्णय एक व्यापार करारांतर्गत घेतला गेला आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "याचा अर्थ असा की पिवळ्या वाटाण्याचा आयात कमी खर्चात होईल, ज्यामुळे देशांतर्गत उत्पादकांना नुकसान होऊ शकते कारण आयातित वाटाणे स्वस्त असतील आणि देशांतर्गत वाटाण्याची मागणी कमी होऊ शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-12-16T08:45:08.557Z"
-  },
-  {
-   "id": "a-55faa5b5a8ca",
-   "date": "2026-12-14",
-   "crops": [
-    "other"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWVRXX3hzbm1HNUdtZ3JzVXBlVXNLRUtnU2Exd21yQm5HUGQxbnZGT1JVc2tLeHAwUVE4ZzI2c2lMcGVqNndNZXpXXy1SWGI3WFZSMm5VOG1OcWExc2ctbGpMZXpuaHgzeXcyX21mM0VYSk13VS1QLTlMdm15UWluTGJ1WjFrd1pIOWNnZlA1bUFxVTVRZ0RSazZqWkdMODluRDZlcDRrMHBGejZ1U0RoQkpOS3JZY3VaWDZscEZHRE84VWUwdjd1bTl4X2UwUWFCc1JjX0RCdnlDYTZz0gHjAUFVX3lxTE9WTjlFQ3NnYThHOTJ2Rmk0dzFNWVpZamNpaDNoT3JfNk5JU3VYRW1TYUhKX2tHNUFrenUxQ0U0RHRJeEJRNHVuQTVLd0YyczRaeUs0cHhrWjdPbGRNU1FmWWFVenpmN20wM1lMRVl4OFFGdHFlTHdIRWpGelFZaWdkcXBMSFVZVjVvSXZUNHo5T3k3TEVhaGplTGd6d0d2dFZHSDQwRWd2cjRvWlhWNUVwZlJXcDlLa093eldSMjZDY25fYm5Wb3JhSVl1Y2pVeTVRX1IwWEpMYTVUSW5OMXFWdUNz?oc=5",
-   "source_name": "BusinessLine",
-   "headline": "India to give Canada tariff preference on yellow peas when it decides to import - BusinessLine",
-   "hi": {
-    "title": "भारत कनाडा को पीले मटर पर टैरिफ वरीयता देगा जब वह आयात करने का फैसला करेगा",
-    "what": "भारत कनाडा को पीले मटर पर टैरिफ वरीयता देगा। यह तब होगा जब भारत पीले मटर का आयात करने का फैसला करेगा।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "इससे पीले मटर का आयात सस्ता हो सकता है, जिससे घरेलू उत्पादकों को नुकसान हो सकता है क्योंकि आयातित मटर सस्ता होगा और घरेलू मटर की मांग कम हो सकती है।"
-   },
-   "mr": {
-    "title": "भारत कनाडाला पिवळ्या वाटाण्यावर टॅरिफ वरीयता देईल जेव्हा ते आयात करण्याचा निर्णय घेईल",
-    "what": "भारत कनाडाला पिवळ्या वाटाण्यावर टॅरिफ वरीयता देईल. हे तेव्हा होईल जेव्हा भारत पिवळ्या वाटाण्याच्या आयात करण्याचा निर्णय घेईल.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "यामुळे पिवळ्या वाटाण्याची आयात स्वस्त होऊ शकते, ज्यामुळे देशांतर्गत उत्पादकांना नुकसान होऊ शकते कारण आयातित वाटाणे स्वस्त असतील आणि देशांतर्गत वाटाण्याची मागणी कमी होऊ शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-12-16T08:44:57.716Z"
-  },
-  {
-   "id": "a-24e129611400",
-   "date": "2026-12-14",
-   "crops": [
-    "cotton"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQnFwdXpCaWd0Z0hqeGl1QmdaNWUyMGk2XzVDZDFKajJneWdDOGJxOXhRbExxUjc2SXRJN2ZWcEkxY2J6aXZpekR1VnNZZU5OMmNIbGNaLW0yYjhfYWUzQnIxaHBHa0txRHhTOTM2S1dPeHhBSWpGV1hSRzlNdExzbUlYVQ?oc=5",
-   "source_name": "RFD-TV",
-   "headline": "India Cotton Imports Rise As Textile Demand Strengthens - RFD-TV",
-   "hi": {
-    "title": "भारत में कपास का आयात बढ़ा",
-    "what": "भारत में कपास का आयात बढ़ गया है क्योंकि कपड़ा उद्योग की मांग मजबूत हो रही है।",
-    "why": "कपड़ा उद्योग की मांग बढ़ने से",
-    "effect": "कपास के दाम गिर सकते हैं क्योंकि देश में कपास की अधिक आपूर्ति हो रही है"
-   },
-   "mr": {
-    "title": "भारतात कापूस आयात वाढला",
-    "what": "भारतात कापूस आयात वाढला आहे कारण कपडे उद्योगाची मागणी मजबूत होत आहे.",
-    "why": "कपडे उद्योगाची मागणी वाढल्यामुळे",
-    "effect": "कापूसच्या भावात घट होऊ शकते कारण देशात कापूसचा पुरवठा वाढत आहे"
-   },
-   "auto": true,
-   "addedAt": "2026-12-15T14:14:06.632Z"
-  },
-  {
-   "id": "a-d5259c68c2e7",
-   "date": "2026-12-14",
-   "crops": [
-    "soybean"
-   ],
-   "type": "import",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUWFMc2NhUk5yN3kyN0l1UnpQdThwSG9tX25fUmVJd3hvUFJRWGE3QVFxQk9XLW9OWE9DR05zVTFuc1BwQWZXOGdWSFRMZzlYb3AwRHpock52VkI3d1lkMmEyTkJWV1hwV0MyQW5SV21YNWdKaXg1N1dfRHpjX3dIdVM4bDRPd2F2cGZKU3V2MFJhdDhpSnJTRENURzE1VWxjTnBuZk9ERmZ4UmN5a1pyVE56RF9tOWZfQWxlRlNvZlgtZXdHbnhJ?oc=5",
-   "source_name": "УкрАгроКонсалт",
-   "headline": "India to significantly reduce soybean imports and soybean meal exports in the 2026/27 season - УкрАгроКонсалт",
-   "hi": {
-    "title": "भारत 2026/27 सीज़न में सोयाबीन आयात और सोयाबीन मील निर्यात में महत्वपूर्ण कमी करेगा",
-    "what": "भारत 2026/27 सीज़न में सोयाबीन आयात और सोयाबीन मील निर्यात में कमी करेगा।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "सोयाबीन का भाव बढ़ने की संभावना है क्योंकि आयात में कमी से देश में सोयाबीन की कमी हो सकती है।"
-   },
-   "mr": {
-    "title": "भारत २०२६/२७ हंगामात सोयाबीन आयात आणि सोयाबीन मील निर्यात मध्ये महत्त्वपूर्ण घट करेल",
-    "what": "भारत २०२६/२७ हंगामात सोयाबीन आयात आणि सोयाबीन मील निर्यात मध्ये घट करेल.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "सोयाबीनची किंमत वाढण्याची शक्यता आहे कारण आयातीत घटामुळे देशात सोयाबीनची कमी होऊ शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-12-15T14:13:21.169Z"
-  },
-  {
-   "id": "a-99e02939c0aa",
-   "date": "2026-12-14",
-   "crops": [
-    "sugar"
-   ],
-   "type": "policy",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRGIzZnhmM2dfb0tnWFo0TjUxZk9KUlUxR084U05IbTMwLUZqVUJTMEROTUozY1pBNnRsOGxsdzFXQmxnZ0d3QTdXUFQ1WlFYSU5FWUp2UTl2M3FLQkpBbVBnS2oyYmgwSGhPcGZCMHFUemhBZE9pVkZIN0g3MmMxdW43LXZnLS1GdDRRZmdkM0JzYWNDODZ0OTF6MUVYZ3lzUl9qWEdSdHR0MmMxNkE?oc=5",
-   "source_name": "ChiniMandi",
-   "headline": "Centre to ask sugar mills to confirm raw sugar imports or surrender unused quotas - ChiniMandi",
-   "hi": {
-    "title": "केंद्र चीनी मिलों से कच्ची चीनी के आयात की पुष्टि करने या अनुपयोगी कोटा सरेंडर करने के लिए कहेगा",
-    "what": "केंद्र सरकार चीनी मिलों से कच्ची चीनी के आयात की पुष्टि करने या अनुपयोगी कोटा सरेंडर करने के लिए कहेगी। यह निर्णय चीनी मिलों द्वारा कच्ची चीनी के आयात को नियंत्रित करने के लिए लिया गया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चीनी मिलों को कच्ची चीनी के आयात की पुष्टि करने या अनुपयोगी कोटा सरेंडर करने के लिए कहने से चीनी की उपलब्धता कम हो सकती है, जिससे चीनी के दाम बढ़ सकते हैं। लेकिन यह निर्णय चीनी मिलों के लिए नकारात्मक हो सकता है क्योंकि उन्हें अपने आयात को कम करना पड़ सकता है।"
-   },
-   "mr": {
-    "title": "केंद्र शेतकऱ्यांना कच्ची साखर आयात करण्यास सांगेल किंवा वापर न केलेल्या कोटा सोडवण्यास",
-    "what": "केंद्र सरकार शेतकऱ्यांना कच्ची साखर आयात करण्यास सांगेल किंवा वापर न केलेल्या कोटा सोडवण्यास सांगेल. हा निर्णय शेतकऱ्यांनी कच्ची साखर आयात करण्यावर नियंत्रण ठेवण्यासाठी घेतला आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "शेतकऱ्यांना कच्ची साखर आयात करण्यास सांगण्यामुळे किंवा वापर न केलेल्या कोटा सोडवण्यास सांगण्यामुळे साखरची उपलब्धता कमी होऊ शकते, ज्यामुळे साखरच्या भावात वाढ होऊ शकते. पण हा निर्णय शेतकऱ्यांसाठी नकारात्मक असू शकतो कारण त्यांना त्यांच्या आयात कमी करावी लागू शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-12-14T14:35:57.684Z"
-  },
-  {
-   "id": "a-f4805a7c06ce",
-   "date": "2026-12-14",
-   "crops": [
-    "cotton"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "3.5Mb",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN241cUtVTlNXMkgwN2ptdS1kWEJqNm9RZzdPTzRqVzZFNWhSVFpEYWJ2VldDWndEV284VjVpTTJEZlBWaHZwQlJpU1hlc2xKLWlYZzU4YXBkTnVUNEdQTWtVWjlSc1d0bnJFWHA3NV8zeWFTMjdkV3Y5UkFnQkw1eGt3QlVmMHM3ZTFFSkNR?oc=5",
-   "source_name": "Grain Central",
-   "headline": "ACSA, USDA peg Australian cotton crop at 3.5Mb plus - Grain Central",
-   "hi": {
-    "title": "ऑस्ट्रेलिया में 3.5 मिलियन बेल का कपास उत्पादन",
-    "what": "ऑस्ट्रेलिया में कपास का उत्पादन 3.5 मिलियन बेल से अधिक होने का अनुमान है।",
-    "why": "ऑस्ट्रेलिया में कपास का उत्पादन बढ़ने से विश्व बाजार में कपास की आपूर्ति बढ़ेगी।",
-    "effect": "ऑस्ट्रेलिया में कपास का उत्पादन बढ़ने से भारतीय किसानों को नुकसान हो सकता है, क्योंकि विश्व बाजार में कपास की कीमतें गिर सकती हैं।"
-   },
-   "mr": {
-    "title": "ऑस्ट्रेलियामध्ये ३.५ मिलियन बेल कापूस उत्पादन",
-    "what": "ऑस्ट्रेलियामध्ये कापूस उत्पादन ३.५ मिलियन बेल पेक्षा जास्त असण्याचा अंदाज आहे.",
-    "why": "ऑस्ट्रेलियामध्ये कापूस उत्पादन वाढल्याने जागतिक बाजारात कापूस पुरवठा वाढेल.",
-    "effect": "ऑस्ट्रेलियामध्ये कापूस उत्पादन वाढल्याने भारतीय शेतकऱ्यांना नुकसान होऊ शकते, कारण जागतिक बाजारात कापूसच्या किमती खाली येऊ शकतात."
-   },
-   "auto": true,
-   "addedAt": "2026-12-14T14:34:45.663Z"
   }
  ],
  "seen": [
@@ -5317,8 +5320,15 @@
   "a-bd007db9a2f6",
   "a-48ee148e8270",
   "a-711976a68aed",
-  "a-06cf661afbf2"
+  "a-06cf661afbf2",
+  "a-2f15abd187e4",
+  "a-6cd7fd3c38b8",
+  "a-65d334d0a60a",
+  "a-4a68f02911ff",
+  "a-88f6a8ea816d",
+  "a-ffb1c5764849",
+  "a-6ed7ce3c8b37"
  ],
- "updated": "2026-12-23T23:19:04.138Z",
+ "updated": "2026-12-24T06:28:04.319Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
