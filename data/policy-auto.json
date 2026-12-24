@@ -1,6 +1,99 @@
 {
  "items": [
   {
+   "id": "a-62f88889f994",
+   "date": "2026-12-24",
+   "crops": [
+    "sugar"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "64,000 tonnes",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObzRhcmNsUjdzY2ZrZm1wNGVIaU5oVVlNazFlY1k5UkNqZ1NfWU9ZaVFfQ0V5QnA0RHpNM3REakpuYUF0bm9rWV9sNURadlpyRzBzQXBCcjVRTFotcnlWZXBLWUdhWk01MUw0YThONEFWdDZ6UzJRNldZMEItbVpTY0JjcVY5b3Y1T29RcGFNaVlTMnY3RkM4cVhoZXVGZnZONlZGaWdwRU13d3BJVjcwOHVCNXo1VU5lNVdxSA?oc=5",
+   "source_name": "ChiniMandi",
+   "headline": "Vietnam to auction remaining 64,000 tonnes of sugar import quota despite producers' opposition - ChiniMandi",
+   "hi": {
+    "title": "वियतनाम चीनी आयात कोटा की नीलामी करेगा",
+    "what": "वियतनाम ने चीनी आयात कोटा की नीलामी करने का फैसला किया है। इसके लिए 64,000 टन चीनी आयात कोटा है।",
+    "why": "चीनी उत्पादकों के विरोध के बावजूद वियतनाम ने यह फैसला किया है।",
+    "effect": "वियतनाम में चीनी आयात बढ़ने से भारतीय चीनी उत्पादकों को नुकसान हो सकता है, क्योंकि वियतनाम में चीनी की कीमतें कम हो सकती हैं।"
+   },
+   "mr": {
+    "title": "व्हिएतनाम शेतकऱ्यांच्या विरोधात शिल्लक 64,000 टन साखर आयात कोटा लिलामी करेल",
+    "what": "व्हिएतनामने साखर आयात कोटा लिलामी करण्याचा निर्णय घेतला आहे. यासाठी 64,000 टन साखर आयात कोटा आहे.",
+    "why": "साखर उत्पादकांच्या विरोधात व्हिएतनामने हा निर्णय घेतला आहे.",
+    "effect": "व्हिएतनाममध्ये साखर आयात वाढल्याने भारतीय साखर उत्पादकांना नुकसान होऊ शकते, कारण व्हिएतनाममध्ये साखरच्या किमती कमी होऊ शकतात."
+   },
+   "auto": true,
+   "addedAt": "2026-12-24T18:59:36.320Z"
+  },
+  {
+   "id": "a-45f9bb175c56",
+   "date": "2026-12-24",
+   "crops": [
+    "sugar"
+   ],
+   "type": "intl",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZnJZanFlVnBDbW43OHM5WWlvcTB6b1pJbVFUdzhzX3Z0aEpvaVlFWWVudkJqM3VPQUlIdjdEWHQxRTc0Y0ktV2hBc1Exd0NQRTM4X1BWM1dITnZvZ3V2MEVqZHJiOEZRSUlXVnhDdFJpTnhMV29jYWVBdEFhYklrSXFnTnE3OFlWMUxCWTA1VVQwdU41WVVZZFB5bXdob0Z1WURwTjg1cUZneWJLUXRqbA?oc=5",
+   "source_name": "ChiniMandi",
+   "headline": "Global sugar prices rise on expectations stronger Brazilian real could curb exports - ChiniMandi",
+   "hi": {
+    "title": "वैश्विक चीनी कीमतें बढ़ीं",
+    "what": "ब्राज़ील के रियाल में मजबूती की उम्मीद से वैश्विक चीनी कीमतें बढ़ गईं।",
+    "why": "ब्राज़ील के रियाल में मजबूती की उम्मीद है जो निर्यात को कम कर सकती है।",
+    "effect": "चीनी की कीमतें बढ़ेंगी क्योंकि ब्राज़ील के रियाल में मजबूती से निर्यात कम हो सकता है।"
+   },
+   "mr": {
+    "title": "जगातील साखरेच्या किमती वाढल्या",
+    "what": "ब्राझिलच्या रियालमध्ये बळी येण्याची अपेक्षा वरून जगातील साखरेच्या किमती वाढल्या आहेत.",
+    "why": "ब्राझिलच्या रियालमध्ये बळी येण्याची अपेक्षा आहे ज्यामुळे निर्यात कमी होऊ शकते.",
+    "effect": "साखरेच्या किमती वाढतील कारण ब्राझिलच्या रियालमध्ये बळी येण्याने निर्यात कमी होऊ शकते."
+   },
+   "auto": true,
+   "addedAt": "2026-12-24T18:59:25.593Z"
+  },
+  {
+   "id": "a-3d1a083fe7a5",
+   "date": "2026-12-24",
+   "crops": [
+    "other"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "0.98",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNejgxcUlkUzJadk05NTZBT3E2TzhDSXpVR1pqc1MwRkRGUzlnUGVXUGZXUW13Qk5COFJVV05aUGdDQ1h4Z2lac05oMnR1dXB5NGQ0ZXkxQUZWa2N6NC02Qnhrc0tfNFczMEpiVG04a00zd1NzeWZ5Wk5PbEZ4SFFZdnZPMmxuTlZjMW5xSE9tMWxIVDN4b0VEZ2l3?oc=5",
+   "source_name": "CMB News",
+   "headline": "Pea Prices Fall in India, 24 Dec 2026: EUR 0.98/kg FOB - CMB News",
+   "hi": {
+    "title": "भारत में मटर की कीमतें गिरी",
+    "what": "भारत में मटर की कीमतें गिर गई हैं। इसकी कीमत अब 0.98 यूरो प्रति किलोग्राम हो गई है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "मटर की कीमतें गिरने से किसानों को नुकसान हो सकता है, क्योंकि उन्हें अपनी फसल के लिए कम दाम मिलेंगे।"
+   },
+   "mr": {
+    "title": "भारतात मटरच्या किमती खाली",
+    "what": "भारतात मटरच्या किमती खाली आल्या आहेत. आता त्याची किंमत ०.९८ युरो प्रति किलोग्राम झाली आहे.",
+    "why": "बातमीत कारण नाही सांगितले",
+    "effect": "मटरच्या किमती खाली येण्यामुळे शेतकऱ्यांना नुकसान होऊ शकते, कारण त्यांना त्यांच्या पिकाचे कमी दाम मिळतील."
+   },
+   "auto": true,
+   "addedAt": "2026-12-24T18:59:16.270Z"
+  },
+  {
    "id": "a-2f15abd187e4",
    "date": "2026-12-24",
    "crops": [
@@ -373,6 +466,39 @@
    },
    "auto": true,
    "addedAt": "2026-12-23T14:05:25.362Z"
+  },
+  {
+   "id": "a-b4e41943d7ac",
+   "date": "2026-12-22",
+   "crops": [
+    "other",
+    "wheat",
+    "rice"
+   ],
+   "type": "policy",
+   "dir": "pos",
+   "when": "short",
+   "conf": "medium",
+   "priority": "high",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNGJ6SkhXdnpNTXF5OTZHY25CNGh0ZkRhMzRzQjR2ZkpTT3p6RWU5eVdnbDNGZVpwU1lJekd4NFdyUENTR2lORVlYYnpCOWFkeGVuYmE1NTh5d3RFUWpNLXZOWEtpMkJQS0VHY3gzLWx2X0tWMFBISFNaV0V1QXRxemQwOUpfOUV0LVhwanhPNl9Hb1BKUVhVcC1kOGRLSzcycW9IcFh5WUZJVHdnV0FoenhaUHFNQURWdXRmckdPeHlKQXlMZGZGZkw5TWFSZ9IB0wFBVV95cUxOUHFmczZ6NEcxZkp0V1Q2bmJPMUJrMEJfa0lWVWd4RklZZHIzY0dQdk9yRTlZcFU0b3pJQ1g5TzFBanhMcW00WHNWZ2xxS25Rdm83d0VjQ1pWMlA0R0xWY3d2Z2I5MzdFZ2xpdXA1R3ZQTW1OUGlZRmFPa25wUklpNllncjd1MUV5bVFIZ1lBajJNbWZjVmtISHF5OGtCMDlrTFl0RzQ1LVJMNkdQeUxoQ0ppVlhOZ1pZRUl4WE1yWUlpYXVrYWFteVBRemZZcnFsSGww?oc=5",
+   "source_name": "Mathrubhumi English",
+   "headline": "India has made no duty concessions to US on dairy, GM food, wheat, rice: Piyush Goyal - Mathrubhumi English",
+   "hi": {
+    "title": "भारत ने अमेरिका को दूध, जीएम खाद्य, गेहूं, चावल पर कोई शुल्क छूट नहीं दी: पीयूष गोयल",
+    "what": "भारत ने अमेरिका को दूध, जीएम खाद्य, गेहूं, चावल पर कोई शुल्क छूट नहीं दी है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "भारतीय किसानों को दूध, गेहूं, चावल का भाव बढ़ने की संभावना है क्योंकि अमेरिका से आयात पर शुल्क नहीं कम किया गया है।"
+   },
+   "mr": {
+    "title": "भारताने अमेरिकेला दूध, जीएम अन्न, गहू, तांदूळवर कोणतीही कर सवलत दिली नाही: पीयूष गोयल",
+    "what": "भारताने अमेरिकेला दूध, जीएम अन्न, गहू, तांदूळवर कोणतीही कर सवलत दिली नाही.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "भारतीय शेतकऱ्यांना दूध, गहू, तांदूळच्या भावात वाढ होण्याची शक्यता आहे कारण अमेरिकेकडून आयातीवर कर कमी केलेला नाही."
+   },
+   "auto": true,
+   "addedAt": "2026-12-24T19:00:15.709Z"
   },
   {
    "id": "a-6ed7ce3c8b37",
@@ -4559,131 +4685,6 @@
    },
    "auto": true,
    "addedAt": "2026-12-15T14:12:58.448Z"
-  },
-  {
-   "id": "a-c2b118730b2a",
-   "date": "2026-12-15",
-   "crops": [
-    "oilseed",
-    "other"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "23%",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeE5ydWJnYUwzZGpTZEMyY0l2WWpvTG1FSkJRbWZkUmgtTTg4QUxiZ1BRRi1Fd1ZRSHRZdXVocko0WFNKdmVDSXVESEhHV2JKcEdySHg1R1M0blRBcFBLR1ZfZm9lZFpqQW9hQmw3Q0FOaHd6aGJQbVpaNXVBeFROOGJ3X01ueW9yM1B2UmZEWW0yX3BGaThTWTRrV0s0Mzc5ZXVWQ08yWHhUcTDSAbABQVVfeXFMUGgteEdqQVpsdzIwbkpZb0NkcHVoR1Nwc1dWUXk5SWw0STUtWlczOE0tZXR2RWlscUYtOHhZVWs3dEJkWVJlaFZnWXRqYk1GOEJIVkREVC1pUE5EZ1lqSDE2TDhvN2pKbnhnM1pUWkh0VmlFMm1ma0tfLUp0clVkRkQzY1lOdEFSWFoxWnE4VkxtMmJrLTFSMmhWTWxKWlk4ZG1DaDBYWmdsSzBJaHpCa28?oc=5",
-   "source_name": "Rediff MoneyWiz",
-   "headline": "India Edible Oil Imports Up 23% in Nov on Crude Palm Oil - Rediff MoneyWiz",
-   "hi": {
-    "title": "नवंबर में पाम तेल के आयात में 23% की वृद्धि",
-    "what": "नवंबर में पाम तेल के आयात में 23% की वृद्धि हुई है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "इससे तेल उत्पादक किसानों को नुकसान हो सकता है क्योंकि आयात बढ़ने से उनकी फसल की मांग कम हो सकती है।"
-   },
-   "mr": {
-    "title": "नोव्हेंबरमध्ये पाम तेल आयात २३% वाढले",
-    "what": "नोव्हेंबरमध्ये पाम तेल आयात २३% वाढले आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "यामुळे तेल उत्पादक शेतकऱ्यांना नुकसान होऊ शकते कारण आयात वाढल्याने त्यांच्या पिकाची मागणी कमी होऊ शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-12-15T14:12:47.563Z"
-  },
-  {
-   "id": "a-2c4b9fcd709d",
-   "date": "2026-12-14",
-   "crops": [
-    "sugar"
-   ],
-   "type": "import",
-   "dir": "pos",
-   "when": "short",
-   "conf": "medium",
-   "priority": "high",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ2l1SWNyTkVna2piU0lFS3BYQ2lNOUd6cF83d3htLUNQR1pqQ1RJS1hpQ0pQOXFqWE9TNm1YU2JSUENFN0ZjcTUwcDJ3dHFXd2x2X19jbVN1RWpaRnJkdE92MWxhNHJrNk1nRmpPWEdwc3lIcjMtVVR3bDVJcklmNHlGZGhCOUl5bVdxUE5sRUdzTk01aFFyN0xyUVBWb2g5Snlj?oc=5",
-   "source_name": "Barchart.com",
-   "headline": "Sugar Prices Rally as India Drops Raw Sugar Import Quotas - Barchart.com",
-   "hi": {
-    "title": "चीनी की कीमतें बढ़ी: भारत ने कच्ची चीनी आयात कोटा हटाया",
-    "what": "भारत ने कच्ची चीनी आयात कोटा हटा दिया है, जिससे चीनी की कीमतें बढ़ गई हैं।",
-    "why": "कच्ची चीनी आयात कोटा हटाने से देश में चीनी की कमी हो सकती है, जिससे कीमतें बढ़ जाती हैं।",
-    "effect": "चीनी की कीमतें बढ़ेंगी क्योंकि आयात कोटा हटाने से देश में चीनी की कमी हो सकती है।"
-   },
-   "mr": {
-    "title": "साखरेच्या किमती वाढल्या : भारताने कच्ची साखर आयात कोटा काढून टाकला",
-    "what": "भारताने कच्ची साखर आयात कोटा काढून टाकला आहे, ज्यामुळे साखरेच्या किमती वाढल्या आहेत.",
-    "why": "कच्ची साखर आयात कोटा काढून टाकल्याने देशात साखरेची कमी होऊ शकते, ज्यामुळे किमती वाढतात.",
-    "effect": "साखरेच्या किमती वाढतील कारण आयात कोटा काढून टाकल्याने देशात साखरेची कमी होऊ शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-12-17T13:31:23.550Z"
-  },
-  {
-   "id": "a-5affd1a93594",
-   "date": "2026-12-14",
-   "crops": [
-    "sugar"
-   ],
-   "type": "import",
-   "dir": "pos",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNmxzU3lEbFlPeHlJak50bVEweFNSd0RsMVF0d1NfUExrTUFndUQ4MFhwWHdtU29DVkx0b0pBczBfeC1aR2k2MnNxaF90bWFqVmd1TnFkRUNzQ3VVekZkTFRldG1xSzFRd29KZUtCVUlueGlqWURpX0pjT20tcTR2U1ZGM2VEdmpMRldQSTVYMU03MnV6cWtkZVhrWkpJM0tqdU84RklEYzBPajlTaURtbnhyZWI5N1BhcUtrX1hESm1BcVE?oc=5",
-   "source_name": "logos-pres.md",
-   "headline": "Sugar Prices Rise as India Eases Import Restrictions - logos-pres.md",
-   "hi": {
-    "title": "चीनी की कीमतें बढ़ीं: भारत ने आयात प्रतिबंधों में ढील दी",
-    "what": "भारत ने चीनी के आयात प्रतिबंधों में ढील दी है, जिससे चीनी की कीमतें बढ़ गई हैं।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चीनी की कीमतें बढ़ने से किसानों को फायदा होगा क्योंकि देश में चीनी की कमी होगी और आयात कम होगी।"
-   },
-   "mr": {
-    "title": "साखरेच्या किमती वाढल्या : भारताने आयात निर्बंध शिथिल केले",
-    "what": "भारताने साखरेच्या आयात निर्बंध शिथिल केले आहेत, ज्यामुळे साखरेच्या किमती वाढल्या आहेत.",
-    "why": "बातमीत कारण नाही",
-    "effect": "साखरेच्या किमती वाढण्यामुळे शेतकऱ्यांना फायदा होईल कारण देशात साखरेची कमी होईल आणि आयात कमी होईल."
-   },
-   "auto": true,
-   "addedAt": "2026-12-17T06:13:03.909Z"
-  },
-  {
-   "id": "a-c20384351f20",
-   "date": "2026-12-14",
-   "crops": [
-    "sugar"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeXRZSlFyV0NubUZnWXRybm1QTzRlbGdDdzlyYUUtVWlyS1piZk9qbjZvWlg4ZWxjN1IxSVVmRjVfR09XbHBsb1MxZTFYR1lWYWE1LUpBX2w0dHB3YU9GSmlYMHZYMWdFVk5MaHpqenZfS05WOG11MFMtRWRVVTBBcnFqbExBXzNSZEVxNEh1aERSYVk?oc=5",
-   "source_name": "CMB News",
-   "headline": "Sugar Prices Mixed in Europe as India Imports Rise, 14 Dec 2026 - CMB News",
-   "hi": {
-    "title": "भारत में चीनी के आयात में वृद्धि से यूरोप में चीनी की कीमतें मिली-जुली",
-    "what": "भारत में चीनी के आयात में वृद्धि हुई है, जिससे यूरोप में चीनी की कीमतें मिली-जुली हो गई हैं।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "भारत में चीनी के आयात में वृद्धि से देश में चीनी की उपलब्धता बढ़ेगी, जिससे कीमतें गिर सकती हैं।"
-   },
-   "mr": {
-    "title": "भारतातील साखर आयात वाढल्याने युरोपमध्ये साखरच्या किमती मिश्र",
-    "what": "भारतातील साखर आयात वाढल्याने युरोपमध्ये साखरच्या किमती मिश्र झाल्या आहेत.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "भारतातील साखर आयात वाढल्याने देशातील साखरची उपलब्धता वाढेल, ज्यामुळे किमती खाली येऊ शकतात."
-   },
-   "auto": true,
-   "addedAt": "2026-12-17T06:12:55.043Z"
   }
  ],
  "seen": [
@@ -5327,8 +5328,16 @@
   "a-4a68f02911ff",
   "a-88f6a8ea816d",
   "a-ffb1c5764849",
-  "a-6ed7ce3c8b37"
+  "a-6ed7ce3c8b37",
+  "a-3d1a083fe7a5",
+  "a-45f9bb175c56",
+  "a-62f88889f994",
+  "a-3a43ae555e0f",
+  "a-52d9ad22bd9a",
+  "a-fab1429f9e35",
+  "a-b4e41943d7ac",
+  "a-b13dc23d1c52"
  ],
- "updated": "2026-12-24T06:28:04.319Z",
+ "updated": "2026-12-24T19:00:32.410Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
