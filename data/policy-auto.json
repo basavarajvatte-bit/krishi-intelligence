@@ -1,6 +1,131 @@
 {
  "items": [
   {
+   "id": "a-867c815edd2f",
+   "date": "2026-12-25",
+   "crops": [
+    "wheat"
+   ],
+   "type": "policy",
+   "dir": "neu",
+   "when": "medium",
+   "conf": "low",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNN2VsTHJ2NHlfd0Zaa0VFdjRhdFJLT2dQYzNIY00zalplWmh2bkRzY2tvRXpFMnlXbTNLZ29mZVhpbWRsSk9jckQteEJYWThFSF91UXViUEtXLTJWTG9RWG1ud1V1Y0lUQzlndXRkTnltTW9GRVdfUS0ycHAxT1hidDBPbzhycnNsM3dDetIBVkFVX3lxTE55aHN1c3NkOGszVjVTclFrNHNIdkVZR3YxaXhLbDlyMDcyQ0pZdWVmQ1VWUjJYQ0Z3M29xSDE4cDdoQVBmOUh5QU9oU3lqUFNtM2JieHRR?oc=5",
+   "source_name": "Business Recorder",
+   "headline": "Dar reviews wheat stocks, imports for 2026-27 - Business Recorder",
+   "hi": {
+    "title": "गेहूं के स्टॉक और आयात की समीक्षा",
+    "what": "वित्त मंत्री डार ने 2026-27 के लिए गेहूं के स्टॉक और आयात की समीक्षा की है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "फिलहाल कोई फैसला नहीं हुआ है, इसलिए इसका कोई खास असर नहीं होगा।"
+   },
+   "mr": {
+    "title": "गव्हाच्या साठा आणि आयातीचे पुनरावलोकन",
+    "what": "अर्थमंत्री डार यांनी 2026-27 साठी गव्हाच्या साठा आणि आयातीचे पुनरावलोकन केले आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "अजूनपर्यंत कोणताही निर्णय झालेला नाही, म्हणून त्याचा कोणताही विशेष परिणाम होणार नाही"
+   },
+   "auto": true,
+   "addedAt": "2026-12-25T06:32:39.485Z"
+  },
+  {
+   "id": "a-95607384c95f",
+   "date": "2026-12-24",
+   "crops": [
+    "onion"
+   ],
+   "type": "policy",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "42,807 MT",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQmlJS0N1TnFGa3lfb1gxXzRzM2xJZkxxSGNYakZjZldGVFFkQUZqcHRNeV8tNC1QNHk2OXAtWFpJREM1MWpCRzNaYnk1Nnd3OXp0enI4N0U1SXJZdmNMRlZPQlJCT2ZLV0gtXzhUTTc2QXRHLWo3enR6R1NRWUdkdG42M1V5Um9sR2pSSzFHcjBmWU9BQ1RLMTFLTnhISlM3N3R4QWlWblkwcG0tVjIxclBHR001dUlwQjE3YWpmeUQ1ZEFxeHF2OFZvOWwwcUlydTNQZ0w1WHZYWkRxTXZVd1ZUdXBlOUdyWVHSAe8BQVVfeXFMTm95OUoweWtmcjNRaE1GSmMzUmZYNGRuZGVqc0hXUl9UU0JEQmV1WnAtTHBnUWVYeWlpOVR2emp4UFotNXpRRzluZzJscTd3ZEljQ0JGR0tlNGE5ZzF2eUJDOEtSTTJiUFg5Qkp2WWx5Y2tzVFZXenhYNVk1bFFkbkFrWVBIUWdMNDVSY2laLVNHUGFsUEVMNmE0alV0MDF5NnpTdEp3UkpENzVNNkZUMFd6Rk10UERsWTJZVEVrTzdOY2dxSW9JRjEwVFFPU3pXbkxmTEtaZl91cW03MEM0V3pjWVdqT1lDRDJSallsbjA?oc=5",
+   "source_name": "The Times of India",
+   "headline": "Centre dispatches 42,807 MT of buffer onions to 25 states; Maha gets largest share - The Times of India",
+   "hi": {
+    "title": "केंद्र ने 25 राज्यों में 42,807 एमटी बफर प्याज भेजे; महाराष्ट्र को मिला सबसे बड़ा हिस्सा",
+    "what": "केंद्र सरकार ने 25 राज्यों में 42,807 मीट्रिक टन बफर प्याज भेजे हैं। महाराष्ट्र को सबसे बड़ा हिस्सा मिला है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "इससे प्याज की कीमतें गिर सकती हैं क्योंकि बाजार में प्याज की उपलब्धता बढ़ जाएगी।"
+   },
+   "mr": {
+    "title": "केंद्राने २५ राज्यांमध्ये ४२,८०७ एमटी बफर कांदे पाठवले; महाराष्ट्राला मिळाला सर्वात मोठा वाटा",
+    "what": "केंद्र सरकारने २५ राज्यांमध्ये ४२,८०७ मेट्रिक टन बफर कांदे पाठवले आहेत. महाराष्ट्राला सर्वात मोठा वाटा मिळाला आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "यामुळे कांद्याच्या किमती खाली येऊ शकतात कारण बाजारात कांद्याचा पुरवठा वाढेल."
+   },
+   "auto": true,
+   "addedAt": "2026-12-25T06:33:35.872Z"
+  },
+  {
+   "id": "a-1a42556c41f8",
+   "date": "2026-12-24",
+   "crops": [
+    "soybean"
+   ],
+   "type": "intl",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "4 mln tons",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUXcybmtOc1Brc2NJd3AzWnh3TVVWYm5kMDU5Ulg0QjhFMjFVblF3YmQ2NFVkTHluaEZEejJMZXk1ckdsUElRNUlmUGZ5WlpVODN6RURhNWRhTnN4VHU0RjdDb0V3VlpjVnZmejc3UkpOUXpVcU9kVmY5U00xYnM1QXgzR2tCRkU5WkRyRkZCdTNwUFo4QWU0eF95NmlTSFJSUEctVGNiWFFvb0tSYTRCRw?oc=5",
+   "source_name": "УкрАгроКонсалт",
+   "headline": "Brazil’s soybean crop forecast cut by 4 mln tons in three weeks amid drought - УкрАгроКонсалт",
+   "hi": {
+    "title": "ब्राजील में सोयाबीन की फसल का अनुमान 4 मिलियन टन कम किया गया",
+    "what": "ब्राजील में सोयाबीन की फसल का अनुमान 4 मिलियन टन कम किया गया है। यह सूखे के कारण हुआ है।",
+    "why": "सूखे के कारण",
+    "effect": "भारतीय किसानों के लिए सोयाबीन का भाव बढ़ने की संभावना है क्योंकि दुनिया में सोयाबीन की कमी होगी"
+   },
+   "mr": {
+    "title": "ब्राझीलमध्ये सोयाबीनच्या पीकचा अंदाज ४ मिलियन टन कमी केला",
+    "what": "ब्राझीलमध्ये सोयाबीनच्या पीकचा अंदाज ४ मिलियन टन कमी केला आहे. हे दुष्काळामुळे झाले आहे.",
+    "why": "दुष्काळामुळे",
+    "effect": "भारतीय शेतकऱ्यांसाठी सोयाबीनच्या भावात वाढ होण्याची शक्यता आहे कारण जगभरात सोयाबीनच्या कमतरतेची समस्या निर्माण होईल"
+   },
+   "auto": true,
+   "addedAt": "2026-12-25T06:33:25.971Z"
+  },
+  {
+   "id": "a-10613f813b25",
+   "date": "2026-12-24",
+   "crops": [
+    "other",
+    "soybean"
+   ],
+   "type": "intl",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWEZWRVdNYkRKXzR6RFlvUi1FZzNsSTRITS1BY2pWb3MtY18xNURxZFRjZGd4MmZ6d2V5SklQRndjSUlUOXJWQXVwWi1aNlFQYXZncFRTVTVvam1jOTV6T1JYWmIxaTFXLU84T3VBMXN2SUg2NlpTa1pncE1rcHAzaXZOUDgwSzJXNG9HaHFlRl9iZ1pfRUdlaXZjVjI?oc=5",
+   "source_name": "Farm Progress",
+   "headline": "El Niño cuts Brazil's corn forecast, threatens soy crop - Farm Progress",
+   "hi": {
+    "title": "ब्राजील में एल नीनो के कारण मक्का का उत्पादन अनुमान घटा, सोयाबीन फसल को खतरा",
+    "what": "ब्राजील में एल नीनो के कारण मक्का का उत्पादन अनुमान घट गया है और सोयाबीन फसल को खतरा है।",
+    "why": "एल नीनो के कारण ब्राजील में मौसम खराब होने से मक्का का उत्पादन अनुमान घट गया है।",
+    "effect": "भारतीय किसानों के लिए मक्का और सोयाबीन का भाव बढ़ने की संभावना है क्योंकि दुनिया में इन फसलों की कमी हो सकती है।"
+   },
+   "mr": {
+    "title": "ब्राझिलमध्ये एल निनो मुळे मक्याच्या उत्पादनाचा अंदाज घटला, सोयाबीन पिकाला धोका",
+    "what": "ब्राझिलमध्ये एल निनो मुळे मक्याच्या उत्पादनाचा अंदाज घटला आहे आणि सोयाबीन पिकाला धोका आहे.",
+    "why": "एल निनो मुळे ब्राझिलमध्ये हवामान खराब होण्याने मक्याच्या उत्पादनाचा अंदाज घटला आहे.",
+    "effect": "भारतीय शेतकऱ्यांसाठी मक्या आणि सोयाबीनच्या भावात वाढ होण्याची शक्यता आहे कारण जगभरात या पिकांच्या कमतरतेची शक्यता आहे."
+   },
+   "auto": true,
+   "addedAt": "2026-12-25T06:33:15.176Z"
+  },
+  {
    "id": "a-62f88889f994",
    "date": "2026-12-24",
    "crops": [
@@ -123,6 +248,37 @@
    },
    "auto": true,
    "addedAt": "2026-12-24T06:26:43.643Z"
+  },
+  {
+   "id": "a-b639d27df102",
+   "date": "2026-12-23",
+   "crops": [
+    "soybean"
+   ],
+   "type": "intl",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdjBNRUU4RFN0WDFYQ1VraUVTZU1QUWh5akFHZk5hWmNZUXhTdnJqYTlDMUcxRWlQS29rU2JSU2IyQ0RPbVNkTzdBcUp5RmU1VVJyV3hDRUdQMHNnNm5OMXUxR2djMFM4dHBjYkdfTm9yU09QQ0RIMWo3SDdfV256SkItakg5XzVPa2xhNE13T1d1M0kzRWZlQTl2WnE1QQ?oc=5",
+   "source_name": "AgWeb",
+   "headline": "Strongest El Niño on Record Could Spell Disaster For Brazil’s Soybean Crop - AgWeb",
+   "hi": {
+    "title": "ब्राजील की सोयाबीन फसल के लिए रिकॉर्ड पर सबसे मजबूत एल नीनो आपदा का संकेत",
+    "what": "ब्राजील में सोयाबीन की फसल को एल नीनो के कारण नुकसान हो सकता है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "भारतीय सोयाबीन किसानों के लिए भाव बढ़ने की संभावना है क्योंकि दुनिया में सोयाबीन की कमी हो सकती है।"
+   },
+   "mr": {
+    "title": "ब्राझिलच्या सोयाबीन पीकसाठी रेकॉर्डवरील सर्वात मजबूत एल निनो आपत्ती",
+    "what": "ब्राझिलमध्ये सोयाबीनच्या पीकवर एल निनो मुळे नुकसान होऊ शकते.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "भारतीय सोयाबीन शेतकऱ्यांसाठी भाव वाढण्याची शक्यता आहे कारण जगभरात सोयाबीनच्या कमतरतेची शक्यता आहे."
+   },
+   "auto": true,
+   "addedAt": "2026-12-25T06:33:01.077Z"
   },
   {
    "id": "a-4a68f02911ff",
@@ -4528,163 +4684,6 @@
    },
    "auto": true,
    "addedAt": "2026-12-16T08:44:21.316Z"
-  },
-  {
-   "id": "a-74fd041852d2",
-   "date": "2026-12-15",
-   "crops": [
-    "soybean"
-   ],
-   "type": "import",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOUc4SzZzcHgxNDdWOVpPbjFyVkNMZE82RGR1QTBrX2lHNnpqb2d6ZVNRdzZXWUdramJYSVk2VHhQMW0tWllQbTJURmNvai03T0VfdHdxdDQtalNCUTIxeTgyU0ZIRnZfLWt5U1FIOWRRQzR6RWN6TGJFTVRaREtubW9Ba3Vsck10NkRYc2xSUDhscGk5M29VQUpOcWtiNUl0SkFRd2llOGxHTnBkZUxzdHdhbUVUTjhkX2tqSW92ZFdQYlVjUVBqc2ZibVB6NW9p?oc=5",
-   "source_name": "Investment Guru India",
-   "headline": "India's Soybean Imports Set to Halve Amid Customs Probe By Amit Gupta - Kedia Advisory - Investment Guru India",
-   "hi": {
-    "title": "भारत के सोयाबीन आयात में आधी की कमी",
-    "what": "भारत के सोयाबीन आयात में आधी की कमी आने वाली है। इसका कारण कस्टम जांच है।",
-    "why": "कस्टम जांच के कारण",
-    "effect": "सोयाबीन किसानों को फायदा हो सकता है क्योंकि आयात कम होने से उनकी फसल की मांग बढ़ सकती है"
-   },
-   "mr": {
-    "title": "भारताच्या सोयाबीन आयातीत अर्धी कमी",
-    "what": "भारताच्या सोयाबीन आयातीत अर्धी कमी येणार आहे। ह्याचे कारण कस्टम चौकशी आहे.",
-    "why": "कस्टम चौकशी मुळे",
-    "effect": "सोयाबीन शेतकऱ्यांना फायदा होऊ शकतो कारण आयात कमी होण्याने त्यांच्या पिकाची मागणी वाढू शकते"
-   },
-   "auto": true,
-   "addedAt": "2026-12-16T08:44:10.477Z"
-  },
-  {
-   "id": "a-00cfd1e73adf",
-   "date": "2026-12-15",
-   "crops": [
-    "other"
-   ],
-   "type": "policy",
-   "dir": "neu",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcThtNUhFaVdaTWxqRmpMMGU5TmxLRjhLRlJUMUxtcTJMRm9wbEJaRVhjeFBpQTVoaVZCaGN1TGE0RDZNakg3RkEzdEhVbHctZFE0bnJEWGt3dDdtQ0JuX2hLamZLNEZ2cEFkU1JfcGFKQWstOV9heGhlbFhzWktVc2h2WnhnTE9va08tWFhidnFHY2NITmdncE5oSkt5dVhNOFFOekdkcm9FZjVKU25FdlpHTnlraW1FWWd2MXZ0U3FDaXRUMTFQenp2NF92dm_SAdYBQVVfeXFMUGpIYk5qUUlXZDktNUd2T1d2U3NOSjhzNk5tRG0wWWxiazZSMnBXRURfZmVjdW5yWHUzQ01GNEhwak9seGIyXzRsYlhzWk0zQXpDbGdzVm1DVXliZW4wNGJZbExObXVhT1FMRzgzemdZcFc3OHNaWTlWdFNVbHBUZm1xNnotMUphNEdjVFZOYS1PU1NiMUtMd3JBM3VaSzR2Z0VEWnVtbkxteGsyTEJjSHN6Q0kwTGJFeXZIT2R3SnlmTlVKZkRhYk5xek50ekg0bG9zUUpGQQ?oc=5",
-   "source_name": "The Financial Express",
-   "headline": "Sensitive agri-items dairy, ethanol, GM crops kept out of India-US interim deal - The Financial Express",
-   "hi": {
-    "title": "भारत-अमेरिका अंतरिम समझौते से संवेदनशील कृषि उत्पादों को बाहर रखा गया",
-    "what": "भारत और अमेरिका के बीच हुए अंतरिम समझौते में डेयरी, एथेनॉल और जीएम फसलों को शामिल नहीं किया गया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "इस फैसले का कृषि उत्पादों की कीमतों पर कोई खास असर नहीं पड़ेगा क्योंकि यह समझौता इन उत्पादों को शामिल नहीं करता है।"
-   },
-   "mr": {
-    "title": "भारत-अमेरिका मध्यवर्ती करारातील संवेदनशील कृषी उत्पादने वगळली",
-    "what": "भारत आणि अमेरिका यांच्यातील मध्यवर्ती करारात दूध, इथेनॉल आणि जेनेटिक रूपांतरित पिकांचा समावेश करण्यात आलेला नाही.",
-    "why": "बातमीत कारण नमूद करण्यात आलेले नाही",
-    "effect": "या निर्णयाचा कृषी उत्पादनांच्या किमतींवर कोणताही विशेष परिणाम होणार नाही कारण हा करार या उत्पादनांचा समावेश करत नाही।"
-   },
-   "auto": true,
-   "addedAt": "2026-12-15T14:13:46.670Z"
-  },
-  {
-   "id": "a-ae27dd41269f",
-   "date": "2026-12-15",
-   "crops": [
-    "oilseed",
-    "other"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "53 Percent",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNU213RjZHSTcyTVNKTHNuNlZuTWVjMDJFV0dEUDB3ZlZUT21iaWltN0tUTmVZTWNQdk5FeUNYbUU2TEdmYXA2RlpCYkJTeXpaejN2SDBBbXp3WFdaTzlKQ1ZRRzNBenZ2WVdVMk5senM5WXZFNXZJNVRIQ3N4a3MzZUd2Ql81Uk5pY1JXUXB4U1pvTHp5aXg2SE5STlh1MkpueFR1M2JMcjB4ZnBoMXdWd0xVWlZ1UFZEUU1zNlJqTk1ybnBnZVdzU1R5Tm16ejRpVmlxMm1GWdIB3AFBVV95cUxNcFh1QlNYc19lUTFzWDhNQ0syaUhnY2xrM1BOeWJPeGlzckFMSnRNa1hPS0F0cHNrUml0blc3RFdmbzVKZ2ZhMW5ydldndGFPNVk5dzBmYWd4cE1iMTlOcHYySVZSeGxyNFVfX05jTVdsMmk4Y3FPeUktS1JWQm14RFBYYmszZjhJd3FqVlRZQTM2SXhpa1lrSk1ST3dfbVZQQlNrU2RfbFdpbEtpQVhmc0JNUmNKUEpiZk16T3RrOUhFQTJCdFFQcHZzbXMyblpXUVZjQU5UVHRZeVlz?oc=5",
-   "source_name": "RuralVoice",
-   "headline": "Crude Palm Oil Imports Rise 53 Percent in November as India’s Vegetable Oil Imports Decline 14 Percent - RuralVoice",
-   "hi": {
-    "title": "नवंबर में कच्चे पाम तेल के आयात में 53 प्रतिशत की वृद्धि",
-    "what": "नवंबर में कच्चे पाम तेल के आयात में 53 प्रतिशत की वृद्धि हुई है। भारत के सब्जी तेल आयात में 14 प्रतिशत की गिरावट आई है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "कच्चे पाम तेल के आयात में वृद्धि से सोयाबीन, मूंगफली और सरसों जैसे तेल बीज उत्पादक किसानों को नुकसान हो सकता है क्योंकि उनकी मांग घट जाएगी।"
-   },
-   "mr": {
-    "title": "नोव्हेंबरमध्ये कच्च्या पाम तेल आयात ५३ टक्क्यांनी वाढले",
-    "what": "नोव्हेंबरमध्ये कच्च्या पाम तेल आयात ५३ टक्क्यांनी वाढले आहे. भारताच्या भाजीपाला तेल आयातीत १४ टक्क्यांची घट झाली आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "कच्च्या पाम तेल आयात वाढल्यामुळे सोयाबीन, मूग आणि सरसों यांसारख्या तेल बियाणे उत्पादक शेतकऱ्यांना नुकसान होऊ शकते कारण त्यांची मागणी कमी होईल"
-   },
-   "auto": true,
-   "addedAt": "2026-12-15T14:13:34.772Z"
-  },
-  {
-   "id": "a-4164eefaf34e",
-   "date": "2026-12-15",
-   "crops": [
-    "soybean"
-   ],
-   "type": "import",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaXFic1hHb3pYZE1MTGpXaE9OaC0zcF9EMTFscEhjVGRsLVFITmFFWmpCbkU4emFiUG5SS2JmQmFXZ0pLN2dGUjdzdE5nNW5JZ2NvU2ZrN1FMUkxuUWVwM2Q3cXVJN3c3VjNMd0Vna2l5TGJZTWllOURvTzNaNUVGazE1TzhvTTVMXzl0M3p5N0E3bmRUMGVPYWhqWkVMakJWOW5tUGlObURYelNyRlE?oc=5",
-   "source_name": "Investing.com India",
-   "headline": "India’s Soybean Imports Set to Halve Amid Customs Probe By Kedia Advisory - Investing.com India",
-   "hi": {
-    "title": "भारत के सोयाबीन आयात में आधी की कमी",
-    "what": "भारत के सोयाबीन आयात में आधी की कमी आने की संभावना है। यह कमी कस्टम जांच के कारण हो रही है।",
-    "why": "कस्टम जांच के कारण",
-    "effect": "सोयाबीन किसानों को फायदा हो सकता है क्योंकि आयात में कमी से उनकी फसल की मांग बढ़ सकती है"
-   },
-   "mr": {
-    "title": "भारताच्या सोयाबीन आयातीत अर्धी कमी",
-    "what": "भारताच्या सोयाबीन आयातीत अर्धी कमी येण्याची शक्यता आहे। ही कमी कस्टम चौकशी मुळे होत आहे.",
-    "why": "कस्टम चौकशी मुळे",
-    "effect": "सोयाबीन शेतकऱ्यांना फायदा होऊ शकतो कारण आयातीत कमी झाल्याने त्यांच्या पिकाची मागणी वाढू शकते"
-   },
-   "auto": true,
-   "addedAt": "2026-12-15T14:13:07.779Z"
-  },
-  {
-   "id": "a-fe91bf904535",
-   "date": "2026-12-15",
-   "crops": [
-    "oilseed",
-    "other"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNaGJlWi01NkV2Sy00SG5kMnF4SHpFTm1wVUlaRWFTOFhSaEZ4WnRwQUFoV1JJTzZzMi0yWXh6NmI5Z0Q4Nk56SW5kNGduaTdORDdwSEhSVTE1VUNzOGZHYXA4TWQzTHRicm5Rb0FuT0xBZnRnMVlINl9xbXBtZFprYjdJLWhJTnZMbnJyZWpzZGdNTmZ1U3VfWkpaUnFwSzc0MUZQQW1PaDFseE1mWVpXdUpTUTZma0NUS2NvbnBSVnJNSTZweHZVYUpSUFZ2a2Z3S1BxLWdCbnVzTTcyLXBxNDVCY0ZRVDJ2YTlsSk5OaWZMNXpYZjJfazdMdFVRWmRRV1HSAYICQVVfeXFMTWhiZVotNTZFdkstNEhuZDJxeEh6RU5tcFVJWkVhUzhYUmhGeFp0cEFBaFdSSU82czItMll4ejZiOWdEODZOekluZDRnbmk3TkQ3cEhIUlUxNVVDczhmR2FwOE1kM0x0YnJuUW9Bbk9MQWZ0ZzFZSDZfcW1wbWRaa2I3SS1oSU52TG5ycmVqc2RnTU5mdVN1X1pKWlJxcEs3NDFGUEFtT2gxbHhNZllaV3VKU1E2ZmtDVEtjb25wUlZyTUk2cHh2VWFKUlBWdmtmd0tQcS1nQm51c003Mi1wcTQ1QmNGUVQydmE5bEpOTmlmTDV6WGYyX2s3THRVUVpkUVdR?oc=5",
-   "source_name": "The Economic Times",
-   "headline": "India's palm oil imports hit 15-month high in November as refiners shift from soft oils - The Economic Times",
-   "hi": {
-    "title": "भारत में पाम ऑयल का आयात 15 महीने के उच्चतम स्तर पर",
-    "what": "नवंबर में भारत में पाम ऑयल का आयात 15 महीने के उच्चतम स्तर पर पहुंच गया है। रिफाइनर्स ने सॉफ्ट ऑयल से पाम ऑयल की ओर रुख किया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "इसका सोयाबीन और मूंगफली के किसानों पर नकारात्मक प्रभाव पड़ेगा क्योंकि पाम ऑयल का आयात बढ़ने से उनकी मांग कम हो जाएगी।"
-   },
-   "mr": {
-    "title": "भारतात पाम ऑयल आयात १५ महिन्यांच्या उच्चतम स्तरावर",
-    "what": "नोव्हेंबरमध्ये भारतात पाम ऑयल आयात १५ महिन्यांच्या उच्चतम स्तरावर पोहोचला आहे. रिफाइनर्सने सॉफ्ट ऑयलच्या ऐवजी पाम ऑयलकडे वळले आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "याचा सोयाबीन आणि मोहरीच्या शेतकऱ्यांवर नकारात्मक परिणाम होईल कारण पाम ऑयल आयात वाढल्याने त्यांची मागणी कमी होईल."
-   },
-   "auto": true,
-   "addedAt": "2026-12-15T14:12:58.448Z"
   }
  ],
  "seen": [
@@ -5336,8 +5335,14 @@
   "a-52d9ad22bd9a",
   "a-fab1429f9e35",
   "a-b4e41943d7ac",
-  "a-b13dc23d1c52"
+  "a-b13dc23d1c52",
+  "a-867c815edd2f",
+  "a-424795d3eba8",
+  "a-b639d27df102",
+  "a-10613f813b25",
+  "a-1a42556c41f8",
+  "a-95607384c95f"
  ],
- "updated": "2026-12-24T19:00:32.410Z",
+ "updated": "2026-12-25T06:33:39.883Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
