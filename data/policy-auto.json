@@ -1,6 +1,99 @@
 {
  "items": [
   {
+   "id": "a-2b9135823b0d",
+   "date": "2026-12-25",
+   "crops": [
+    "onion"
+   ],
+   "type": "export",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "high",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNREJxRS1OaVp0RDNDVHdXelo5d3ZCWkVwakhOZ0RnM3lWa1hBRTU0dld0MVpERXBSbkxhcVFqVklxWUU1MzczRWFZTUV0V1BONjJpRkVDTkQwaGNQTVAteHlhM3RXOE9wWmMxbGlFSDJTWWNyVlVLbklrS0JYQm9OM1lB?oc=5",
+   "source_name": "bdglobaltimes.com",
+   "headline": "Onion prices collapse in India as Bangladesh does not import - bdglobaltimes.com",
+   "hi": {
+    "title": "भारत में प्याज की कीमतें ढह गईं क्योंकि बांग्लादेश आयात नहीं करता",
+    "what": "भारत में प्याज की कीमतें गिर गई हैं क्योंकि बांग्लादेश प्याज का आयात नहीं कर रहा है।",
+    "why": "बांग्लादेश द्वारा प्याज का आयात न करने से",
+    "effect": "प्याज की कीमतें गिरने का दबाव है क्योंकि भारत में प्याज की अधिक मात्रा है"
+   },
+   "mr": {
+    "title": "भारतात प्याजच्या किमती कोसळल्या कारण बांगलादेश आयात करत नाही",
+    "what": "भारतात प्याजच्या किमती खाली आल्या आहेत कारण बांगलादेश प्याज आयात करत नाही.",
+    "why": "बांगलादेश प्याज आयात करत नाही म्हणून",
+    "effect": "प्याजच्या किमती खाली येण्याचा दबाव आहे कारण भारतात प्याजचे प्रमाण जास्त आहे"
+   },
+   "auto": true,
+   "addedAt": "2026-12-25T18:52:52.614Z"
+  },
+  {
+   "id": "a-132259f7f5dc",
+   "date": "2026-12-25",
+   "crops": [
+    "onion"
+   ],
+   "type": "policy",
+   "dir": "pos",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMDdFUFdYdnRhb0w1WHg3bTNiRDhJSXNPNUVCeGxMTkdNNTFyeEloRm1NNS1UNzlCbXlRTHBCSTVpdjFVQlhKR254SVBqRjAtdWk4RTRnd0xHeW4zYWxianRGQ1pvQ3p4ZGQzZXMxdHpFd3prVFRTTXQ1NFRZQ051eUY4NmN3ZF9yVkEw0gGQAUFVX3lxTE5kV3NkSHBpbk1USTU0bXpHWGY0TVR0d01WYWppbkw3M0pvVUFOeC1OcGhNTEYtSTZvanFpWnZyUFRJQlpjNE1La3FxT1AwSVJpV0dsdEwzSlF6MV9aa28tRzZJakE4LTFyT3FZT3QwVEIyRHpoQTEwVXJCc2N3cTNpUDBXdHl6Tm9jcTNXcEpUbQ?oc=5",
+   "source_name": "The Avenue Mail",
+   "headline": "Maharashtra Farmers Warn of Protests Over Onion Export Curbs - The Avenue Mail",
+   "hi": {
+    "title": "महाराष्ट्र के किसान प्याज निर्यात पर प्रतिबंध के विरोध में विरोध प्रदर्शन की चेतावनी दे रहे हैं",
+    "what": "महाराष्ट्र के किसान प्याज निर्यात पर प्रतिबंध के विरोध में विरोध प्रदर्शन की चेतावनी दे रहे हैं। सरकार ने प्याज निर्यात पर प्रतिबंध लगाया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "प्याज किसानों को इसका फायदा हो सकता है क्योंकि निर्यात पर प्रतिबंध से देश में प्याज की अधिक मांग हो सकती है और इसके दाम बढ़ सकते हैं।"
+   },
+   "mr": {
+    "title": "महाराष्ट्रातील शेतकरी प्याज निर्यातवरील निर्बंधांवरील निदर्शनांची धमकी देत आहेत",
+    "what": "महाराष्ट्रातील शेतकरी प्याज निर्यातवरील निर्बंधांवरील निदर्शनांची धमकी देत आहेत. सरकारने प्याज निर्यातवर निर्बंध लादले आहेत.",
+    "why": "बातमीत कारण नाही सांगितले",
+    "effect": "प्याज शेतकऱ्यांना याचा फायदा होऊ शकतो कारण निर्यातवरील निर्बंधामुळे देशात प्याजची मागणी वाढू शकते आणि त्याच्या किमती वाढू शकतात."
+   },
+   "auto": true,
+   "addedAt": "2026-12-25T18:52:32.281Z"
+  },
+  {
+   "id": "a-35fc7cf5a6bf",
+   "date": "2026-12-25",
+   "crops": [
+    "onion"
+   ],
+   "type": "policy",
+   "dir": "neg",
+   "when": "short",
+   "conf": "high",
+   "priority": "high",
+   "qty": null,
+   "official": true,
+   "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMFFNNHpvWnJVSVlpV0ppS2JBUjdUb0FqNWkyak1EbXJZSGduZGJaajVJdVV5Q1V0WkRObU0tdkI3M19KYlRyZ0lTbFE1bWNUT21iSjRkX3JwOGNDN2hXaXVlUzNaN193cHpoYW5raEVDTVBmM1U3bkgtLUphcDk3cnhzUEZRQkZOaV84azFPSHhGVkM4TmJyN0FaZ0VzdE1SMlZqVWxneXlFRjNj?oc=5",
+   "source_name": "DD News",
+   "headline": "Centre begins targeted release of onion buffer stocks to check seasonal price rise - DD News",
+   "hi": {
+    "title": "केंद्र ने प्याज की बफर स्टॉक की लक्षित रिलीज शुरू की",
+    "what": "केंद्र सरकार ने प्याज की बफर स्टॉक की लक्षित रिलीज शुरू की है। इसका उद्देश्य मौसमी मूल्य वृद्धि को रोकना है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "प्याज की कीमतें गिरेंगी क्योंकि बफर स्टॉक की रिलीज से बाजार में प्याज की उपलब्धता बढ़ेगी"
+   },
+   "mr": {
+    "title": "केंद्राने कांद्याच्या बफर स्टॉकची लक्षित रिलीज सुरू केली",
+    "what": "केंद्र सरकारने कांद्याच्या बफर स्टॉकची लक्षित रिलीज सुरू केली आहे. हे मौसमी किमती वाढ रोखण्यासाठी आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "कांद्याच्या किमती कमी होतील कारण बफर स्टॉकच्या रिलीजमुळे बाजारात कांद्याची उपलब्धता वाढेल"
+   },
+   "auto": true,
+   "addedAt": "2026-12-25T18:52:20.850Z"
+  },
+  {
    "id": "a-867c815edd2f",
    "date": "2026-12-25",
    "crops": [
@@ -248,6 +341,37 @@
    },
    "auto": true,
    "addedAt": "2026-12-24T06:26:43.643Z"
+  },
+  {
+   "id": "a-fe971997f372",
+   "date": "2026-12-23",
+   "crops": [
+    "rice"
+   ],
+   "type": "export",
+   "dir": "pos",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "$418/tonne",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdmgxM2NILUg3c0U4a3VoZEdpeUlZSEUwLVR2VVZOT240aHNiMkEtSDVNRlZadWJCZDE0cEtrcXJJQ0xLLVBtd3dGMm1QNUNUMzJVYW84RmZ0dGVRSHp0OFoxZk1xV3hiZi1mSFQ5VVYzNmxLbHNTLXpVb3hXLU5ZZzVtbGt2YWJibUxTd2QzUjExQ2ZlRDN5X1BrN0ZRMWJ6czIxc2FyZFkzUTJoRHlnOUZOODl5cTFsWnlCTW1Cc2g?oc=5",
+   "source_name": "BigMint",
+   "headline": "India: IR-64 5% parboiled rice prices rise to $418/tonne amid firm export demand - BigMint",
+   "hi": {
+    "title": "भारत: निर्यात मांग स्थिर रहने से आईआर-64 5% परबोल्ड चावल की कीमतें $418/टन पर पहुंची",
+    "what": "भारत में आईआर-64 5% परबोल्ड चावल की कीमतें $418/टन पर पहुंच गई हैं। इसका कारण निर्यात मांग स्थिर रहना है।",
+    "why": "निर्यात मांग स्थिर रहने से",
+    "effect": "चावल की कीमतें बढ़ेंगी क्योंकि देश से बाहर मांग अधिक होने से चावल की मांग बढ़ जाती है और कीमतें बढ़ जाती हैं।"
+   },
+   "mr": {
+    "title": "भारत: निर्यात मागणी स्थिर राहण्यामुळे आयआर-64 ५% परबोल्ड तांदूळाच्या किमती $४१८/टनवर पोहोचल्या",
+    "what": "भारतात आयआर-64 ५% परबोल्ड तांदूळाच्या किमती $४१८/टनवर पोहोचल्या आहेत. याचे कारण निर्यात मागणी स्थिर राहणे आहे.",
+    "why": "निर्यात मागणी स्थिर राहण्यामुळे",
+    "effect": "तांदूळाच्या किमती वाढतील कारण देशाबाहेरील मागणी जास्त असल्यामुळे तांदूळाची मागणी वाढते आणि किमती वाढतात."
+   },
+   "auto": true,
+   "addedAt": "2026-12-25T18:53:23.780Z"
   },
   {
    "id": "a-b639d27df102",
@@ -4557,133 +4681,6 @@
    },
    "auto": true,
    "addedAt": "2026-12-17T06:12:45.607Z"
-  },
-  {
-   "id": "a-6fb7d417d38a",
-   "date": "2026-12-15",
-   "crops": [
-    "sugar"
-   ],
-   "type": "policy",
-   "dir": "pos",
-   "when": "short",
-   "conf": "medium",
-   "priority": "high",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZVRYdFVvRVc1OExsM1RwV2tYS0J6ckVXYTBZV0hqQS1hYUtldmdxYUlENHFldE1hcmlQSFVHdUUyLTJuMTV3ZkRnUDRkZTIyYU5HZzdtemFZNFZCWVVxTGFieG1OOHJOR1BJYjFpbEFiN1dIOVUxeHRxWk5YdmZVRmJ6MTROUE5BY1RGOGJB?oc=5",
-   "source_name": "Nasdaq",
-   "headline": "Sugar Prices Rally as India Drops Raw Sugar Import Quota - Nasdaq",
-   "hi": {
-    "title": "चीनी की कीमतें बढ़ी: भारत ने कच्ची चीनी आयात कोटा हटाया",
-    "what": "भारत ने कच्ची चीनी आयात कोटा हटा दिया है, जिससे चीनी की कीमतें बढ़ गई हैं।",
-    "why": "कच्ची चीनी आयात कोटा हटाने से देश में चीनी की कमी हो सकती है, जिससे कीमतें बढ़ जाती हैं।",
-    "effect": "चीनी की कीमतें बढ़ेंगी क्योंकि आयात कोटा हटाने से देश में चीनी की कमी हो सकती है।"
-   },
-   "mr": {
-    "title": "साखरच्या किमती वाढल्या : भारताने कच्च्या साखर आयात कोटा काढून टाकला",
-    "what": "भारताने कच्च्या साखर आयात कोटा काढून टाकला आहे, ज्यामुळे साखरच्या किमती वाढल्या आहेत.",
-    "why": "कच्च्या साखर आयात कोटा काढून टाकल्याने देशात साखरची कमी होऊ शकते, ज्यामुळे किमती वाढतात.",
-    "effect": "साखरच्या किमती वाढतील कारण आयात कोटा काढून टाकल्याने देशात साखरची कमी होऊ शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-12-16T21:17:04.476Z"
-  },
-  {
-   "id": "a-f70a05ef3ff7",
-   "date": "2026-12-15",
-   "crops": [
-    "other",
-    "rice",
-    "wheat",
-    "sugar"
-   ],
-   "type": "policy",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "high",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbVpxYjVmX3BzQXh1MFVlSzdUY0k3dE1wMDdHdVIwam94TkJMeFpzNERxSVJTVTdyTmlWRXVKVUxBa1puSTJWV200T2RKSzVCMjdrUEFiQkdmSXNFTzlfbzExZzNXQ1djSU9ZRWVnQXZZOG8wMXJ4aUJCLWgycU8xOHp5LW8tc1dyVXFkWFVIODJ4NFFCWlF2VjNaRGxKbnpEeTFDbHBBZ2VMTjR5Y05KNHNYbHZYZ3FsTENzUDJpZW5YSHlNbXJPRmZhb1FYeWNTQ0RNUW14aWpfalpR0gHiAUFVX3lxTE1KWnRLS0ZVS2tmYmZjaHQtWGIwd083UUk5ZC01SkgzM1RjY0x1Ym5IMmxYS2t6TUwxY3BpNU9Db1lwYjBSclY4MHl4RVZrUjZNNHB6THltWnN4WFBaSk11dDlVOW9wZU1Eek9mSDE2SWZCenhaalFRUlBxQlp3VF83OUJ1ampIXzhJWk1mQjJuZnpVQjJoWHp5N1g3TXgwOGx5Qi1FMnJuOFNPVng3QXlib1lkV2RkVzZXbTR6TExnY284V28xdm9zUDVkVHNReXQxcy02alAyYnc0QkE1aDdyV3c?oc=5",
-   "source_name": "The Statesman",
-   "headline": "India-US trade deal: Dairy, rice, wheat, sugar protected; Indian farm exports get zero-duty access - The Statesman",
-   "hi": {
-    "title": "भारत-अमेरिका व्यापार समझौता: दूध, चावल, गेहूं, चीनी सुरक्षित; भारतीय कृषि निर्यात को शून्य-शुल्क प्रवेश मिला",
-    "what": "भारत-अमेरिका व्यापार समझौते में दूध, चावल, गेहूं और चीनी को सुरक्षित रखा गया है। भारतीय कृषि निर्यात को अमेरिका में शून्य-शुल्क प्रवेश मिलेगा।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "भारतीय किसानों को अपनी फसलों के लिए बेहतर मूल्य मिलेगा क्योंकि उन्हें अमेरिका में शून्य-शुल्क प्रवेश मिलेगा और उनकी फसलें सुरक्षित होंगी।"
-   },
-   "mr": {
-    "title": "भारत-अमेरिका व्यापार करार: दूध, तांदूळ, गव्हा, साखर सुरक्षित; भारतीय शेती निर्यातला शून्य-कर प्रवेश मिळाला",
-    "what": "भारत-अमेरिका व्यापार करारात दूध, तांदूळ, गव्हा आणि साखर यांना सुरक्षित ठेवले आहे. भारतीय शेती निर्यातला अमेरिकेत शून्य-कर प्रवेश मिळाला आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "भारतीय शेतकऱ्यांना त्यांच्या पिकांसाठी चांगले मूल्य मिळेल कारण त्यांना अमेरिकेत शून्य-कर प्रवेश मिळेल आणि त्यांची पिके सुरक्षित राहतील।"
-   },
-   "auto": true,
-   "addedAt": "2026-12-16T08:45:21.360Z"
-  },
-  {
-   "id": "a-2229447b5414",
-   "date": "2026-12-15",
-   "crops": [
-    "cotton"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdjA0RTVjUDh0ZTdFcHcwazZWOHRPa2JGWHFNWFROcnFSUENmdXM4QjhhX2dMaFdZOHdONUdaaTNPLUZSdHlFTElQUDBJYXpJTU9FZFdwOVFQUkw1U0VPei1JelVhZDFmX0QtSmJpbGJFdHN4ODVoTHJYZlZ3REFqOVpiLWwzVG9N?oc=5",
-   "source_name": "Daily Times Of Bangladesh",
-   "headline": "India’s US tariff edge puts Bangladesh’s cotton strategy in focus - Daily Times Of Bangladesh",
-   "hi": {
-    "title": "भारत का अमेरिकी टैरिफ बढ़त के कारण बांग्लादेश की कपास रणनीति पर ध्यान केंद्रित",
-    "what": "भारत को अमेरिका से कपास आयात पर टैरिफ बढ़त मिली है, जिससे बांग्लादेश की कपास रणनीति पर ध्यान केंद्रित हो गया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "भारतीय कपास किसानों को नुकसान हो सकता है क्योंकि बांग्लादेश की कपास रणनीति पर ध्यान केंद्रित होने से उनकी कपास की मांग कम हो सकती है।"
-   },
-   "mr": {
-    "title": "भारताच्या अमेरिकन टॅरिफच्या बढतीमुळे बांगलादेशच्या कापूस रणनीतीवर लक्ष केंद्रित",
-    "what": "भारताला अमेरिकेकडून कापूस आयातवर टॅरिफ बढत मिळाली आहे, ज्यामुळे बांगलादेशच्या कापूस रणनीतीवर लक्ष केंद्रित झाले आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "भारतीय कापूस शेतकऱ्यांना नुकसान होऊ शकते कारण बांगलादेशच्या कापूस रणनीतीवर लक्ष केंद्रित होण्यामुळे त्यांच्या कापूसची मागणी कमी होऊ शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-12-16T08:44:46.244Z"
-  },
-  {
-   "id": "a-f543be713d67",
-   "date": "2026-12-15",
-   "crops": [
-    "soybean"
-   ],
-   "type": "import",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4NGVFT0ZMVllOeG85elhQeE8tbkRQYU5vVl9TRWdUam56UlNxMkgweFdDaDVUSHM4RGpJU1l0RFZNd184V1drREtydngxSDczTFZUeGp0R1lkbktlTFlFUDVTb3R3cHk2eWFsZ0hMMmlzcjVBVXc?oc=5",
-   "source_name": "УкрАгроКонсалт",
-   "headline": "India may halve soybean imports - УкрАгроКонсалт",
-   "hi": {
-    "title": "भारत सोयाबीन का आयात आधा कर सकता है",
-    "what": "भारत सोयाबीन का आयात आधा कर सकता है। यह निर्णय भारतीय सोयाबीन उत्पादकों के लिए फायदेमंद हो सकता है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "सोयाबीन का आयात कम होने से भारतीय सोयाबीन किसानों को बेहतर मूल्य मिल सकता है क्योंकि आयात कम होने से घरेलू मांग बढ़ेगी और कीमतें बढ़ सकती हैं।"
-   },
-   "mr": {
-    "title": "भारत सोयाबीन आयात कम करू शकतो",
-    "what": "भारत सोयाबीन आयात कम करू शकतो. हे निर्णय भारतीय सोयाबीन उत्पादकांसाठी फायदेशीर ठरू शकतो.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "सोयाबीन आयात कम होण्याने भारतीय सोयाबीन शेतकऱ्यांना चांगला भाव मिळू शकतो कारण आयात कम होण्याने देशांतर्गत मागणी वाढेल आणि किंमती वाढू शकतात."
-   },
-   "auto": true,
-   "addedAt": "2026-12-16T08:44:21.316Z"
   }
  ],
  "seen": [
@@ -5341,8 +5338,16 @@
   "a-b639d27df102",
   "a-10613f813b25",
   "a-1a42556c41f8",
-  "a-95607384c95f"
+  "a-95607384c95f",
+  "a-35fc7cf5a6bf",
+  "a-132259f7f5dc",
+  "a-8388b9b8addf",
+  "a-2b9135823b0d",
+  "a-8afe582fcf4d",
+  "a-7d4b7241e942",
+  "a-fe971997f372",
+  "a-2a5d85962d8b"
  ],
- "updated": "2026-12-25T06:33:39.883Z",
+ "updated": "2026-12-25T18:53:38.560Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
