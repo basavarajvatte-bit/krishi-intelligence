@@ -1,6 +1,37 @@
 {
  "items": [
   {
+   "id": "a-d92a0e455e56",
+   "date": "2026-12-26",
+   "crops": [
+    "rice"
+   ],
+   "type": "policy",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbmpTaXlOTUhmTGVSc043ZHZndnowWFNPWEtTTnR3cTNTZktGQXdfanIxeHdPRWwzWDBuenA5SnNabVhEc21ZaklsMXZ5OVUtRm9xR3VRLVRUdFY5VDc2cTlmSmFuLVljbFhNSWZma0V6OTJMQ09XUzFtQ3J3QzAyY0gta3hWdG1wRlc5QV9QcW5tNEZPS19tQWxVMmJyRjg3X0pSbnBhX1ZDQ2VYY2VPQWZBMS1yUTNVczB0dVg1SQ?oc=5",
+   "source_name": "KNN India",
+   "headline": "Rising Domestic Rice Prices May Trigger Export Duties Or Restrictions: IREF - KNN India",
+   "hi": {
+    "title": "घरेलू चावल की बढ़ती कीमतें निर्यात शुल्क या प्रतिबंध को बढ़ावा दे सकती हैं: आईआरईएफ",
+    "what": "घरेलू चावल की कीमतें बढ़ रही हैं और यह निर्यात शुल्क या प्रतिबंध को बढ़ावा दे सकती हैं।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "चावल की कीमतें बढ़ सकती हैं क्योंकि निर्यात शुल्क या प्रतिबंध से चावल का निर्यात कम हो जाएगा और घरेलू बाजार में इसकी उपलब्धता बढ़ जाएगी।"
+   },
+   "mr": {
+    "title": "घरेलू तांदूळाच्या वाढत्या किमती निर्यात करांसाठी प्रोत्साहन देऊ शकतात: आयआरईएफ",
+    "what": "घरेलू तांदूळाच्या किमती वाढत आहेत आणि हे निर्यात करांसाठी प्रोत्साहन देऊ शकते.",
+    "why": "बातमीत कारण नाही",
+    "effect": "तांदूळाच्या किमती वाढू शकतात कारण निर्यात करांमुळे तांदूळाचा निर्यात कमी होईल आणि घरगुती बाजारपेठेत त्याची उपलब्धता वाढेल।"
+   },
+   "auto": true,
+   "addedAt": "2026-12-26T13:29:06.944Z"
+  },
+  {
    "id": "a-e09aef3c1432",
    "date": "2026-12-26",
    "crops": [
@@ -185,6 +216,68 @@
    },
    "auto": true,
    "addedAt": "2026-12-25T06:32:39.485Z"
+  },
+  {
+   "id": "a-aa0d898fb4ff",
+   "date": "2026-12-24",
+   "crops": [
+    "maize"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcEhTczh1WGxkc1BMWXNWWmZrYmwzQnlsZzVQWWdkS2NibFRPQ0IxR3NNRUl5WUpxSldKLUFBZzVsaE5TUEd0M1p3N2hTaGN0a0RLZ3hfVVJmcDFITnNOTm4tNllwQ0Z3Y2hwUF9KVUg2Y19LcEpOVjJDSldKQUR3aF9ibzVQX3hRNEtraFNMcU04dDc4eUxPSjlQVk5HcTVmM3RobDFFR0p3QlNzYWw2QmxlMVUzNHhTMy0xc2lPVQ?oc=5",
+   "source_name": "електронна зернова біржа України",
+   "headline": "Corn prices in Ukraine are falling due to reduced export demand - електронна зернова біржа України",
+   "hi": {
+    "title": "यूक्रेन में मक्का की कीमतें घट रही हैं",
+    "what": "यूक्रेन में मक्का की कीमतें घट रही हैं क्योंकि निर्यात मांग कम हो गई है।",
+    "why": "निर्यात मांग कम होने के कारण",
+    "effect": "भारतीय किसानों के लिए मक्का की कीमतें घट सकती हैं क्योंकि दुनिया में मक्का की कीमतें कम हो रही हैं।"
+   },
+   "mr": {
+    "title": "युक्रेनमध्ये मक्याच्या किमती घटत आहेत",
+    "what": "युक्रेनमध्ये मक्याच्या किमती घटत आहेत कारण निर्यात मागणी कमी झाली आहे.",
+    "why": "निर्यात मागणी कमी झाल्यामुळे",
+    "effect": "भारतीय शेतकऱ्यांसाठी मक्याच्या किमती कमी होऊ शकतात कारण जगभरातील मक्याच्या किमती कमी होत आहेत."
+   },
+   "auto": true,
+   "addedAt": "2026-12-26T13:30:20.115Z"
+  },
+  {
+   "id": "a-734ab279a4ae",
+   "date": "2026-12-24",
+   "crops": [
+    "rice"
+   ],
+   "type": "intl",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOc1NnSjRQRjZ6MGhsbk5kcnFnNHBJUTZzcFlOeTVSZmJxOERrQlFfdzI5elFyR1pkMjFnQ2J1UWRNbUVZdkZUZDhmVXpQOHRzVFdNOURFaVVqZWYtOVlMZ0dGaWtWU2xzc04wa3N6SzV5OVdKNWhxUmYtSklid3N3V0RHd1JOcWNvVW9WTjU2RTl2SjluVHp5VFdQOEU4VHlIb3phaEEwRFI3WjNFLXZRWkNCRWJudUpYM2hB?oc=5",
+   "source_name": "Bangkok Post",
+   "headline": "Indonesia may need rice imports in 2027 as drought hits production - Bangkok Post",
+   "hi": {
+    "title": "इंडोनेशिया को 2027 में चावल आयात की आवश्यकता हो सकती है क्योंकि सूखा उत्पादन पर असर डाल रहा है",
+    "what": "इंडोनेशिया में सूखे के कारण चावल उत्पादन प्रभावित हो रहा है, जिससे 2027 में चावल आयात की आवश्यकता हो सकती है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "दुनिया में चावल की कमी होने से भारतीय किसानों के लिए चावल का भाव बढ़ने की संभावना है"
+   },
+   "mr": {
+    "title": "इंडोनेशियाला २०२७ मध्ये भात आयात करणे आवश्यक असेल कारण दुष्काळ उत्पादनावर परिणाम करीत आहे",
+    "what": "इंडोनेशियामध्ये दुष्काळामुळे भात उत्पादन प्रभावित होत आहे, ज्यामुळे २०२७ मध्ये भात आयात करणे आवश्यक असेल.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "जगात भाताची कमी होण्यामुळे भारतीय शेतकऱ्यांसाठी भाताच्या भावात वाढ होण्याची शक्यता आहे"
+   },
+   "auto": true,
+   "addedAt": "2026-12-26T13:29:19.616Z"
   },
   {
    "id": "a-95607384c95f",
@@ -403,6 +496,37 @@
    },
    "auto": true,
    "addedAt": "2026-12-24T06:26:43.643Z"
+  },
+  {
+   "id": "a-c7c00d3a1a3c",
+   "date": "2026-12-23",
+   "crops": [
+    "rice"
+   ],
+   "type": "export",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "$147m",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9FZmN6dlJaNWtoRU1zVXhZYzZEeXIyTEJ3WVZvcXR3RVoxM3hKb3YtNnBsTEMweTBZeVl0Q1oweEJNNk1jV0x5clNmMDJOSE4zOWhYOTg3NnFrenM5QWloU2R0c3U2OVltdDE5dHdUYXM5UlVnREhmQ0xLZlJnd9IBhgFBVV95cUxNVFh2Rk15M05SYWIzT0EwZE9mUUJRZVpfRFZJYkw1c3NDWU1KWGJYUW9IOWpPaVFXZUNPMEw1ZGhZNlotUFNMbVF0a2t5QlZzdE9RbVZfV1lOV2NMUkxRNTVtMVh5ZTRBeGxYOTVfd3NBX0MwSzhUU0pMVE1IdnV3UGppNjI2Zw?oc=5",
+   "source_name": "The Express Tribune",
+   "headline": "Rice exports to China triple to $147m - The Express Tribune",
+   "hi": {
+    "title": "चीन को चावल निर्यात तीन गुना बढ़कर $147m हुआ",
+    "what": "पाकिस्तान का चीन को चावल निर्यात तीन गुना बढ़कर $147m हो गया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "चावल किसानों को फायदा हो सकता है क्योंकि निर्यात बढ़ने से चावल की कीमतें बढ़ सकती हैं।"
+   },
+   "mr": {
+    "title": "चीनला भात निर्यात तीनपटीने वाढून $147m झाला",
+    "what": "पाकिस्तानचा चीनला भात निर्यात तीनपटीने वाढून $147m झाला आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "भात उत्पादक शेतकऱ्यांना फायदा होऊ शकतो कारण निर्यात वाढल्याने भाताच्या किमती वाढू शकतात."
+   },
+   "auto": true,
+   "addedAt": "2026-12-26T13:29:29.122Z"
   },
   {
    "id": "a-f390a6c8ad50",
@@ -4556,130 +4680,6 @@
    },
    "auto": true,
    "addedAt": "2026-12-16T21:15:51.926Z"
-  },
-  {
-   "id": "a-df86cd0bfbb9",
-   "date": "2026-12-16",
-   "crops": [
-    "onion"
-   ],
-   "type": "export",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUHF1eGxleGxHMm52SmlRellFUnVieHR6NFVPaC1pc2tqSnFITDlRemNsUk4yWmJuMHZ4a3pabDFaZzZIcTc5SmdOWUZaNjQ1U18tQlktQVZjS2lxQ3hSaFk0cnJNX0xEV2J5QWpmTXZwTWZwdXRrX0E3dzNERmtPRXlwMWNBMGY4My1KR09kaFZkY0V5VFhwNzdqWmY2UEtibFdobjJQRF9UekpTRkpUaGJncmdHNlM0YjZ1RXNRMWo1cWZPMDBmcDNsaC00WVZrbEE?oc=5",
-   "source_name": "Global Agriculture",
-   "headline": "Indian Onion Exports to the Gulf Face Shipping Delays and Rising Competition from Yemen - Global Agriculture",
-   "hi": {
-    "title": "भारतीय प्याज निर्यात को खाड़ी में जहाजरानी में देरी और यमन से बढ़ती प्रतिस्पर्धा का सामना करना पड़ रहा है",
-    "what": "भारतीय प्याज निर्यात को खाड़ी में जहाजरानी में देरी और यमन से बढ़ती प्रतिस्पर्धा का सामना करना पड़ रहा है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "प्याज के दाम गिर सकते हैं क्योंकि निर्यात में देरी और प्रतिस्पर्धा बढ़ने से भारत में प्याज की आपूर्ति बढ़ सकती है"
-   },
-   "mr": {
-    "title": "भारतीय कांदा निर्यात खाडी मध्ये जहाजरानी विलंब आणि यमन पासून वाढती स्पर्धा चे सामना करत आहे",
-    "what": "भारतीय कांदा निर्यात खाडी मध्ये जहाजरानी विलंब आणि यमन पासून वाढती स्पर्धा चे सामना करत आहे.",
-    "why": "बातमी मध्ये कारण नाही सांगितले",
-    "effect": "कांद्याच्या भावात घट होऊ शकते कारण निर्यात विलंब आणि स्पर्धा वाढण्यामुळे भारतात कांद्याचा पुरवठा वाढू शकतो"
-   },
-   "auto": true,
-   "addedAt": "2026-12-16T21:15:40.794Z"
-  },
-  {
-   "id": "a-4ed57d119b83",
-   "date": "2026-12-16",
-   "crops": [
-    "oilseed"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZFVLcWFfTzI2QW9pMld0R3M3WjBXc3hXcnEtQkxzSlBuMExCYnY5OWd0dmczZWl1ZWNVVXJrdzJfazNQLTRfUnkwZTkyaUxBNnBhUmZ5eHhEam8wSWdnSG1HM29VTENmdjcwRGxXM3h5aFhXSURqd2tmUFliLVNwc0NlZG5jdjN6eTF0UUdnUEg2WjNOT1dIUGJrUnA2UQ?oc=5",
-   "source_name": "CMB News",
-   "headline": "Palm Oil Prices Ease in India Import Market, 16 Dec 2026 - CMB News",
-   "hi": {
-    "title": "पाम ऑयल की कीमतें भारतीय आयात बाजार में कम हुईं",
-    "what": "पाम ऑयल की कीमतें भारतीय आयात बाजार में कम हुईं हैं।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "इसका सोयाबीन, मूंगफली और सरसों के किसानों पर नकारात्मक प्रभाव पड़ेगा क्योंकि आयातित पाम ऑयल सस्ता होने से उनकी मांग कम हो सकती है।"
-   },
-   "mr": {
-    "title": "पाम ऑयलच्या किमती भारतीय आयात बाजारात कमी झाल्या आहेत",
-    "what": "पाम ऑयलच्या किमती भारतीय आयात बाजारात कमी झाल्या आहेत.",
-    "why": "बातमीत कारण नाही सांगितले",
-    "effect": "हे सोयाबीन, मूग आणि सरसोंच्या शेतकऱ्यांवर नकारात्मक परिणाम करेल कारण आयात केलेले पाम ऑयल स्वस्त असल्याने त्यांची मागणी कमी होऊ शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-12-16T08:44:34.057Z"
-  },
-  {
-   "id": "a-85633a9ab345",
-   "date": "2026-12-16",
-   "crops": [
-    "oilseed"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ1BsZDFEcndVU1haTlRVM0lfeGZ5MVFtekpOeEp6Ym5nZ2MzQ3BsRGdaRjhCZ0wtQm8yZDJwby00a1A1bGpQQkktUDhfcUZRWXNCcXJnd2lIYTRKMTZlRDVSLVNUX2Q5cjNrTTYybkNkdFQzZ2E0Rnc0ZnBKXzN1dkhMS24wd3JnS3RGTnlMSDlmdDZQZFlz?oc=5",
-   "source_name": "CMB News",
-   "headline": "Palm Oil Prices Ease in India, 16 Dec 2026: Crude Imports Rise - CMB News",
-   "hi": {
-    "title": "पाम ऑयल की कीमतें भारत में कम हुईं",
-    "what": "पाम ऑयल की कीमतें भारत में कम हुईं क्योंकि कच्चे तेल के आयात में वृद्धि हुई है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "इससे तेल उत्पादक किसानों को नुकसान हो सकता है क्योंकि आयात बढ़ने से उनके उत्पाद की मांग कम हो सकती है।"
-   },
-   "mr": {
-    "title": "पाम ऑयलच्या किमती भारतात कमी झाल्या",
-    "what": "पाम ऑयलच्या किमती भारतात कमी झाल्या कारण कच्च्या तेलाच्या आयातीत वाढ झाली आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "यामुळे तेल उत्पादक शेतकऱ्यांना नुकसान होऊ शकते कारण आयात वाढल्याने त्यांच्या उत्पादनाची मागणी कमी होऊ शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-12-16T08:44:00.764Z"
-  },
-  {
-   "id": "a-4412316ab025",
-   "date": "2026-12-15",
-   "crops": [
-    "other"
-   ],
-   "type": "import",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "high",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcTZJV0taSXAzcXBoMUlZdUY2M2RUWndObmVYNWtlSF93eDNleXdWNmI2SkFBTmR6cmJYeFdkajRuNHhzTUQyRE1kS0hUYXgwemhSX3JXNlBTRHNvcUt6Nk5VQkFuak4xb252ZlpwM29xN0c2eE9JV3pIY0Z0dS12Z3NaTGRrazFidnMtNmxXdzFscVI5dmJsLXNFdjl2QzRiaHUzdTRZUnVRbmIzbVJNdE1KNUgzaWtuU0FPYUZyeExVZw?oc=5",
-   "source_name": "The Chenab Times",
-   "headline": "US Agrees to Zero-Duty Basmati Rice Imports, Boosting Farmers in Punjab, Uttarakhand, UP - The Chenab Times",
-   "hi": {
-    "title": "अमेरिका ने बासमती चावल पर शून्य शुल्क आयात की मंजूरी दी",
-    "what": "अमेरिका ने बासमती चावल पर शून्य शुल्क आयात की मंजूरी दी है। यह फैसला पंजाब, उत्तराखंड और उत्तर प्रदेश के किसानों के लिए फायदेमंद होगा।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "इस फैसले से बासमती चावल की कीमतें बढ़ सकती हैं क्योंकि अमेरिका में इसकी मांग बढ़ेगी और भारत से आयात बढ़ेगा।"
-   },
-   "mr": {
-    "title": "अमेरिकेने बासमती तांदूळावर शून्य कर आयात मान्य केली",
-    "what": "अमेरिकेने बासमती तांदूळावर शून्य कर आयात मान्य केली आहे. हा निर्णय पंजाब, उत्तराखंड आणि उत्तर प्रदेशातील शेतकऱ्यांसाठी फायदेशीर ठरेल.",
-    "why": "बातमीत कारण नाही",
-    "effect": "या निर्णयामुळे बासमती तांदूळाच्या किमती वाढू शकतात कारण अमेरिकेत त्याची मागणी वाढेल आणि भारतातून आयात वाढेल."
-   },
-   "auto": true,
-   "addedAt": "2026-12-18T05:40:17.867Z"
   }
  ],
  "seen": [
@@ -5353,8 +5353,16 @@
   "a-5f3161cfc42e",
   "a-f390a6c8ad50",
   "a-48db06fda31a",
-  "a-2520ed51d844"
+  "a-2520ed51d844",
+  "a-d92a0e455e56",
+  "a-734ab279a4ae",
+  "a-c7c00d3a1a3c",
+  "a-3232e99282c4",
+  "a-67221f7f63d2",
+  "a-a6fefeb03bf3",
+  "a-465576e8016f",
+  "a-aa0d898fb4ff"
  ],
- "updated": "2026-12-26T06:19:10.374Z",
+ "updated": "2026-12-26T13:30:24.126Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
