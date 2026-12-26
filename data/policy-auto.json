@@ -1,6 +1,68 @@
 {
  "items": [
   {
+   "id": "a-e09aef3c1432",
+   "date": "2026-12-26",
+   "crops": [
+    "cotton"
+   ],
+   "type": "policy",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPWHdBcjBabGd4a09YYWRMRzdEbmZyWFEta2g5QWhOTE5vQ1h2RUNsdzlBUThid1BGVmJmUG1WQUVWSkpyUWkyVzIydWd4SUNkeGlnam42cEktYkltazJEUHJ1Q0k3WUdBVWZ4dEtfMUVaeGpsczNtTW9TRHA1TGdRMUFOekFTdkx5ekZrTGxPb3JtVFAxUjNEQjFIRkRGTmstR1NteUZoTUJZR21vc1ZNY0RkM1pLYmt4YlUyV29POXdvUkJRTkJSZ0ctekU2bXpoamdvQlFfNDJTYjhTdG9QOU5zVTVXbEFYOWE5OC1Yb0V1MGU5V0HSAfsBQVVfeXFMT0ItMDd5emdVZ2Q4UnI2QW5nSHNYYWw0dHV5ZzBsQ2tsa0RVQk9BTHVQTFFCSFBqTS1zN1dRSFZtS0dLRnlJMTlnMDVjMFZ2TlNzUURlaTJ1SFF2bUpGZms4ckZmQ0Z4NHgyd3ZmbmtVQXdnSlhIWWp5MWpJU0Q1RWZxZTZrbXV4Z0tDYnIwRWhBNzhzZE1XblNhc0NtV2pTSW02eDZVS0NMbnZNQjZCX3BrVXpGd0IxZUVCNkRoRDRycTJLWUVQNU5KSWJoMG55QVItelVEZG9sOURuVUx6SDA4ZHgxNElOdnFELXNIa29Ba0NfcmVnV2xjUTA?oc=5",
+   "source_name": "The Economic Times",
+   "headline": "AEPC urges duty-free US access for Indian apparel made with US-origin cotton - The Economic Times",
+   "hi": {
+    "title": "एईपीसी ने अमेरिकी कपास से बने भारतीय परिधानों के लिए शुल्क-मुक्त अमेरिकी पहुंच का आग्रह किया",
+    "what": "भारतीय परिधान निर्यात संवर्धन परिषद (एईपीसी) ने अमेरिकी मूल के कपास से बने भारतीय परिधानों के लिए शुल्क-मुक्त अमेरिकी पहुंच का आग्रह किया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "कपास किसानों को फायदा हो सकता है क्योंकि उनके उत्पाद की मांग बढ़ सकती है और उन्हें बेहतर मूल्य मिल सकता है।"
+   },
+   "mr": {
+    "title": "एईपीसीने अमेरिकेतील मूळाच्या कापूसवरील भारतीय परिधानांसाठी शुल्क-मुक्त अमेरिकन प्रवेशाची विनंती केली",
+    "what": "भारतीय परिधान निर्यात प्रमोशन काउन्सिल (एईपीसी) ने अमेरिकन मूळाच्या कापूसवरील भारतीय परिधानांसाठी शुल्क-मुक्त अमेरिकन प्रवेशाची विनंती केली आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "कापूस उत्पादक शेतकऱ्यांना फायदा होऊ शकतो कारण त्यांच्या उत्पादनाची मागणी वाढू शकते आणि त्यांना चांगले मूल्य मिळू शकते."
+   },
+   "auto": true,
+   "addedAt": "2026-12-26T06:18:13.711Z"
+  },
+  {
+   "id": "a-48db06fda31a",
+   "date": "2026-12-25",
+   "crops": [
+    "soybean"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeE9LZlBEZi1rNFZyX0h3Nm53R05nWHVMMmM2M05MTTFoeE80RzRCamtkSkNMWTlnbTVsa2w5NzJNMFplUDZNb1ZZZWlJQTZQeHlxWjlWaUlBUU1vYXFUT0UwQWhvWGxjUEpYeHZVeGlURDRtdklIODBwV2tGbUtoS1RHZXNSV1hRNk5IYTdSaGhDWUxMQlhPWjFfZE93U01sYXFRbTAtQQ?oc=5",
+   "source_name": "Farmtario",
+   "headline": "Brazilian harvest triggers global soybean price pressure - Farmtario",
+   "hi": {
+    "title": "ब्राज़ील की फसल से सोयाबीन की दुनिया भर में कीमतों पर दबाव",
+    "what": "ब्राज़ील में सोयाबीन की फसल की कटाई शुरू हो गई है, जिससे दुनिया भर में सोयाबीन की कीमतों पर दबाव पड़ रहा है।",
+    "why": "ब्राज़ील में सोयाबीन की फसल की कटाई से दुनिया भर में सोयाबीन की आपूर्ति बढ़ जाएगी, जिससे कीमतें कम होंगी।",
+    "effect": "भारतीय किसानों के लिए सोयाबीन की कीमतें कम होंगी क्योंकि दुनिया भर में सोयाबीन की आपूर्ति बढ़ जाएगी।"
+   },
+   "mr": {
+    "title": "ब्राझिलमधील हंगामाने जागतिक सोयाबीन किमतींवर दाब आणला",
+    "what": "ब्राझिलमध्ये सोयाबीनची हंगामाची कापणी सुरू झाली आहे, ज्यामुळे जगभरातील सोयाबीनच्या किमतींवर दाब आणला जात आहे.",
+    "why": "ब्राझिलमध्ये सोयाबीनची हंगामाची कापणी झाल्याने जगभरातील सोयाबीनचा पुरवठा वाढेल, ज्यामुळे किमती कमी होतील.",
+    "effect": "भारतीय शेतकऱ्यांसाठी सोयाबीनची किमत कमी होईल कारण जगभरातील सोयाबीनचा पुरवठा वाढेल।"
+   },
+   "auto": true,
+   "addedAt": "2026-12-26T06:18:57.240Z"
+  },
+  {
    "id": "a-2b9135823b0d",
    "date": "2026-12-25",
    "crops": [
@@ -341,6 +403,99 @@
    },
    "auto": true,
    "addedAt": "2026-12-24T06:26:43.643Z"
+  },
+  {
+   "id": "a-f390a6c8ad50",
+   "date": "2026-12-23",
+   "crops": [
+    "rice"
+   ],
+   "type": "export",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "$147 Million",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbFVoT1oxamNxRTdrS3Rrb0pKOUJDMVEwdVNFZ1NILTFRaGY0WlpGblRESFBKNWdkV1poajBucWlZMi1PaUVxTHZGd3QzQl9vaXZHal9LNzAwMXNQbU5XUnVOUGhKanBzRU5qZHZ5NUljajNPYVdfX0JLNVhMQU9OcW42MmRiNkEyb18tamNDdkh6dXEyWm1xYXNlN0ZaeVloU1BocHFZUmh6cF9LNTNfd2VuWVZLSjNP?oc=5",
+   "source_name": "Daily Independent",
+   "headline": "Pakistan’s Rice Exports to China Surge 198% to $147 Million in 11 Months - Daily Independent",
+   "hi": {
+    "title": "पाकिस्तान के चावल निर्यात में 198% की वृद्धि",
+    "what": "पाकिस्तान के चावल निर्यात में 198% की वृद्धि हुई है, जो 11 महीनों में $147 मिलियन हो गया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "भारतीय किसानों के लिए चावल का भाव गिर सकता है, क्योंकि दुनिया में चावल की अधिक आपूर्ति हो रही है।"
+   },
+   "mr": {
+    "title": "पाकिस्तानच्या भात निर्यातात १९८% वाढ",
+    "what": "पाकिस्तानच्या भात निर्यातात १९८% वाढ झाली आहे, जी ११ महिन्यांत $१४७ दशलक्ष झाली आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "भारतीय शेतकऱ्यांसाठी भाताची किंमत कमी होऊ शकते, कारण जगात भाताचा पुरवठा वाढत आहे."
+   },
+   "auto": true,
+   "addedAt": "2026-12-26T06:18:46.512Z"
+  },
+  {
+   "id": "a-5f3161cfc42e",
+   "date": "2026-12-23",
+   "crops": [
+    "rice"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "8.23mil tonnes",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQN2JtMzhoMVJ4cGtnV3VWaWE2MWRZRVp2WExqa1lKcS1mREV3elo2M3JrdlRfQWNsSndCM0JkQUdkVU5MZThzUDFiN2lTM3lKRV9nXzEzNFRrOC0ydnJ1RjlVeDFKbldBUjE0dVZnczRrdGp4OTZUdTJkYmNuVUlhOHk4Wi1VT2NFYUVzcGZUN0JiU1JrRklwbmU3WDYzbk5zTW84Z1NNSWZhS3JvSGfSAbMBQVVfeXFMT0Y0NjJQMWs2cGx1aWRqc290NllSbUUxbDAtVXpKcDBHZ3N1MzY0TDRhdUY1QlZZZXJkc1dDendPVk5xQ05HOW1oOEgtSGthNE80WjVaLU1VblN2eXF3SGFPdUR6RnR6Z1V3XzJXTDMyUlFHMS1MRzBWWmRxT0xzQmR3MWE0bVVtTGFrNUpvQWgzZ3Nkd0RBdDNJLW5Md3ljSzBCZUFQZ2lBMFB3dlhKY1IydVk?oc=5",
+   "source_name": "NST Online",
+   "headline": "Vietnam sees 8.23mil tonnes of rice available for export in 2027 - NST Online",
+   "hi": {
+    "title": "वियतनाम 2027 में 8.23 मिलियन टन चावल निर्यात के लिए उपलब्ध देखता है",
+    "what": "वियतनाम ने 2027 में 8.23 मिलियन टन चावल निर्यात के लिए उपलब्ध होने का अनुमान लगाया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "भारतीय किसानों के लिए चावल का भाव गिरने की संभावना है क्योंकि वियतनाम से अधिक चावल निर्यात होने से दुनिया में चावल की अधिकता होगी।"
+   },
+   "mr": {
+    "title": "व्हिएतनाम २०२७ मध्ये ८.२३ मिलियन टन तांदूळ निर्यातीसाठी उपलब्ध आहे",
+    "what": "व्हिएतनामने २०२७ मध्ये ८.२३ मिलियन टन तांदूळ निर्यातीसाठी उपलब्ध असल्याचा अंदाज व्यक्त केला आहे.",
+    "why": "बातमीमध्ये कारण नमूद केलेले नाही",
+    "effect": "भारतीय शेतकऱ्यांसाठी तांदूळाची किंमत कमी होण्याची शक्यता आहे कारण व्हिएतनाममधून अधिक तांदूळ निर्यात होण्यामुळे जगभरात तांदूळाची अधिकता होईल।"
+   },
+   "auto": true,
+   "addedAt": "2026-12-26T06:18:35.658Z"
+  },
+  {
+   "id": "a-905420f805bd",
+   "date": "2026-12-23",
+   "crops": [
+    "soybean"
+   ],
+   "type": "export",
+   "dir": "pos",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAybEVQWEtsVGJTNGlHYlFzWC0wRUNNb0cwWGVzN1RHUmpFaVIzVjBJekV1cjJxVklzNUV6UzZnWmk4NW5CdVBYVGE1V0lnZGx6S2V2Yk9hR2U3VmRSS01v?oc=5",
+   "source_name": "Farm Progress",
+   "headline": "USDA Exports: Unknown buys soybeans - Farm Progress",
+   "hi": {
+    "title": "USDA निर्यात: अज्ञात ने सोयाबीन खरीदे",
+    "what": "अमेरिकी कृषि विभाग (USDA) के अनुसार, एक अज्ञात खरीदार ने सोयाबीन खरीदे हैं।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "सोयाबीन की कीमतें बढ़ सकती हैं क्योंकि निर्यात में वृद्धि से देश में सोयाबीन की उपलब्धता कम हो सकती है।"
+   },
+   "mr": {
+    "title": "यूएसडीए निर्यात: अनोळखी खरेददाराने सोयाबीन खरेदी केले",
+    "what": "अमेरिकन कृषी विभागाच्या (USDA) नुसार, एक अनोळखी खरेददाराने सोयाबीन खरेदी केले आहेत.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "सोयाबीनच्या किमती वाढू शकतात कारण निर्यात वाढून देशात सोयाबीनची उपलब्धता कमी होऊ शकते."
+   },
+   "auto": true,
+   "addedAt": "2026-12-26T06:18:02.210Z"
   },
   {
    "id": "a-fe971997f372",
@@ -4525,162 +4680,6 @@
    },
    "auto": true,
    "addedAt": "2026-12-18T05:40:17.867Z"
-  },
-  {
-   "id": "a-d225e5f3b2f7",
-   "date": "2026-12-15",
-   "crops": [
-    "other"
-   ],
-   "type": "policy",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "high",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNTXZBNi1tSGkyeDR3U05rYjgtRDZZczJVZHAyQWtURVFZQ3JOZHAtZFktbDEtWHJHS21yZ1Fsb0Z5MGEtMWdjS09qc3M5SmpnbHU5UDNwaVJHcWkyUzhCSUpDbUJxTEFNVmtoMTBWdTlxYjFsaWNTTGNOZkNrM3Y4SkR5cWhoeDdtejRkN0ZVSGhRcVpFYXVlUFNZam9aOWtGUjN2TWlZQUNsQ0l0djVqQ3RDSklFNm82ZEtZWTdRTGJvNEtXVm8zZlE0dHEyN1hvRDZia2ZDSUlDcVNwUUxGRWctZERMNlZHankxZDRmOEpxb0MtdVhwTA?oc=5",
-   "source_name": "ANI News",
-   "headline": "India-US trade deal protects dairy, key farm products, offers zero-duty access for basmati rice, spices: Govt sources - ANI News",
-   "hi": {
-    "title": "भारत-अमेरिका व्यापार समझौता डेयरी और कृषि उत्पादों की रक्षा करता है, बासमती चावल और मसालों के लिए शून्य-शुल्क पहुंच प्रदान करता है",
-    "what": "भारत-अमेरिका व्यापार समझौते में डेयरी और कृषि उत्पादों की रक्षा की जाएगी। बासमती चावल और मसालों के लिए शून्य-शुल्क पहुंच प्रदान की जाएगी।",
-    "why": "सरकारी सूत्रों के अनुसार यह समझौता किया गया है।",
-    "effect": "इस समझौते से बासमती चावल और मसालों के निर्यातकों को फायदा होगा क्योंकि उन्हें अमेरिका में शून्य-शुल्क पहुंच मिलेगी।"
-   },
-   "mr": {
-    "title": "भारत-अमेरिका व्यापार करारातील दूध आणि महत्त्वाच्या शेती उत्पादनांचे संरक्षण, बासमती तांदूळ आणि मसाल्यांसाठी शुल्कविरहित प्रवेश",
-    "what": "भारत-अमेरिका व्यापार करारातील दूध आणि महत्त्वाच्या शेती उत्पादनांचे संरक्षण केले जाईल. बासमती तांदूळ आणि मसाल्यांसाठी शुल्कविरहित प्रवेश दिला जाईल.",
-    "why": "सरकारी सूत्रांनुसार हा करार केला गेला आहे.",
-    "effect": "या करारामुळे बासमती तांदूळ आणि मसाल्यांच्या निर्यातदारांना फायदा होईल कारण त्यांना अमेरिकेत शुल्कविरहित प्रवेश मिळेल."
-   },
-   "auto": true,
-   "addedAt": "2026-12-18T05:39:56.110Z"
-  },
-  {
-   "id": "a-7c4f24c1a532",
-   "date": "2026-12-15",
-   "crops": [
-    "rice",
-    "other"
-   ],
-   "type": "intl",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1hZTNRcllsM0dBX3BKdGFURzQ3WnhZcW1oUDZrd28zSVVsUmk0NVBXN3ZLbFdsbFF5ekNvTDlnYmkycDN0NHJmRlBVXzdoaTZIYlRuTTVqYm5sVVJ0akJvSUJySXpUY19JUEFTTzFUbVBBa2FERVc2NG9jZHpTdw?oc=5",
-   "source_name": "Indian Rice Exporters Federation",
-   "headline": "Top Rice News: Philippines’ New Move and Basmati Exporters Benefit - Indian Rice Exporters Federation",
-   "hi": {
-    "title": "फिलीपींस का नया कदम और बासमती निर्यातकों को फायदा",
-    "what": "फिलीपींस ने एक नया कदम उठाया है जिससे बासमती निर्यातकों को फायदा हो सकता है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "बासमती का निर्यात बढ़ सकता है क्योंकि फिलीपींस का नया कदम इसकी मांग को बढ़ावा दे सकता है।"
-   },
-   "mr": {
-    "title": "फिलिपिन्सचा नवीन पाव",
-    "what": "फिलिपिन्सने एक नवीन पाव घेतला आहे ज्यामुळे बासमती निर्यातदारांना फायदा होऊ शकतो.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "बासमतीचा निर्यात वाढू शकतो कारण फिलिपिन्सचा नवीन पाव त्याची मागणी वाढवू शकतो."
-   },
-   "auto": true,
-   "addedAt": "2026-12-17T22:18:50.705Z"
-  },
-  {
-   "id": "a-52b1d6437dfc",
-   "date": "2026-12-15",
-   "crops": [
-    "rice"
-   ],
-   "type": "export",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPeTN4ZWZJS3NtX1JpZlNTRTEwQnlOMk9ZMDhTdHBxUHE0ekxxSjM2MWY1cXF6d1BaZ3o3d3hLNmZMTmM5WEswUjk5S3Q1dkFpZ2FiUjI1NEdFUjhHMHNfbTJpc0dPd2pFSTk4cFdWUS1FMXVqZkhGZVYzeURTQWItUWU1ZU5DY0NRTFVNMHd0Z1g5YVFaWDBOTWxiN0NuX3ZrZHdGcnRrQ214MmN5X1pIS3Z3Mjl1RVhfQ3pqcm1VVVNraE1WeGs3dk9KWnpadFRVb3RFazVGMXh5RkJaSUZGTXoyOXE5Mk1kUWJJOGJMa25faVFvR0JOX2IyVERaNnBB0gGHAkFVX3lxTFBObkVrME5lM1QtTmxpZGUtTlloZUdUWEJFd0FkOWJPaVNpWnl0UVZMbDlhMXQ2b0tHa3ZYdTE0UG9paDB4bUR5UE96aXZmX1Y2SXQzeXRoVnhoV1lOVkUxQWh6NXJpX2lidEhESVBmTW5CVVdFVkhkc1M1OHI1aVd4NTBXY0ZYVG91VjdnUkJkWjVYSHVLdEFqWmdIRzBTV3ZCVUtvTkNVb3VMLVpydzRBOWlqbXg5STA1SURCalFpaTdVU1hTTjVEcldNZzl2bkJBa2RmMU1IOFc1S09HY3lJRFN5ME4yVjU5MWxycGt0bkp6dmlnc014ZFhUWWdRZVRnY1ZaTzBV?oc=5",
-   "source_name": "BusinessLine",
-   "headline": "IREF seeks hold on mandatory inspection norms for non-basmati rice exports - BusinessLine",
-   "hi": {
-    "title": "नॉन-बासमती चावल निर्यात के लिए अनिवार्य निरीक्षण मानदंडों पर रोक की मांग",
-    "what": "इंडियन राइस एक्सपोर्टर्स फेडरेशन (आईआरईएफ) ने नॉन-बासमती चावल निर्यात के लिए अनिवार्य निरीक्षण मानदंडों पर रोक की मांग की है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "निर्यात पर अनिवार्य निरीक्षण मानदंडों पर रोक होने से निर्यात बढ़ सकता है, जिससे चावल किसानों को बेहतर मूल्य मिल सकता है।"
-   },
-   "mr": {
-    "title": "नॉन-बासमती तांदूळ निर्यातसाठी अनिवार्य तपासणी मानकांवर आठवण",
-    "what": "भारतीय तांदूळ निर्यातदार संघटना (आयआरईएफ) ने नॉन-बासमती तांदूळ निर्यातसाठी अनिवार्य तपासणी मानकांवर आठवण केली आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "निर्यातवर अनिवार्य तपासणी मानकांवर आठवण झाल्यास निर्यात वाढू शकतो, ज्यामुळे तांदूळ शेतकऱ्यांना चांगले मूल्य मिळू शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-12-17T13:32:01.919Z"
-  },
-  {
-   "id": "a-5f8e897f28de",
-   "date": "2026-12-15",
-   "crops": [
-    "rice"
-   ],
-   "type": "policy",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "high",
-   "qty": "30%",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPckJLLXZZZEhFZGc1X2MtckxzVGhMUVcwMG1OaVVqaWdHVV8wX3FSdjlJQk5YTmVUWnM0OEVQLURHNWhfV2ZISXMxem50QnJNbTJpOHJFU1FZS1VXQjYtXzg4QUktZWJXUWFwUlJiYnFKNkFYdmdtSmNGTmpsUHhqelNLcGlUMXpQTW9waDhncklfRkZ1TWFZ?oc=5",
-   "source_name": "Industry Odisha",
-   "headline": "India Eyes 30% Rice Export Duty as Domestic Prices Surge - Industry Odisha",
-   "hi": {
-    "title": "भारत 30% चावल निर्यात शुल्क पर विचार कर रहा है क्योंकि घरेलू कीमतें बढ़ रही हैं",
-    "what": "भारत चावल के निर्यात पर 30% शुल्क लगाने पर विचार कर रहा है। घरेलू कीमतें बढ़ रही हैं।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चावल के निर्यात पर शुल्क लगने से देश में चावल की कीमतें कम हो सकती हैं क्योंकि निर्यात कम होगा और घरेलू बाजार में चावल की अधिक मात्रा उपलब्ध होगी।"
-   },
-   "mr": {
-    "title": "भारतात ३०% तांदूळ निर्यात कर आकारणी करण्याचा विचार केला जात आहे कारण देशांतर्गत किंमती वाढत आहेत",
-    "what": "भारत तांदूळ निर्यातीवर ३०% कर आकारणी करण्याचा विचार करीत आहे. देशांतर्गत किंमती वाढत आहेत.",
-    "why": "बातमीत कारण नाही",
-    "effect": "तांदूळ निर्यातीवर कर आकारणी केल्याने देशात तांदूळच्या किंमती कमी होऊ शकतात कारण निर्यात कमी होईल आणि देशांतर्गत बाजारपेठेत तांदूळचे प्रमाण वाढेल।"
-   },
-   "auto": true,
-   "addedAt": "2026-12-17T13:31:49.708Z"
-  },
-  {
-   "id": "a-050024a88fe5",
-   "date": "2026-12-15",
-   "crops": [
-    "sugar"
-   ],
-   "type": "policy",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "9.77 Million Tonnes",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNVNPWkF3eTh0WkRtN3hFdWI0OE5hZGZZS24ySUR2WnhvQWIzT0syd0VhOXA1c0lMbGliRVlzV3dBZ3MwSktNQ19uS0JENTB5SlJoS1BLSDhWZl9aLXJHNmtUSElXVndqQVJfNGZDS0luTW1jYy14Q2NhTFhuVVBNc2FrTzJNVlJPNU5wdjRCVHpnUWNnbDVCRXl1eEp3OXdmelVxSGZLcTBUaE1NaHdPaTNuTnnSAboBQVVfeXFMUGt4RlZGS1FEX3FGcXZyYTJfWDlOa3ZXcGNyWXpXUnY1N0JaTUNEQzQza0c1X0tsMnRtN3JjXzlUN1pya2ZDaEZjYUVfcGtQcERkeS14VEpQcjFZeHk2NzdIUlppOFJnSlEzbG42Mjdnalk0aWNlRy1TZ3hUeGNNQ1Y4YVFrV3RCWl9YbF9IU2s4aHZ4S3lYcG5BY0VhM1kxSkp6STlrU2FZckxud0FkOFJyeTNfc1c2TFNB?oc=5",
-   "source_name": "CNBC TV18",
-   "headline": "India Sugar Production Rises 25 Percent to 9.77 Million Tonnes Till December 15 Says ISMA - CNBC TV18",
-   "hi": {
-    "title": "भारत में चीनी उत्पादन 25 प्रतिशत बढ़कर 15 दिसंबर तक 9.77 मिलियन टन हुआ",
-    "what": "भारत में चीनी उत्पादन 25 प्रतिशत बढ़कर 15 दिसंबर तक 9.77 मिलियन टन हुआ है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चीनी का उत्पादन बढ़ने से इसकी कीमतें गिर सकती हैं क्योंकि बाजार में चीनी की अधिकता होगी।"
-   },
-   "mr": {
-    "title": "भारतातील साखर उत्पादन २५ टक्क्यांनी वाढून १५ डिसेंबरपर्यंत ९.७७ मिलियन टन झाले",
-    "what": "भारतातील साखर उत्पादन २५ टक्क्यांनी वाढून १५ डिसेंबरपर्यंत ९.७७ मिलियन टन झाले आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "साखर उत्पादन वाढल्यामुळे त्याच्या किमती कमी होऊ शकतात कारण बाजारात साखरचे प्रमाण वाढेल।"
-   },
-   "auto": true,
-   "addedAt": "2026-12-17T06:12:45.607Z"
   }
  ],
  "seen": [
@@ -5346,8 +5345,16 @@
   "a-8afe582fcf4d",
   "a-7d4b7241e942",
   "a-fe971997f372",
-  "a-2a5d85962d8b"
+  "a-2a5d85962d8b",
+  "a-9e1ae998ed56",
+  "a-905420f805bd",
+  "a-e09aef3c1432",
+  "a-b43676629cd0",
+  "a-5f3161cfc42e",
+  "a-f390a6c8ad50",
+  "a-48db06fda31a",
+  "a-2520ed51d844"
  ],
- "updated": "2026-12-25T18:53:38.560Z",
+ "updated": "2026-12-26T06:19:10.374Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
