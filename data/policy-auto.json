@@ -1,6 +1,161 @@
 {
  "items": [
   {
+   "id": "a-aa209574b910",
+   "date": "2026-12-26",
+   "crops": [
+    "other"
+   ],
+   "type": "intl",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTXNKTktzQVJ2elU1cG9VVGJsb05sbWwzdEVVdHBEMlJINkdMZkRnYzctNk9Objh2WTduMF9MU2tPbTM5bVlmX3FhdF9uZHJlSWtLU2tBNERvZkYzdkRSaHZNTUdHdjRnQ01SQTBKbERMZUZwdEwwZmNWckNKYXZFOHp3OGlPWkVEdklYbE5ZZ0VFUWlMMTRZYVFUVFBDWXJ5MjcyZjJTR002R3NCZWF2SXdR?oc=5",
+   "source_name": "UrduPoint",
+   "headline": "Pakistan seeks stronger local basmati seed supply as rice exports rise - UrduPoint",
+   "hi": {
+    "title": "पाकिस्तान में बासमती चावल की स्थानीय बीज आपूर्ति मजबूत करने की मांग",
+    "what": "पाकिस्तान में चावल के निर्यात में वृद्धि के कारण बासमती चावल की स्थानीय बीज आपूर्ति मजबूत करने की मांग हो रही है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "बासमती चावल की कीमतें बढ़ सकती हैं क्योंकि स्थानीय बीज आपूर्ति मजबूत होने से चावल की गुणवत्ता में सुधार होगा और निर्यात में वृद्धि होगी।"
+   },
+   "mr": {
+    "title": "पाकिस्तानमध्ये बासमती तांदूळाच्या स्थानिक बियाणे पुरवठा मजबूत करण्याची मागणी",
+    "what": "पाकिस्तानमध्ये तांदूळ निर्यात वाढल्यामुळे बासमती तांदूळाच्या स्थानिक बियाणे पुरवठा मजबूत करण्याची मागणी होत आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "बासमती तांदूळाच्या किमती वाढू शकतात कारण स्थानिक बियाणे पुरवठा मजबूत होण्याने तांदूळाच्या दर्जात सुधारणा होईल आणि निर्यात वाढेल."
+   },
+   "auto": true,
+   "addedAt": "2026-12-26T22:08:21.126Z"
+  },
+  {
+   "id": "a-f310e196acb8",
+   "date": "2026-12-26",
+   "crops": [
+    "rice"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTGtiNnQ4NS1GX2x6cGVqNF9hLWlld1pJQm96YXVSWmJScTlpN0JXMl9fS0Y4N0N0b1NwWnFZMkgzSGJWazdBNHVUNHpldWNuU2hKM3UtM1pMU2lsR254LV9laGpNNmE2Z0lnUWNLdTNXdld6M2RhZGNhU0lueW1nQ29pYW1zdEkxV1czblowMVNDQTYyV3h0WXBMU1k5QlQ5QVljOEpVXzYwVkNiekMxZkNWY1pYY3Zoc25XQk9ZTkZJLV9jYzJPWHFPajJsMkNvVWlLSw?oc=5",
+   "source_name": "Vietnam.vn",
+   "headline": "Rice exports are projected to increase in both volume and value in 2026, according to the Ministry of Industry and Trade's future market development plan. - Vietnam.vn",
+   "hi": {
+    "title": "वियतनाम में 2026 में चावल निर्यात में वृद्धि की संभावना",
+    "what": "वियतनाम में 2026 में चावल निर्यात में वृद्धि की संभावना है। यह अनुमान उद्योग और व्यापार मंत्रालय की भविष्य की बाजार विकास योजना के अनुसार है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "चावल निर्यात में वृद्धि से भारतीय किसानों को नुकसान हो सकता है, क्योंकि वियतनाम के चावल निर्यात से दुनिया में चावल की अधिकता हो सकती है और इसका दाम गिर सकता है।"
+   },
+   "mr": {
+    "title": "व्हिएतनाममध्ये २०२६ मध्ये तांदूळ निर्यात वाढण्याची शक्यता",
+    "what": "व्हिएतनाममध्ये २०२६ मध्ये तांदूळ निर्यात वाढण्याची शक्यता आहे. हा अंदाज उद्योग आणि व्यापार मंत्रालयाच्या भविष्याच्या बाजारपेठ विकास योजनेनुसार आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "तांदूळ निर्यात वाढल्याने भारतीय शेतकऱ्यांना नुकसान होऊ शकते, कारण व्हिएतनामच्या तांदूळ निर्यातमुळे जगभरात तांदूळची अधिकता होऊ शकते आणि त्याची किंमत कमी होऊ शकते."
+   },
+   "auto": true,
+   "addedAt": "2026-12-26T22:08:11.156Z"
+  },
+  {
+   "id": "a-36f54c4a5c05",
+   "date": "2026-12-26",
+   "crops": [
+    "wheat"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "high",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5pM0xqcmNUNFBBT29DYmRjVEFOeFkzMWRfMk1DX2IweXczRWdmNjZHamZoVl96WVVGb3psSHNaYjF3Rm1fc2FIbEI5bXJiMHVqQXJISnUtdWxKY3VBMkHSAVZBVV95cUxPMy1OaWx3c0RTWXY1U2EtVG5RdDNaUy1vLTRhQXgya1dqcnNYSG15bWctVWxiQ3lmZE1WR0ZUWGI4ZFRGZlREcnpObWJFVmM1YkdpZ3FsQQ?oc=5",
+   "source_name": "Dunya News",
+   "headline": "Federal govt decides to import wheat to meet projected demand - Dunya News",
+   "hi": {
+    "title": "केंद्र सरकार ने गेहूं की मांग पूरी करने के लिए आयात करने का फैसला किया",
+    "what": "केंद्र सरकार ने गेहूं की मांग पूरी करने के लिए आयात करने का फैसला किया है। यह फैसला अनुमानित मांग को पूरा करने के लिए लिया गया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "गेहूं की आयात से देश में गेहूं की उपलब्धता बढ़ेगी, जिससे गेहूं के दाम गिर सकते हैं।"
+   },
+   "mr": {
+    "title": "केंद्र सरकारने गव्हाची निर्मिती पूर्ण करण्यासाठी आयात करण्याचा निर्णय घेतला",
+    "what": "केंद्र सरकारने गव्हाची निर्मिती पूर्ण करण्यासाठी आयात करण्याचा निर्णय घेतला आहे. हा निर्णय अंदाजित मागणी पूर्ण करण्यासाठी घेतला गेला आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "गव्हाच्या आयातमुळे देशात गव्हाची उपलब्धता वाढेल, ज्यामुळे गव्हाची किंमत कमी होऊ शकते."
+   },
+   "auto": true,
+   "addedAt": "2026-12-26T22:07:39.413Z"
+  },
+  {
+   "id": "a-540e12c295e6",
+   "date": "2026-12-26",
+   "crops": [
+    "wheat"
+   ],
+   "type": "policy",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "high",
+   "qty": "7.64%",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVi1jbGY1dWRRS1hhejd6R3NEQzZidzU5cjBrekotRWpGdkNVVHM3aUstVkVVNVdOdkNrdnZvWFVxUlhBMldHTlYwNXlDUUhqMk5ybllxdkFoX0FxLXNxOFVZeG96bGRRMk9pNTl2SS12Z1VULWw2dERyM2VJajdJX2RBWV9sN2M4MkE?oc=5",
+   "source_name": "India Business Trade",
+   "headline": "Wheat Sowing Falls 7.64%, Raising Harvest Concerns - India Business Trade",
+   "hi": {
+    "title": "गेहूं की बुवाई में 7.64% की गिरावट, फसल की चिंता बढ़ी",
+    "what": "गेहूं की बुवाई में 7.64% की गिरावट आई है, जिससे फसल की चिंता बढ़ गई है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "गेहूं की बुवाई में गिरावट से फसल की कमी हो सकती है, जिससे कीमतें बढ़ सकती हैं क्योंकि देश में गेहूं की कमी होगी।"
+   },
+   "mr": {
+    "title": "गव्हाची पेरणी ७.६४% घटली, काढणीच्या चिंता वाढल्या",
+    "what": "गव्हाची पेरणी ७.६४% घटली आहे, ज्यामुळे काढणीच्या चिंता वाढल्या आहेत.",
+    "why": "बातमीत कारण नाही",
+    "effect": "गव्हाची पेरणी घटल्याने पीक कमी होऊ शकते, ज्यामुळे किंमती वाढू शकतात कारण देशात गव्हाची कमी होईल।"
+   },
+   "auto": true,
+   "addedAt": "2026-12-26T22:07:28.697Z"
+  },
+  {
+   "id": "a-3fb5d3a8e906",
+   "date": "2026-12-26",
+   "crops": [
+    "wheat"
+   ],
+   "type": "policy",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "high",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWjBFUW1mYmlHRUh2U1lIV29ZSU56bFBiTVNmUHI4d3lBUjVWSVVkX0JaU1FJUHE1aEpFZklKZTd4ajdiZHlVVlp6Q3VKa1locDJKWWhsdTBmY18tU3QwZFdGRUNRQUdOWlNBc0VaMVlMMHBPQVVYbS1DZ2hMUjBEYmpEZzdUUE9YMVV4MkpPbk5uc3ZQ0gFWQVVfeXFMTUYtRV82TzllZ0NqNjYxY0xRZ0ZwZXotODBRYVlPMklsNGVyNk4yd2dPZkJibXF6VHkyYmVYOTI0MGxJWDhERHdXMXNKdElzVktWTHFzY3c?oc=5",
+   "source_name": "Business Recorder",
+   "headline": "Dar directs uninterrupted supply of imported wheat - Business Recorder",
+   "hi": {
+    "title": "विदेश से आयातित गेहूं की आपूर्ति बिना रुकावट के जारी रखने का निर्देश",
+    "what": "वित्त मंत्री ने आयातित गेहूं की आपूर्ति बिना रुकावट के जारी रखने का निर्देश दिया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "देश में गेहूं की अधिक आपूर्ति होने से इसका भाव गिरने की संभावना है"
+   },
+   "mr": {
+    "title": "आयातित गव्हाचा पुरवठा अव्याहतपणे सुरू ठेवण्यास सूचना",
+    "what": "अर्थमंत्र्यांनी आयातित गव्हाचा पुरवठा अव्याहतपणे सुरू ठेवण्यास सूचना दिली आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "देशात गव्हाच्या पुरवठ्यात वाढ होण्यामुळे त्याची किंमत कमी होण्याची शक्यता आहे"
+   },
+   "auto": true,
+   "addedAt": "2026-12-26T22:07:18.637Z"
+  },
+  {
    "id": "a-d92a0e455e56",
    "date": "2026-12-26",
    "crops": [
@@ -61,6 +216,37 @@
    },
    "auto": true,
    "addedAt": "2026-12-26T06:18:13.711Z"
+  },
+  {
+   "id": "a-7b9436d9a4b7",
+   "date": "2026-12-25",
+   "crops": [
+    "wheat"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "high",
+   "qty": "500,000 tonnes",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMmUyN1o2ejZPZW9RWXFaNWRLT2pXQmxIOW96d2RCdmp3eEduY1hjSGNwSnZFeUJvOFktNU5ybUtHSWFDUXFMMVJmVURiTU9TSkoyb1prdkNvd1BPOHg4OGhiTlRCUHlfRDFSekdfMlNUb3F0clhhYy05Tl9IalhzUXBtcDhBY2hKT1hfN1BmM29sazVUOTFZNWZES282Y0twVVNtel80U0J6R29hUE5YUnZvbTNIQ09pN1NLYXB0ZklJSmVkOW9RQUM3MldmQ1BTalNNc0J3?oc=5",
+   "source_name": "Profit by Pakistan Today",
+   "headline": "13 trading firms participate in Pakistan’s tender to import 500,000 tonnes of wheat - Profit by Pakistan Today",
+   "hi": {
+    "title": "पाकिस्तान ने 500,000 टन गेहूं के आयात के लिए टेंडर जारी किया",
+    "what": "पाकिस्तान ने 500,000 टन गेहूं के आयात के लिए टेंडर जारी किया है। 13 व्यापारिक कंपनियों ने इसमें भाग लिया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "भारतीय किसानों के लिए गेहूं का भाव गिर सकता है, क्योंकि पाकिस्तान के आयात से विश्व बाजार में गेहूं की अधिकता हो सकती है।"
+   },
+   "mr": {
+    "title": "पाकिस्तानने ५००,००० टन गव्हाच्या आयातीसाठी टेंडर जारी केला",
+    "what": "पाकिस्तानने ५००,००० टन गव्हाच्या आयातीसाठी टेंडर जारी केला आहे. १३ व्यापारिक कंपन्यांनी यात भाग घेतला आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "भारतीय शेतकऱ्यांसाठी गव्हाची किंमत कमी होऊ शकते, कारण पाकिस्तानच्या आयातीमुळे जागतिक बाजारपेठेत गव्हाचे प्रमाण वाढू शकते."
+   },
+   "auto": true,
+   "addedAt": "2026-12-26T22:07:49.648Z"
   },
   {
    "id": "a-48db06fda31a",
@@ -4490,196 +4676,6 @@
    },
    "auto": true,
    "addedAt": "2026-12-17T13:32:23.558Z"
-  },
-  {
-   "id": "a-7be2c0630f58",
-   "date": "2026-12-16",
-   "crops": [
-    "other",
-    "rice",
-    "wheat"
-   ],
-   "type": "policy",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "high",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOc0VkN3kwYkRGRmNUVG83b05jVHZ6NFZYOWlZNFNvSUNabG1HZXJOczA4MS1DYTR3Vi1paEdiUUFXYmdvMlR1SG02ZVJhdVdxUE5nRlJRQlVIMklobHdEQnU5NUh3N2JKVHlDRnNscUwzZFlBWGFzYTBoR1ZmTXVpQ1E3bExEa1N3YVVSM3p6UkFDQTdyamNfMkdGR1djWTJ3aXRNV0t6RGk4UVo4UnVGaC1Qd3p6VHNvNktvelJsM2Y3T2NuX21Sbjh1WUhKOEdhQ3ZRR3dTWlZ0aDYy0gHiAUFVX3lxTE9xODJsNjd5SV9HY3pnYUhmOEpFLTZtNkI0ZFFLX00zSXFCZ0I2cGM3TmxJcDhmR2E5STFXazlKVl94dHM0ZWdkUUk3LTRYRjdnbDlQWGFaLVBOaGRFUGdUSThnQjMtTlFmYVE5dkZnR0dJUWFjWkNKdkZRbWhZUHdLVldFR0k4U2thNE9RM0E4MTBpYVY2QXNtSUlxMk5LdlJzLUlOdmU1QThQS0ZmM1MyVUlyMXVaeEhqV3F2bE9PbWNTRmpFeWZrRWhSeFdNeDBoVHZlSmsyYk8wRDF3U2phY1E?oc=5",
-   "source_name": "The Economic Times",
-   "headline": "India shields dairy, rice, wheat from EU imports under trade pact - The Economic Times",
-   "hi": {
-    "title": "भारत ने दूध, चावल और गेहूं को ईयू के आयात से बचाया",
-    "what": "भारत ने दूध, चावल और गेहूं को ईयू के आयात से बचाने का फैसला किया है। यह फैसला एक व्यापार समझौते के तहत लिया गया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "भारतीय किसानों को दूध, चावल और गेहूं की कीमतें बढ़ने की संभावना है क्योंकि आयात पर प्रतिबंध लगने से घरेलू बाजार में मांग बढ़ेगी।"
-   },
-   "mr": {
-    "title": "भारताने दूध, तांदूळ आणि गहू यांना युएस आयातीपासून संरक्षण दिले",
-    "what": "भारताने दूध, तांदूळ आणि गहू यांना युएस आयातीपासून संरक्षण देण्याचा निर्णय घेतला आहे. हा निर्णय एक व्यापार कराराअंतर्गत घेतला गेला आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "भारतीय शेतकऱ्यांना दूध, तांदूळ आणि गहू च्या किमती वाढण्याची शक्यता आहे कारण आयातीवर निर्बंध लागल्याने देशांतर्गत बाजारपेठेत मागणी वाढेल।"
-   },
-   "auto": true,
-   "addedAt": "2026-12-16T21:16:53.164Z"
-  },
-  {
-   "id": "a-3492ff86237d",
-   "date": "2026-12-16",
-   "crops": [
-    "wheat"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "high",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE91WThlTkxsUVVXcDZQdFRIV1NtNVd6YVItRm00QXRIU3FfeXI1cEJFZHV2ZE9tTHBSb2tmdE5SNUhBOFRmZ0dtZDZuWmt0R2xL0gFWQVVfeXFMTTZsLWtJcWNwWWE0ZWhrT2ZpV0I4eUtNODd5YkVZS3Z0c3Y1QzFOcXliQVNmMzdRMVp6a0hPcDg5UF9GTllnNW00cl9HcDNyYVV5elVPM2c?oc=5",
-   "source_name": "Business Recorder",
-   "headline": "Import of wheat: Govt made timely arrangements: Tarar - Business Recorder",
-   "hi": {
-    "title": "गेहूं का आयात: सरकार ने समय पर व्यवस्था की: तारार",
-    "what": "सरकार ने गेहूं का आयात करने के लिए समय पर व्यवस्था की है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "गेहूं का आयात बढ़ने से इसकी कीमतें गिर सकती हैं।"
-   },
-   "mr": {
-    "title": "गव्हाचा आयात: सरकारने वेळेवर व्यवस्था केली: तारार",
-    "what": "सरकारने गव्हाचा आयात करण्यासाठी वेळेवर व्यवस्था केली आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "गव्हाचा आयात वाढल्याने त्याच्या किमती कमी होऊ शकतात."
-   },
-   "auto": true,
-   "addedAt": "2026-12-16T21:16:38.478Z"
-  },
-  {
-   "id": "a-23fa7ddeae24",
-   "date": "2026-12-16",
-   "crops": [
-    "wheat"
-   ],
-   "type": "import",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "500,000 tons",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSXVfTk04bE9RR2dGVDRyWWpNU0ZVQjh2SVkwdlF1R2xuNUN3Zm9kZ0REYXdNRk5RbndNaEwwY2FBTTl1VWtDb3FXYmRuN3lDWjZTOWw4dkZEalN6d1M4X2hqYlFkRVQ4MHI1d2JOQ0l4Q29PcTJUNUtVNlY3WnJSMVNTNWZrLXR0Y2pKTEVBV0JaRzFTSWpySFhnd3gyUVBvNVRsdUpYQWVIdkhCeEZ0dXM5Rl84c0ZmWnFj?oc=5",
-   "source_name": "marketscreener.com",
-   "headline": "Pakistan issues tender to import 500,000 tons of wheat, traders say - marketscreener.com",
-   "hi": {
-    "title": "पाकिस्तान ने 500,000 टन गेहूं के आयात के लिए टेंडर जारी किया",
-    "what": "पाकिस्तान ने 500,000 टन गेहूं के आयात के लिए टेंडर जारी किया है। यह आयात पाकिस्तान की घरेलू मांग को पूरा करने के लिए किया जा रहा है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "भारतीय किसानों के लिए गेहूं का भाव बढ़ने की संभावना है क्योंकि पाकिस्तान के आयात से वैश्विक बाजार में गेहूं की मांग बढ़ेगी।"
-   },
-   "mr": {
-    "title": "पाकिस्तानने ५००,००० टन गव्हाच्या आयातीसाठी टेंडर जारी केला",
-    "what": "पाकिस्तानने ५००,००० टन गव्हाच्या आयातीसाठी टेंडर जारी केला आहे. ही आयात पाकिस्तानच्या देशांतर्गत मागणी पूर्ण करण्यासाठी केली जात आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "भारतीय शेतकऱ्यांसाठी गव्हाच्या भावात वाढ होण्याची शक्यता आहे कारण पाकिस्तानच्या आयातमुळे जागतिक बाजारपेठेत गव्हाची मागणी वाढेल।"
-   },
-   "auto": true,
-   "addedAt": "2026-12-16T21:16:29.580Z"
-  },
-  {
-   "id": "a-9bcd198899c1",
-   "date": "2026-12-16",
-   "crops": [
-    "cotton"
-   ],
-   "type": "policy",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbnRnMUV5eWtVQTFuMmwyMldLMDlSTGhuVmttakNIV045UWZfWWpDSk5Wa3RWb3hwWmQxbi1vX1RlcnFwcURZQ0VCSUQwZW5pTldyQ2JaeWxyUlEzWFZESjdPeXVYRC1QU0NFaF9GOFVlQllOZDNkeTFCWElRY1pmS01IZ0JXcXNfWXNNR2U2RWxqVlRLdjk4OFo1VGZVeDEwTDdyY01feGdJWkotNS1FV0ZhUkRmN2FFdTB1LUo1U2RPeHVTTTdYTQ?oc=5",
-   "source_name": "The Covai Mail",
-   "headline": "SIMA thanks Union Govt for signing 3 key trade deals; seeks extension of duty-free cotton import for a year - The Covai Mail",
-   "hi": {
-    "title": "कपास कारोबारियों ने केंद्र सरकार को 3 महत्वपूर्ण व्यापार समझौतों पर हस्ताक्षर करने के लिए धन्यवाद दिया; एक साल के लिए शुल्क-मुक्त कपास आयात की अवधि बढ़ाने का अन",
-    "what": "कपास कारोबारियों ने केंद्र सरकार को 3 महत्वपूर्ण व्यापार समझौतों पर हस्ताक्षर करने के लिए धन्यवाद दिया है। वे एक साल के लिए शुल्क-मुक्त कपास आयात की अवधि बढ़ाने का अनुरोध कर रहे हैं।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "अगर शुल्क-मुक्त कपास आयात की अवधि बढ़ाई जाती है, तो कपास की कीमतें गिर सकती हैं क्योंकि आयात बढ़ेगी और घरेलू बाजार में कपास की अधिकता होगी।"
-   },
-   "mr": {
-    "title": "कापूस व्यापारी संघाने केंद्र सरकारला ३ महत्वाच्या व्यापार करारांवर स्वाक्षरी करण्यासाठी आभार मानले; एक वर्षासाठी शुल्कविहीन कापूस आयातीची मुदत वाढविण्याची मागणी",
-    "what": "कापूस व्यापारी संघाने केंद्र सरकारला ३ महत्वाच्या व्यापार करारांवर स्वाक्षरी करण्यासाठी आभार मानले आहे. ते एक वर्षासाठी शुल्कविहीन कापूस आयातीची मुदत वाढविण्याची मागणी करीत आहेत.",
-    "why": "बातमीत कारण नाही",
-    "effect": "जर शुल्कविहीन कापूस आयातीची मुदत वाढविली जाते, तर कापूसच्या किमती कमी होऊ शकतात कारण आयात वाढेल आणि देशांतर्गत बाजारपेठेत कापूसची अधिकता होईल।"
-   },
-   "auto": true,
-   "addedAt": "2026-12-16T21:16:18.442Z"
-  },
-  {
-   "id": "a-7c770369e1d3",
-   "date": "2026-12-16",
-   "crops": [
-    "oilseed",
-    "other"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "high",
-   "qty": "16.92 million tonn",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNSm1oV2lBX3NlYkdvWWtnS1huNzBRMk1Fc1ZpNWgzMDNmOW13VlF4LWdSSnMwZE5tYWkzMFFTYkN1NjNuTndNb2pyVkp4c0dCdU5YbTJvQUJTRExVaXMtNXpTVkg2XzZhTHFxRnBFMFlETzQ5NHc4RmFoLVJ1VG5YNFJxTGVFR3RMSFJmVlphVldBTldqNXhJaVpoZ2dhR1ZQWU0yeDNxcG9wbTNpb05UU3Nqcjg0aTE3VWZKd1p4bGlpVkR4QlhRVnNXSWZqeEZQRWhVU0lQVkxlRTI5Z0NRMzJsTmhtQ0NLRFdJMUo3cm1faFRFZ0FVSzNCMHZCUHFBNVRacmdZOXUzSXFBYk9hVtIBlgJBVV95cUxPdVMza0xlMFIxOWpEcmtXb0dVZmlLLXZpZTFJVVdwdFJOQ2N6WnJWdl93c3ZZUVU1NDktWGp6NGRWakFMUWJtYXQ4Qzh2RjJMc1RFQjhsZUFJdXV1dUNmS2JGMGJZNTNDaXlJaVlxRnNtWjRvME5MLU5ZR2VudGFIZXpOYjFKa3JZcTJOcHlHbjg3YnlOUVR1LVhoNXBtOFZ0NlprekM5Tm90Nlk0Y1gtYkVsbDJINFVTQWpQc1g4OHRPOXpkNXhremIwaTBGMEVTV1lRWUxIVFIzN1poNHM5ZEdSb3JGeTNlSmtHR215MU0tb1Nianl2YUhncG9HM3JPUGVOQ0IyT3FTbGFONXpBVlJzZFlrdw?oc=5",
-   "source_name": "The Economic Times",
-   "headline": "India's edible oil import bill surges 24% to $19 billion as import volumes hit a record 16.92 million tonn - The Economic Times",
-   "hi": {
-    "title": "भारत का खाद्य तेल आयात बिल 24% बढ़कर 19 अरब डॉलर हो गया",
-    "what": "भारत का खाद्य तेल आयात बिल 24% बढ़कर 19 अरब डॉलर हो गया है। आयात की मात्रा 16.92 मिलियन टन के रिकॉर्ड स्तर पर पहुंच गई है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "भारतीय किसानों के लिए खाद्य तेल की कीमतें कम हो सकती हैं क्योंकि आयात की मात्रा में वृद्धि से बाजार में तेल की अधिकता हो सकती है।"
-   },
-   "mr": {
-    "title": "भारताचा खाद्य तेल आयात बिल २४% वाढून १९ अब्ज डॉलर झाला",
-    "what": "भारताचा खाद्य तेल आयात बिल २४% वाढून १९ अब्ज डॉलर झाला आहे. आयातीचे प्रमाण १६.९२ मिलियन टनच्या रेकॉर्ड स्तरावर पोहोचले आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "भारतीय शेतकऱ्यांसाठी खाद्य तेलाच्या किमती कमी होऊ शकतात कारण आयातीच्या प्रमाणात वाढीमुळे बाजारात तेलाची अधिकता होऊ शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-12-16T21:16:04.451Z"
-  },
-  {
-   "id": "a-0958b7355220",
-   "date": "2026-12-16",
-   "crops": [
-    "other",
-    "onion"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNUlIbHBseFE3dzFjZWRyMi1EZzV5VGFwNVJZbWFaV1RReFZJOXRFeEZXQk9wdEQzb05aT1JJQXJPWGRzWDc1VWlseWVaQVJRaUtrUlplc3dNdVZFeEcwd3R3ZC1ZUk9FanlmbzRyZXBWTWF3UzhuM3RnNkN1SldUbDJlZXI3MG1NQmdkZ2E0LVoyRTVla0IySDA4aVZxdllsUkZsdlVwajV3QnpZeGp0ZkFMSEMxcWQtR3N4UHF3?oc=5",
-   "source_name": "FreshPlaza",
-   "headline": "Pakistan-Bangladesh trade deal threatens Indian potato and onion exports - FreshPlaza",
-   "hi": {
-    "title": "पाकिस्तान-बांग्लादेश व्यापार समझौता भारतीय आलू और प्याज निर्यात के लिए खतरा",
-    "what": "पाकिस्तान और बांग्लादेश के बीच हुए व्यापार समझौते से भारतीय आलू और प्याज निर्यात पर नकारात्मक प्रभाव पड़ सकता है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "इस समझौते से भारतीय आलू और प्याज की कीमतें गिर सकती हैं क्योंकि पाकिस्तान और बांग्लादेश के बीच व्यापार बढ़ने से भारतीय निर्यात को खतरा हो सकता है।"
-   },
-   "mr": {
-    "title": "पाकिस्तान-बांग्लादेश व्यापार करार भारतीय बटाट्या आणि कांद्याच्या निर्यातीला धोका",
-    "what": "पाकिस्तान आणि बांग्लादेश यांच्यातील व्यापार करारामुळे भारतीय बटाट्या आणि कांद्याच्या निर्यातीवर नकारात्मक परिणाम होऊ शकतो.",
-    "why": "बातमीत कारण नाही",
-    "effect": "या करारामुळे भारतीय बटाट्या आणि कांद्याच्या किंमती कमी होऊ शकतात कारण पाकिस्तान आणि बांग्लादेश यांच्यातील व्यापार वाढल्याने भारतीय निर्यातीला धोका निर्माण होऊ शकतो."
-   },
-   "auto": true,
-   "addedAt": "2026-12-16T21:15:51.926Z"
   }
  ],
  "seen": [
@@ -5361,8 +5357,16 @@
   "a-67221f7f63d2",
   "a-a6fefeb03bf3",
   "a-465576e8016f",
-  "a-aa0d898fb4ff"
+  "a-aa0d898fb4ff",
+  "a-3fb5d3a8e906",
+  "a-540e12c295e6",
+  "a-36f54c4a5c05",
+  "a-7b9436d9a4b7",
+  "a-b35b48e5a74c",
+  "a-f310e196acb8",
+  "a-aa209574b910",
+  "a-fbdfa93a9317"
  ],
- "updated": "2026-12-26T13:30:24.126Z",
+ "updated": "2026-12-26T22:08:34.298Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
