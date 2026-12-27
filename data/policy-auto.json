@@ -1,6 +1,68 @@
 {
  "items": [
   {
+   "id": "a-a37ea25f057f",
+   "date": "2026-12-27",
+   "crops": [
+    "other"
+   ],
+   "type": "intl",
+   "dir": "neu",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5saGEzZ2tnLS1VaEYxeXRYUTQxZjdPRXF4YjRVdVU0UkN5MmIxeGJCaHhNN3BjVDZIZ1ljSFFZSHBDOW9KcjZJMllrTkRuYU42TDV4RHNiMlRBT1h2S01Hb3pYNFA0R1JwTnZjektUUF9EYXExMHZZU3FMUlI?oc=5",
+   "source_name": "GK Today",
+   "headline": "US Farm Act 2026 and Its Implications for India’s Basmati Rice Exports - GK Today",
+   "hi": {
+    "title": "US फार्म एक्ट 2026 और इसका भारत के बासमती चावल निर्यात पर प्रभाव",
+    "what": "अमेरिका ने फार्म एक्ट 2026 पारित किया है, जिसका भारत के बासमती चावल निर्यात पर प्रभाव पड़ सकता है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "भारत के बासमती चावल निर्यात पर इसका क्या प्रभाव पड़ेगा, यह अभी तक स्पष्ट नहीं है, लेकिन यह देश के चावल निर्यातकों के लिए एक महत्वपूर्ण मुद्दा हो सकता है।"
+   },
+   "mr": {
+    "title": "यूएस फार्म अॅक्ट 2026 आणि त्याचा भारताच्या बासमती तांदूळ निर्यातवर होणारा परिणाम",
+    "what": "अमेरिकेने फार्म अॅक्ट 2026 मंजूर केला आहे, ज्याचा भारताच्या बासमती तांदूळ निर्यातवर परिणाम होऊ शकतो.",
+    "why": "बातमीत कारण नाही",
+    "effect": "भारताच्या बासमती तांदूळ निर्यातवर त्याचा काय परिणाम होईल, हे आतापर्यंत स्पष्ट नाही, परंतु हे देशाच्या तांदूळ निर्यातदारांसाठी एक महत्त्वाचा मुद्दा असू शकतो."
+   },
+   "auto": true,
+   "addedAt": "2026-12-27T22:29:45.077Z"
+  },
+  {
+   "id": "a-c8bcbcc5349b",
+   "date": "2026-12-27",
+   "crops": [
+    "cotton"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "76pc",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVUNGZi0tb0c2S09uOE9lMUNSMEdEYnJHbVRvZlYxWlltX0xiVFA1V3JYMk96OEs2MjN4LUhJaXNEcTRIYUh5a3ptTmNHd3JxaUY0c0lieXgwdUV3Mk1jWmpwUWlseTc3S0NhSE5Cb0tnMFQxdU5LcVotRFRrUklCXzFuNjlIbkMxOWpPMzdwV1BhdXRNRy1Z?oc=5",
+   "source_name": "New Age BD",
+   "headline": "Bangladesh’s cotton imports from US jump by 76pc - New Age BD",
+   "hi": {
+    "title": "बांग्लादेश में अमेरिका से कपास का आयात 76% बढ़ा",
+    "what": "बांग्लादेश में अमेरिका से कपास का आयात 76% बढ़ा है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "भारतीय किसानों के लिए कपास का भाव गिर सकता है क्योंकि दुनिया में कपास की अधिक आपूर्ति हो रही है।"
+   },
+   "mr": {
+    "title": "बांग्लादेशमध्ये अमेरिकेकडून कपास आयात ७६% वाढला",
+    "what": "बांग्लादेशमध्ये अमेरिकेकडून कपास आयात ७६% वाढला आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "जगात कपासचा पुरवठा वाढल्यामुळे भारतीय शेतकऱ्यांसाठी कपासची किंमत कमी होऊ शकते."
+   },
+   "auto": true,
+   "addedAt": "2026-12-27T22:29:33.925Z"
+  },
+  {
    "id": "a-ca64290716d9",
    "date": "2026-12-27",
    "crops": [
@@ -4616,68 +4678,6 @@
    },
    "auto": true,
    "addedAt": "2026-12-17T22:17:52.049Z"
-  },
-  {
-   "id": "a-485a4ac7f6b7",
-   "date": "2026-12-17",
-   "crops": [
-    "sugar"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "2-3mt",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVVpQWHJsQnE0UTVFaGNhVjRQeWlRWF9jdnVudE5RLW1nMTJITnRVV2hXa0VlaHBZWkdxOXhLb0FDYnRKZHpreVIwYnI0Tk9lMUdCOGVGYmFyVDMzTWhwRXdUU0xyeGp2S2VIN0R2bHZUSjlCQlJOUUR3V0tZcWE1NWFNc25oeXBGeTJITmNsLXBLRmppMFVGbDNqQkdJUVl3ejRkaG1NY3VBcURoN2ZiX1o3Qk5ERnhIYzJmZWFERjJ0aUpyR0JJcXUteFdEZlRtOFdTMUgyZGNVRlUxSUZ0d2dFWGZZRzdyZjZtY9IB8gFBVV95cUxQUWRHdWlONGpLRlBSS2lwMURSQVZQQndwQWNfNFh5Y3BRd2puZkRvWXF2RlZWdzBORWx4VXVoQlZLNHZuNUVzV2VTcFlrS2MwQm0xeWFJSGE5MXZmc3dSbmVaYjVXX1hKRmJCbXl6b1B3NFU3WXlQV3FzcW9uNUtubVVEZHFBSjQyam1LUzZoTmNWYWlNcXViRnJOdHc2Ry1UQm5PR3FBcDZyWE1yM2pGX1lQRlpMak04SXlLZGVvWHNRU05TVEVnRTdDY1FIdlpJeGgzT2N2TlJsT0t1OXd6VjFxWTdLU042enAxcFdRWHh1QQ?oc=5",
-   "source_name": "Livemint",
-   "headline": "India is likely to import 2-3mt of raw sugar to keep retail prices in check, says food dept secretary - Livemint",
-   "hi": {
-    "title": "भारत 2-3 मिलियन टन कच्ची चीनी आयात कर सकता है",
-    "what": "भारत कच्ची चीनी की 2-3 मिलियन टन आयात करने की संभावना है। यह आयात खुदरा मूल्यों को नियंत्रित करने के लिए की जा रही है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "कच्ची चीनी की आयात से देश में चीनी की उपलब्धता बढ़ेगी, जिससे खुदरा मूल्य नियंत्रित रहेंगे। इससे किसानों को कम दाम मिल सकते हैं।"
-   },
-   "mr": {
-    "title": "भारत २-३ मिलियन टन कच्ची साखर आयात करण्याची शक्यता आहे",
-    "what": "भारत कच्ची साखरची २-३ मिलियन टन आयात करण्याची शक्यता आहे. ही आयात खुदरा किमती नियंत्रित ठेवण्यासाठी केली जात आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "कच्ची साखरच्या आयातमुळे देशात साखरची उपलब्धता वाढेल, ज्यामुळे खुदरा किमती नियंत्रित राहतील. यामुळे शेतकऱ्यांना कमी दर मिळू शकतो."
-   },
-   "auto": true,
-   "addedAt": "2026-12-17T22:17:42.767Z"
-  },
-  {
-   "id": "a-70e44a869a5c",
-   "date": "2026-12-17",
-   "crops": [
-    "sugar"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "high",
-   "qty": "3 million tonnes",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPejJnUm1mOGhSQkY2akV6Y2YyVUg5a3JabVphRHdPcHkxYVhLMXJzeWtpY3BVWWQxQ1VQcWpJYmdqMHQ4OGVWbHhyYmN0czNDZll6YjcxNnk2dHZ3Zm5VN3ZfNGlKcFpaY19PQ1JrUHlJZWZpMHdoNnd6WXFvQUdkOUdTb2dXWnVRVFI2SFlJVEpPcmFaVlVtMVR4Z1pyNWNnRDlTdVV6eExKV0x5dE52OVRKMDZXSFpHRXZzaNIBygFBVV95cUxOQ1VsNEE0SXpnNVg5MDhWQjJQcHVMNW5SRGcybldZdmc0UWJkTUwxYXh3VGFkQWhqZ0RibDlQeGwtSFhjTk4xd3Q3Zl8tOC1ZM0JzRjhqakZaNXRycUJTU1dXSFhyRk05eEx0ZkhPZ0hFSk5ETjl1bkgxY1c1LU5SUDRrNTBjbloya0JKd0VvM2NNY192c2tUNmVfek5XcnJkY1BZUzRmUHNmNmtlWUQ3NlBTNVBQUUlmUWRFWm9rSmhzbDNGMGJOY1V3?oc=5",
-   "source_name": "The New Indian Express",
-   "headline": "India to import up to 3 million tonnes of sugar to cool rising prices - The New Indian Express",
-   "hi": {
-    "title": "भारत 3 मिलियन टन चीनी आयात करने की तैयारी में",
-    "what": "भारत चीनी की बढ़ती कीमतों को नियंत्रित करने के लिए 3 मिलियन टन चीनी आयात करने की तैयारी में है।",
-    "why": "चीनी की कीमतें बढ़ रही हैं",
-    "effect": "चीनी की आयात से देश में चीनी की उपलब्धता बढ़ेगी और कीमतें गिरेंगी, जिससे किसानों को कम भाव मिलेगा"
-   },
-   "mr": {
-    "title": "भारत ३० लाख मेट्रिक टन साखर आयात करणार",
-    "what": "भारतात साखरेच्या वाढत्या किमती नियंत्रित करण्यासाठी ३० लाख मेट्रिक टन साखर आयात करणार आहे.",
-    "why": "साखरेच्या किमती वाढत आहेत",
-    "effect": "साखरेच्या आयातमुळे देशात साखरेची उपलब्धता वाढेल आणि किमती कमी होतील, ज्यामुळे शेतकऱ्यांना कमी भाव मिळेल"
-   },
-   "auto": true,
-   "addedAt": "2026-12-17T22:17:31.874Z"
   }
  ],
  "seen": [
@@ -5377,8 +5377,10 @@
   "a-7ab647cfdec6",
   "a-785131886b91",
   "a-b6a26470cdd5",
-  "a-ca64290716d9"
+  "a-ca64290716d9",
+  "a-c8bcbcc5349b",
+  "a-a37ea25f057f"
  ],
- "updated": "2026-12-27T13:42:02.537Z",
+ "updated": "2026-12-27T22:29:49.086Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
