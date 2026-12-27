@@ -1,6 +1,130 @@
 {
  "items": [
   {
+   "id": "a-9d587f1d7e9e",
+   "date": "2026-12-27",
+   "crops": [
+    "other"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZGJyOW5BM0tfWUFab1htYnNwVTYxUGJzWnVIZWFVdjdxRTV2VS1VN09veFo3VE1GcWdkR2NqTUtQMkxUZldtMWdZOFdJQWl6ZG15a3NuY0E4UV9NTG1UbUk4M1dhMm55UVMtb0NxZWc4cTI5bG1DSTNTS0dmam51R2dqMGRFWmdsemVubmtwR1VnVUpaUExXZkFOLURxVEVN?oc=5",
+   "source_name": "The Business Standard",
+   "headline": "Duty cut, higher imports push date prices down ahead of Ramadan - The Business Standard",
+   "hi": {
+    "title": "रमजान से पहले खजूर की कीमतें नीचे",
+    "what": "रमजान से पहले खजूर की कीमतें नीचे आ गई हैं क्योंकि आयात शुल्क में कटौती की गई है और आयात बढ़ गई है।",
+    "why": "आयात शुल्क में कटौती और आयात में वृद्धि के कारण",
+    "effect": "खजूर की कीमतें नीचे आ गई हैं क्योंकि देश में खजूर की उपलब्धता बढ़ गई है"
+   },
+   "mr": {
+    "title": "रमजानापूर्वी खजूरच्या किमती खाली",
+    "what": "रमजानापूर्वी खजूरच्या किमती खाली आल्या आहेत कारण आयात करात कमी केली गेली आहे आणि आयात वाढली आहे.",
+    "why": "आयात करात कमी आणि आयात वाढल्यामुळे",
+    "effect": "खजूरच्या किमती खाली आल्या आहेत कारण देशात खजूरची उपलब्धता वाढली आहे"
+   },
+   "auto": true,
+   "addedAt": "2026-12-27T06:05:58.294Z"
+  },
+  {
+   "id": "a-32afae09cc1a",
+   "date": "2026-12-26",
+   "crops": [
+    "wheat"
+   ],
+   "type": "import",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1SZFlJLXF0NmFBbDZ6Z1dEQW9lTjNCcjNhTzlmclY5emFWRFBhekFRWm4zTXBQTmw5ZU5pOWhCdHhKM2NKR2RyUm1EM2pWSjlMZ2NpNF9ZakoyRVBuUEZVU29EZ1BYSGlULUZv?oc=5",
+   "source_name": "Pkrevenue.com",
+   "headline": "Pakistan to Import Wheat to Meet 2026–27 Demand - Pkrevenue.com",
+   "hi": {
+    "title": "पाकिस्तान 2026-27 की मांग को पूरा करने के लिए गेहूं का आयात करेगा",
+    "what": "पाकिस्तान ने 2026-27 की मांग को पूरा करने के लिए गेहूं का आयात करने का फैसला किया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "भारतीय किसानों के लिए गेहूं का भाव बढ़ने की संभावना है क्योंकि पाकिस्तान के आयात से दुनिया में गेहूं की मांग बढ़ेगी और इसका भाव बढ़ सकता है।"
+   },
+   "mr": {
+    "title": "पाकिस्तान २०२६-२७ ची मागणी पूर्ण करण्यासाठी गव्हाचा आयात करेल",
+    "what": "पाकिस्तानने २०२६-२७ ची मागणी पूर्ण करण्यासाठी गव्हाचा आयात करण्याचा निर्णय घेतला आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "भारतीय शेतकऱ्यांसाठी गव्हाची किंमत वाढण्याची शक्यता आहे कारण पाकिस्तानच्या आयातमुळे जगभरात गव्हाची मागणी वाढेल आणि त्याची किंमत वाढू शकते."
+   },
+   "auto": true,
+   "addedAt": "2026-12-27T06:05:26.255Z"
+  },
+  {
+   "id": "a-66569390d0a2",
+   "date": "2026-12-26",
+   "crops": [
+    "wheat"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "high",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWmpENzlwYVh4RHJKNFBnRi1ZOVpNcWcyb1ZLUG5XRmxEQkowVVR6N2dJQUw5cmo5eG5uODRSemxNYnAxRmxOQ0gzaHNRLXBiNXQtTzROdGRsdWhHN2FvSWFJbV82SzZ0M0JLUGQ1SEl2MVpmNTVTTXRwOW51WTh0eTk2Sjg1YXM?oc=5",
+   "source_name": "The Nation (Pakistan )",
+   "headline": "Govt turns to wheat imports as flour prices soar - The Nation (Pakistan )",
+   "hi": {
+    "title": "पाकिस्तान में गेहूं के दाम बढ़ने पर सरकार ने आयात शुरू की",
+    "what": "पाकिस्तान में गेहूं के दाम बढ़ने के कारण सरकार ने गेहूं का आयात शुरू करने का फैसला किया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "गेहूं के दाम गिरने की संभावना है क्योंकि आयात से बाजार में गेहूं की उपलब्धता बढ़ेगी"
+   },
+   "mr": {
+    "title": "पाकिस्तानात गव्हाच्या किमती वाढल्याने सरकारने आयात सुरू केली",
+    "what": "पाकिस्तानात गव्हाच्या किमती वाढल्याने सरकारने गव्हाची आयात सुरू करण्याचा निर्णय घेतला आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "गव्हाच्या किमती कमी होण्याची शक्यता आहे कारण आयातमुळे बाजारात गव्हाची उपलब्धता वाढेल"
+   },
+   "auto": true,
+   "addedAt": "2026-12-27T06:05:12.604Z"
+  },
+  {
+   "id": "a-ebabdeaf8bf9",
+   "date": "2026-12-26",
+   "crops": [
+    "wheat"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "high",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5va1ZGcVZkWmFYTS16ODkzQVJvcDZtWmp4SHZmTWxwRWZzcGtTNkY0d1VlVXkwQ1h4Y1Nub3AwSldCV2tGeV91TFhBRDg3bUJTXzcxMnlyWDdLR0MtM25BM2I4NjZHRUZndHJ1ZWZvOTNnVTlZQUFhQmd3clFJdHPSAYcBQVVfeXFMTzN3WjFPSTVfZVB3X1NzeGMwVTVQdDg2SWlMZzJ2VWxzVEl0UE5BdE5SVTIyS2lTV2JkdnQxVUpSLWZWOGE5a1BvazlTazgya0trNTh6RTVSWFpJWGVteDltQkdRVmk3YjVzYnZnWGRFQkJTU09GYzZxeFV6WW1ydld4Y3ROMFRZ?oc=5",
+   "source_name": "The Express Tribune",
+   "headline": "Govt plans wheat imports amid protest - The Express Tribune",
+   "hi": {
+    "title": "सरकार विरोध के बीच गेहूं आयात की योजना बना रही है",
+    "what": "पाकिस्तान सरकार विरोध के बीच गेहूं आयात की योजना बना रही है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "गेहूं आयात से देश में गेहूं की अधिकता होगी, जिससे किसानों को गेहूं का भाव गिरने का दबाव होगा"
+   },
+   "mr": {
+    "title": "सरकार विरोध दरम्यान गव्हाच्या आयातीची योजना करत आहे",
+    "what": "पाकिस्तान सरकार विरोध दरम्यान गव्हाच्या आयातीची योजना करत आहे.",
+    "why": "बातमीत कारण नाही सांगितले",
+    "effect": "गव्हाच्या आयातीमुळे देशात गव्हाची अधिकता होईल, ज्यामुळे शेतकऱ्यांना गव्हाच्या भावात घट होण्याचा दबाव होईल"
+   },
+   "auto": true,
+   "addedAt": "2026-12-27T06:04:55.189Z"
+  },
+  {
    "id": "a-aa209574b910",
    "date": "2026-12-26",
    "crops": [
@@ -402,6 +526,38 @@
    },
    "auto": true,
    "addedAt": "2026-12-25T06:32:39.485Z"
+  },
+  {
+   "id": "a-c30ef751ef37",
+   "date": "2026-12-24",
+   "crops": [
+    "soybean",
+    "oilseed"
+   ],
+   "type": "intl",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "70%",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNTBrdEFXSUlKQzNZaXRjbkJaRGxaUXVTVjlNbnZ3QUYzMS1hZVFMc3Y1SWZVS1RYYXFwY0xUY3ZNMmZuY1JONjMxeFdDazQxM0FKSWxTV01LQTJ0dmk2OUd3dDNVY1Q5dF9OdjZuNUJ1azZkOE84czFKaTRFVENhQVBXcHNBWkRjU0RZbEk2ZXdRMWtTUU1HajdtUXgxM2VEWEtpSnp5WQ?oc=5",
+   "source_name": "УкрАгроКонсалт",
+   "headline": "Pakistan cuts soybean oil imports by nearly 70%, palm oil imports by 9% - УкрАгроКонсалт",
+   "hi": {
+    "title": "पाकिस्तान ने सोयाबीन तेल के आयात में 70% की कटौती की",
+    "what": "पाकिस्तान ने सोयाबीन तेल के आयात में 70% की कटौती की है। पाम तेल के आयात में 9% की कटौती की गई है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "भारतीय सोयाबीन किसानों के लिए भाव बढ़ने की संभावना है क्योंकि पाकिस्तान के आयात में कमी से दुनिया में सोयाबीन तेल की मांग कम होगी और इसका फायदा भारतीय किसानों को मिल सकता है।"
+   },
+   "mr": {
+    "title": "पाकिस्तानने सोयाबीन तेल आयात ७०% कम केले",
+    "what": "पाकिस्तानने सोयाबीन तेल आयात ७०% कम केले आहे. पाम तेल आयात ९% कम केले आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "भारतीय सोयाबीन शेतकऱ्यांसाठी भाव वाढण्याची शक्यता आहे कारण पाकिस्तानच्या आयातीत घटामुळे जगभरात सोयाबीन तेलची मागणी कमी होईल आणि त्याचा फायदा भारतीय शेतकऱ्यांना मिळू शकतो."
+   },
+   "auto": true,
+   "addedAt": "2026-12-27T06:05:49.428Z"
   },
   {
    "id": "a-aa0d898fb4ff",
@@ -4521,161 +4677,6 @@
    },
    "auto": true,
    "addedAt": "2026-12-17T06:12:26.177Z"
-  },
-  {
-   "id": "a-5195b942cfea",
-   "date": "2026-12-17",
-   "crops": [
-    "cotton"
-   ],
-   "type": "policy",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOU3F5RGtCeEJ4bUtoaVBJY1BLNEpfZzVsZ2VWMXZWQ19ObF81OWJZdGR6emVGaGFhU2tPb0czb1lMcGhzeEtsSG5QRGhjZVF0OFNlYWVHLWYyS0czNWFHcWVOSFc4NWtiaHZLcVlzQ0dMOEJZT2NiS2NneUcxdTVac2F0TUtFZ2NkMUxVU2Y3S2VlYUVZUFR6RTlVSUg2MWwtdmpBa2VRdHB4REt4ck1YWlgxQi1ERlYtcVdSWnN5VjkxOXV0OUNoWDlWZU1UYXVqZzZmR0NXZWxMTGpaaXRwMUtwTlRlcDBMcTZ30gH4AUFVX3lxTE8tUEc0b0ktVTV2NUg5VlliZ2owUDFiVVUzLU55Uk1faU9aRUVpZ2xDUm1UTDhmR2hYMzM1SlpJdWdtbE9Cd045bkI0U3BpNUFWbXBSOW1JSVlnVVlyRGp5c1FGRXNlYmMycHYydTQ0N2daN1NReFF3c0xrSmlMQ1dQOVVHOEZMcVcydEdhVGFKT0x0LTZ4NXQ5dTY3S1hHQi1FV2dwb3haRENVbUhKQXR0R2RvdU52Nkt4Skl3Ym5jbi1wZ3YwZjdQY2pjMnhxU2laSEs5X2JHaWZ4dHBRdkNQN3dCOUpFNG1MdWl0S0FYdFY4VXlRVVNq?oc=5",
-   "source_name": "The New Indian Express",
-   "headline": "Tiruppur knitwear makers seek extension of cotton import duty exemption amid yarn price hike - The New Indian Express",
-   "hi": {
-    "title": "तिरुपुर के निटवियर निर्माता कपास आयात शुल्क छूट की अवधि बढ़ाने की मांग कर रहे हैं",
-    "what": "तिरुपुर के निटवियर निर्माता कपास आयात शुल्क छूट की अवधि बढ़ाने की मांग कर रहे हैं। यह मांग उन्होंने धागे की कीमतों में वृद्धि के बीच की है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "कपास आयात शुल्क छूट की अवधि बढ़ने से कपास की कीमतें कम हो सकती हैं, जिससे निटवियर निर्माताओं को फायदा हो सकता है।"
-   },
-   "mr": {
-    "title": "तिरुपूरच्या निटवेअर उत्पादकांनी कापूस आयात कर छूट वाढवण्याची मागणी केली आहे",
-    "what": "तिरुपूरच्या निटवेअर उत्पादकांनी कापूस आयात कर छूट वाढवण्याची मागणी केली आहे. ही मागणी त्यांनी धाग्याच्या किमती वाढल्यामुळे केली आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "कापूस आयात कर छूट वाढल्यास कापूसच्या किमती कमी होऊ शकतात, ज्यामुळे निटवेअर उत्पादकांना फायदा होऊ शकतो."
-   },
-   "auto": true,
-   "addedAt": "2026-12-17T06:12:17.031Z"
-  },
-  {
-   "id": "a-b201584c4618",
-   "date": "2026-12-16",
-   "crops": [
-    "soybean"
-   ],
-   "type": "import",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZ25qOU4xQ2tBb1BuOUFwX2dFQU9YcXF1TUlGSjMtbnNOZVRyUm90NE81OGI4QkNWeXJFQUd3UFJFa3FmSy1VRnowU0xSSU9WQ3lud0VnbDYtQVlPWTJxM0xuNHAwNVpWdDB4OTZrR3hxbElob0Y2MjNBa3BIbktqN3d2NjRxX1p6ekNKb0k2Y0lGUFhIMGMtb214bVhfdlNqbkZXdEZYdUpQMWM1Z3VtVXlEb2ltMm5QR2x2LTRFZkVqUmtzRDF3TFNabjB0Zi0wbExjRldOZko4SFE?oc=5",
-   "source_name": "Informist",
-   "headline": "Increased Scrutiny: India 2026-27 soybean import seen sharply down amid probe of mislabelling - Informist",
-   "hi": {
-    "title": "भारत में सोयाबीन आयात में कमी",
-    "what": "भारत में सोयाबीन आयात में कमी देखी जा रही है। इसका कारण आयात में गलत लेबलिंग की जांच है।",
-    "why": "आयात में गलत लेबलिंग की जांच के कारण",
-    "effect": "सोयाबीन किसानों के लिए भाव बढ़ने की संभावना है क्योंकि देश में सोयाबीन की कमी होगी"
-   },
-   "mr": {
-    "title": "भारतात सोयाबीन आयात कम होण्याची शक्यता",
-    "what": "भारतात सोयाबीन आयात कम होण्याची शक्यता आहे. याचे कारण आयातीत चुकीचे लेबलिंग करण्याची चौकशी आहे.",
-    "why": "आयातीत चुकीचे लेबलिंग करण्याची चौकशी मुळे",
-    "effect": "सोयाबीन उत्पादक शेतकऱ्यांसाठी भाव वाढण्याची शक्यता आहे कारण देशात सोयाबीनची कमतरता होईल"
-   },
-   "auto": true,
-   "addedAt": "2026-12-19T05:29:27.640Z"
-  },
-  {
-   "id": "a-8003d5f7a463",
-   "date": "2026-12-16",
-   "crops": [
-    "rice"
-   ],
-   "type": "export",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVFhRM2poYWdMNHVOWEw1c0VSTXBaR0xiNjR4R1dOeDRHTmFadTRfSEZZS1BYbzU4VlRPYmd0endVUlUtSjZKWWI2VlBIb1B3VV9CbzRRZFlMajFVN3pWMVFMclNEMUthVVJrX093ejBaVUlUOHMyQlBFWXRGaHRhSXVLc3pfUjZ3NFl4cUVlWFRNTmVEeDVJT1pNcEJfNzhI?oc=5",
-   "source_name": "Business News This Week",
-   "headline": "West Bengal GaI-Tagged Rice Exported to US for First Time - Business News This Week",
-   "hi": {
-    "title": "पश्चिम बंगाल का जीआई-टैग्ड चावल पहली बार अमेरिका को निर्यात किया गया",
-    "what": "पश्चिम बंगाल का जीआई-टैग्ड चावल पहली बार अमेरिका को निर्यात किया गया है। यह एक महत्वपूर्ण निर्यात समझौता है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चावल के निर्यात से किसानों को फायदा हो सकता है, क्योंकि इससे चावल की मांग बढ़ेगी और कीमतें बढ़ सकती हैं।"
-   },
-   "mr": {
-    "title": "पश्चिम बंगालचा जीआय टॅग केलेला तांदूळ अमेरिकेला प्रथमच निर्यात",
-    "what": "पश्चिम बंगालचा जीआय टॅग केलेला तांदूळ अमेरिकेला प्रथमच निर्यात केला गेला आहे. हा एक महत्त्वाचा निर्यात करार आहे.",
-    "why": "बातमीत कारण नाही सांगितले",
-    "effect": "तांदूळ निर्यातामुळे शेतकऱ्यांना फायदा होऊ शकतो, कारण तांदूळची मागणी वाढेल आणि किंमती वाढू शकतात."
-   },
-   "auto": true,
-   "addedAt": "2026-12-18T05:40:29.232Z"
-  },
-  {
-   "id": "a-3cd63ba555fb",
-   "date": "2026-12-16",
-   "crops": [
-    "rice"
-   ],
-   "type": "intl",
-   "dir": "pos",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14R0FCVnd1Z3VWdDdjM0pOWk8yb2hCZTVxZUVFdkdJR3JDR1MzZk5qMFdOMXpIS1VxeGNwVmh0ZU1TUDk2UlN6TVZibXE2T3QzOEI4cHBobngzQ1BCNl9zamNLaWFQSzBwdDAyVU83OElpWnVVVnc?oc=5",
-   "source_name": "Indian Rice Exporters Federation",
-   "headline": "Top Rice News: Price Surge, Record Exports And First Harvest - Indian Rice Exporters Federation",
-   "hi": {
-    "title": "चावल की कीमतों में तेजी, रिकॉर्ड निर्यात और पहली फसल",
-    "what": "चावल की कीमतें बढ़ रही हैं और रिकॉर्ड निर्यात हो रहा है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चावल की कीमतें बढ़ने से किसानों को फायदा होगा क्योंकि देश में चावल की मांग बढ़ रही है और निर्यात भी बढ़ रहा है।"
-   },
-   "mr": {
-    "title": "तांदूळाच्या किमतीत वाढ, विक्रमी निर्यात आणि पहिली पीक",
-    "what": "तांदूळाच्या किमती वाढत आहेत आणि विक्रमी निर्यात होत आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "तांदूळाच्या किमती वाढल्याने शेतकऱ्यांना फायदा होईल कारण देशात तांदूळाची मागणी वाढत आहे आणि निर्यातही वाढत आहे."
-   },
-   "auto": true,
-   "addedAt": "2026-12-17T13:32:38.769Z"
-  },
-  {
-   "id": "a-cf13e993fa4f",
-   "date": "2026-12-16",
-   "crops": [
-    "rice"
-   ],
-   "type": "export",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "13 m tonnes",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOMkM5OE51ZFFFbjVlRG5MN0s2aGg4QlB2WEFRSS1aa2RsaWM0dC1sZnJmVXplOU9NY1FEdXJVajFndFJXZ2J3bmRtNlJ0NjJQRFJ6TnRoV2RnQ0VNQnVUS2ZhTDBKbkpaVEpzYzBvTjlNdHZmUUxIdWMxanR0di1UYzR1SUR2bmRyaUtVeUs3dkFjbXVlQkxucXNyaEtDdUd1TUNqRWlDS3VIZjhRREtpU09vZ1QtdlVlT3Nidk1jSXpaZFlhMXFoUV9ZS1BGUm5OVDc3N25VRjlLUGw1QzM5ZHY3VzZoOU1vTFI5Um4xbmxoWkdVbmRhb2xBZG1XZXJ1cHJfaQ?oc=5",
-   "source_name": "The Times of India",
-   "headline": "Interim trade deal: In a first, 13 m tonnes of Gobindobhog & Tulaipanji rice exported to US from Bengal - The Times of India",
-   "hi": {
-    "title": "अमेरिका को 13 मिलियन टन चावल का निर्यात",
-    "what": "पश्चिम बंगाल से अमेरिका को 13 मिलियन टन गोबिंदोभोग और तुलाईपानजी चावल का निर्यात किया गया है। यह पहली बार है जब इतनी बड़ी मात्रा में चावल का निर्यात किया गया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चावल की कीमतें बढ़ सकती हैं क्योंकि देश से चावल का निर्यात हो रहा है जिससे देश में चावल की मात्रा कम हो सकती है"
-   },
-   "mr": {
-    "title": "अमेरिकेला १३ मिलियन टन तांदूळ निर्यात",
-    "what": "पश्चिम बंगालमधून अमेरिकेला १३ मिलियन टन गोबिंदोभोग आणि तुलाईपानजी तांदूळ निर्यात केला गेला आहे. ही पहिली वेळ आहे जेव्हा इतक्या मोठ्या प्रमाणात तांदूळ निर्यात केला गेला आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "तांदूळाच्या किमती वाढू शकतात कारण देशातून तांदूळ निर्यात होत आहे ज्यामुळे देशात तांदूळाची प्रमाण कमी होऊ शकते"
-   },
-   "auto": true,
-   "addedAt": "2026-12-17T13:32:23.558Z"
   }
  ],
  "seen": [
@@ -5365,8 +5366,14 @@
   "a-b35b48e5a74c",
   "a-f310e196acb8",
   "a-aa209574b910",
-  "a-fbdfa93a9317"
+  "a-fbdfa93a9317",
+  "a-ebabdeaf8bf9",
+  "a-66569390d0a2",
+  "a-32afae09cc1a",
+  "a-80929d453e44",
+  "a-c30ef751ef37",
+  "a-9d587f1d7e9e"
  ],
- "updated": "2026-12-26T22:08:34.298Z",
+ "updated": "2026-12-27T06:06:02.302Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
