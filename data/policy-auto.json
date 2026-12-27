@@ -1,6 +1,100 @@
 {
  "items": [
   {
+   "id": "a-ca64290716d9",
+   "date": "2026-12-27",
+   "crops": [
+    "rice",
+    "other"
+   ],
+   "type": "intl",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPa2E4R05IQzhDbjFlUTN1dWVKTFZhY2ZoUlhrUnZVbnUwZkU2LVZJQlVSNVFPYm5ibTdnM3NOaXM4Tk9hMDdCUUhvTEFUdDFDa1gwNFRuTktqSVhhREV6ako5RzVuRklNenNUU2FUMjJzaXVTRXBNMmVqQzJJdlpRb016OVA4SmV3d3gyeTgteVI1b21nTmFJWjNucTM1YzVK?oc=5",
+   "source_name": "Traders Union",
+   "headline": "USDA cuts Philippine rice and corn output forecasts and raises import estimates - Traders Union",
+   "hi": {
+    "title": "USDA ने फिलिपींस के चावल और मक्का उत्पादन के अनुमान कम किए और आयात के अनुमान बढ़ाए",
+    "what": "USDA ने फिलिपींस के चावल और मक्का उत्पादन के अनुमान कम किए हैं और आयात के अनुमान बढ़ा दिए हैं।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "भारतीय किसानों के लिए चावल और मक्का के दाम बढ़ सकते हैं क्योंकि दुनिया में चावल और मक्का की कमी हो सकती है।"
+   },
+   "mr": {
+    "title": "यूएसडीएने फिलिपिन्सच्या तांदूळ आणि मक्याच्या उत्पादनाचा अंदाज कमी केला आणि आयातीचा अंदाज वाढवला",
+    "what": "यूएसडीएने फिलिपिन्सच्या तांदूळ आणि मक्याच्या उत्पादनाचा अंदाज कमी केला आहे आणि आयातीचा अंदाज वाढवला आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "भारतीय शेतकऱ्यांसाठी तांदूळ आणि मक्याच्या किमती वाढू शकतात कारण जगात तांदूळ आणि मक्याच्या कमतरतेची शक्यता आहे."
+   },
+   "auto": true,
+   "addedAt": "2026-12-27T13:41:58.528Z"
+  },
+  {
+   "id": "a-b6a26470cdd5",
+   "date": "2026-12-27",
+   "crops": [
+    "rice"
+   ],
+   "type": "intl",
+   "dir": "pos",
+   "when": "long",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "62.09 billion",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNN0h0eGVBRWNkcmxMRnJuQUFRWmxtcllxenhMa1lwdVpRVzk1d0dJNksxeXZZdTBFUk9vZkNSajVqblVzMk5kbEh4OGlOZzd1X19sNHp5bklVa3Q1bk1EaWlJZlg0ZWVIZFNJdWxpVDhTY0Nra3pkX3FqQ0UyQWJjS3lzME1pWUJZUjZrMm4xY2hjb2dPdm9WVXdCRW1DN3M2MDhnazh2QVZWSWt6aUJ6VDZWcTlLRjVHTGV1ZGJkOA?oc=5",
+   "source_name": "KalingaTV",
+   "headline": "India’s Rice Sector Eyes USD 62.09 Billion by 2031 as Export Curbs Ease and US Demand Rises - KalingaTV",
+   "hi": {
+    "title": "भारत का चावल क्षेत्र 2031 तक 62.09 अरब डॉलर की ओर देख रहा है",
+    "what": "भारत के चावल क्षेत्र को 2031 तक 62.09 अरब डॉलर का लक्ष्य मिला है। निर्यात प्रतिबंधों में ढील और अमेरिकी मांग में वृद्धि के कारण यह संभव हो सकता है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "चावल के निर्यात में वृद्धि से किसानों को फायदा हो सकता है, क्योंकि निर्यात प्रतिबंधों में ढील से चावल की मांग बढ़ेगी और किसानों को बेहतर मूल्य मिलेगा।"
+   },
+   "mr": {
+    "title": "भारताचा भात व्यापार २०३१ पर्यंत ६२.०९ अब्ज डॉलर्सपर पोहोचण्याची शक्यता",
+    "what": "भारताच्या भात व्यापाराला २०३१ पर्यंत ६२.०९ अब्ज डॉलर्सचे लक्ष्य मिळाले आहे. निर्यात निर्बंध शिथिल होण्याने आणि अमेरिकेतील मागणी वाढल्याने हे शक्य होऊ शकते.",
+    "why": "बातमीत कारण नाही",
+    "effect": "भात निर्यात वाढल्याने शेतकऱ्यांना फायदा होऊ शकतो, कारण निर्यात निर्बंध शिथिल होण्याने भात मागणी वाढेल आणि शेतकऱ्यांना चांगले मूल्य मिळेल."
+   },
+   "auto": true,
+   "addedAt": "2026-12-27T13:41:48.113Z"
+  },
+  {
+   "id": "a-785131886b91",
+   "date": "2026-12-27",
+   "crops": [
+    "rice"
+   ],
+   "type": "intl",
+   "dir": "pos",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSDJ3Wnc3Vm1vSEZhNVNjOXV5cGZaNE96cHZPU1VhbTIwaTFXUHZoektmM09aWDd5S01wbGpRYmpCaHNhdmZfLWhXSkNLTWhwenkzR0xDMVliaE4weVowVF9USkVUQ3pMSzNfZ01xVlRld0g0VEw0Q1U2cGZtdVBjZTFqRU80RGozaGdxUWFNbnc2QQ?oc=5",
+   "source_name": "Vietnam.vn",
+   "headline": "Rice prices today, December 27th, and last week: Export rice prices increased. - Vietnam.vn",
+   "hi": {
+    "title": "चावल की कीमतें बढ़ी",
+    "what": "वियतनाम में चावल की कीमतें बढ़ गई हैं। पिछले हफ्ते की तुलना में निर्यात चावल की कीमतें बढ़ गई हैं।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "भारतीय किसानों के लिए चावल की कीमतें बढ़ सकती हैं क्योंकि वियतनाम में निर्यात चावल की कीमतें बढ़ गई हैं।"
+   },
+   "mr": {
+    "title": "तांदूळाच्या किंमती वाढल्या",
+    "what": "व्हिएतनाममध्ये तांदूळाच्या किंमती वाढल्या आहेत. गेल्या आठवड्यातील तुलनेत निर्यात तांदूळाच्या किंमती वाढल्या आहेत.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "व्हिएतनाममध्ये निर्यात तांदूळाच्या किंमती वाढल्यामुळे भारतीय शेतकऱ्यांसाठी तांदूळाच्या किंमती वाढू शकतात."
+   },
+   "auto": true,
+   "addedAt": "2026-12-27T13:41:36.346Z"
+  },
+  {
    "id": "a-9d587f1d7e9e",
    "date": "2026-12-27",
    "crops": [
@@ -4584,99 +4678,6 @@
    },
    "auto": true,
    "addedAt": "2026-12-17T22:17:31.874Z"
-  },
-  {
-   "id": "a-5297d0a3632d",
-   "date": "2026-12-17",
-   "crops": [
-    "rice"
-   ],
-   "type": "intl",
-   "dir": "pos",
-   "when": "short",
-   "conf": "medium",
-   "priority": "high",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xTjZuUjYxRGVTeUFiYU9zc1dmdkdXMlJrb0ZFZGsxSWRBYWNIMDRqeGZfZlVxX0tfcy1mbEJnT1N1eWNNd2RlZ1ZIdFJWQnZU?oc=5",
-   "source_name": "The Edge Malaysia",
-   "headline": "Indian rice export curb fears push prices to near two-year high; Thai rates jump - The Edge Malaysia",
-   "hi": {
-    "title": "भारतीय चावल निर्यात पर रोक की आशंका से कीमतें लगभग दो साल के उच्चतम स्तर पर",
-    "what": "भारतीय चावल निर्यात पर रोक की आशंका से विश्वभर में चावल की कीमतें लगभग दो साल के उच्चतम स्तर पर पहुंच गई हैं।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चावल की कीमतें बढ़ सकती हैं क्योंकि निर्यात पर रोक से देश में चावल की उपलब्धता कम हो सकती है।"
-   },
-   "mr": {
-    "title": "भारतीय चावल निर्यातवर निर्बंधाची भीती मुळे किंमती जवळजवळ दोन वर्षांच्या उच्चतम स्तरावर",
-    "what": "भारतीय चावल निर्यातवर निर्बंधाची भीती मुळे जगभरातील चावलाच्या किंमती जवळजवळ दोन वर्षांच्या उच्चतम स्तरावर पोहोचल्या आहेत.",
-    "why": "बातमीत कारण नाही",
-    "effect": "चावलाच्या किंमती वाढू शकतात कारण निर्यातवर निर्बंधामुळे देशात चावलाची उपलब्धता कमी होऊ शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-12-17T13:31:34.908Z"
-  },
-  {
-   "id": "a-efd8a37e1dc3",
-   "date": "2026-12-17",
-   "crops": [
-    "wheat"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "$333.33 per tonne",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOENuQXBOS2NvenhjbEpIVW80dWpuUEZkaVhyUW1tUXdvMXFXVENzUE1SemNqTmQ2bjNqSXRxQnltR2lFZUpOcGMtQVRmOGJnZjNVRmFvbHcxckNBbF9BUWpjUkZwVVJMUUcyWU1YYUVYRUlCcm9pTFM1OU81dThhUlFDT3BSMWEyRjNkU3p1R2JTMnE4bnJCd04wa3MwVjBIZ1QwM2VFTlJKYnc5bnJIQmNB?oc=5",
-   "source_name": "Profit by Pakistan Today",
-   "headline": "Pakistan caps Russian wheat import price at $333.33 per tonne - Profit by Pakistan Today",
-   "hi": {
-    "title": "पाकिस्तान ने रूसी गेहूं के आयात मूल्य को 333.33 डॉलर प्रति टन पर सीमित किया",
-    "what": "पाकिस्तान ने रूसी गेहूं के आयात मूल्य को 333.33 डॉलर प्रति टन पर सीमित किया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "भारतीय किसानों के लिए गेहूं का भाव गिरने की संभावना है क्योंकि पाकिस्तान ने आयात मूल्य को सीमित कर दिया है।"
-   },
-   "mr": {
-    "title": "पाकिस्तानने रशियन गव्हाची आयात किंमत ३३३.३३ डॉलर प्रति टनवर मर्यादित केली",
-    "what": "पाकिस्तानने रशियन गव्हाची आयात किंमत ३३३.३३ डॉलर प्रति टनवर मर्यादित केली आहे.",
-    "why": "बातमीत कारण नाही सांगितले",
-    "effect": "भारतीय शेतकऱ्यांसाठी गव्हाची किंमत कमी होण्याची शक्यता आहे कारण पाकिस्तानने आयात किंमत मर्यादित केली आहे."
-   },
-   "auto": true,
-   "addedAt": "2026-12-17T06:12:36.005Z"
-  },
-  {
-   "id": "a-f911fb712b17",
-   "date": "2026-12-17",
-   "crops": [
-    "wheat"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "high",
-   "qty": "500,000 tons",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUzgycGY3WS1mcDQxQXE3a1prWXBiVWhTNElMcTRoZGNGS0s3QjZQUE5TQjVmNGZ6WDItTFlWMWJDMmdQeGdLZW44bXo4STJqZGtVUWtOcHlLdHpuNEc5WGt6azV0by1SRTJYamtTOGJZWFA5c2NhNWowMVdGV0JCUHpWdHFVTG8tNnVWNGRUZjQwUdIBVkFVX3lxTE1UUUYyWHpxa1pack93eEFtNks4MHpqaFpvQk13RWpPdG5uZ2VxVTRZN0UtV0dVNXlHLWhXVlBMNVp0MkYtQ3dHaVhWc3h6Uk9IWjdJRVZn?oc=5",
-   "source_name": "Business Recorder",
-   "headline": "TCP issues tender to import 500,000 tons of wheat - Business Recorder",
-   "hi": {
-    "title": "TCP ने 500,000 टन गेहूं के आयात के लिए टेंडर जारी किया",
-    "what": "पाकिस्तान के ट्रेडिंग कॉर्पोरेशन (TCP) ने 500,000 टन गेहूं के आयात के लिए टेंडर जारी किया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "देश में गेहूं की अधिक आपूर्ति होने से इसकी कीमतें गिर सकती हैं"
-   },
-   "mr": {
-    "title": "टीसीपीने ५००,००० टन गव्हाच्या आयातीसाठी टेंडर जारी केला",
-    "what": "पाकिस्तानच्या ट्रेडिंग कॉर्पोरेशन (टीसीपी) ने ५००,००० टन गव्हाच्या आयातीसाठी टेंडर जारी केला आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "देशात गव्हाच्या अधिक पुरवठ्यामुळे त्याच्या किमती कमी होऊ शकतात"
-   },
-   "auto": true,
-   "addedAt": "2026-12-17T06:12:26.177Z"
   }
  ],
  "seen": [
@@ -5372,8 +5373,12 @@
   "a-32afae09cc1a",
   "a-80929d453e44",
   "a-c30ef751ef37",
-  "a-9d587f1d7e9e"
+  "a-9d587f1d7e9e",
+  "a-7ab647cfdec6",
+  "a-785131886b91",
+  "a-b6a26470cdd5",
+  "a-ca64290716d9"
  ],
- "updated": "2026-12-27T06:06:02.302Z",
+ "updated": "2026-12-27T13:42:02.537Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
