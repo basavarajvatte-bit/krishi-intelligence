@@ -1,6 +1,101 @@
 {
  "items": [
   {
+   "id": "a-c3e5796e1884",
+   "date": "2026-12-28",
+   "crops": [
+    "other",
+    "tur",
+    "gram"
+   ],
+   "type": "policy",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVm1Odl83RFU1WnJxWHN4ZWFZWnBGSnVZVEFlUnBaVnNjdUZ4bWk5QS1vRVYyRnc0TVQ5TzFBRjBrb19pLUtuOS1wVU1fLU1OLThsYXhjSGFzY1VMU3hIRVhOOVRGUmppQTFPdmZ0WHVibVRpOVY1ek0wSF96bVlRODlCQzVBQ0JmMXhkQzlzU1FNM3ZQZ01IWFRIdy1YREQ3ZGY4NGp6WnpaVGcwaHBwU195N0R0RXZNZ1k1UFRydzBQMDVPRzNMYm9aQ3VwWllCNWVONmNqQXM2N0FtZmlYaU44ZTctSEwxZFlCWERIekN4VVlVS1JSenBB0gGAAkFVX3lxTE41VmU3Q2dRa0Z2UVZjUDRBMTNoNk9SQ2VwdEdPc19MN0ZFNjBzaktzSi1IUndHbE1Xa1BVTUhRVEtQRlVaa0YtcWthb3BDSWRqR1I0MG1VZUR3WkZjNE52U0YwTndWNkxIWWZ3XzdsLS1aTnpkWGpQTzNpal8yc2s3MmZ6LTZONEMtaGw3NERNZHFtMXlEb2g1NUFIbmJxaEZqSnJjTlZMOGZMakJkUzdKR05oUE5lMEY4UU5ReXBFaWRBaHA5RTVKM3J1R0dfajRBd3FyeHpEQ09JVUtCMzVyS1gyYmxWVXFCeURkaTZ4cnBoMWZKaW1vS25kMXZlazU?oc=5",
+   "source_name": "BusinessLine",
+   "headline": "Weak demand, rise in imports to keep pulses price under check despite dip in rabi sowing - BusinessLine",
+   "hi": {
+    "title": "दालों की कीमतें कम रहेंगी",
+    "what": "रबी सीजन में दालों की बुवाई में कमी आई है, लेकिन मांग कमजोर होने और आयात में वृद्धि से दालों की कीमतें नियंत्रित रहेंगी।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "दालों की कीमतें कम रहेंगी क्योंकि आयात में वृद्धि से बाजार में दालों की उपलब्धता बढ़ जाएगी और मांग कमजोर होने से कीमतें नियंत्रित रहेंगी।"
+   },
+   "mr": {
+    "title": "डाळींच्या किमती कमी राहतील",
+    "what": "रबी हंगामात डाळींच्या लागवडीत घट झाली आहे, परंतु मागणी कमजोर असल्याने आणि आयात वाढल्याने डाळींच्या किमती नियंत्रणात राहतील.",
+    "why": "बातमीत कारण नाही",
+    "effect": "डाळींच्या किमती कमी राहतील कारण आयात वाढल्याने बाजारात डाळींची उपलब्धता वाढेल आणि मागणी कमजोर असल्याने किमती नियंत्रणात राहतील."
+   },
+   "auto": true,
+   "addedAt": "2026-12-28T07:01:12.078Z"
+  },
+  {
+   "id": "a-fc6e4e900b4b",
+   "date": "2026-12-27",
+   "crops": [
+    "wheat"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "high",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPd21wYWtwLUdLZUJublh2X2ktWG9Yd0JjaERmWnppT2JQV1dzMldxdnlFMldnTXJtQm1vbWZjeVFDLTR0WmQ4enpnR2stVmg5TXBCcUFHR2J1dWpxWWJ4QktqdjVDdEVIbWVpcjdVV1hJUm1MWVZVTGtmcjZYTVB4MXZ30gGKAUFVX3lxTE44LXhMQ2d5dXNVOURPOUZNQ1VjZ1hpUDByRjBsWGloaXJaVV9yR3hnNi1BMXRvV296MXZLcGh4d1BCbGgzaGpWeXpuOGxFaDl5UnFuYzU3YVN5dk9wVUJWYkxNdTFmU1hsY2FBMzEwUEZUNkxJbWlxak43SjI2WkVPQVp2U1R2V3IzQQ?oc=5",
+   "source_name": "The Express Tribune",
+   "headline": "Govt approves wheat imports for 2026-27 - The Express Tribune",
+   "hi": {
+    "title": "सरकार ने 2026-27 के लिए गेहूं के आयात को मंजूरी दी",
+    "what": "पाकिस्तान सरकार ने 2026-27 के लिए गेहूं के आयात को मंजूरी दी है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "गेहूं के आयात से देश में गेहूं की अधिकता होगी, जिससे किसानों को गेहूं का भाव गिरने का दबाव होगा।"
+   },
+   "mr": {
+    "title": "सरकारने २०२६-२७ साठी गव्हाच्या आयातला मान्यता दिली",
+    "what": "पाकिस्तान सरकारने २०२६-२७ साठी गव्हाच्या आयातला मान्यता दिली आहे.",
+    "why": "बातमीत कारण नाही सांगितले",
+    "effect": "गव्हाच्या आयातमुळे देशात गव्हाची अधिकता होईल, ज्यामुळे शेतकऱ्यांना गव्हाच्या भावात घट होण्याचा दबाव होईल."
+   },
+   "auto": true,
+   "addedAt": "2026-12-28T07:01:42.463Z"
+  },
+  {
+   "id": "a-b850d51f5aac",
+   "date": "2026-12-27",
+   "crops": [
+    "wheat"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "2.5mn metric tones",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeEpiVnBOSmxUNXp6b2VtMVdYMXBJRHlnY1ZTblE2alN4blBtcXh1ZE1DU3F2MmNFcGlxdUlVNFhOd0FUbXo2N2NIaG10T2VXY0xVVFZlbFI3QjQzb0NyMnhrY1FLSDNhaXVTcUxlMWJ0YUEyU3BOWHNRdDFySUh2N0ItWTJQT2o2Vl8xU0ZHQ3NWUzdkc1B3V3pzeG9nYVZwcjlQUGFMZUxnSmM0WFNNazAxMUlDNzA3MmVKbEV3ZG5qclZmeTJPMzFGRXNaZ3NySEYySWExRdIB2wFBVV95cUxQN25RZHZsclBZVVRzVUtKN240ZGlqdUVNQ1ZGM09LRklaU1V5Vzdkbl9ZbDloa0dXTURkYkRScWI3QmJNNlV0ZEw0LXNUS3VnaF9QV1FlTHJHdGhGdHgweEhydG5ZcWRFTU9MM2pzQ193RVJJZk9sUWpnNnJiZGNyOFpZcC1jSzhnYkEzUVZOSjlBZ1FXUmUtTU5BYkJyLUs2NFJ5MDA4d09iSC1admFaTWtwX21ibEl3Q2R6MjVjN1hRcXFQZktsZGU2alQzSmdFTTlXUi1yd2xsUms?oc=5",
+   "source_name": "Daily Excelsior",
+   "headline": "Pakistan faces unprecedented surge in wheat flour prices as govt raises import ceiling to 2.5mn metric tones - Daily Excelsior",
+   "hi": {
+    "title": "पाकिस्तान में गेहूं के दाम में अभूतपूर्व वृद्धि",
+    "what": "पाकिस्तान में गेहूं के दाम में अभूतपूर्व वृद्धि हुई है, सरकार ने आयात की सीमा 2.5 मिलियन मीट्रिक टन तक बढ़ा दी है",
+    "why": "सरकार ने आयात की सीमा बढ़ा दी है",
+    "effect": "भारतीय किसानों के लिए गेहूं के दाम गिर सकते हैं क्योंकि पाकिस्तान में आयात बढ़ने से विश्व बाजार में गेहूं की कीमतें कम हो सकती हैं"
+   },
+   "mr": {
+    "title": "पाकिस्तानमध्ये गव्हाच्या किमतीत अभूतपूर्व वाढ",
+    "what": "पाकिस्तानमध्ये गव्हाच्या किमतीत अभूतपूर्व वाढ झाली आहे, सरकारने आयातीची मर्यादा २.५ मिलियन मेट्रिक टनपर्यंत वाढवली आहे",
+    "why": "सरकारने आयातीची मर्यादा वाढवली आहे",
+    "effect": "भारतीय शेतकऱ्यांसाठी गव्हाच्या किमती कमी होऊ शकतात कारण पाकिस्तानमध्ये आयात वाढल्याने जागतिक बाजारपेठेत गव्हाच्या किमती कमी होऊ शकतात"
+   },
+   "auto": true,
+   "addedAt": "2026-12-28T07:01:23.783Z"
+  },
+  {
    "id": "a-a37ea25f057f",
    "date": "2026-12-27",
    "crops": [
@@ -496,6 +591,37 @@
    },
    "auto": true,
    "addedAt": "2026-12-26T06:18:13.711Z"
+  },
+  {
+   "id": "a-9bb8d3d3a619",
+   "date": "2026-12-25",
+   "crops": [
+    "onion"
+   ],
+   "type": "policy",
+   "dir": "neg",
+   "when": "short",
+   "conf": "low",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVTVwaHB0MWxENW1RdFpFSjJ1bmQxYWw3QWhzYTFNUFFrNDNLaUVTcGExSWxfckFiMWt6MVRWaWxEZXdQUXR1S3RDWjJNSkIyRTc5NThoQzNKaG5XS1dMX0VVdmdZeGxEbmJxQ2tsRC04YTVlY3k1NEVWaUxkUXp0V200anVPaTJCOGxVcDNRMjdEQ3pvV3duQnpHZWFvUXlaT1dUQm93?oc=5",
+   "source_name": "Newsband",
+   "headline": "Farmers seek compensation and export relief as onion prices fall - Newsband",
+   "hi": {
+    "title": "किसानों ने मांगी मुआवजा और निर्यात राहत क्योंकि प्याज की कीमतें गिरी",
+    "what": "प्याज की कीमतें गिरने से किसान परेशान हैं और वे मुआवजे और निर्यात राहत की मांग कर रहे हैं।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "प्याज की कीमतें गिरने से किसानों को नुकसान होगा क्योंकि देश में प्याज की अधिकता है।"
+   },
+   "mr": {
+    "title": "शेतकऱ्यांनी मागितले नुकसानभरपाई आणि निर्यात राहत कारण कांद्याच्या भावात घट",
+    "what": "कांद्याच्या भावात घट झाल्याने शेतकऱ्यांना परेशानी होत आहे आणि ते नुकसानभरपाई आणि निर्यात राहत मागत आहेत.",
+    "why": "बातमीत कारण सांगितले नाही",
+    "effect": "कांद्याच्या भावात घट झाल्याने शेतकऱ्यांना नुकसान होईल कारण देशात कांद्याची अधिकता आहे."
+   },
+   "auto": true,
+   "addedAt": "2026-12-28T07:00:57.597Z"
   },
   {
    "id": "a-7b9436d9a4b7",
@@ -4554,130 +4680,6 @@
    },
    "auto": true,
    "addedAt": "2026-12-18T22:14:02.835Z"
-  },
-  {
-   "id": "a-7c99f5fe65a5",
-   "date": "2026-12-17",
-   "crops": [
-    "rice"
-   ],
-   "type": "export",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaGJ1UWNkX3hheV9VbjZJWkxvM1M3M204TURIdHMzQ2NPWTRock9ROUpuaVFwRHhVZF9jSFlnd2syTUdsZWV5UlFPOVNqWlZwd1hBZkVxUFRsaFFpT0pBeXo0N3dzenlaMWpDSTlJSlFxdXZKcGotTWdxcGU0X2lHU2U2c1hTUzcxdi1XYlN1WFlOS24zam5ZbFZidGRVV1RfNDFxNkpOeE1QWUxEODZBTTZLaVgzV0dPbTZ2TDZST2dJYXBrYU5CYlQ5cnJYU2JaN0ZfblJpR3dvczTSAd8BQVVfeXFMTmxzWHBVWnJTbFVBS2FOT3g2QmxoSVVGeGlPMHR2SDMzZjE2Z1B3SEZEMHBrc01ndlJYdk9HX0dRX2xGREF3MHZlSzlGbThfeHkwaUVyZ2RFS1hHcWxUYUJ1cHV0ZURvX001eHFrUlRidV9HdlllaDFaWS0yUmRVbjFmeGtodTVWaUlwXy1PZDFuOXBaSDJHcnpiWHFEZ19xRnI1eGdfUlZ5Q0RLX1dZRkhQTUMwRGVwaGFGVzlGTnV0WkZMdDlxczRJblotM1A1Qm9zS25KQ3NveU13SjVnOA?oc=5",
-   "source_name": "The Tribune",
-   "headline": "APEDA facilitates first-ever export of GI-tagged Tulaipanji, Gobindabhog rice from West Bengal to US - The Tribune",
-   "hi": {
-    "title": "पश्चिम बंगाल से अमेरिका को पहली बार जीआई टैग वाले तुलाईपानजी और गोबिंदभोग चावल का निर्यात",
-    "what": "पश्चिम बंगाल से अमेरिका को जीआई टैग वाले तुलाईपानजी और गोबिंदभोग चावल का निर्यात किया गया है। यह पहली बार है जब इन चावलों का निर्यात किया गया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चावल की कीमतें बढ़ सकती हैं क्योंकि निर्यात से चावल की मांग बढ़ेगी और घरेलू बाजार में चावल की उपलब्धता कम होगी।"
-   },
-   "mr": {
-    "title": "पश्चिम बंगालमधून अमेरिकेला प्रथमच जीआय टॅग असलेल्या तुलाईपानजी आणि गोबिंदभोग तांदूळाचा निर्यात",
-    "what": "पश्चिम बंगालमधून अमेरिकेला जीआय टॅग असलेल्या तुलाईपानजी आणि गोबिंदभोग तांदूळाचा निर्यात करण्यात आला आहे. ही पहिलीच वेळ आहे जेव्हा या तांदूळाचा निर्यात करण्यात आला आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "तांदूळाच्या किमती वाढू शकतात कारण निर्यातमुळे तांदूळाची मागणी वाढेल आणि घरगुती बाजारपेठेत तांदूळाचा पुरवठा कमी होईल।"
-   },
-   "auto": true,
-   "addedAt": "2026-12-18T05:40:07.311Z"
-  },
-  {
-   "id": "a-516642e879b3",
-   "date": "2026-12-17",
-   "crops": [
-    "wheat"
-   ],
-   "type": "import",
-   "dir": "pos",
-   "when": "short",
-   "conf": "medium",
-   "priority": "high",
-   "qty": "500,000",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdXI2Um00OGdyRkh1X0E0WTMwbWNZekFnSzd3UjkyQjdsYml6dUYzZUZZeTRPb1UwQTVDblRCR0QzSjlsUFdNRElwTzVGSW5IV0s3SkZodFVXc0s5X0pXQUZlYjNVLTBYWmctaUFCNDQ1SFdXeGZBc3dsMm5FRGhFNmh4T3NCNnlSU29oSDZoTnI1c0dudDY4Q2NqSGR1dnBTYVRIWmk3MXhIMXc4WjQwbNIBtgFBVV95cUxPcTJOMEgwTWV2UzgwNTJxQ19idmZCWGxyMkhfYWxhQS1UVnBuZGUtdHJLdENJNEQzMl9uQS1nczYzWVBNYUs3Y1NzQzVESGY2MlFvLXRIeUlPWWJ3eFBrbUxhOU1DVnJmSEFLRkhCcGVFZk1YSE9DODlYVGRhSzdjNlctSlpSZU9veG9qMUc3MjNJOEcyeGtQZXBzZU5EdEJHUC1yMjBpZzF5SEUxN3NOYUw3UUhOUQ?oc=5",
-   "source_name": "ProPakistani",
-   "headline": "Pakistan to Import Another 500,000 Tons of Wheat as Flour Prices Keep Rising - ProPakistani",
-   "hi": {
-    "title": "पाकिस्तान 5 लाख टन गेहूं का आयात करेगा",
-    "what": "पाकिस्तान ने गेहूं की कीमतें बढ़ने के कारण 5 लाख टन गेहूं का आयात करने का फैसला किया है।",
-    "why": "पाकिस्तान में गेहूं की कीमतें बढ़ रही हैं",
-    "effect": "भारतीय किसानों के लिए गेहूं की कीमतें बढ़ सकती हैं क्योंकि पाकिस्तान के आयात से वैश्विक बाजार में गेहूं की मांग बढ़ेगी"
-   },
-   "mr": {
-    "title": "पाकिस्तान ५ लाख टन गव्हाचा आयात करणार",
-    "what": "पाकिस्तानने गव्हाच्या किमती वाढत असल्याने ५ लाख टन गव्हाचा आयात करण्याचा निर्णय घेतला आहे.",
-    "why": "पाकिस्तानमध्ये गव्हाच्या किमती वाढत आहेत",
-    "effect": "भारतीय शेतकऱ्यांसाठी गव्हाच्या किमती वाढू शकतात कारण पाकिस्तानच्या आयातमुळे जागतिक बाजारपेठेत गव्हाची मागणी वाढेल"
-   },
-   "auto": true,
-   "addedAt": "2026-12-18T05:39:13.305Z"
-  },
-  {
-   "id": "a-407bd2ed34b9",
-   "date": "2026-12-17",
-   "crops": [
-    "rice"
-   ],
-   "type": "export",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY0lBN0RTQXNDOVVUc3NyRXlQSURkNXd5RlN2b3lxX0g5OUFfdUdzRzVMakRTUUZ3czh6U2VVZ1dOOEVyTmZkaUdBVUw3dTBSQWdWTGF0UHhBNG9CVUNLTzBBa0NLLTdhTExuclBfcEpZeFJ2MTZzNDdVMzlmaGJXeDVvVjNNMzZmbUZfcGtUV2ZRSl9JWXRKanJvSTBRMi1RWnQ2VjdFc0dBM0Fja24zNA?oc=5",
-   "source_name": "DD India",
-   "headline": "West Bengal’s GI-Tagged Tulaipanji, Gobindabhog Rice Exported to US for First Time - DD India",
-   "hi": {
-    "title": "पश्चिम बंगाल का जीआई-टैग्ड तुलाईपानजी और गोबिंदभोग चावल पहली बार अमेरिका को निर्यात",
-    "what": "पश्चिम बंगाल का जीआई-टैग्ड तुलाईपानजी और गोबिंदभोग चावल पहली बार अमेरिका को निर्यात किया गया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चावल के निर्यात से किसानों को फायदा हो सकता है क्योंकि देश में चावल की मांग कम होगी और किसानों को बेहतर मूल्य मिलेगा।"
-   },
-   "mr": {
-    "title": "पश्चिम बंगालचा जीआय टॅग केलेला तुलाईपानजी आणि गोबिंदभोग तांदूळ पहिल्यांदा अमेरिकेला निर्यात",
-    "what": "पश्चिम बंगालचा जीआय टॅग केलेला तुलाईपानजी आणि गोबिंदभोग तांदूळ पहिल्यांदा अमेरिकेला निर्यात केला गेला आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "तांदूळ निर्यात होण्याने शेतकऱ्यांना फायदा होऊ शकतो कारण देशात तांदूळची मागणी कमी होईल आणि शेतकऱ्यांना चांगले मूल्य मिळेल."
-   },
-   "auto": true,
-   "addedAt": "2026-12-17T22:18:03.776Z"
-  },
-  {
-   "id": "a-f5cc17667f48",
-   "date": "2026-12-17",
-   "crops": [
-    "sugar"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObnRuV192OERXY2FULUNTNW1rbUVjQUpvOTNuZDJHTFF0eUJlQnVYalhhdUFtaUFTLXdJRW5pQ0dxcmJxYUdFOTlvRjJRSXVaVnllN0VGYVhCVThleTcyN0FjaC01VVV3R0VIdUFrdDNUTHJtR0x2UzVsQm8yd0hQQ3BaQ2o2akZ0LTFkMkNEQQ?oc=5",
-   "source_name": "Nasdaq",
-   "headline": "Sugar Prices Jump on Possible Higher Indian Sugar Imports - Nasdaq",
-   "hi": {
-    "title": "चीनी की कीमतें बढ़ी",
-    "what": "चीनी की कीमतें बढ़ गई हैं क्योंकि भारत में चीनी के आयात में वृद्धि हो सकती है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "भारतीय किसानों के लिए चीनी की कीमतें गिर सकती हैं क्योंकि आयात बढ़ने से बाजार में चीनी की अधिकता हो सकती है।"
-   },
-   "mr": {
-    "title": "साखरेच्या किमती वाढल्या",
-    "what": "साखरेच्या किमती वाढल्या आहेत कारण भारतात साखरेच्या आयातीत वाढ होऊ शकते.",
-    "why": "बातमीत कारण नाही",
-    "effect": "भारतीय शेतकऱ्यांसाठी साखरेच्या किमती कमी होऊ शकतात कारण आयात वाढल्याने बाजारात साखरेची अधिकता होऊ शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-12-17T22:17:52.049Z"
   }
  ],
  "seen": [
@@ -5379,8 +5381,14 @@
   "a-b6a26470cdd5",
   "a-ca64290716d9",
   "a-c8bcbcc5349b",
-  "a-a37ea25f057f"
+  "a-a37ea25f057f",
+  "a-9bb8d3d3a619",
+  "a-c3e5796e1884",
+  "a-b850d51f5aac",
+  "a-0e873588cff3",
+  "a-fc6e4e900b4b",
+  "a-0b5d99f6b0ed"
  ],
- "updated": "2026-12-27T22:29:49.086Z",
+ "updated": "2026-12-28T07:01:52.506Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
