@@ -1,6 +1,131 @@
 {
  "items": [
   {
+   "id": "a-687d03aea05c",
+   "date": "2026-12-28",
+   "crops": [
+    "wheat"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "high",
+   "qty": "593,000 tonnes",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNaEhUcEJVWWlxVFhvdlNseWtUN2VrdUhfdFJTWFFYM1pSa0pORkpjSTZYTHlvNTVLbXBydTJlcXVqaHhvQXo2WDFtckhLWkdESzBSUll6WHFrZjlWa0d3VXJfUEhBYXUxaldrYmJhY2hHcGlqLVdiSnBMNklEY2VOanl2QmoyTTdMak9xLVNrbkIxQXpzcTZTOURidDdpVEFBSUJIRTBab2F1SWR5c3lFd1hhNVpsRXR4cGgyMFdCbS1YbDh0TmpEZmNhemlOcTJHcWhPaHQxSWlwQQ?oc=5",
+   "source_name": "Profit by Pakistan Today",
+   "headline": "Govt approves import of another 593,000 tonnes of wheat amid rising flour prices, supply concerns - Profit by Pakistan Today",
+   "hi": {
+    "title": "पाकिस्तान सरकार ने गेहूं के दामों में वृद्धि और आपूर्ति चिंताओं के बीच 593,000 टन गेहूं के आयात को मंजूरी दी",
+    "what": "पाकिस्तान सरकार ने गेहूं के दामों में वृद्धि और आपूर्ति चिंताओं के बीच 593,000 टन गेहूं के आयात को मंजूरी दी है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "देश में गेहूं की अधिक आपूर्ति होने से इसके दाम गिर सकते हैं"
+   },
+   "mr": {
+    "title": "पाकिस्तान सरकारने गव्हाच्या किमती वाढत असल्याच्या आणि पुरवठा चिंता यामुळे ५९३,००० टन गव्हाच्या आयातीला मान्यता दिली आहे",
+    "what": "पाकिस्तान सरकारने गव्हाच्या किमती वाढत असल्याच्या आणि पुरवठा चिंता यामुळे ५९३,००० टन गव्हाच्या आयातीला मान्यता दिली आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "देशात गव्हाची अधिक पुरवठा होण्याने त्याची किंमत कमी होऊ शकते"
+   },
+   "auto": true,
+   "addedAt": "2026-12-28T22:46:44.817Z"
+  },
+  {
+   "id": "a-fc26cddb1dbf",
+   "date": "2026-12-28",
+   "crops": [
+    "wheat"
+   ],
+   "type": "intl",
+   "dir": "pos",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeXphdFZlejQyYzBGRUQ3YXpOYU4xS0FmWGdfSVpmMWw0TTJMc21nM2xVQWV1NlhyRmpYYXVwQjFtdlk5YnBXTkkyQ05EYkI1eFk4cXFDUHZZOXpqNi1ORFdsWlVqSHdkeGpYNXlLME9VTUNuTkhpSldhZld0Mk8wR2N6UGFxS01raVN6U0tuS3FBT2FjYUVQMGlBTmJnRlo2ajcwbThR?oc=5",
+   "source_name": "CMB News",
+   "headline": "Wheat Prices Firm on Pakistan Import Tender, 28 Dec 2026 - CMB News",
+   "hi": {
+    "title": "पाकिस्तान के आयात टेंडर से गेहूं के दाम स्थिर",
+    "what": "पाकिस्तान ने गेहूं के आयात टेंडर जारी किए हैं। इसके कारण गेहूं के दाम स्थिर हो गए हैं।",
+    "why": "पाकिस्तान के आयात टेंडर के कारण गेहूं की मांग बढ़ गई है",
+    "effect": "गेहूं के दाम बढ़ने की संभावना है क्योंकि पाकिस्तान के आयात टेंडर से गेहूं की मांग बढ़ गई है"
+   },
+   "mr": {
+    "title": "पाकिस्तानच्या आयात टेंडरमुळे गव्हाच्या किमती स्थिर",
+    "what": "पाकिस्तानने गव्हाच्या आयात टेंडर जारी केले आहेत. त्यामुळे गव्हाच्या किमती स्थिर झाल्या आहेत.",
+    "why": "पाकिस्तानच्या आयात टेंडरमुळे गव्हाची मागणी वाढली आहे",
+    "effect": "गव्हाच्या किमती वाढण्याची शक्यता आहे कारण पाकिस्तानच्या आयात टेंडरमुळे गव्हाची मागणी वाढली आहे"
+   },
+   "auto": true,
+   "addedAt": "2026-12-28T22:46:33.774Z"
+  },
+  {
+   "id": "a-2cfc72254158",
+   "date": "2026-12-28",
+   "crops": [
+    "wheat",
+    "rice"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "400,000 tonnes wheat, 200,000 tonnes rice",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKNUotenh0UlhXUjQ2LVlZQ2MzcVpqNTh3ZUZ2YmNtczdKbEhZT0VrS1RVcGNFbEdQRDl6X0dqcEhJWXQ1dVNYMmVRdVFFaU40dlB3Y29vTFNSbWNDWDZVZVFQVWdCbUlZd3gxdXNZQ01qR0FHa1E?oc=5",
+   "source_name": "New Age BD",
+   "headline": "Govt to import 400,000 tonnes wheat, 200,000 tonnes rice - New Age BD",
+   "hi": {
+    "title": "सरकार 400,000 टन गेहूं और 200,000 टन चावल आयात करेगी",
+    "what": "बांग्लादेश सरकार ने 400,000 टन गेहूं और 200,000 टन चावल आयात करने का फैसला किया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "देश में गेहूं और चावल की अधिक उपलब्धता के कारण कीमतें गिर सकती हैं।"
+   },
+   "mr": {
+    "title": "सरकार ४००,००० टन गव्हाची आणि २००,००० टन तांदूळाची आयात करणार",
+    "what": "बांग्लादेश सरकारने ४००,००० टन गव्हाची आणि २००,००० टन तांदूळाची आयात करण्याचा निर्णय घेतला आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "देशात गव्हा आणि तांदूळाच्या अधिक पुरवठ्यामुळे किंमती कमी होऊ शकतात."
+   },
+   "auto": true,
+   "addedAt": "2026-12-28T22:46:22.816Z"
+  },
+  {
+   "id": "a-dea66d4d16f8",
+   "date": "2026-12-28",
+   "crops": [
+    "soybean"
+   ],
+   "type": "intl",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNmpwN3F0MWVNT2x6YUYyX2M1b2htS0djbThnV3RtMjJFR0hYQ3FZWVVyQU15blBKRXUyM0F4bk5mbUdKM0dicHNRY0pqSExWcEU5b3c3Y1pUZGtEN3FEVDlTamlGc2NYMVQ0ZkxjN0R2Uy0yS0JSbkZjeEduVkZQYi11cHl3UFF6ZEJHdUxCWXlvRW1KTmNR?oc=5",
+   "source_name": "УкрАгроКонсалт",
+   "headline": "Argentina may cut soybean meal exports as stocks run low - УкрАгроКонсалт",
+   "hi": {
+    "title": "अर्जेंटीना में सोयाबीन भोजन के निर्यात में कटौती संभव",
+    "what": "अर्जेंटीना में सोयाबीन भोजन के स्टॉक कम होने के कारण निर्यात में कटौती संभव है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "अर्जेंटीना से सोयाबीन भोजन के निर्यात में कटौती से दुनिया में सोयाबीन की कीमतें बढ़ सकती हैं, जिससे भारतीय किसानों को फायदा हो सकता है।"
+   },
+   "mr": {
+    "title": "अर्जेंटिनामध्ये सोयाबीन भोजन निर्यात कमी करण्याची शक्यता",
+    "what": "अर्जेंटिनामध्ये सोयाबीन भोजन साठा कमी होण्यामुळे निर्यात कमी करण्याची शक्यता आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "अर्जेंटिनाकडून सोयाबीन भोजन निर्यात कमी होण्यामुळे जगभरात सोयाबीनच्या किमती वाढू शकतात, ज्यामुळे भारतीय शेतकऱ्यांना फायदा होऊ शकतो."
+   },
+   "auto": true,
+   "addedAt": "2026-12-28T22:46:09.194Z"
+  },
+  {
    "id": "a-c3e5796e1884",
    "date": "2026-12-28",
    "crops": [
@@ -4556,130 +4681,6 @@
    },
    "auto": true,
    "addedAt": "2026-12-19T12:35:47.233Z"
-  },
-  {
-   "id": "a-42c62d5a1122",
-   "date": "2026-12-17",
-   "crops": [
-    "rice"
-   ],
-   "type": "export",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ0dsTm90UGNaMHFoNlhHVGJ3MHlwYnFwRExqRDVaVGNnU1NJUUMwT2NmaHF0c1hmUFhWajY4c0xuY1RTQVpkOGtsM20tRzR1OHQ0VmN1NFJBOE1ybVdWbmRiTFo0bktYdzVsb3VITzZGTlE2WE5XV0ZNRkJjT2tHTGI1NnJlN2x0dmR3cnhNdGN6Y2NXUjk0MlI4Wm9BazVoM0VuSWJVNm9KQ1lMMm0yUTJ2dWRDQjhsQVdVTNIBwgFBVV95cUxPbXRoRlAxUWh0MUhDTlRFMXk3YlRna2FfRnp3SG1MRnotaTR6ZUtPX1dnSDhVXzEzNU5mUVRKTUdmbmV3R0tJZUVtVFN2OHZ6eENwSUhKOUFHY3I2NTBiNWRnVURpc3ppRUVaZVo3LWdmbDdLd2dPV1ZfdkxHVExqT2RHN1JteGFMOXltN0ZZMFZyUXJ5VDY0clhDaHNMQjN0UlhkcnhZcGFROUt6NEIwQXdCeXEzZ3g4Q1dFaVV3bnJrUQ?oc=5",
-   "source_name": "The Economic Times",
-   "headline": "Ethanol makers seek ban on broken rice exports - The Economic Times",
-   "hi": {
-    "title": "निर्यात पर प्रतिबंध की मांग",
-    "what": "तोड़ी हुई चावल के निर्यात पर प्रतिबंध लगाने की मांग की जा रही है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चावल की कीमतें बढ़ सकती हैं क्योंकि निर्यात पर प्रतिबंध से घरेलू बाजार में चावल की उपलब्धता कम हो जाएगी।"
-   },
-   "mr": {
-    "title": "निर्यातवर निर्बंधाची मागणी",
-    "what": "तोडलेल्या तांदूळाच्या निर्यातवर निर्बंध लागू करण्याची मागणी करण्यात आली आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "तांदूळाच्या किमती वाढू शकतात कारण निर्यातवर निर्बंधामुळे देशांतर्गत बाजारात तांदूळाचा पुरवठा कमी होईल।"
-   },
-   "auto": true,
-   "addedAt": "2026-12-19T12:35:15.879Z"
-  },
-  {
-   "id": "a-0aba181075d8",
-   "date": "2026-12-17",
-   "crops": [
-    "rice"
-   ],
-   "type": "policy",
-   "dir": "pos",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPX3psZFpwTmo3WlEtT20yX2pCZ0k5RmxLMEhxWG1rNkFNMkQ2QzYwTTJ5NzBJRDZSVUpCRDRxWkg4dXR3SjM4MnYxNGNZbkVvM1FRdXZ2Q0NVWkhheW41YmVVTG1PRC1VX1ZVODgzMllILTVSa2d6V05LdDlDTUNFMGVacEsxV25FZDhQbm5tSXFUbFA5Nlc3ejJBQkpIT3V5T0pkMEozMWdqRmJvS2xyRnZHUGtkSk1UZzVLX2JJeDB6UU82SGppOWdvNjI3dDdDb1JibXY1X2t0dHBTSFRfTGJR0gHoAUFVX3lxTE8xNWpYZ2FCcm0xQVk3d1ppSEgxbjE2ZnFyenpodGpmMjZtblVCMHUyOXB4bWItSnZTU0JkU0R4dVhkLUZBUGQtTTE0ZG9qd3JtOVk0dEw1WWVkU0swMWVjY1B5Ynd2NWlxbjJUN0ZuWTdUSk9rTklwZFdQcmVRR3g2WUdJdGUwTWVpWVlYYl9BN24wV1BWUkVTSkxDUlc0RzMxcXhqaDVxNkc4aWJVVjZWX0ktaEFBcnBabVh6aXVhQjF6ZnNQbHlVaERpNjRlMXVRcklHSEZKdmxoNElRVEVjTHBHemhiVEk?oc=5",
-   "source_name": "BusinessLine",
-   "headline": "Grain-based ethanol producers seek one-year export ban on broken rice - BusinessLine",
-   "hi": {
-    "title": "टूटे चावल पर एक साल के लिए निर्यात प्रतिबंध की मांग",
-    "what": "भारत में अनाज से इथेनॉल बनाने वाले उत्पादकों ने टूटे चावल पर एक साल के लिए निर्यात प्रतिबंध की मांग की है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "निर्यात प्रतिबंध से देश में चावल की उपलब्धता बढ़ेगी और इसका दाम बढ़ने की संभावना है।"
-   },
-   "mr": {
-    "title": "तुटलेल्या तांदूळावर एक वर्षाची निर्यात बंदीची मागणी",
-    "what": "भारतातील अन्नधान्यापासून इथेनॉल तयार करणार्‍या उत्पादकांनी तुटलेल्या तांदूळावर एक वर्षाची निर्यात बंदीची मागणी केली आहे.",
-    "why": "बातमीमध्ये कारण नमूद केलेले नाही",
-    "effect": "निर्यात बंदीमुळे देशात तांदूळाचा पुरवठा वाढेल आणि त्याच्या किमती वाढण्याची शक्यता आहे."
-   },
-   "auto": true,
-   "addedAt": "2026-12-19T12:34:56.373Z"
-  },
-  {
-   "id": "a-4fff4a40ee52",
-   "date": "2026-12-17",
-   "crops": [
-    "rice"
-   ],
-   "type": "export",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUlltTGluLWd1WXNqNTZneGJQV19CYVpZVEczZ3FFUGpoUGJCbXRYNlA5V2U4ZjdoQWtRX3UwWUdVOVdtdXo3RThMQ0t0d1daZ1I3NzNYc2RGUWViRFJIS0U4ZGoyVy1qLTR4bjdfbFdYZ3RSZk80dXgzWHNOOVNrT3NPemNhT3B5YldUUTR1cDBrQWJ5d21ZVFdObjAzdC1GRXgxT2JkcUJBaE5ldm5IWTVlOUVZUWNHbTl0cG1pWHU5WEhMaDNBcTNlNExBcVd2UHctZmRFQ2RyWkFxTGNfc01zdW7SAeoBQVVfeXFMUGJYZWJpQXVPaWZjbW1GZF94RDdfMjJDcWFsVzUwbTJOUlVEclVIdlZCazR0aUw3eE05TjNUY1VWbzA1d1ZVRVk3SmJCNkZBRER4ZFgtbHFBdVVLUV9hdlF0Y0JKdXl2VzJXU0FVZE5NNzhkX0w3ekxpV0N0bnplLWJPeFpvWHg4QVdMWTRPTllKeUJaYkxiM1BXZWgybFNuN3RNazBxSUJkM1ZFS0dSTWFiWm91Zm04d2pIWnVfRTJhNWJMR0FLN2NyRVZHdGtCZjBZWVYwQUo1UW53Um9pMWlLdC14MXFZZmp3?oc=5",
-   "source_name": "Lokmat Times",
-   "headline": "APEDA facilitates first-ever export of GI-tagged Tulaipanji and Gobindabhog rice from West Bengal to US - Lokmat Times",
-   "hi": {
-    "title": "पश्चिम बंगाल से अमेरिका को पहली बार जीआई टैग वाले तुलाईपानजी और गोबिंदभोग चावल का निर्यात",
-    "what": "पश्चिम बंगाल से अमेरिका को जीआई टैग वाले तुलाईपानजी और गोबिंदभोग चावल का निर्यात किया गया है। यह पहली बार है जब पश्चिम बंगाल के चावल का निर्यात अमेरिका में किया गया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चावल के दाम बढ़ सकते हैं क्योंकि निर्यात से चावल की मांग बढ़ेगी और देश में चावल की उपलब्धता कम हो सकती है।"
-   },
-   "mr": {
-    "title": "पश्चिम बंगालमधून अमेरिकेला प्रथमच जीआय टॅग असलेल्या तुलाईपानजी आणि गोबिंदभोग तांदूळाचा निर्यात",
-    "what": "पश्चिम बंगालमधून अमेरिकेला जीआय टॅग असलेल्या तुलाईपानजी आणि गोबिंदभोग तांदूळाचा निर्यात केला गेला आहे. ही पहिल्यांदा आहे जेव्हा पश्चिम बंगालमधील तांदूळाचा निर्यात अमेरिकेत केला गेला आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "तांदूळाच्या भावात वाढ होऊ शकते कारण निर्यातमुळे तांदूळाची मागणी वाढेल आणि देशात तांदूळाची उपलब्धता कमी होऊ शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-12-19T05:30:10.217Z"
-  },
-  {
-   "id": "a-1517963d0c71",
-   "date": "2026-12-17",
-   "crops": [
-    "sugar"
-   ],
-   "type": "policy",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "high",
-   "qty": "till July 2027",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS0V0YTN0blpLRWN5Z2NCOXVVM2NtMHZYc2JZVnYwcFRrdU84Tng0U1Q3QzFGekpuOG1wN3JJSHlOVFo0UHpXUmpXSUdrbUFfbXJwNWYzQlJESXVqYjgwMVAyZHhsa1oybUZ1b2FDZGZYeVNjbldBZXZWX0J4eTZ6bEV5dlVpNmZZdi1NZmc3UXBId1pNQ0RCU1A5aFh5T0ZjcVE?oc=5",
-   "source_name": "India Business Trade",
-   "headline": "Sugar prices rise 30%, govt extends duty-free imports till July 2027 - India Business Trade",
-   "hi": {
-    "title": "चीनी की कीमतें 30% बढ़ी, सरकार ने जुलाई 2027 तक ड्यूटी-मुक्त आयात बढ़ाई",
-    "what": "चीनी की कीमतें 30% बढ़ गई हैं और सरकार ने जुलाई 2027 तक ड्यूटी-मुक्त आयात बढ़ा दी है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चीनी की कीमतें बढ़ने से किसानों को नुकसान हो सकता है क्योंकि आयात बढ़ने से घरेलू बाजार में चीनी की मांग कम हो सकती है।"
-   },
-   "mr": {
-    "title": "साखरेच्या किमती 30% वाढल्या, सरकारने जुलै 2027 पर्यंत ड्यूटी-मुक्त आयात वाढवली",
-    "what": "साखरेच्या किमती 30% वाढल्या आहेत आणि सरकारने जुलै 2027 पर्यंत ड्यूटी-मुक्त आयात वाढवली आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "साखरेच्या किमती वाढल्याने शेतकऱ्यांना नुकसान होऊ शकते कारण आयात वाढल्याने देशांतर्गत बाजारात साखरेची मागणी कमी होऊ शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-12-18T22:14:02.835Z"
   }
  ],
  "seen": [
@@ -5387,8 +5388,12 @@
   "a-b850d51f5aac",
   "a-0e873588cff3",
   "a-fc6e4e900b4b",
-  "a-0b5d99f6b0ed"
+  "a-0b5d99f6b0ed",
+  "a-dea66d4d16f8",
+  "a-2cfc72254158",
+  "a-fc26cddb1dbf",
+  "a-687d03aea05c"
  ],
- "updated": "2026-12-28T07:01:52.506Z",
+ "updated": "2026-12-28T22:46:48.826Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
