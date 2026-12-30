@@ -1,6 +1,161 @@
 {
  "items": [
   {
+   "id": "a-840422d4a5b1",
+   "date": "2026-12-30",
+   "crops": [
+    "other"
+   ],
+   "type": "export",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "18-20%",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYVFSMTMxcXEzQjQzNFJKZUdOTV9iQ1ZNb2lkS1FCUU1wZEZQQlZfWnlVdTNfTDB6dkhOVVNvbVdVeE03U3VqaHoxbjBoc0F3YmdlZ01oaU42UWVRSWp3a1FybFd5aWNFZXlReGh0ZzZYaDdNYkR4cEhsM1VlQldEQnc1eURTWV9MWGxaZS1NVUR1SVpSU2FUOGZZWTZYelZvXzlRdEtaQ1RaVWg3eW90N21NWQ?oc=5",
+   "source_name": "Maritime Gateway",
+   "headline": "India’s basmati export earnings set to rise 18–20% as shipping times reach 90 days - Maritime Gateway",
+   "hi": {
+    "title": "भारत के बासमती निर्यात से होने वाली आय में 18-20% की वृद्धि",
+    "what": "भारत के बासमती निर्यात से होने वाली आय में 18-20% की वृद्धि होने की संभावना है। यह वृद्धि इसलिए हो रही है क्योंकि समुद्री मार्ग से माल पहुंचाने में 90 दिनों का समय लग रहा है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "बासमती किसानों को अच्छी कीमत मिलने की संभावना है क्योंकि निर्यात से होने वाली आय में वृद्धि हो रही है।"
+   },
+   "mr": {
+    "title": "भारताच्या बासमती निर्यात उत्पन्नात १८-२०% वाढ",
+    "what": "भारताच्या बासमती निर्यात उत्पन्नात १८-२०% वाढ होण्याची शक्यता आहे. ही वाढ समुद्री मार्गाने माल पोहोचवण्यास ९० दिवसांचा काळ लागत असल्यामुळे होत आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "बासमती शेतकऱ्यांना चांगली किंमत मिळण्याची शक्यता आहे कारण निर्यात उत्पन्नात वाढ होत आहे."
+   },
+   "auto": true,
+   "addedAt": "2026-12-30T06:54:46.019Z"
+  },
+  {
+   "id": "a-879861ce214b",
+   "date": "2026-12-30",
+   "crops": [
+    "other"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQd2gzcUJYcjR2MVltNDYtOHY0Z3BKOTR0c2RHaGVBMVJkTGw2eW5lWVd5MzVybTM4ZzdQUDI4UjJkVGF6Z3ZRcy1GT1hMOTBEM09RamNTVU1iQmg5WFlYdy1MODRCeGRiX0tqSktuTXpYTGNjWVZMUzlQMzZfMkI3OFg4eUV4RE9EaUV6UXNwSm5HUEItdTNmc09oc1REb0laYVJENld4NF85MF9veVdiWUR4NTFaQjRWcmc0SDIyNHYzNDJtX0Rxa0ZUU09TZ0dW0gHXAUFVX3lxTE5NeGt3a2REUWRZcHRKSjBRNUFVcHlFRVV1NUluR2JhMzQ1b2EwOE05V2F0el9ndkJZV2wxeXBPU2k0d1hxVE5ZbFB2SmFVOEFieVpjSk5yckgxU2h6NEFBX2duZlpaYW9jeTVWQ2dWcV9HYnI4X0diSmtkdVhSUWFwekNtOTJWU2lWbUVEOXhpZEdSNmRaYW16M0ZFX2s1b043S1FYZ2R1bmNNWFJTc2VZOXphVFRwaEdndDVYSlFVX0lkdkdmTk5xODcwdUtnOExibkptZTRj?oc=5",
+   "source_name": "The Financial Express",
+   "headline": "Can Basmati rice exports defy El Nino? FY28 revenue growth set to cool to 5–7% - The Financial Express",
+   "hi": {
+    "title": "बासमती चावल के निर्यात पर एल नीनो का प्रभाव",
+    "what": "बासमती चावल के निर्यात पर एल नीनो का प्रभाव पड़ सकता है और वित्त वर्ष 28 में राजस्व वृद्धि 5-7% तक सीमित हो सकती है",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "बासमती चावल के निर्यात पर एल नीनो के कारण उत्पादन में कमी आ सकती है, जिससे भाव गिर सकता है"
+   },
+   "mr": {
+    "title": "बासमती तांदूळ निर्यात एल निनो विरूद्ध कसे टिकून राहील?",
+    "what": "",
+    "why": "",
+    "effect": ""
+   },
+   "auto": true,
+   "addedAt": "2026-12-30T06:54:22.876Z"
+  },
+  {
+   "id": "a-470f51d105ee",
+   "date": "2026-12-30",
+   "crops": [
+    "sugar"
+   ],
+   "type": "policy",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "3 million tons",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNN1hzcG5CV0VYT2lMSkdFSUZmdUZaektEbmt0Sm16QnRESjJVNk5VTmJXcjhhMGtZWFBXY3JNRnBRRk1LcTdCOWFSYmpNMzdEWmV1aW0wbHFQM09ZWTBPRWpLemExQm5sMklnclpMRW16WUlESWdOc1RkQkh6eWEySm96SkNzZ25Ba3JtLU83VU81OVVGdHpZ?oc=5",
+   "source_name": "IndexBox",
+   "headline": "India Sugar Imports May Reach 3 Million Tons in 2026–27 - News and Statistics - IndexBox",
+   "hi": {
+    "title": "भारत में चीनी का आयात 2026-27 में 30 लाख टन तक पहुंच सकता है",
+    "what": "भारत में चीनी का आयात 2026-27 में 30 लाख टन तक पहुंच सकता है। यह आयात बढ़ने से घरेलू चीनी उत्पादकों को प्रभावित कर सकता है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "चीनी का आयात बढ़ने से घरेलू चीनी की कीमतें गिर सकती हैं क्योंकि बाजार में चीनी की अधिकता होगी।"
+   },
+   "mr": {
+    "title": "भारतात शेती उत्पादनात २०२६-२७ मध्ये ३० लाख टन पर्यंत पोहोचेल",
+    "what": "भारतात शेती उत्पादनात २०२६-२७ मध्ये ३० लाख टन पर्यंत पोहोचेल. हा आयात वाढून देशांतर्गत शेती उत्पादकांवर परिणाम होऊ शकतो.",
+    "why": "बातमीत कारण नाही",
+    "effect": "शेती आयात वाढून देशांतर्गत शेती किंमती कमी होऊ शकतात कारण बाजारात शेती अधिकता असेल"
+   },
+   "auto": true,
+   "addedAt": "2026-12-30T06:54:14.999Z"
+  },
+  {
+   "id": "a-f39aeee67361",
+   "date": "2026-12-29",
+   "crops": [
+    "other"
+   ],
+   "type": "export",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "18-20 pc",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWkdfZ1RTYm93bndTU0x0TjBFR0NVSlJoYTJva3RjRU1OQTE0U3VvbC1yemx0b3R1VFVXeDk2cG5zTDY1M2VmcnhYMjJZUTdtODZMZ2xVUUxlaFJkYkM4a1Y5REpycDBwRWlOYUloRlA1V0FTcWlURldfOWl3U3pqakVjLXpWcml3T0gwSjFSUl9HM2FwcC0xemNLUUJBN1dyYnQ2Y1JRQ0VZRGx4YVRxZVZ0VVZYZTBzamRVVFBuVHNyTXgteHBOQi1lMmNjb1HSAc8BQVVfeXFMUFpHX2dUU2Jvd253U1NMdE4wRUdDVUpSaGEyb2t0Y0VNTkExNFN1b2wtcnpsdG90dVRVV3g5NnBuc0w2NTNlZnJ4WDIyWVE3bTg2TGdsVVFMZWhSZGJDOGtWOURKcnAwcEVpTmFJaEZQNVdBU3FpVEZXXzlpd1N6ampFYy16VnJpd09IMEoxUlJfRzNhcHAtMXpjS1FCQTdXcmJ0NmNSUUNFWURseGFUcWVWdFVWWGUwc2pkVVRQblRzck14LXhwTkItZTJjY29R?oc=5",
+   "source_name": "Daily Excelsior",
+   "headline": "Indias basmati rice export revenues expected to rise 18-20 pc despite West Asia disruptions: Report - Daily Excelsior",
+   "hi": {
+    "title": "भारत के बासमती चावल निर्यात राजस्व में 18-20 प्रतिशत की वृद्धि की उम्मीद",
+    "what": "भारत के बासमती चावल निर्यात राजस्व में 18-20 प्रतिशत की वृद्धि की उम्मीद है, इसके बावजूद पश्चिम एशिया में व्यवधान है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "भारतीय किसानों को बासमती चावल का भाव बढ़ने की संभावना है, क्योंकि निर्यात राजस्व में वृद्धि से मांग बढ़ेगी और किसानों को बेहतर मूल्य मिलेगा।"
+   },
+   "mr": {
+    "title": "भारताच्या बासमती तांदूळ निर्यात उत्पन्नात १८-२० टक्क्यांची वाढ अपेक्षित",
+    "what": "भारताच्या बासमती तांदूळ निर्यात उत्पन्नात १८-२० टक्क्यांची वाढ अपेक्षित आहे, पश्चिम एशियातील व्यत्यय असूनही",
+    "why": "बातमीत कारण नाही",
+    "effect": "भारतीय शेतकऱ्यांना बासमती तांदूळच्या भावात वाढ होण्याची शक्यता आहे, कारण निर्यात उत्पन्नातील वाढीमुळे मागणी वाढेल आणि शेतकऱ्यांना चांगले मूल्य मिळेल।"
+   },
+   "auto": true,
+   "addedAt": "2026-12-30T06:54:34.710Z"
+  },
+  {
+   "id": "a-37efdcee0c89",
+   "date": "2026-12-29",
+   "crops": [
+    "cotton"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "31 December 2026",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZFpXaWpqZ1d5R0dJSzM4V0lpTjJzdVJKVVY1c1pVV3A4d2RvRzBGVUNaUEY2anlPT2xkVmFFTll0RnoySUdleG1iOG40YXpSYlFTN1pQa1dGeWNkc1pvSzRUV3VRR2JkV01Ya3FBSThDdUpObVplR1B5WmFzenRxb2UxeEdOd2tHN0psUndNTXVFNDlkQnRGNFVXTGE5MVZEcDloYlhaMk1mVWhDVHc?oc=5",
+   "source_name": "TaxGuru",
+   "headline": "Government Extends Customs Duty Exemption on Cotton Imports Till 31 December 2026 - TaxGuru",
+   "hi": {
+    "title": "कपास आयात पर कस्टम ड्यूटी छूट 31 दिसंबर 2026 तक बढ़ाई गई",
+    "what": "सरकार ने कपास आयात पर कस्टम ड्यूटी छूट को 31 दिसंबर 2026 तक बढ़ा दिया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "कपास आयात सस्ता होने से किसानों को कम दाम मिल सकता है क्योंकि देश में कपास की अधिक आपूर्ति होगी"
+   },
+   "mr": {
+    "title": "कापूस आयातावरील सीमा शुल्क वगैरसाठी ३१ डिसेंबर २०२६ पर्यंत वाढविण्यात आले आहे",
+    "what": "कापूस आयातावरील सीमा शुल्क वगैरसाठी सरकारने ३१ डिसेंबर २०२६ पर्यंत वाढविण्यात आले आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "कापूस आयात स्वस्त होण्यामुळे शेतकऱ्यांना कमी दर मिळू शकतो कारण देशात कापूसचा पुरवठा वाढेल"
+   },
+   "auto": true,
+   "addedAt": "2026-12-30T06:53:44.833Z"
+  },
+  {
    "id": "a-94227d8d5361",
    "date": "2026-12-29",
    "crops": [
@@ -402,6 +557,37 @@
    },
    "auto": true,
    "addedAt": "2026-12-29T07:27:22.847Z"
+  },
+  {
+   "id": "a-a7d0b5c2158c",
+   "date": "2026-12-28",
+   "crops": [
+    "other"
+   ],
+   "type": "policy",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVm1Odl83RFU1WnJxWHN4ZWFZWnBGSnVZVEFlUnBaVnNjdUZ4bWk5QS1vRVYyRnc0TVQ5TzFBRjBrb19pLUtuOS1wVU1fLU1OLThsYXhjSGFzY1VMU3hIRVhOOVRGUmppQTFPdmZ0WHVibVRpOVY1ek0wSF96bVlRODlCQzVBQ0JmMXhkQzlzU1FNM3ZQZ01IWFRIdy1YREQ3ZGY4NGp6WnpaVGcwaHBwU195N0R0RXZNZ1k1UFRydzBQMDVPRzNMYm9aQ3VwWllCNWVONmNqQXM2N0FtZmlYaU44ZTctSEwxZFlCWERIekN4VVlVS1JSenBB0gGAAkFVX3lxTE41VmU3Q2dRa0Z2UVZjUDRBMTNoNk9SQ2VwdEdPc19MN0ZFNjBzaktzSi1IUndHbE1Xa1BVTUhRVEtQRlVaa0YtcWthb3BDSWRqR1I0MG1VZUR3WkZjNE52U0YwTndWNkxIWWZ3XzdsLS1aTnpkWGpQTzNpal8yc2s3MmZ6LTZONEMtaGw3NERNZHFtMXlEb2g1NUFIbmJxaEZqSnJjTlZMOGZMakJkUzdKR05oUE5lMEY4UU5ReXBFaWRBaHA5RTVKM3J1R0dfajRBd3FyeHpEQ09JVUtCMzVyS1gyYmxWVXFCeURkaTZ4cnBoMWZKaW1vS25kMXZlazU?oc=5",
+   "source_name": "BusinessLine",
+   "headline": "Pulses prices may stay low despite dip in rabi sowing, imports rise - BusinessLine",
+   "hi": {
+    "title": "दालों की कीमतें रबी सीजन में कम सowing और बढ़ते आयात के बावजूद कम रह सकती हैं",
+    "what": "दालों की कीमतें कम रह सकती हैं क्योंकि आयात बढ़ रहे हैं और रबी सीजन में सowing कम है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "दालों की कीमतें कम रहेंगी क्योंकि आयात बढ़ने से देश में दालों की मात्रा अधिक होगी जिससे कीमतें गिरेंगी"
+   },
+   "mr": {
+    "title": "डाळींच्या किमती रबी हंगामात कम लागण्याची शक्यता",
+    "what": "",
+    "why": "",
+    "effect": ""
+   },
+   "auto": true,
+   "addedAt": "2026-12-30T06:53:55.606Z"
   },
   {
    "id": "a-e5687199e4f9",
@@ -4491,193 +4677,6 @@
    },
    "auto": true,
    "addedAt": "2026-12-19T05:29:45.941Z"
-  },
-  {
-   "id": "a-284a4dee656c",
-   "date": "2026-12-18",
-   "crops": [
-    "rice"
-   ],
-   "type": "export",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "13",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU2VhZTBZWHh3ck1OZU10SnVrd2tBSW95eFZQaWE4NTFRYm1ON09XcTY1dWRYcDVsUHNrcmZaa19zMjllY3U1U0lMeUxMZXhTb3NQak5HeWtpQi1iQVVHU0p4cGQxQzE4Y0pZWExCR3pzZjBlOWlZUE01UDRrazk4VkpvZFVwenVOdW5iWG5vWjhSVTBPR1VBemR3?oc=5",
-   "source_name": "indica News",
-   "headline": "India Ships 13 Tonnes Of Premium Bengal Rice To US In Export Milestone - indica News",
-   "hi": {
-    "title": "भारत ने अमेरिका को 13 टन प्रीमियम बंगाल चावल निर्यात किया",
-    "what": "भारत ने अमेरिका को 13 टन प्रीमियम बंगाल चावल निर्यात किया है। यह एक निर्यात मील का पत्थर है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चावल की कीमतें बढ़ सकती हैं क्योंकि निर्यात से देश में चावल की मात्रा कम हो सकती है"
-   },
-   "mr": {
-    "title": "भारताने अमेरिकेला १३ टन प्रीमियम बंगाल तांदूळ निर्यात केला",
-    "what": "भारताने अमेरिकेला १३ टन प्रीमियम बंगाल तांदूळ निर्यात केला आहे. ही एक निर्यात मैलाचा दगड आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "तांदूळाच्या किमती वाढू शकतात कारण निर्यातमुळे देशात तांदूळाचे प्रमाण कमी होऊ शकते"
-   },
-   "auto": true,
-   "addedAt": "2026-12-18T22:15:13.208Z"
-  },
-  {
-   "id": "a-3f395fc56cd4",
-   "date": "2026-12-18",
-   "crops": [
-    "rice"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUDloZ2dGSDJ1TFp3bkxVODc4V0Y2WkhsTVFHTVBSeWRkbUFaYTJTR1VwV0JpRUx5dVdMQnpUMTRrLTNlRFU1SUNTckdMdzlXSk5ndGxPMFpxWFJyV3E4ejVvMmpfcW9jRDJaT0g4YVYzbVBRNVFvUHVkalhJTklrN1liZ3dGMV9YeVdnQjZDTk45RzEzWkE?oc=5",
-   "source_name": "CMB News",
-   "headline": "Rice Prices Ease in Asia, Premium India Aromatic Exports, 18 Dec 2026 - CMB News",
-   "hi": {
-    "title": "एशिया में चावल की कीमतें कम हुईं",
-    "what": "एशिया में चावल की कीमतें कम हुई हैं और भारत से सुगंधित चावल का निर्यात बढ़ा है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "भारतीय किसानों के लिए चावल की कीमतें कम होने की संभावना है क्योंकि एशिया में चावल की कीमतें कम हुई हैं।"
-   },
-   "mr": {
-    "title": "एशियामध्ये तांदूळाच्या किमती कमी झाल्या",
-    "what": "एशियामध्ये तांदूळाच्या किमती कमी झाल्या आहेत आणि भारतातून सुगंधित तांदूळाचा निर्यात वाढला आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "भारतीय शेतकऱ्यांसाठी तांदूळाच्या किमती कमी होण्याची शक्यता आहे कारण एशियामध्ये तांदूळाच्या किमती कमी झाल्या आहेत."
-   },
-   "auto": true,
-   "addedAt": "2026-12-18T22:15:03.713Z"
-  },
-  {
-   "id": "a-400563db05e4",
-   "date": "2026-12-18",
-   "crops": [
-    "rice"
-   ],
-   "type": "export",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbjRQMDhoUUhLYjVRTzNSU04tQTZIWkdJb3I2UVdaREZxMFB6dVNPc24yZHYyR2tXX3hKbzhyOGE0V2t6ZnRYT1ZaaDhQd1A2MVBHVFMxcjdWTFVpXzB5STdRczlTOGNlN2NaTzdEZGNTakFRbURJcHN0aWJYdmRPd2h2Zk05bjdDckVQLW1Zb21PZGg4dlJWbXVKQU5lLWVhY1VJ0gGoAUFVX3lxTFBlMEltaVF0Z29DYzY1Ync4NUVUaWVBSHAwMXFrVDZNQjNPMVRnclF5Zmhzd2hNRkRWSGkzdmRkM0RNMEJPY3VzQWRRWS1pblZiUDBFaGtJYklwbmhZUklwLXZmbjFlZHpfTGdVWkVGRUhMMmFWR3RNVk0xOG0tVG0wbUtZRmktTGdzZGVuT1l0SFdfemN5bE9rcWRLRGZRT0lrSXJmRDJoSQ?oc=5",
-   "source_name": "Indian Transport & Logistics News",
-   "headline": "APEDA facilitates first export of Bengal's GI-tagged rice to USA - Indian Transport & Logistics News",
-   "hi": {
-    "title": "पश्चिम बंगाल के जीआई-टैग्ड चावल का अमेरिका को पहला निर्यात",
-    "what": "पश्चिम बंगाल के जीआई-टैग्ड चावल का अमेरिका को पहला निर्यात हुआ है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चावल के निर्यात से किसानों को अच्छी कीमत मिल सकती है क्योंकि देश से माल बाहर जा रहा है जिससे देश में माल कम होगा और कीमतें बढ़ सकती हैं।"
-   },
-   "mr": {
-    "title": "पश्चिम बंगालच्या जीआय टॅग केलेल्या तांदूळाचा अमेरिकेला प्रथमच निर्यात",
-    "what": "पश्चिम बंगालच्या जीआय टॅग केलेल्या तांदूळाचा अमेरिकेला प्रथमच निर्यात झाला आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "तांदूळ निर्यात होण्याने शेतकऱ्यांना चांगली किंमत मिळू शकते कारण देशातून माल बाहेर जात आहे ज्यामुळे देशात माल कमी होईल आणि किंमत वाढू शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-12-18T22:14:53.006Z"
-  },
-  {
-   "id": "a-a244a84cb0cb",
-   "date": "2026-12-18",
-   "crops": [
-    "rice"
-   ],
-   "type": "export",
-   "dir": "pos",
-   "when": "short",
-   "conf": "medium",
-   "priority": "high",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YekRnWUk0REs3Y0lvNUlndFFsY0s4SWhQbURSQnFNRWZzanJrQURYUjVFRU1FUG5DTF90aHdINFY1Znc5VDY3TThsa2Z5QVExUVhZUU1PZkcwbnRybXBwR3lrakxWRlp1dkRmSmY4aEhZanRXVTNwaA?oc=5",
-   "source_name": "Indian Rice Exporters Federation",
-   "headline": "Top Rice News: Ban on Exports & Inflation For Indian Households - Indian Rice Exporters Federation",
-   "hi": {
-    "title": "चावल निर्यात पर प्रतिबंध",
-    "what": "भारत से चावल निर्यात पर प्रतिबंध लगाया गया है जिससे घरेलू बाजार में चावल की कीमतें बढ़ सकती हैं",
-    "why": "चावल निर्यात पर प्रतिबंध लगाने से घरेलू बाजार में चावल की उपलब्धता बढ़ेगी",
-    "effect": "चावल की कीमतें बढ़ सकती हैं क्योंकि निर्यात पर प्रतिबंध से घरेलू बाजार में चावल की मांग बढ़ेगी"
-   },
-   "mr": {
-    "title": "तांदूळ निर्यात वर बंदी",
-    "what": "भारतातून तांदूळ निर्यात वर बंदी आणली गेली आहे ज्यामुळे घरगुती बाजारात तांदूळच्या किमती वाढू शकतात",
-    "why": "तांदूळ निर्यात वर बंदी आणल्याने घरगुती बाजारात तांदूळची उपलब्धता वाढेल",
-    "effect": "तांदूळच्या किमती वाढू शकतात कारण निर्यात वर बंदी मुळे घरगुती बाजारात तांदूळची मागणी वाढेल"
-   },
-   "auto": true,
-   "addedAt": "2026-12-18T22:14:42.610Z"
-  },
-  {
-   "id": "a-dfe448f45c88",
-   "date": "2026-12-18",
-   "crops": [
-    "other",
-    "rice"
-   ],
-   "type": "policy",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "record",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMHdtV2JjZ1hIZWxObGZKai1rYmlNbWtkVXpQbU9ZTTFVc1ZscDI4elJDU0IyWTRBRDQxcEp2THE1bEcya1hzemEzUTgySXR2Z0h4b3FoOXg3RXRZY1dqZEs0RnlmcUFvX1pHNFl4MHdqLUZGOXYtaXZfNU43enhQRXl6SVFyY0hubmlOa1BQaDcxdjBxelJWVHhrRmJtSU5NWTR0SzQyWDdNbDdzUTNsY2o1VFhoWVhVY1VpYk1XTV9RcTQ0UFdyeU9uWTU0dXdFeV9TWg?oc=5",
-   "source_name": "TradingView",
-   "headline": "India Ethanol Producers Seek Record Corn Imports and Broken Rice Export Ban - TradingView",
-   "hi": {
-    "title": "भारतीय इथेनॉल उत्पादक रिकॉर्ड मक्का आयात और टूटे चावल निर्यात प्रतिबंध की मांग कर रहे हैं",
-    "what": "भारतीय इथेनॉल उत्पादक रिकॉर्ड मक्का आयात और टूटे चावल निर्यात प्रतिबंध की मांग कर रहे हैं। यह मांग इसलिए की जा रही है ताकि इथेनॉल उत्पादन को बढ़ावा दिया जा सके।",
-    "why": "इथेनॉल उत्पादकों को मक्का की आवश्यकता होती है और वे रिकॉर्ड मक्का आयात की मांग कर रहे हैं। साथ ही, वे टूटे चावल के निर्यात पर प्रतिबंध लगाने की मांग कर रहे हैं ताकि घरेलू बाजार में इसकी उपलब्धता बढ़ सके।",
-    "effect": "मक्का की आयात बढ़ने से इसकी कीमतें गिर सकती हैं, जिससे मक्का उत्पादकों को नुकसान हो सकता है।"
-   },
-   "mr": {
-    "title": "भारतीय इथेनॉल उत्पादक रेकॉर्ड मक्का आयात आणि तुटलेली तांदूळ निर्यात बंदी मागणी करत आहेत",
-    "what": "भारतीय इथेनॉल उत्पादक रेकॉर्ड मक्का आयात आणि तुटलेली तांदूळ निर्यात बंदी मागणी करत आहेत. ही मागणी इथेनॉल उत्पादन वाढवण्यासाठी केली जात आहे.",
-    "why": "इथेनॉल उत्पादकांना मक्का आवश्यक असते आणि ते रेकॉर्ड मक्का आयात मागणी करत आहेत. तसेच, ते तुटलेल्या तांदूळच्या निर्यातवर बंदी लागू करण्याची मागणी करत आहेत जेणेकरून घरगुती बाजारात त्याची उपलब्धता वाढेल.",
-    "effect": "मक्का आयात वाढल्याने त्याच्या किंमती कमी होऊ शकतात, ज्यामुळे मक्का उत्पादकांना नुकसान होऊ शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-12-18T22:14:32.680Z"
-  },
-  {
-   "id": "a-026d3cf39be7",
-   "date": "2026-12-18",
-   "crops": [
-    "sugar"
-   ],
-   "type": "policy",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "60",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOU1BRLWVwZW1DVWtSNldrTDBleHZhTEVxNGJQa1ZsUnZPNGxnSkNCREJxX1l4UVppcF8weDliNlpYWnpxa1R6UDRRamJZdWI5N2lZemwtRWlRV3ltbkZKZXNfRmR2aVJHM1JxLWxQa2RzeVYzQW5nNVFGX055MG1LN011R2pzWHJvbDlfd21wRVZCaHoxNF8xeXRXZnNTZnlzVERnQmtXSFJNNDRpQklnMEc2cndFOFZXVDJDYnY5YVVfWWR5TDlUa2UzQklQWEU?oc=5",
-   "source_name": "ChiniMandi",
-   "headline": "Duty-free sugar imports expected to stabilise Indian retail prices around Rs 60 a kg in 2027: ISMA's Ballani - ChiniMandi",
-   "hi": {
-    "title": "चीनी के आयात पर शुल्क मुक्त होने से 2027 में भारतीय खुदरा मूल्य 60 रुपये प्रति किलोग्राम के आसपास स्थिर होने की उम्मीद है",
-    "what": "चीनी के आयात पर शुल्क मुक्त होने से 2027 में भारतीय खुदरा मूल्य 60 रुपये प्रति किलोग्राम के आसपास स्थिर होने की उम्मीद है। इस्मा के अध्यक्ष ने यह बयान दिया है",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चीनी के आयात पर शुल्क मुक्त होने से चीनी की कीमतें गिर सकती हैं क्योंकि देश में चीनी की अधिक आपूर्ति होगी"
-   },
-   "mr": {
-    "title": "शुल्क मुक्त साखर आयातामुळे २०२७ मध्ये भारतीय खुदरा किंमती ६० रुपये प्रति किलोग्राम च्या आसपास स्थिर होण्याची अपेक्षा आहे",
-    "what": "शुल्क मुक्त साखर आयातामुळे २०२७ मध्ये भारतीय खुदरा किंमती ६० रुपये प्रति किलोग्राम च्या आसपास स्थिर होण्याची अपेक्षा आहे. इस्मा अध्यक्षांनी हे निवेदन दिले आहे",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "शुल्क मुक्त साखर आयातामुळे साखरच्या किंमती कमी होऊ शकतात कारण देशात साखरचा पुरवठा वाढेल"
-   },
-   "auto": true,
-   "addedAt": "2026-12-18T22:14:14.434Z"
   }
  ],
  "seen": [
@@ -5405,8 +5404,16 @@
   "a-7a5229b1be5a",
   "a-aee114cc4d05",
   "a-1c6684511e50",
-  "a-94227d8d5361"
+  "a-94227d8d5361",
+  "a-37efdcee0c89",
+  "a-a7d0b5c2158c",
+  "a-2b60adeb4a9b",
+  "a-470f51d105ee",
+  "a-879861ce214b",
+  "a-f39aeee67361",
+  "a-840422d4a5b1",
+  "a-59787fc8c9fc"
  ],
- "updated": "2026-12-29T20:13:51.004Z",
+ "updated": "2026-12-30T06:55:00.307Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
