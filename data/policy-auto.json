@@ -1,6 +1,99 @@
 {
  "items": [
   {
+   "id": "a-e1f38d0a2710",
+   "date": "2026-12-30",
+   "crops": [
+    "soybean"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "0.87",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQenZFWVZGdHIyQnFDYmtOZmlsREg4eFVUVHlSQ0JMd0NYMzBZZkRBaTF3dmNJTUNaaFRmVGgzdUtYN21nbzRyLU51Y0VnNk5fdGtLTVhaVkQ3cEF6azRSdExpcDBua3gyemZwejRFTWRPbnh4dEFVckZUWHZGaFl1N3pSNU1Bb2tQRmYxV2UwaFhmQTFv?oc=5",
+   "source_name": "CMB News",
+   "headline": "Soybean Prices Rise in China, 30 Dec 2026: EUR 0.87/kg FOB - CMB News",
+   "hi": {
+    "title": "चीन में सोयाबीन की कीमतें बढ़ीं",
+    "what": "चीन में सोयाबीन की कीमतें बढ़ गई हैं। इसकी कीमत अब 0.87 यूरो प्रति किलोग्राम हो गई है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "भारतीय किसानों के लिए सोयाबीन की कीमतें गिर सकती हैं क्योंकि दुनिया में सोयाबीन की कीमतें बढ़ रही हैं।"
+   },
+   "mr": {
+    "title": "चीनमध्ये सोयाबीनच्या किमती वाढल्या",
+    "what": "चीनमध्ये सोयाबीनच्या किमती वाढल्या आहेत. आता त्याची किंमत ०.८७ युरो प्रति किलोग्राम झाली आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "भारतीय शेतकऱ्यांसाठी सोयाबीनच्या किमती कमी होऊ शकतात कारण जगभरात सोयाबीनच्या किमती वाढत आहेत."
+   },
+   "auto": true,
+   "addedAt": "2026-12-30T20:01:13.508Z"
+  },
+  {
+   "id": "a-ca2c5d83563b",
+   "date": "2026-12-30",
+   "crops": [
+    "soybean"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "25.8 million tonnes",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRmV3Q0toSWZCcXY4dDNlTzNwcmROUmZ1NTVUc0syZmRmY0RQbDdBaklmTllOck5ST2loNUVybWJvMVMwUmJFY29yamZZU0hBWTg3QzR3N0hCOGpTdHBKYkpSNEN0SEpXOGpUbjRVNnZhX1dSeV9LdmtUODU2RVlCcDNsOTNudzRybkZRNjY0SzNmQ0JQRXBQOW5rRVFzeEJ0bjJqd2RVMDg?oc=5",
+   "source_name": "УкрАгроКонсалт",
+   "headline": "Brazil’s soybean meal exports could reach a record 25.8 million tonnes - УкрАгроКонсалт",
+   "hi": {
+    "title": "ब्राजील के सोयाबीन भोजन के निर्यात में रिकॉर्ड 25.8 मिलियन टन तक पहुंच सकते हैं",
+    "what": "ब्राजील के सोयाबीन भोजन के निर्यात में रिकॉर्ड 25.8 मिलियन टन तक पहुंच सकते हैं। यह दुनिया में सोयाबीन की अधिक उपलब्धता को दर्शाता है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "भारतीय किसानों के लिए सोयाबीन के दाम गिरने की संभावना है क्योंकि दुनिया में सोयाबीन की अधिक उपलब्धता होगी जिससे इसके दाम कम होंगे।"
+   },
+   "mr": {
+    "title": "ब्राझिलच्या सोयाबीनच्या निर्यातीत २५.८ मिलियन टनपर्यंत पोहोचण्याची शक्यता",
+    "what": "ब्राझिलच्या सोयाबीनच्या निर्यातीत २५.८ मिलियन टनपर्यंत पोहोचण्याची शक्यता आहे. हे जगात सोयाबीनच्या अधिक उपलब्धतेचे प्रतीक आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "भारतीय शेतकऱ्यांसाठी सोयाबीनच्या किमती कमी होण्याची शक्यता आहे कारण जगात सोयाबीनच्या अधिक उपलब्धतेमुळे त्याच्या किमती कमी होतील."
+   },
+   "auto": true,
+   "addedAt": "2026-12-30T20:00:46.187Z"
+  },
+  {
+   "id": "a-9d3c73c90201",
+   "date": "2026-12-30",
+   "crops": [
+    "rice"
+   ],
+   "type": "policy",
+   "dir": "pos",
+   "when": "long",
+   "conf": "high",
+   "priority": "high",
+   "qty": null,
+   "official": true,
+   "source": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBwdnh4UVlmM2hEMXBybmljaTFXNVRPWENPM3hjZTNxRko5d0Fpa0ItY1ZGeFluam54YXNhZ3ZFaGk2YWFZb1RLMndfNWZyZWUyWGJrU1dacm81aVlaSERKaVZMSVV1eUx3X25icHZvdjNuZjdtczJlaXd3?oc=5",
+   "source_name": "Press Information Bureau",
+   "headline": "India’s Agriculture Growth Surpasses Green Revolution, Rice Production Overtakes China: Shri Shivraj Singh Chouhan - Press Information Bureau",
+   "hi": {
+    "title": "भारत की कृषि वृद्धि हरित क्रांति को पार कर गई, चावल उत्पादन ने चीन को पीछे छोड़ा: श्री शिवराज सिंह चौहान",
+    "what": "भारत की कृषि वृद्धि हरित क्रांति से अधिक हो गई है और चावल उत्पादन में चीन को पीछे छोड़ दिया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "चावल किसानों के लिए भाव बढ़ने की संभावना है क्योंकि देश में चावल का उत्पादन अधिक हो गया है और यह दुनिया में चावल की मांग को पूरा करने में मदद करेगा।"
+   },
+   "mr": {
+    "title": "भारताच्या शेती वाढ हरित क्रांतीपेक्षा जास्त, चावल उत्पादनाने चीनला मागे टाकले: श्री शिवराज सिंह चौहान",
+    "what": "भारताच्या शेती वाढ हरित क्रांतीपेक्षा जास्त झाली आहे आणि चावल उत्पादनात चीनला मागे टाकले आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "चावल शेतकऱ्यांसाठी भाव वाढण्याची शक्यता आहे कारण देशात चावलाचे उत्पादन वाढले आहे आणि ते जगातील चावलाची मागणी पूर्ण करण्यात मदत करेल."
+   },
+   "auto": true,
+   "addedAt": "2026-12-30T20:00:22.384Z"
+  },
+  {
    "id": "a-840422d4a5b1",
    "date": "2026-12-30",
    "crops": [
@@ -92,6 +185,99 @@
    },
    "auto": true,
    "addedAt": "2026-12-30T06:54:14.999Z"
+  },
+  {
+   "id": "a-6efbb90ff599",
+   "date": "2026-12-29",
+   "crops": [
+    "sugar"
+   ],
+   "type": "policy",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWF8tRXkzZ0JvTUpsSGV0aFh6Zk5WVkZKbGlSYkxoM29zci1Bb1FXVGRLZzQyLTkySW1KM1EzMTR2RmVEQkNFTDctV2M2R2NDQ1NrMDBlN3pXTFJOa3VUSGM4a0hXOWJpRDFqUkRLYjdlSUpUUjhRcHJidGJBQVljZXpmZkxjcHJSOEYyTUF1TWxIUlRyVkJ5djk4TkJKWXRkOXh1Mkdna0JfVlpGMUJ5cdIBtwFBVV95cUxQUFo4V0pscDlCMXNwLTJnUHpfSldGQ3g1SW5zQWcxQXNCcUpIVTZhdjdOMFZ1SXBUdEk1X2htUWpBV3kwbXRRVGJ0blVYWHJCSHZpQ1VLTnVjSjNKVzZkeWJ0Z2I5TkVFaDh5YXZqbVEzVnB4RGZkbVE2NmFhZ3k3bkxySmFscFZPYlFyV1F5ZTQ4QVd5bzV3MEs5NkxtMUFtRFdnMGphc2RwdHBPWFI5ZDlDYTA5S28?oc=5",
+   "source_name": "The Financial Express",
+   "headline": "Sugar stock limits extended till FY27-end, imports rise - The Financial Express",
+   "hi": {
+    "title": "चीनी के स्टॉक लिमिट को वित्त वर्ष 27 के अंत तक बढ़ाया गया",
+    "what": "सरकार ने चीनी के स्टॉक लिमिट को वित्त वर्ष 27 के अंत तक बढ़ा दिया है। इसके अलावा, चीनी के आयात में भी वृद्धि हुई है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "चीनी के स्टॉक लिमिट को बढ़ाने से चीनी की कीमतें गिर सकती हैं क्योंकि बाजार में चीनी की अधिक मात्रा उपलब्ध होगी।"
+   },
+   "mr": {
+    "title": "साखर स्टॉक मर्यादा वित्त वर्ष २७ पर्यंत वाढवली",
+    "what": "सरकारने साखर स्टॉक मर्यादा वित्त वर्ष २७ पर्यंत वाढवली आहे. याव्यतिरिक्त, साखर आयातीतही वाढ झाली आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "साखर स्टॉक मर्यादा वाढवल्यामुळे साखरच्या किमती कमी होऊ शकतात कारण बाजारात साखरचे प्रमाण जास्त असेल"
+   },
+   "auto": true,
+   "addedAt": "2026-12-30T20:01:54.541Z"
+  },
+  {
+   "id": "a-363b0c42440d",
+   "date": "2026-12-29",
+   "crops": [
+    "sugar"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcVd1SGxIWENVRDg0Y1dfQUp5MTEzOU8ydldpY2tDb1ZzU2VSOXIzd2V4dmY3UGpkSUJOY0toUkRvb3Rzc3N2VEVwNzhSelBYT19ybDR1TGQwTkw5OEx1MU9Fd093WTBkZWhtTExTVGNwb1lBT09XbV9qRl9RMmJSRnFR?oc=5",
+   "source_name": "Nasdaq",
+   "headline": "NY Sugar Rebounds as India Boosts Sugar Imports - Nasdaq",
+   "hi": {
+    "title": "भारत ने चीनी आयात बढ़ाई, NY शुगर में तेजी",
+    "what": "भारत ने चीनी आयात बढ़ा दी है, जिससे NY शुगर में तेजी आई है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "भारत में चीनी की कीमतें गिर सकती हैं क्योंकि आयात बढ़ने से बाजार में चीनी की अधिकता होगी"
+   },
+   "mr": {
+    "title": "भारताने साखर आयात वाढवला, NY शुगरमध्ये वाढ",
+    "what": "भारताने साखर आयात वाढवला आहे, ज्यामुळे NY शुगरमध्ये वाढ झाली आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "भारतात साखरच्या किमती कमी होऊ शकतात कारण आयात वाढल्याने बाजारात साखरची अधिकता होईल"
+   },
+   "auto": true,
+   "addedAt": "2026-12-30T20:01:42.271Z"
+  },
+  {
+   "id": "a-3d553d753081",
+   "date": "2026-12-29",
+   "crops": [
+    "soybean"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZVXhUUTJOd2IwbV9fSnRkak1kOFp5VmhLUGdZQ1oydFByTVpOT0ZJS2lNQlE4ZFpieDhkQjJ4X0NOQlhJM0s4Unp3VHVpZk9BV1VhUkRnZGFSU3BDcmc?oc=5",
+   "source_name": "Sunsirs",
+   "headline": "Slight Increase in Costs for Brazilian Soybean Imports to China - Sunsirs",
+   "hi": {
+    "title": "ब्राज़ील के सोयाबीन के आयात पर चीन में लागत में हल्की वृद्धि",
+    "what": "ब्राज़ील के सोयाबीन के आयात पर चीन में लागत में हल्की वृद्धि हुई है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "भारतीय सोयाबीन किसानों के लिए दुनिया में सोयाबीन की कीमतें कम होने की संभावना है, जिससे उनकी फसल की कीमतें गिर सकती हैं।"
+   },
+   "mr": {
+    "title": "ब्राझिलच्या सोयाबीन आयातीच्या खर्चात चीनमध्ये लहान वाढ",
+    "what": "ब्राझिलच्या सोयाबीन आयातीच्या खर्चात चीनमध्ये लहान वाढ झाली आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "जगातील सोयाबीनच्या किमती कमी होण्याची शक्यता भारतीय सोयाबीन शेतकऱ्यांसाठी आहे, ज्यामुळे त्यांच्या पिकाच्या किमती कमी होऊ शकतात."
+   },
+   "auto": true,
+   "addedAt": "2026-12-30T20:01:01.323Z"
   },
   {
    "id": "a-f39aeee67361",
@@ -4490,193 +4676,6 @@
    },
    "auto": true,
    "addedAt": "2026-12-19T12:35:26.548Z"
-  },
-  {
-   "id": "a-513b687b18eb",
-   "date": "2026-12-18",
-   "crops": [
-    "rice"
-   ],
-   "type": "policy",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "40 lakh tonnes",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR1VMN2xORTJicTJuRU1lMmd4el9NZ0JYM1ZsRXFhMEdhVnpJelFOclNSZWsxWnJMUFZVcUthQUdrc1VBNEJWWDNzaHRCbkdIVVI3QnR1bTBCZm5CU0ZjSDhraWRYNGZHem9LQTRxVENPelZNc3huMDBwUkwyc1NLYk83NTFtZWdmR0xuREc2UUpicEZDUmd3UFpNM2VFODdnWVBVa3VSRV9FT1Bn?oc=5",
-   "source_name": "Sahi",
-   "headline": "Ethanol Makers Seek Broken Rice Export Ban And 40 Lakh Tonnes Feedstock Allocation - Sahi",
-   "hi": {
-    "title": "तोड़लेल्या तांदूळाच्या निर्यातवर निर्बंध आणि 40 लाख मेट्रिक टनचे फीडस्टॉक वाटप करण्याची इथेनॉल उत्पादकांची मागणी",
-    "what": "इथेनॉल उत्पादकांनी तोड़लेल्या तांदूळाच्या निर्यातवर निर्बंध आणि 40 लाख मेट्रिक टनचे फीडस्टॉक वाटप करण्याची मागणी केली आहे.",
-    "why": "खबरीत कारण नाही",
-    "effect": "यामुळे तांदूळ उत्पादकांना फायदा होऊ शकतो कारण तोड़लेल्या तांदूळाची निर्यात कमी होणार आहे आणि त्याचा वापर इथेनॉल उत्पादनासाठी होणार आहे."
-   },
-   "mr": {
-    "title": "ब्रोकन राइस निर्यातवर बंदी आणि 40 लाख मेट्रिक टन फीडस्टॉक वाटप करण्याची इथेनॉल उत्पादकांची मागणी",
-    "what": "इथेनॉल उत्पादकांनी ब्रोकन राइस निर्यातवर बंदी आणि 40 लाख मेट्रिक टन फीडस्टॉक वाटप करण्याची मागणी केली आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "यामुळे तांदूळ उत्पादकांना फायदा होऊ शकतो कारण ब्रोकन राइस निर्यात कमी होणार आहे आणि त्याचा वापर इथेनॉल उत्पादनासाठी होणार आहे."
-   },
-   "auto": true,
-   "addedAt": "2026-12-19T12:34:33.263Z"
-  },
-  {
-   "id": "a-4f285be669c4",
-   "date": "2026-12-18",
-   "crops": [
-    "maize"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "2 mln tons",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZjlQaF9zbURxOGdBSUFVMlNjV2JjSFdhSEx1cmVNZTRjS0lPaXJfVzZzcExiUFJhT09FdkhVcFFGdnB3VWhMeXI4aFA4bjZOOEszamEybzAwYzV3dG16WHhBdlNBOVdlZUUtQVRsNGNOYVpxYTJTdG1sck9mVGt3cEdWcGVRY015Q0hfLXJCcnZCbzROOGxGbndTcjlHdHdfX0FqSFln?oc=5",
-   "source_name": "УкрАгроКонсалт",
-   "headline": "India may import 2 mln tons of corn amid ethanol feedstock shortage - УкрАгроКонсалт",
-   "hi": {
-    "title": "भारत में मक्का की कमी के कारण 20 लाख टन मक्का का आयात हो सकता है",
-    "what": "भारत में मक्का की कमी के कारण आयात हो सकता है। यह आयात एथेनॉल उत्पादन के लिए कच्चे माल की कमी के कारण हो रहा है।",
-    "why": "एथेनॉल उत्पादन के लिए कच्चे माल की कमी",
-    "effect": "भारत में मक्का की कीमतें गिर सकती हैं क्योंकि आयात से बाजार में मक्का की अधिकता होगी"
-   },
-   "mr": {
-    "title": "भारतात मक्याच्या कमतरतेमुळे २० लाख टन मक्याचा आयात होण्याची शक्यता",
-    "what": "भारतात मक्याच्या कमतरतेमुळे आयात होण्याची शक्यता आहे. हा आयात एथेनॉल उत्पादनासाठी कच्च्या मालाच्या कमतरतेमुळे होत आहे.",
-    "why": "एथेनॉल उत्पादनासाठी कच्च्या मालाची कमतरता",
-    "effect": "भारतात मक्याच्या किमती कमी होण्याची शक्यता आहे कारण आयातमुळे बाजारात मक्याची अधिकता होईल"
-   },
-   "auto": true,
-   "addedAt": "2026-12-19T05:30:43.840Z"
-  },
-  {
-   "id": "a-4781dbef7e65",
-   "date": "2026-12-18",
-   "crops": [
-    "maize"
-   ],
-   "type": "policy",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRWhEM05ZOXBLQlJyOFk2WUJpTXAyVnlOVmJhLVNzdnJuNEVORlJpcDNYZWJDVVJkVGhjeXF0MXBJLU54NDdLdUxCMmdFUm5GZFVEQkFRd0l3VnNTeVZYZ2N0LXBTOVZKcmE5eWs4TWVGLUxRdF8xdEUxcVYxZTRwYllYSU9FZEJWTm5aMkJJYy1CbXpqQ1R5T3NSZGk5ODZJTjhJT09CeGZnLUMxU1HSAbMBQVVfeXFMT2piMFFPcWxmbzJrUXFQNm5tMDNkOVVkQWRYMHV6c0tuRGFuZ21EYWw5TEM3WTNOMzR6SVRaMXB0VlAzN3U3dVRXVjItb1BDMWd6R29yOW5sT2FZbkNmMkRBY2VFZFphVDd4RWVpQVJrNkc2ZnExOC01VjRKb0gxbnB3Y2NaLVdaUEdkN1NLVExmek16dVFYVkxTcFkxYzItMWlCTTB2Z2RMQzk0YWhBbDk3TG8?oc=5",
-   "source_name": "Rediff Money",
-   "headline": "AIDA Seeks Duty-Free Maize Imports for Ethanol Production - Rediff Money",
-   "hi": {
-    "title": "एथनॉल उत्पादन के लिए मक्का के आयात पर शुल्क मुक्त करने की मांग",
-    "what": "एथनॉल उत्पादन के लिए मक्का के आयात पर शुल्क मुक्त करने की मांग की जा रही है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "देश में मक्का की अधिक आयात होने से इसकी कीमतें गिर सकती हैं"
-   },
-   "mr": {
-    "title": "एथनॉल उत्पादनासाठी मक्याच्या आयातीवर करमुक्त करण्याची मागणी",
-    "what": "एथनॉल उत्पादनासाठी मक्याच्या आयातीवर करमुक्त करण्याची मागणी केली जात आहे.",
-    "why": "बातम्यात कारण नाही",
-    "effect": "देशात मक्याच्या अधिक आयातीमुळे त्याच्या किमती कमी होऊ शकतात"
-   },
-   "auto": true,
-   "addedAt": "2026-12-19T05:30:31.886Z"
-  },
-  {
-   "id": "a-5f823c7e0bb0",
-   "date": "2026-12-18",
-   "crops": [
-    "maize"
-   ],
-   "type": "policy",
-   "dir": "pos",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUzNWd2M1dVNDdTcxWERMeVdyM2lLQWlKVDlZU3BibkE4aHg2T09DYkpjSXRtWlJLZ2RoQ1ctLW5hWnA0VkFQRG55LTg4THM4UnBraVVaR280MWxCVzJSRmNMWVFtYUR1OHpydUpXdlNvWkFyYWRrd0RjckZ3c3h5eVplV3htWDFFR0llQk0yMGcxWUxHd1gzNnhsUG5laFJfMEdTUVlncm5qelF5QklWT1dGbER2Y1VxaDlmWGdlNDRNd0RwM3BQbGxVNzE5dVZHaTlpd1hB0gHbAUFVX3lxTFAwUmZsbUNrN3BIT3cwRTVjYTlLSkJDZ3o0a1JIbDJLU2gyd3NDdFJtMzRLancyamJtTmpfaElVZkQ4M3JrdU96VVVKMmFGcDZ2ZWdaYjNfV3ZiUmM0TGVfRmdaV3BIM1FLLUxTUEp1Ti1pdUk4bExfM2xTNERCOXFBdmE0bVV1ZnpYWUJmVGNveklOTzAzdVZBNVlYR0dFV0pMUGdKN2NGOTVuRmFrR3NuNVplY0FIek9McEVtYWdxY2ZLb1N6ZElFUURfMUNwMHREXzdxRzAzNlNNMA?oc=5",
-   "source_name": "The Times of India",
-   "headline": "Ethanol producers warn of maize shortage, seek duty-free imports - The Times of India",
-   "hi": {
-    "title": "निर्माताओं ने मक्का की कमी की चेतावनी दी, शुल्क-मुक्त आयात की मांग की",
-    "what": "निर्माताओं ने मक्का की कमी की चेतावनी दी है और शुल्क-मुक्त आयात की मांग की है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "मक्का की कमी के कारण इसका दाम बढ़ सकता है, इसलिए निर्माताओं ने शुल्क-मुक्त आयात की मांग की है ताकि मक्का की उपलब्धता बढ़ सके।"
-   },
-   "mr": {
-    "title": "उत्पादकांनी मक्याच्या कमतरतेची सूचना दिली, शुल्कविहीन आयातीची मागणी केली",
-    "what": "उत्पादकांनी मक्याच्या कमतरतेची सूचना दिली आहे आणि शुल्कविहीन आयातीची मागणी केली आहे.",
-    "why": "बातम्यात कारण नाही",
-    "effect": "मक्याच्या कमतरतेमुळे त्याची किंमत वाढू शकते, म्हणून उत्पादकांनी शुल्कविहीन आयातीची मागणी केली आहे जेणेकरून मक्याची उपलब्धता वाढेल।"
-   },
-   "auto": true,
-   "addedAt": "2026-12-19T05:30:20.625Z"
-  },
-  {
-   "id": "a-3afc4d0c6a63",
-   "date": "2026-12-18",
-   "crops": [
-    "other",
-    "rice"
-   ],
-   "type": "policy",
-   "dir": "pos",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUVRyRWJweFB4VVMwd0tsSnI3akZ3QktDU1BoaGQ2MlhOQmVlbUxNckoySVRxX2VLSjZacVN4WERUcHYxcXRxdWZuUFFlWVhqNEd2c3RObG9PUFZ4SDl6dDlWVkc0MHRsODhmU1NFZlRRakhVUUxLamdReTRKVEVuTU1BMV94LUJWOWczeHIxYkhkeFpPMVZKamQ4UWtrS3IwVTNocnRicE1WX1F3a2h1RVVka2FXZUFQMWh6bkQ5TQ?oc=5",
-   "source_name": "BioEnergy Times",
-   "headline": "AIDA seeks duty-free corn imports, curbs on broken rice exports amid ethanol feedstock shortage - BioEnergy Times",
-   "hi": {
-    "title": "एथेनॉल फीडस्टॉक की कमी के बीच कॉर्न के ड्यूटी-फ्री आयात और टूटे हुए चावल के निर्यात पर रोक की मांग",
-    "what": "एथेनॉल फीडस्टॉक की कमी के कारण एआईडीए ने कॉर्न के ड्यूटी-फ्री आयात और टूटे हुए चावल के निर्यात पर रोक की मांग की है।",
-    "why": "एथेनॉल फीडस्टॉक की कमी के कारण",
-    "effect": "कॉर्न के दाम बढ़ सकते हैं क्योंकि देश में इसकी कमी है और आयात ड्यूटी-फ्री होने से इसकी उपलब्धता बढ़ेगी"
-   },
-   "mr": {
-    "title": "इथेनॉल फीडस्टॉकच्या कमतरतेमुळे ड्यूटी-मुक्त मक्याचा आयात आणि तुटलेल्या तांदुळाच्या निर्यातवर नियंत्रणाची मागणी",
-    "what": "इथेनॉल फीडस्टॉकच्या कमतरतेमुळे एआईडीएने ड्यूटी-मुक्त मक्याचा आयात आणि तुटलेल्या तांदुळाच्या निर्यातवर नियंत्रणाची मागणी केली आहे.",
-    "why": "इथेनॉल फीडस्टॉकच्या कमतरतेमुळे",
-    "effect": "मक्याच्या किमती वाढू शकतात कारण देशात त्याची कमी आहे आणि आयात ड्यूटी-मुक्त असल्याने त्याची उपलब्धता वाढेल"
-   },
-   "auto": true,
-   "addedAt": "2026-12-19T05:29:57.096Z"
-  },
-  {
-   "id": "a-b6e75e46fbd4",
-   "date": "2026-12-18",
-   "crops": [
-    "rice"
-   ],
-   "type": "export",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRG4taldWV1NEZEtpQWpva0MxX3RjV2syT09va1JNNGtnWDdkYXVCOXlHSW9ZRmhQYU9ZSDM0dm9acTBkeUVrWkVrWC04N0k4dkdnVTlRRXphOWNKMi15UjdfbjF3VGdLeVhvOWkwdktIMHBBb3VkdlJROVdOeEVLUjM5a0dBN28zZ1dkWFpjWXk2LTd5ZWtLQmZPVHgyUnJaTlVvTWJybDFSb2hrYkdHSEpSMzVUQjZpeDlKUkdXSl9Dazg?oc=5",
-   "source_name": "KNN India",
-   "headline": "APEDA Facilitates First Export of GI-Tagged Tulaipanji, Gobindabhog Rice to US - KNN India",
-   "hi": {
-    "title": "APEDA ने GI-टैग वाले तुलाईपानजी और गोबिंदभोग चावल का अमेरिका को पहला निर्यात किया",
-    "what": "भारतीय चावल की किस्म तुलाईपानजी और गोबिंदभोग को अमेरिका में निर्यात किया गया है। यह निर्यात APEDA द्वारा सुविधाजनक है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चावल के निर्यात से किसानों को फायदा हो सकता है, क्योंकि देश से बाहर बिक्री होने से चावल की कीमतें बढ़ सकती हैं।"
-   },
-   "mr": {
-    "title": "APEDA ने GI-टैग वाले तुलाईपानजी आणि गोबिंदभोग तांदूळाचा अमेरिकेला प्रथमच निर्यात केला",
-    "what": "भारतीय तांदूळाच्या जाती तुलाईपानजी आणि गोबिंदभोगचा अमेरिकेला निर्यात केला गेला आहे. हा निर्यात APEDA द्वारे सुविधाजनक आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "तांदूळ निर्यात होण्याने शेतकऱ्यांना फायदा होऊ शकतो, कारण देशाबाहेर विक्री होण्याने तांदूळच्या किमती वाढू शकतात."
-   },
-   "auto": true,
-   "addedAt": "2026-12-19T05:29:45.941Z"
   }
  ],
  "seen": [
@@ -5412,8 +5411,16 @@
   "a-879861ce214b",
   "a-f39aeee67361",
   "a-840422d4a5b1",
-  "a-59787fc8c9fc"
+  "a-59787fc8c9fc",
+  "a-9d3c73c90201",
+  "a-038523a7e22f",
+  "a-ca2c5d83563b",
+  "a-3d553d753081",
+  "a-e1f38d0a2710",
+  "a-a0f754422b3a",
+  "a-363b0c42440d",
+  "a-6efbb90ff599"
  ],
- "updated": "2026-12-30T06:55:00.307Z",
+ "updated": "2026-12-30T20:01:58.550Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
