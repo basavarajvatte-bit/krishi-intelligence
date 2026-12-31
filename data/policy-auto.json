@@ -1,6 +1,130 @@
 {
  "items": [
   {
+   "id": "a-61f46e90a547",
+   "date": "2026-12-31",
+   "crops": [
+    "rice"
+   ],
+   "type": "export",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "high",
+   "qty": "$1.09 Billion",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTjc2R05ET0pCNjRjb3hBWHVNLTBvYkRsY0x4a1ZwQkhqczlxY1QzTDgwbGs2cVg5amRxS2Y5a3pwVHJUSDVkVjFuaU5JY1lZeU9DRUFQM2Z1YS1HOHZBbmJKeDNQcXppWXh3dHAyRXlTcGFkS25nRm00RDFKM28weXJQVTlCUDhUaldSZkFwNGk0WHJWajN5QWVRaHNncG85MkFjLXdtV0lSN1U5T0ZhMA?oc=5",
+   "source_name": "The Observer Post",
+   "headline": "India’s Rice Export Resumption Deals Blow to Pakistan, Earnings Fall by $1.09 Billion - The Observer Post",
+   "hi": {
+    "title": "भारत के चावल निर्यात फिर से शुरू होने से पाकिस्तान को झटका, आय में 1.09 अरब डॉलर की गिरावट",
+    "what": "भारत ने चावल निर्यात फिर से शुरू किया है, जिससे पाकिस्तान को झटका लगा है और उनकी आय में 1.09 अरब डॉलर की गिरावट आई है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "भारतीय किसानों के लिए चावल का भाव बढ़ने की संभावना है, क्योंकि निर्यात बढ़ने से घरेलू बाजार में चावल की कमी हो सकती है।"
+   },
+   "mr": {
+    "title": "भारताच्या बासमती निर्यात पुन्हा सुरू झाल्याने पाकिस्तानला धक्का, उत्पन्नात १.०९ अब्ज डॉलर्सची घट",
+    "what": "भारताने बासमती निर्यात पुन्हा सुरू केले आहे, ज्यामुळे पाकिस्तानला धक्का लागला आहे आणि त्यांच्या उत्पन्नात १.०९ अब्ज डॉलर्सची घट झाली आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "भारतीय शेतकऱ्यांसाठी बासमतीच्या भावात वाढ होण्याची शक्यता आहे, कारण निर्यात वाढल्याने देशांतर्गत बाजारपेठेत बासमतीची कमी होऊ शकते."
+   },
+   "auto": true,
+   "addedAt": "2026-12-31T06:55:59.015Z"
+  },
+  {
+   "id": "a-ec01ab0c0d6c",
+   "date": "2026-12-30",
+   "crops": [
+    "rice"
+   ],
+   "type": "msp",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcU53eVVqUEdVazRNb2x2cEw0bEROTUpOOU9PdkJKUUdnamkySmVERE9xaDhXd0F0eDY2TkRmU2dpdFVTdHZfMmg3WlVTRVY1RUpOenFjZFFyU2hPYzd6ZWJUUGF0Q2x6aVdpaTZxZ09NRXRtSm1yZ2lnUk9MYnEwOFNlSDhWS3ZsWGlqQ2pfZWxodkd0VXJ6eWFFRV9MN2dlSVlaUU9pU180YXFoYnh1UWlqVmR1VmZ6M3VaTnpteFVtZTF4UGc5dkl5cDJ2SnpFaFVF0gHgAUFVX3lxTE4xQ2pGX2l3aDlFVWlvVzN6WkU0enQ5c0p2Rl9oeHI2cC1ndzRYSkxtMDZvLWpzYkdLRDNKRXZZY0lGaFcwbTMtV2ZXb1d1YThYRzVCZ0lDd3NrMFpTemIzRzhkUk9aYWZtR3lJOHk1V1dnM3lscTBDY1NhNWpZX1RvRlk0dWJhczNiUXA2YVoyUDIwaXNxRkZkQXRCakRUU3hiV0tVX0M0WHlmM2xOQm9vdUUtRWNuQWhWY3pxN20wSjBYc284NEo1bWNrY2RNck9zV2M0WEU1dzBhS2w0MHRn?oc=5",
+   "source_name": "The Sentinel - of this Land, for its People",
+   "headline": "Assam Paddy Procurement Delays Leave Farmers Struggling Despite Higher MSP - The Sentinel - of this Land, for its People",
+   "hi": {
+    "title": "असम में धान खरीद में देरी से किसान परेशान",
+    "what": "असम में धान खरीद में देरी के कारण किसान परेशान हो रहे हैं, इसके बावजूद सरकार ने एमएसपी बढ़ाया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "किसानों को उनकी फसल का सही दाम नहीं मिल पा रहा है, जिससे उन्हें नुकसान हो रहा है।"
+   },
+   "mr": {
+    "title": "आसाममध्ये धान खरीदीतील विलंबामुळे शेतकऱ्यांना प्रतिकूल परिस्थिती",
+    "what": "आसाममध्ये धान खरीदीतील विलंबामुळे शेतकऱ्यांना प्रतिकूल परिस्थिती निर्माण झाली आहे, त्याचबरोबर सरकारने एमएसपी वाढवली आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "शेतकऱ्यांना त्यांच्या पिकाचा योग्य भाव मिळत नाही, ज्यामुळे त्यांना नुकसान होत आहे।"
+   },
+   "auto": true,
+   "addedAt": "2026-12-31T06:56:51.364Z"
+  },
+  {
+   "id": "a-4a39272aa098",
+   "date": "2026-12-30",
+   "crops": [
+    "wheat"
+   ],
+   "type": "intl",
+   "dir": "pos",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTk1LZGcwQ2RjVXNPWkFFa2ZVSkhES0tnOXluY29fMzJXVHhnNHItbmdadm8tMncwbUxaamFKUEtoSlZWaFNDeDBwS2RGS0Z3YkgxYzFzYVRocjVqOF9NZDdxUHFxVUp6dFRBVEQ5NzNhZFg0NXc5MjQxMVBCYlh4eHgxeDJSSDNMdzJDOGdaYXZaUUpC?oc=5",
+   "source_name": "CMB News",
+   "headline": "Wheat Prices Rise on Tunisia Imports, 30 Dec 2026 - CMB News",
+   "hi": {
+    "title": "गेहूं की कीमतें ट्यूनीशिया के आयात से बढ़ी",
+    "what": "ट्यूनीशिया ने गेहूं का आयात किया है, जिससे गेहूं की कीमतें बढ़ गई हैं।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "गेहूं की कीमतें बढ़ेंगी क्योंकि आयात से दुनिया में गेहूं की मांग बढ़ गई है और आपूर्ति कम हो गई है"
+   },
+   "mr": {
+    "title": "गव्हाच्या किमती ट्युनिशियाच्या आयातमुळे वाढल्या",
+    "what": "ट्युनिशियाने गव्हाचा आयात केला आहे, ज्यामुळे गव्हाच्या किमती वाढल्या आहेत.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "गव्हाच्या किमती वाढतील कारण आयातमुळे जगभरातील गव्हाची मागणी वाढली आहे आणि पुरवठा कमी झाला आहे"
+   },
+   "auto": true,
+   "addedAt": "2026-12-31T06:55:44.841Z"
+  },
+  {
+   "id": "a-74131c4a0df3",
+   "date": "2026-12-30",
+   "crops": [
+    "cotton"
+   ],
+   "type": "policy",
+   "dir": "pos",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORlBkZmJrb0F1WmtSNTA2R2duX3VnbTBMelNURnV5aFp2eURvUnVBYXMzUkYweUlFT0ZtVkFXMlJhbmJWeGVYdk1sUzFQMEp5TjBLeWdZNW15d3V0RnRwdnlBVVdudXplX3dNX3hEaHQ3TDY1WTgxSXBMMlFCRHRTMDZkaXI4aThJWFVXMWZsZ3YyRWh3V3VCZ2NmQnZGTWVRLUNsU2M2RlVfRm14R0JYTlVTTWRPMFJERnAxMUNkY3hNR3RxTXlFTA?oc=5",
+   "source_name": "BigMint",
+   "headline": "India: Cotton market awaits duty-free import decision as arrivals fall to 4-year low - BigMint",
+   "hi": {
+    "title": "कपास बाजार में निर्यात शुल्क मुक्त आयात के फैसले का इंतजार",
+    "what": "कपास की आवक 4 साल के निम्न स्तर पर आ गई है। सरकार निर्यात शुल्क मुक्त आयात के फैसले पर विचार कर रही है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "कपास की आवक कम होने से इसकी कीमतें बढ़ सकती हैं क्योंकि देश में कपास की कमी हो गई है।"
+   },
+   "mr": {
+    "title": "कापूस बाजारात निर्यात शुल्क मुक्त आयातीच्या निर्णयाची वाट पाहत आहे",
+    "what": "कापूसची आवक ४ वर्षांतील निम्न स्तरावर आली आहे. सरकार निर्यात शुल्क मुक्त आयातीच्या निर्णयावर विचार करीत आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "कापूसची आवक कमी झाल्याने त्याच्या किमती वाढू शकतात कारण देशात कापूसची कमी झाली आहे."
+   },
+   "auto": true,
+   "addedAt": "2026-12-31T06:55:34.774Z"
+  },
+  {
    "id": "a-e1f38d0a2710",
    "date": "2026-12-30",
    "crops": [
@@ -185,6 +309,68 @@
    },
    "auto": true,
    "addedAt": "2026-12-30T06:54:14.999Z"
+  },
+  {
+   "id": "a-6e17e137c277",
+   "date": "2026-12-29",
+   "crops": [
+    "other"
+   ],
+   "type": "export",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "18-20%",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOc3VyWGFBRHhMUW1zVHp5c1UycmI4RTVxQld0WDVxVzR6T1ZzbUdSZ3J6M0xIOHhWd1o0YkcwVVpUTUVZMlZVSlNTck5uZEhaNFN3ak5QbExhaTdHbGtHdlF6WWVwRl9UWDExWW1EWDRXYWYyUkdCQVBnYjVWUzZOdUtIRGJqSjBVR2tVOEFiMHFYS1luX0kxZXNnQkRVZGpnRzNkNkRqVzZmNVhEdklNdnNiU2puTUxaWFY4Nm1LQndtTldobzJZV2U0eDVLX2JTR3R5N2Nxc1h5RXF1UWZXbzN5anBmZk90SlHSAeoBQVVfeXFMTnN1clhhQUR4TFFtc1R6eXNVMnJiOEU1cUJXdFg1cVc0ek9Wc21HUmdyejNMSDh4VndaNGJHMFVaVE1FWTJWVUpTU3JObmRIWjRTd2pOUGxMYWk3R2xrR3ZRelllcEZfVFgxMVltRFg0V2FmMlJHQkFQZ2I1VlM2TnVLSERiakowVUdrVThBYjBxWEtZbl9JMWVzZ0JEVWRqZ0czZDZEalc2ZjVYRHZJTXZzYlNqbk1MWlhWODZtS0J3bU5XaG8yWVdlNHg1S19iU0d0eTdjcXNYeUVxdVFmV28zeWpwZmZPdEpR?oc=5",
+   "source_name": "The Tribune",
+   "headline": "Basmati export revenues to rise 18-20% this fiscal despite West Asia disruptions: Crisil - The Tribune",
+   "hi": {
+    "title": "बासमती निर्यात से आय में 18-20% की वृद्धि",
+    "what": "बासमती निर्यात से इस वित्त वर्ष में 18-20% की वृद्धि होने की संभावना है।",
+    "why": "पश्चिम एशिया में व्यवधान के बावजूद बासमती निर्यात में वृद्धि होने की संभावना है।",
+    "effect": "बासमती किसानों को बेहतर मूल्य मिलने की संभावना है क्योंकि निर्यात से आय में वृद्धि हो रही है।"
+   },
+   "mr": {
+    "title": "बासमती निर्यात उत्पन्नात १८-२०% वाढ",
+    "what": "बासमती निर्यात उत्पन्नात या आर्थिक वर्षात १८-२०% वाढ होण्याची शक्यता आहे.",
+    "why": "पश्चिम एशियातील व्यत्ययांना न जुमानता बासमती निर्यात वाढण्याची शक्यता आहे.",
+    "effect": "बासमती शेतकऱ्यांना चांगले भाव मिळण्याची शक्यता आहे कारण निर्यात उत्पन्नात वाढ होत आहे।"
+   },
+   "auto": true,
+   "addedAt": "2026-12-31T06:56:40.275Z"
+  },
+  {
+   "id": "a-0116cfc2a8b5",
+   "date": "2026-12-29",
+   "crops": [
+    "other"
+   ],
+   "type": "export",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "20%",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdEt0VmpoNkFzQkwydk00Q0p5eGZ1a3JJY08tOFk3NEtaS3MxdHFBenFaX2tXZkVkSTBBOVZBdnlNam5kdFVjYmlGMFI5b25UMFlvQzc0bW43YjAzaVQ2T1l6UVlMbkZjdUdjVWtzVURCRzVCaGUtdEMxeEpELVhqX2NfSXpLcDBiS1Y5Qnp2R3FXV0hZOE9lRGNNREEwelZoYnhTYXhJazNmMU05ektVN1NWQzk2aENaR1hITkRwQzY1bXZ6aTIzOGhSem5rMmhsanlkb3lqaERyZTDSAeABQVVfeXFMUDV0bkZhLVhQejVRdHpyblJNNWxLQVhoTmJuTFN5S09TeFBNYmxjVlJnN3EydXZxODFCRDdIaUYxVEtONkczbDhaUFkxRThEMHNKZTdzZmdoVTRXczhqdkxwRUZxOHlhTWdyUzhBbmQ4UkxlbjdRNWs4aTFqa0VYajNiQkZ6VHduZ0RqSHFxVFhMSmo1N1RXZ3ZWY0V0UFU5NEY3Rk5SVWxFUkpxaHFlMDMwaVo0anhTMGp1Tk00SXNzMEFFUWZBS3JWZFQwQWszWHpwcE5JTzluUkZua2NKS3E?oc=5",
+   "source_name": "The Times of India",
+   "headline": "Crisil sees 20% rise in basmati export revenue despite disruptions - The Times of India",
+   "hi": {
+    "title": "बासमती निर्यात से आय में 20% की वृद्धि",
+    "what": "क्रिसिल ने बासमती निर्यात से आय में 20% की वृद्धि की भविष्यवाणी की है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "बासमती किसानों को अच्छी कीमत मिल सकती है क्योंकि निर्यात से आय बढ़ रही है।"
+   },
+   "mr": {
+    "title": "बासमती निर्यात उत्पन्नाद्वारे २०% ने वाढ",
+    "what": "क्रिसिलने बासमती निर्यात उत्पन्नाद्वारे २०% ने वाढीचा अंदाज वर्तवला आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "बासमती शेतकऱ्यांना चांगली किंमत मिळू शकते कारण निर्यात उत्पन्न वाढत आहे."
+   },
+   "auto": true,
+   "addedAt": "2026-12-31T06:56:30.282Z"
   },
   {
    "id": "a-6efbb90ff599",
@@ -4488,194 +4674,6 @@
    },
    "auto": true,
    "addedAt": "2026-12-20T21:47:54.025Z"
-  },
-  {
-   "id": "a-d8f31ea6d589",
-   "date": "2026-12-18",
-   "crops": [
-    "maize",
-    "rice"
-   ],
-   "type": "policy",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNc215ck45R05IQUNqWWpieFM0cjhlUjhWcFJ2cFFGYUtsSWJNVjRCTHJ4YV9VTVpza0pPbkhMcFc3UEoyQmdGY3JCc2MyMy1mQldPc2NiTU9raHF6a3d0aVZRUzJSODN2SVR5WG45SXBWVm5DSE1UUkV6Uk9kV2YwZHVQZzF0LW5hZ1lhdmluNTZUZXdUOEJGUGduT0xabFEyTnRTMkRPRndUUE5MWGIwZGk4QlRYZnpmR3RZYS1yenZxSDBkamR6M3UtRjRZX2tpVVJCeHhpN0hqU1lqSTkyRHdCZEc?oc=5",
-   "source_name": "Informist",
-   "headline": "Industry body seeks duty-free maize imports, rice allocation for ethanol manufacturing - Informist",
-   "hi": {
-    "title": "मक्का के आयात पर शुल्क मुक्त करने की मांग",
-    "what": "उद्योग संघ ने मक्का के आयात पर शुल्क मुक्त करने और एथेनॉल उत्पादन के लिए चावल आवंटन की मांग की है",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "मक्का के आयात पर शुल्क मुक्त करने से देश में मक्का की अधिक आपूर्ति हो सकती है, जिससे मक्का के दाम गिर सकते हैं"
-   },
-   "mr": {
-    "title": "मक्का आयात शुल्कमुक्त करण्याची मागणी",
-    "what": "उद्योग संघाने मक्का आयात शुल्कमुक्त करण्याची व ईथेनॉल उत्पादनासाठी तांदूळ वाटपाची मागणी केली आहे",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "मक्का आयात शुल्कमुक्त केल्यास देशात मक्का पुरवठा वाढेल, ज्यामुळे मक्का दर कमी होऊ शकतो"
-   },
-   "auto": true,
-   "addedAt": "2026-12-20T12:41:21.460Z"
-  },
-  {
-   "id": "a-dd042a279fd8",
-   "date": "2026-12-18",
-   "crops": [
-    "wheat"
-   ],
-   "type": "intl",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTnJzRy13OUVSeFhsSkViYkVrSEd0cnA5T09YUnJVbERkcDJQZ1JxWm91aWFlVklQaUtsUzctdmhUelNMYWNzUnFsQkcwUDVwN0FoQkNFaEZVdHl1OWEwX25IRnRSQkd2WHBOYmM1MWkyb3c2eG5wV3VHODNrbEctSnlGenphU1J3VVlBOEhST29GWUxYWklpTkc1RkFpeXBiUGdPRGhFSDU3dE96THk2U3FheVpabk5waUpaeG9FTjZDT1dmajB3cjVLQXY?oc=5",
-   "source_name": "Oklahoma Farm Report",
-   "headline": "Dr. Todd Hubbs: Wheat Markets Surge Amid Lower Production and Geopolitical Tensions - Oklahoma Farm Report",
-   "hi": {
-    "title": "गेहूं की कीमतें बढ़ीं",
-    "what": "गेहूं की कीमतें बढ़ गईं क्योंकि उत्पादन कम हो गया है और राजनीतिक तनाव बढ़ गया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "गेहूं की कीमतें बढ़ेंगी क्योंकि दुनिया में गेहूं की कमी हो गई है"
-   },
-   "mr": {
-    "title": "गव्हाच्या किमती वाढल्या",
-    "what": "गव्हाच्या किमती वाढल्या कारण उत्पादन कमी झाले आहे आणि राजकीय तणाव वाढला आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "गव्हाच्या किमती वाढतील कारण जगात गव्हाची कमी झाली आहे"
-   },
-   "auto": true,
-   "addedAt": "2026-12-20T05:22:16.503Z"
-  },
-  {
-   "id": "a-f7a0abe0cc7b",
-   "date": "2026-12-18",
-   "crops": [
-    "soybean"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWENnZG1QVEtpMEpmQzZpQlBTekpOZlhodExTdzN2REdOd0YxWHozSzhHYmtEMnJUdkpYR0toeWkxSU51MTlydWdEMzNIQUd6RXlVdFE4b0pDU2UzLVdXakdGS2kxcTl2ZU5aUWNhbGdEZ2t0RHZRNDBrQWl6NHZ3a05sMnREZE9mXzFaVlowT0ZSNERuVDluc2RfUlB5dGtMVHQ4Y0hVWQ?oc=5",
-   "source_name": "УкрАгроКонсалт",
-   "headline": "Indonesia maintains private companies’ access to soybean meal imports - УкрАгроКонсалт",
-   "hi": {
-    "title": "इंडोनेशिया ने सोयाबीन मील आयात पर निजी कंपनियों की पहुंच बनाए रखी",
-    "what": "इंडोनेशिया ने सोयाबीन मील आयात पर निजी कंपनियों की पहुंच बनाए रखी है। इससे सोयाबीन मील की आयात बढ़ सकती है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "सोयाबीन का भाव गिर सकता है क्योंकि आयात बढ़ने से बाजार में सोयाबीन मील की अधिकता हो सकती है।"
-   },
-   "mr": {
-    "title": "इंडोनेशियाने सोयाबीन मील आयातावर खाजगी कंपन्यांचा प्रवेश ठेवला",
-    "what": "इंडोनेशियाने सोयाबीन मील आयातावर खाजगी कंपन्यांचा प्रवेश ठेवला आहे. यामुळे सोयाबीन मील आयात वाढू शकते.",
-    "why": "बातमीत कारण नाही",
-    "effect": "सोयाबीनची किंमत कमी होऊ शकते कारण आयात वाढल्याने बाजारात सोयाबीन मीलची अधिकता होऊ शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-12-19T21:32:06.838Z"
-  },
-  {
-   "id": "a-8c349b000741",
-   "date": "2026-12-18",
-   "crops": [
-    "soybean"
-   ],
-   "type": "intl",
-   "dir": "pos",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdkk0SVU3bjNzV0EzNzJsMGhqRDB3a1JtTFpoUEtQRVgzQnd3azdCSTdOb0VFUG5hNk54R2NLRUh5a1FfYVNrazRhOGg5a0ZxeU8xT1NqeExpRHdaNTBOcDFoVk05X1d2REFoVWNCODBqTTExMEVPbFlOWW1nYVVTODFDakFGVWhwMFN2c3J2cm9ZTTNsWFU2cVdPc2NCQV9POFZCbDQ0Wk9aUzNidDJ4a1RkOU0yOGhIdUo4alg5OU1fY3dFSFYtdGxJbHpqMWhPMjFJYVl5RU8?oc=5",
-   "source_name": "kalkine.com",
-   "headline": "A US-China Truce Lifts Soybeans Despite a Record Brazil Crop, a Crush Watch for ADM (NYSE:ADM) and Deere (NYSE:DE) - kalkine.com",
-   "hi": {
-    "title": "अमेरिका-चीन समझौते से सोयाबीन की कीमतें बढ़ीं",
-    "what": "अमेरिका और चीन के बीच समझौते के बाद सोयाबीन की कीमतें बढ़ गई हैं। ब्राजील में सोयाबीन की रिकॉर्ड फसल के बावजूद यह बढ़ोतरी हुई है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "दुनिया में सोयाबीन की कीमतें बढ़ने से भारतीय किसानों को नुकसान हो सकता है, क्योंकि दुनिया में सोयाबीन की अधिक कीमतें होने से भारतीय सोयाबीन की मांग कम हो सकती है।"
-   },
-   "mr": {
-    "title": "अमेरिका-चीन सुलहामुळे सोयाबीनच्या किमती वाढल्या",
-    "what": "अमेरिका आणि चीन यांच्यातील सुलहानंतर सोयाबीनच्या किमती वाढल्या आहेत. ब्राझीलमध्ये सोयाबीनच्या रेकॉर्ड उत्पादनाच्या विपरीत ही वाढ झाली आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "जगात सोयाबीनच्या किमती वाढल्यामुळे भारतीय शेतकऱ्यांना नुकसान होऊ शकते, कारण जगात सोयाबीनच्या जास्त किमती असल्यामुळे भारतीय सोयाबीनची मागणी कमी होऊ शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-12-19T21:31:44.227Z"
-  },
-  {
-   "id": "a-422ef323dafa",
-   "date": "2026-12-18",
-   "crops": [
-    "maize"
-   ],
-   "type": "intl",
-   "dir": "pos",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZEtBWjVITW9oajB5SGJzSWxNdWlNNExOMEh2QUVMbUk0Wl9rN1BUV2FCdElaeGRHallycE1pQ0lIOVZQXzZDWF9BcURJblNFYjBZTE01N1pTMEpEOFdQcEN6WDhvWVJtc0hPdGlrdzdjeFhsSUxMeGFLQkpEVFFaVk1yRDBMR2g5NmxjTk9fQUFYUTlRY3Rj?oc=5",
-   "source_name": "CMB News",
-   "headline": "Corn Prices Rise for EU Feed Buyers, 18 Dec 2026 - CMB News",
-   "hi": {
-    "title": "यूरोपीय संघ के चारा खरीदारों के लिए मक्का की कीमतें बढ़ी",
-    "what": "यूरोपीय संघ के चारा खरीदारों के लिए मक्का की कीमतें बढ़ गई हैं।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "दुनिया में मक्का की कीमतें बढ़ने से भारतीय किसानों को भी मक्का की कीमतें बढ़ने की संभावना है।"
-   },
-   "mr": {
-    "title": "युरोपीयन युनियनच्या चारा घेणाऱ्यांसाठी मक्याच्या किमती वाढल्या",
-    "what": "युरोपीयन युनियनच्या चारा घेणाऱ्यांसाठी मक्याच्या किमती वाढल्या आहेत.",
-    "why": "बातमीत कारण नाही",
-    "effect": "जगात मक्याच्या किमती वाढल्यामुळे भारतीय शेतकऱ्यांना देखील मक्याच्या किमती वाढण्याची शक्यता आहे."
-   },
-   "auto": true,
-   "addedAt": "2026-12-19T12:35:36.178Z"
-  },
-  {
-   "id": "a-880b5072e8e5",
-   "date": "2026-12-18",
-   "crops": [
-    "other",
-    "maize"
-   ],
-   "type": "policy",
-   "dir": "pos",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOOE1wWkhlSlFmYVVJbnJXTFBfNkhQZUNpaklUTmhLbE5yckgxZHFUVTZna2Y2WnJ4OEUxZDBFcldMS09lMmdhNmxOYi1vTzh6NU1ZU191a0Jsczd4VU81Rl9QVkxwaFp4bF96a0pPQWJQdXVtUjQzOFV0M2Z2alE2UWVMcjFQYXloelRSZU12YU1IU09CMzRSYkp4bVU4ejg2N19Ka3NhX0pUbWtyN1lsakd6RHVETjVXV28tNUNRMTQ2bW83blRfSXJyZkh0WWZkNk1iU2hheVdpNkI4RzljdEc1TmY1NFhNRk43a1poUzBZZnl3MW1QMVdNOWZFR1AxQm4wV1R6SknSAY4CQVVfeXFMTmt3M0FIOGNZMDZtZUFzTjkyTWExN0Q5VURwb21CLWxkbGVqV2UtSTBIaGVrMGt0WXY3QUFMczZEcWxsLU5uRUYyaDBySXBFX0t1bFRvbWlQQUpBTzNvR3VVLU82TVR4TjIxaUlnTXdRRC1YbGZpSHJ6cWF2czVKdlNCemNiWEQzQW91V21iMVZzRjZCMnBvMkNCVlRNUHlpX1VwbXZQWWlMNUk5T29jWndCQ2x6ejF2MUxfcG9nSG9VWDdnZWNGUGZkRE05R25tazFaT2gyRnlFSHltTzAwV3lsVHZLWHVYSzlKUXNDaERheGFEZmJ1aGd0cHBPNG8tdjJjSWw5Zm5vSFVIbWpn?oc=5",
-   "source_name": "Hindustan Times",
-   "headline": "'No duty concessions given on dairy, GM food, maize': Piyush Goyal refutes Rahul Gandhi's claims on agricultural imports | India News - Hindustan Times",
-   "hi": {
-    "title": "पियूष गोयल ने राहुल गांधी के दावों का खंडन किया",
-    "what": "केंद्रीय मंत्री पियूष गोयल ने कहा है कि डेयरी, जीएम फूड और मक्का पर कोई शुल्क छूट नहीं दी गई है।",
-    "why": "राहुल गांधी ने कृषि आयात पर दावे किए थे",
-    "effect": "किसानों को फायदा हो सकता है क्योंकि आयात पर शुल्क छूट नहीं दी गई है, जिससे घरेलू उत्पादों की मांग बढ़ सकती है और कीमतें बढ़ सकती हैं"
-   },
-   "mr": {
-    "title": "पियुष गोयल यांनी राहुल गांधींच्या दाव्यांचा खंडन केला",
-    "what": "केंद्रीय मंत्री पियुष गोयल म्हणाले आहेत की दुग्ध, जीएम अन्न आणि मक्यावर कोणतीही कर सवलत दिलेली नाही.",
-    "why": "राहुल गांधींनी शेती आयातवर दावे केले होते",
-    "effect": "शेतकऱ्यांना फायदा होऊ शकतो कारण आयातवर कर सवलत दिलेली नाही, ज्यामुळे देशांतर्गत उत्पादनांची मागणी वाढू शकते आणि किंमती वाढू शकतात"
-   },
-   "auto": true,
-   "addedAt": "2026-12-19T12:35:26.548Z"
   }
  ],
  "seen": [
@@ -5419,8 +5417,16 @@
   "a-e1f38d0a2710",
   "a-a0f754422b3a",
   "a-363b0c42440d",
-  "a-6efbb90ff599"
+  "a-6efbb90ff599",
+  "a-74131c4a0df3",
+  "a-4a39272aa098",
+  "a-61f46e90a547",
+  "a-2bd77c884a2b",
+  "a-6df873468abf",
+  "a-0116cfc2a8b5",
+  "a-6e17e137c277",
+  "a-ec01ab0c0d6c"
  ],
- "updated": "2026-12-30T20:01:58.550Z",
+ "updated": "2026-12-31T06:56:55.373Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
