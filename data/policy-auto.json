@@ -1,6 +1,193 @@
 {
  "items": [
   {
+   "id": "a-e66e4f57122a",
+   "date": "2027-01-01",
+   "crops": [
+    "cotton"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "6 months",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeGwzclh5NVRuRktvWlVaNzRHUXd6dHl5a2Z5QlhFMm9QUUpGT29FWjNUXzI5bGVSc19hZzh1Z3hoMDZvNW1PYjQ0QnpiNjM1U2ZWR0cxZDdBaFZkX2NDaGxseDQySlVfNkhQcFRrNmxIZko0TmlFLWQzZXBHaW93TWt1bEhGdThCYkxmUDhESGdidw?oc=5",
+   "source_name": "MenaFN",
+   "headline": "India Extends Duty Exemption On Cotton Imports By 6 Months - MenaFN",
+   "hi": {
+    "title": "भारत ने सूती कपास आयात पर शुल्क छूट 6 महीने बढ़ा दी",
+    "what": "भारत ने सूती कपास आयात पर शुल्क छूट 6 महीने बढ़ा दी है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "इससे देश में सूती कपास की उपलब्धता बढ़ेगी और कीमतें गिर सकती हैं।"
+   },
+   "mr": {
+    "title": "भारताने कापड कांत आयातवरील करातील सूट ६ महिने वाढवली",
+    "what": "भारताने कापड कांत आयातवरील करातील सूट ६ महिने वाढवली आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "यामुळे देशात कापड कांताची उपलब्धता वाढेल आणि किंमती कमी होऊ शकतात."
+   },
+   "auto": true,
+   "addedAt": "2027-01-01T07:19:14.845Z"
+  },
+  {
+   "id": "a-d70a72a27219",
+   "date": "2027-01-01",
+   "crops": [
+    "cotton"
+   ],
+   "type": "policy",
+   "dir": "pos",
+   "when": "short",
+   "conf": "medium",
+   "priority": "high",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPU1VmN1ZDZ0s4WDFwRDhYa3g2dlpMTFdyUkJ2Nk03M3lyMFV6WHU0S2NZN09aVktvYnEwTHVFSjNUcXk4bW1TcXdoc09hTFkxWEVfRGRhYjBzdmZySUt4OHdJV2ZlUms5TGEzU2VodDFIWjF3WUYtX1JGNFA1N201b29SN3VRNGlmMDRDUTFpT3lqd2ttNlJtdXRtQlNOQUxFdVZtZzFkajh0SXFmcTlQb1dJTmRyVlBWNFpTaTlibXlXQnJBQnNxNG5fZDIwTzlXc3lnSmpyTF9DSEpEeS04amk3WTBGdF93TzNFUEp2Y0JuSUZZSFJGddIB_wFBVV95cUxOajFUWmJrQlVxc0F3bjdQWnNUa2pRcjBxUWhXNTFBSm0yRExDSDluYmxoWUl6bmlMWlRWcmoteEJvLW1wc3B5UUFBdEgyUTRWc2U4OEV0TjZ0Q3huTlNHQkxKOW1WaFRtNTNRQnRSVkJGeHNIaHFENFVaVlBDcDNURTJoTk5UOHU1R0ZWVWduOEtHaWRkSHFwUHQxal8xUXc1Ul93d2l4elROYmI2RkJjbEJlVkdGNGNsUHN2ZTdpTTU4ZDhkNS0tQWRiQzV3dlpQQ1FaRmNBVGRxRVVtX0RraThSUlp1Zmc3blJ2WEk5UGhFOFlISloteXhlZFpmRms?oc=5",
+   "source_name": "BusinessLine",
+   "headline": "Cotton import duty waiver extension brings New Year cheer to textile industry ahead of FTAs - BusinessLine",
+   "hi": {
+    "title": "कपास आयात शुल्क माफी विस्तार से कपड़ा उद्योग को नए साल की शुभकामनाएं",
+    "what": "कपास आयात शुल्क माफी को विस्तारित किया गया है, जिससे कपड़ा उद्योग को नए साल में राहत मिली है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "कपास आयात शुल्क माफी से कपड़ा उद्योग को फायदा होगा क्योंकि उन्हें सस्ती कपास मिलेगी और वे अपने उत्पादों को सस्ते में बेच सकेंगे।"
+   },
+   "mr": {
+    "title": "कापूस आयात कर माफी वाढून कपडा उद्योगाला नवीन वर्षाच्या पूर्वी आनंदाची बातमी",
+    "what": "कापूस आयात कर माफी वाढवण्यात आली आहे, ज्यामुळे कपडा उद्योगाला नवीन वर्षात राहत मिळाली आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "कापूस आयात कर माफी मुळे कपडा उद्योगाला फायदा होईल कारण त्यांना स्वस्त कापूस मिळेल आणि ते त्यांचे उत्पादन स्वस्तात विकू शकतील."
+   },
+   "auto": true,
+   "addedAt": "2027-01-01T07:19:05.145Z"
+  },
+  {
+   "id": "a-560b1da71d09",
+   "date": "2027-01-01",
+   "crops": [
+    "other"
+   ],
+   "type": "policy",
+   "dir": "pos",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSWdYV0RzNUNoZUZmVVBQaERHbGdrYmFmNzVpMzdHal9uMjBKc2VsbGJJdWRZRlNKVGpESFdkUTRPYzVZN2M1M3hLMDg2UkhQZk9Kb05JQjRmRl9xUUhGNEdvd0xwWTROYTEyMkZuSjF3M3FVMlJxS0x5YVptX1Q0dGZhaS1JV3lwNkE1X0FmbEw0aXhvVzRUSlZ3dVRjQTBqdDItbi01N3JsQzhsQ3hjQkh3eGxoNDZhcVAwRHJn?oc=5",
+   "source_name": "CMB News",
+   "headline": "India Holds Pulses Import Duty Line Amid Rising Supply Risks from Gujarat’s Rabi Sowing Slump - CMB News",
+   "hi": {
+    "title": "भारत ने दालों के आयात शुल्क को बनाए रखा",
+    "what": "भारत ने दालों के आयात शुल्क को बनाए रखा है, क्योंकि गुजरात में रबी सीजन की बुवाई में गिरावट के कारण आपूर्ति जोखिम बढ़ रहे हैं।",
+    "why": "गुजरात में रबी सीजन की बुवाई में गिरावट के कारण",
+    "effect": "दालों के दाम बढ़ सकते हैं, क्योंकि आयात शुल्क बनाए रखने से देश में दालों की आपूर्ति कम हो सकती है"
+   },
+   "mr": {
+    "title": "भारताने डाळींच्या आयात कर आकारणी राखली आहे",
+    "what": "भारताने डाळींच्या आयात कर आकारणी राखली आहे, कारण गुजरातमध्ये रबी हंगामातील बियाणे लागणीत घट झाल्यामुळे पुरवठा धोक्यात येत आहे.",
+    "why": "गुजरातमध्ये रबी हंगामातील बियाणे लागणीत घट झाल्यामुळे",
+    "effect": "डाळींच्या भावात वाढ होऊ शकते, कारण आयात कर आकारणी राखल्याने देशात डाळींची पुरवठा कमी होऊ शकते"
+   },
+   "auto": true,
+   "addedAt": "2027-01-01T07:18:36.758Z"
+  },
+  {
+   "id": "a-8ba09823a285",
+   "date": "2026-12-31",
+   "crops": [
+    "rice"
+   ],
+   "type": "intl",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONWdqOTd3YXA0QXRIRTJRZ0pleHhkSXZZa2g1MFplU0F3eG9YNW02Q3lsUlFBb2NTc2RpQk5zVm1sVGtnTWxuakRIQkpVcDdpWnpSY19US3JOVy14aGoxSjJlZUVjZDdDQzJaMjNhQS1PZVp4STF6UEZNeUdOSXIxM0k5X0s0WVB3Qzdubi1oam9FbVBJY1FDSGhPc1VnZWVidkhzYTVfRDlBdVNwSkV0RnNkb3VBWS1SUW5oUkFGX2d1Z09yVV9FM3hTUmM1TGJjakRxSlY5MkdpalNF0gHjAUFVX3lxTE9ycU5sc3diX040dklqUGhSbTFkRFRqakNHWldxbnNEZ3gxVTdsZUhkbVZJMzF2WmtDNm10SHd2Rk1BdFpvNFpiS0FVc0Z2SWVPRjJKanJaYlN4ZWxQOVhzdExCWnp1WHhBdlYtUWFETXNuUHU2bk11cTJ3b09xemxZTnFHSjFhdG52VFQ4VXZsN2QtVWRxWmxCX1NqcTRVVEtYckFja3ZJQ2RxRVlLb1h6X19idTlmT3pjLXkwZEhlT2xGbHREdFVQeXp3cFZfT0NfbEtaNEpzanNsT0g4NHhCdmFn?oc=5",
+   "source_name": "BusinessLine",
+   "headline": "Indian rice export prices fall from 21-month high; Thai rates rise on supply concerns - BusinessLine",
+   "hi": {
+    "title": "भारतीय चावल निर्यात मूल्य 21 महीने के उच्च स्तर से गिरा",
+    "what": "भारतीय चावल निर्यात मूल्य 21 महीने के उच्च स्तर से गिर गया है। थाईलैंड की दरें आपूर्ति चिंताओं के कारण बढ़ गई हैं।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "चावल के निर्यात मूल्य में गिरावट से किसानों को कम भाव मिल सकता है क्योंकि देश में चावल की आपूर्ति अधिक हो सकती है"
+   },
+   "mr": {
+    "title": "भारतीय चावल निर्यात किंमत २१ महिन्यांच्या उच्च स्तरावरून खाली",
+    "what": "भारतीय चावल निर्यात किंमत २१ महिन्यांच्या उच्च स्तरावरून खाली आली आहे. थायलंडच्या दरांमध्ये पुरवठा चिंतांमुळे वाढ झाली आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "चावल निर्यात किंमतीत घट यामुळे शेतकऱ्यांना कमी भाव मिळू शकतो कारण देशात चावल पुरवठा जास्त असू शकतो"
+   },
+   "auto": true,
+   "addedAt": "2027-01-01T07:19:48.018Z"
+  },
+  {
+   "id": "a-fa023a8ac346",
+   "date": "2026-12-31",
+   "crops": [
+    "other",
+    "sugar"
+   ],
+   "type": "export",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcjBIMEtuWDRfbURZYVloNHhnd0lHaGh0R25mUDZHTGh6YlRLeTlMbGhKeGk2Vlp1U2Y1b1k5R2FyLXo4SVl2SGo2Y2lTM2dxbjM5ZHZQTXdza3laX1Y1aW1tY1p4bWRIY2cxSjlzeEFhS1hhdmZsaXVnajZZc2hMYlBOZXpaVGNmZFh0bWpST29fXzFUSUNJM2FPaUd3X0lWV3V4NWRDeXBKbGE4bk1KU0c3OHdyUy1ISV9TUDF3S0k4SWx2RWZpanNVcEw?oc=5",
+   "source_name": "електронна зернова біржа України",
+   "headline": "In 2027, Ukraine will continue to license grain exports to five EU countries and to impose quotas on sugar exports - електронна зернова біржа України",
+   "hi": {
+    "title": "यूक्रेन 2027 में पांच यूरोपीय संघ देशों को अनाज निर्यात के लिए लाइसेंस जारी करना जारी रखेगा",
+    "what": "यूक्रेन 2027 में पांच यूरोपीय संघ देशों को अनाज निर्यात के लिए लाइसेंस जारी करना जारी रखेगा और चीनी निर्यात पर कोटा लगाएगा।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "यूक्रेन से अनाज निर्यात पर लाइसेंस और चीनी निर्यात पर कोटा लगने से भाव गिरने का दबाव हो सकता है क्योंकि यह अनाज की आपूर्ति को सीमित करेगा।"
+   },
+   "mr": {
+    "title": "युक्रेन २०२७ मध्ये पाच युरोपियन देशांना धान्य निर्यातासाठी परवाना जारी करणे सुरू ठेवेल",
+    "what": "युक्रेन २०२७ मध्ये पाच युरोपियन देशांना धान्य निर्यातासाठी परवाना जारी करणे सुरू ठेवेल आणि साखर निर्यातीवर मर्यादा घालेल.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "युक्रेनमधून धान्य निर्यातीवर परवाना आणि साखर निर्यातीवर मर्यादा घालण्यामुळे किंमत कमी होण्याचा दबाव येऊ शकतो कारण ते धान्य पुरवठा मर्यादित करेल."
+   },
+   "auto": true,
+   "addedAt": "2027-01-01T07:19:36.768Z"
+  },
+  {
+   "id": "a-4bee96e1eb75",
+   "date": "2026-12-31",
+   "crops": [
+    "sugar"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "high",
+   "qty": "31 जुलाई 2027 तक",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi7ARBVV95cUxNVm9DZFN0VGRJU3BWQmtQQzlIVnRuWmNDLXc1RTBsdEpyN1pWbS03Wi11UjVYX29oWmpkTnpzNVFUMjFSekIwbzVwR2ZtRjRwT1RlRzJiWmZOZXE3bmNyT2Qxc2Ywc0JvOHhUaUh4eFFUczN2M1JCSmpvY21SamlGNXVORE96elVEYzB2MnJUWlpTQUx0Zk5ZTExlN05jTXVEMi0wZWM4QVEtVVQyRmtkRDRFcXRrX1ItQUFsSWJGU1F6SUpJV3NxdHpVeVBMY2FOSXdKcE9ubHhPODZuU1ZaTFg4Y0hkWW9pUFBqdzM1WmUtSHpiY3cxdV9mQ0dFSUIzV1B6WjJrOEpjcDQ0MThQMEVXTlduZ0FUbWEyeG1Tc3N4WDN4ZXQyVklVaFQ1R0l3ektFLWpUdm1YdUNjTDE2TUxMSDZuWThZdmwyOFdNaVU0TWsxMDlvT1B5V1h1ZEdyN3pwVk1vZHpYcmxVbjQyek1VQjRhUFhFaXpvZVh3cUR0UDZTc1RpREt2OFhMNXZqbUhUbi1kVTc4TE96M2E5eUt0bS1uVFhLcnFkSHB5OU1yTHRVUVJPSHF0QmFjNmdNTVM1MVlDVEJfekFiZ3kxXy1RMlgzUHVTU255VWZGSWV3aGg4M1FBWWdBcEJhTnJCcHNjeTFzZWF0dVZFREh6ZlhuSTRXVS1DUmNTcUNHN0VNQ1c1VWxWUWJUMVl1TzR5RFdMNW50ZUY4THhPOWFvaFcwZUtxU1RxVjFKUEE3UTctbjVTcjVCaFkwbGtBTDY2MW5ibktzUm93THJGRVA4SEtRcHNuWFpZTWdONw?oc=5",
+   "source_name": "Facebook",
+   "headline": "केंद्र सरकार ने Raw Sugar यानी कच्ची चीनी के Import पर 31 जुलाई 2027 तक Custom Duty पूरी तरह माफ कर दी है. वित्त मंत्रालय ने 30 दिसंबर 2026 को इसका Notification जारी किया. हालांकि, इस छूट का फायदा लेने के लिए Importers के पास DGFT का Valid Registration Certificate होना जरूरी है. जानिए सरकार के इस फैसले से Import Cost और घरेलू बाजार में चीनी की उपलब्धता पर क्या असर पड़ सकता है. #sugarimport #importexport #ZeeBusiness #zeebusiness - Facebook",
+   "hi": {
+    "title": "कच्ची चीनी के आयात पर शुल्क माफ",
+    "what": "केंद्र सरकार ने कच्ची चीनी के आयात पर 31 जुलाई 2027 तक शुल्क माफ कर दिया है",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "इसके कारण घरेलू बाजार में चीनी की उपलब्धता बढ़ सकती है और आयात लागत कम हो सकती है, जिससे चीनी के दाम गिर सकते हैं"
+   },
+   "mr": {
+    "title": "कच्ची साखरेच्या आयातवरील कर माफ",
+    "what": "केंद्र सरकारने ३१ जुलै २०२७ पर्यंत कच्ची साखरेच्या आयातवरील कर माफ केला आहे",
+    "why": "बातमीत कारण नाही",
+    "effect": "यामुळे घरगुती बाजारात साखरेची उपलब्धता वाढू शकते आणि आयात खर्च कमी होऊ शकतो, ज्यामुळे साखरेच्या भावात घट होऊ शकते"
+   },
+   "auto": true,
+   "addedAt": "2027-01-01T07:19:24.985Z"
+  },
+  {
    "id": "a-f23903e3f2b8",
    "date": "2026-12-31",
    "crops": [
@@ -4485,194 +4672,6 @@
    },
    "auto": true,
    "addedAt": "2026-12-20T12:40:48.262Z"
-  },
-  {
-   "id": "a-2ffd347c0580",
-   "date": "2026-12-20",
-   "crops": [
-    "other",
-    "rice"
-   ],
-   "type": "intl",
-   "dir": "neu",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBHWDZHcnhaN2hOeGVWVUlObXRCUVVtR1VaLTFsT3pSSjg5UXNRR2lhYlZsZzM3QXFhckdxMFQ4WXBqNFN4dXNKTHhrelV6VlBUeXlOTXl6QnFWb05fSU9FWFpnQU96SkdWNEtjTEU3dWpGcVBVUGdib2RFOV8zdw?oc=5",
-   "source_name": "Vietnam.vn",
-   "headline": "Coffee prices rebound strongly, rice exports decline slightly. - Vietnam.vn",
-   "hi": {
-    "title": "कॉफी की कीमतें मजबूती से बढ़ी, चावल के निर्यात में थोड़ी गिरावट",
-    "what": "वियतनाम में कॉफी की कीमतें बढ़ गई हैं और चावल के निर्यात में थोड़ी गिरावट आई है",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "कॉफी किसानों के लिए कीमतें बढ़ने से फायदा होगा, लेकिन चावल किसानों के लिए निर्यात में गिरावट से नुकसान हो सकता है"
-   },
-   "mr": {
-    "title": "कॉफीच्या किमती मजबूतपणे वाढल्या, भात निर्यात थोडा घटला",
-    "what": "व्हिएतनाममध्ये कॉफीच्या किमती वाढल्या आहेत आणि भात निर्यात थोडा घटला आहे",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "कॉफी शेतकऱ्यांसाठी किमती वाढण्याने फायदा होईल, परंतु भात शेतकऱ्यांसाठी निर्यात घटण्याने नुकसान होऊ शकते"
-   },
-   "auto": true,
-   "addedAt": "2026-12-20T12:40:38.710Z"
-  },
-  {
-   "id": "a-3e6be94c45c2",
-   "date": "2026-12-20",
-   "crops": [
-    "onion"
-   ],
-   "type": "policy",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "1950",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNeURqdTR6YURkU2RrQlRhM0Zsd3NjLUpVRUxpdlBEQjhyMXJuRzcwZHMtZC1lNnVHdllRdnJXbTJtem1qUktWQ3dmZUlzSXFNM3dOcm90QXhIdHlJaDN1VW00TVU0UzVOUXMxS3NIaWxuaEpmeTY1YVN5M0ZBMURhTjN0TzhUWWpEbUVaZGIwRFZtcHVuOXFIZWl5NGNfc21yTUhpaDZ6d192cUI5UWNNYUFMMmFRMzNJaFM0dHNHZWcxS2RYeUc2V1Bzc9IB0AFBVV95cUxNdHJrdmhQR052S25sZU1sdk5ycEh5Sk9fVXl3NE1NTVJDM3hHd1Etc213TXpyd1RJNlJtQjhubDhjLWlIUUNudXlMUGtTWDVaMGNfNjlCMmt3Slg5Y21xLUFNTFVpd2JKMzVNNC1PUjAtc2JnMWlyMUpYMWFqNG55RldLcVhmY3Vzemx4RGFNUUw3eEpTRF9SZl9pYWk5aktfU0t4Q3dILUdrTjFYZ0NiZWpGOGptWm5ReWxiOGswMlRLY015QW55LU5yTjhqeE5i?oc=5",
-   "source_name": "Free Press Journal",
-   "headline": "Nashik: Onion Prices Fall To Rs 1,950 Per Quintal At Lasalgaon APMC; Farmers Seek Rs 2,000 Subsidy - Free Press Journal",
-   "hi": {
-    "title": "नाशिक: लासलगाव एपीएमसी में प्याज की कीमतें 1,950 रुपये प्रति क्विंटल पर आ गईं; किसान 2,000 रुपये की सब्सिडी की मांग कर रहे हैं",
-    "what": "लासलगाव एपीएमसी में प्याज की कीमतें 1,950 रुपये प्रति क्विंटल पर आ गई हैं। किसान 2,000 रुपये की सब्सिडी की मांग कर रहे हैं।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "प्याज की कीमतें गिरने से किसानों को नुकसान होगा, क्योंकि देश में प्याज की अधिक आपूर्ति होने से कीमतें कम हो जाती हैं"
-   },
-   "mr": {
-    "title": "नाशिक : लासळगाव एपीएमसी मध्ये कांद्याची किंमत १,९५० रुपये प्रति क्विंटलवर येऊन ठेपली आहे; शेतकऱ्यांनी २,००० रुपयांची सब्सिडी मागणी केली आहे",
-    "what": "लासळगाव एपीएमसी मध्ये कांद्याची किंमत १,९५० रुपये प्रति क्विंटलवर येऊन ठेपली आहे. शेतकऱ्यांनी २,००० रुपयांची सब्सिडी मागणी केली आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "कांद्याची किंमत कमी होण्यामुळे शेतकऱ्यांना नुकसान होईल, कारण देशात कांद्याची अधिक पुरवठा होण्यामुळे किंमत कमी होते"
-   },
-   "auto": true,
-   "addedAt": "2026-12-20T12:40:23.817Z"
-  },
-  {
-   "id": "a-5672e7b6351f",
-   "date": "2026-12-20",
-   "crops": [
-    "rice"
-   ],
-   "type": "export",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZWZYU2hXQWlLeTlfSXZEWGNPVzZsR21yb2o3OEY5aloyeXdsdklsVmV2QW5nTlAwcVZsekctbUJNZVd5eTFSMndGVlJsRVk3Y0RUcWZGc2s4NlhlWk9rQzVsaElIdkpGUkUzbWVNdThBZU9CYS1pQkJkN293SG5uTG8wUnk2RHpDbUs5LXZvMUdHZXBBYlRWLUNNOGtYZG8yTFNzZU1JM3BOdF9Jdmt4OGJMUdIBwAFBVV95cUxPcDF1aV9jdzItTnNfSTBMRXhsWTNWSjNyTXhrVnBVNkRNbmdfZjlfYTEwOTQ5enJhOHhOdlRsYWxHTDAtbEppcDNzYWdKMmNTbFQ0ZHNWc1A2amJwMks5U1hSZzBPYXFkcDRJeThrcWZKemZueUQwSnpIUFZlMUI3aWljVFY0V05OV21KNzdPUkxzd0o3aGxfSGFuSEdoZ0F5dUZzcFNtaEJDSGFEZzdNV09NLVpqUjdWQm1xMTk0emE?oc=5",
-   "source_name": "The New Indian Express",
-   "headline": "Odisha govt allows custom millers to trade, export rice - The New Indian Express",
-   "hi": {
-    "title": "ओडिशा सरकार ने कस्टम मिलर्स को चावल का व्यापार और निर्यात करने की अनुमति दी",
-    "what": "ओडिशा सरकार ने कस्टम मिलर्स को चावल का व्यापार और निर्यात करने की अनुमति दी है। इससे राज्य में चावल की अधिक मात्रा बाहर जा सकती है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चावल की अधिक मात्रा बाहर जाने से देश में चावल की कमी हो सकती है, जिससे किसानों को अच्छी कीमत मिल सकती है, लेकिन यहाँ इसका उल्टा है - चावल की अधिक मात्रा बाहर जाने से देश में चावल की अधिकता होगी और किसानों को कम कीमत मिलेगी।"
-   },
-   "mr": {
-    "title": "ओडिशा सरकारने कस्टम मिलर्सना तांदूळ व्यापार आणि निर्यात करण्याची परवानगी दिली",
-    "what": "ओडिशा सरकारने कस्टम मिलर्सना तांदूळ व्यापार आणि निर्यात करण्याची परवानगी दिली आहे. यामुळे राज्यातील तांदूळाची अधिक प्रमाणात बाहेर जाऊ शकते.",
-    "why": "बातमीत कारण नाही सांगितले",
-    "effect": "तांदूळाची अधिक प्रमाणात बाहेर जाण्याने देशात तांदूळाची अधिकता होईल आणि शेतकऱ्यांना कमी किंमत मिळेल।"
-   },
-   "auto": true,
-   "addedAt": "2026-12-20T05:21:58.178Z"
-  },
-  {
-   "id": "a-7aac6bd93259",
-   "date": "2026-12-19",
-   "crops": [
-    "other",
-    "rice"
-   ],
-   "type": "policy",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPekIyLUNFWjB5UV9Mc3NWbFM3a09KS2NCLXV0VWc1ckh3eVFFcmY3RFJoWHlPcHpvNFF1LV9oTFN4TVdGYkdFbGdXckpMV0l6N1VWNS1kMGRaTFh2dHRGajhwTVdlSklDM0s4M0NUb3Vkd25xeXdnbjRPdldOU0xCeEtDWjN3NUNjbzh5Q0dpdHA3ZF8zay1XY3JDdGsxX3g0NHdIUU9yWlNScjDSAVZBVV95cUxQQWxFSWhmTWxkRW9GcXU3a05UcWtnOUFYRmNPS205cWsyM29CU1ZXb1dxWXBoQ0taeER1cXdkZy1jTXc5dFRtcEVrLW9GT2VZMzY1eFJKdw?oc=5",
-   "source_name": "Business Recorder",
-   "headline": "India’s ethanol makers urge duty-free corn imports, rice export curbs - Business Recorder",
-   "hi": {
-    "title": "भारत के इथेनॉल निर्माता शुल्क-मुक्त मक्का आयात और चावल निर्यात पर प्रतिबंध की मांग करते हैं",
-    "what": "भारत के इथेनॉल निर्माता शुल्क-मुक्त मक्का आयात और चावल निर्यात पर प्रतिबंध की मांग कर रहे हैं।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "इसका मतलब है कि मक्का की कीमतें गिर सकती हैं और चावल की कीमतें बढ़ सकती हैं क्योंकि मक्का आयात शुल्क-मुक्त होगी और चावल निर्यात पर प्रतिबंध लगेगा।"
-   },
-   "mr": {
-    "title": "भारतातील इथेनॉल उत्पादक शुल्कविरहित मका आयात आणि तांदूळ निर्यातवर निर्बंधांची मागणी करत आहेत",
-    "what": "भारतातील इथेनॉल उत्पादक शुल्कविरहित मका आयात आणि तांदूळ निर्यातवर निर्बंधांची मागणी करत आहेत.",
-    "why": "बातमीत कारण नाही",
-    "effect": "याचा अर्थ असा की मक्याच्या किमती कमी होऊ शकतात आणि तांदूळच्या किमती वाढू शकतात कारण मका आयात शुल्कविरहित असेल आणि तांदूळ निर्यातवर निर्बंध असतील।"
-   },
-   "auto": true,
-   "addedAt": "2026-12-22T00:51:07.822Z"
-  },
-  {
-   "id": "a-6198e5b904a7",
-   "date": "2026-12-19",
-   "crops": [
-    "sugar"
-   ],
-   "type": "intl",
-   "dir": "neu",
-   "when": "short",
-   "conf": "low",
-   "priority": "normal",
-   "qty": "0.92–1.09 USD/kg",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xRzFEeFI5RGhlWXBBdmQ1TzluLW9kbHNuNVBwanFkNE1vTk14anNWOEhZbkhzR2VBOEQ2b3ZjSmw4ZHZfWndDVWRhOE04UGt3RE12eEhnOFZtNURLR3Zn?oc=5",
-   "source_name": "Tridge",
-   "headline": "White Sugar Price & Exporters: 0.92–1.09 USD/kg (Dec 2026) - Tridge",
-   "hi": {
-    "title": "चीनी की कीमतें: 0.92-1.09 USD/किग्रा (दिसंबर 2026)",
-    "what": "दिसंबर 2026 में चीनी की कीमतें 0.92-1.09 USD/किग्रा हैं",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चीनी की कीमतों में कोई खास बदलाव नहीं हुआ है"
-   },
-   "mr": {
-    "title": "साखरेची किंमत: ०.९२-१.०९ यूएसडी/किग्रा (डिसेंबर २०२६)",
-    "what": "डिसेंबर २०२६ मध्ये साखरेची किंमत ०.९२-१.०९ यूएसडी/किग्रा आहे",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "साखरेच्या किमतीत काही खास बदल झाला नाही"
-   },
-   "auto": true,
-   "addedAt": "2026-12-21T15:51:33.871Z"
-  },
-  {
-   "id": "a-2cf27f725029",
-   "date": "2026-12-19",
-   "crops": [
-    "onion"
-   ],
-   "type": "import",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lbWpFc2J5bDVKTzNsOWllcGtkcHZrRkZnQjJOSmNGeG9ROVR3M3VfV3hGUmtiTXNPSUNjMG9OcndyUVJVMmppc1N0MDZFc2drUnRsRHh1YnBqLTJibXIxUWV1MmFQX2ZqX2QtXw?oc=5",
-   "source_name": "New Age BD",
-   "headline": "Tariff commission for onion import - New Age BD",
-   "hi": {
-    "title": "प्याज आयात पर शुल्क आयोग",
-    "what": "बांग्लादेश में प्याज आयात पर शुल्क आयोग की स्थापना की गई है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "प्याज की आयात पर शुल्क लगने से देश में प्याज की कीमतें बढ़ सकती हैं, जिससे किसानों को फायदा हो सकता है।"
-   },
-   "mr": {
-    "title": "कांदा आयातवर कर आकारणी आयोग",
-    "what": "बांग्लादेशमध्ये कांदा आयातवर कर आकारणी आयोगाची स्थापना करण्यात आली आहे.",
-    "why": "बातमीमध्ये कारण नमूद केलेले नाही",
-    "effect": "कांद्यावर कर आकारणी होण्याने देशात कांद्याच्या किमती वाढू शकतात, ज्यामुळे शेतकऱ्यांना फायदा होऊ शकतो."
-   },
-   "auto": true,
-   "addedAt": "2026-12-21T05:57:06.942Z"
   }
  ],
  "seen": [
@@ -5432,8 +5431,16 @@
   "a-196871779ee4",
   "a-06c938b49533",
   "a-3bfadae91f23",
-  "a-f23903e3f2b8"
+  "a-f23903e3f2b8",
+  "a-560b1da71d09",
+  "a-b43745e5ce09",
+  "a-d70a72a27219",
+  "a-e66e4f57122a",
+  "a-4bee96e1eb75",
+  "a-fa023a8ac346",
+  "a-8ba09823a285",
+  "a-d88e49752ea6"
  ],
- "updated": "2026-12-31T20:02:12.408Z",
+ "updated": "2027-01-01T07:20:00.942Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
