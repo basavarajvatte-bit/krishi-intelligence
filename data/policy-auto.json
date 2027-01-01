@@ -1,6 +1,161 @@
 {
  "items": [
   {
+   "id": "a-241080799998",
+   "date": "2027-01-01",
+   "crops": [
+    "cotton"
+   ],
+   "type": "policy",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Mc1gxLURQbVpoSW50SlNXYmp2VHRUbGhNc3ZRdTc3MmRQNXNLNlZtWlBEalhDMDR4UGZWbVVoRmlnV1dNS3hlRVJZTmZBNVBkMmVhMlpRMDBoN0tWanNZS0MyX3RZVDd4dncycDl2OVJyZHRlcjRJ?oc=5",
+   "source_name": "Daijiworld",
+   "headline": "Centre extends cotton import duty exemption till June 30, 2027 - Daijiworld",
+   "hi": {
+    "title": "केंद्र सरकार ने कपास आयात पर शुल्क छूट को 30 जून, 2027 तक बढ़ाया",
+    "what": "केंद्र सरकार ने कपास आयात पर शुल्क छूट को 30 जून, 2027 तक बढ़ाया है। यह निर्णय कपास आयातकों के लिए लाभकारी हो सकता है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "कपास आयात पर शुल्क छूट से देश में कपास की अधिक आपूर्ति हो सकती है, जिससे कपास के दाम गिर सकते हैं।"
+   },
+   "mr": {
+    "title": "केंद्र सरकारने कापूस आयातवरील करातील सूट ३० जून, २०२७ पर्यंत वाढवला",
+    "what": "केंद्र सरकारने कापूस आयातवरील करातील सूट ३० जून, २०२७ पर्यंत वाढवला आहे. हा निर्णय कापूस आयातदारांसाठी फायदेशीर ठरू शकतो.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "कापूस आयातवरील करातील सूटमुळे देशात कापूसची अधिक पुरवठा होऊ शकते, ज्यामुळे कापूसच्या भावात घट होऊ शकते."
+   },
+   "auto": true,
+   "addedAt": "2027-01-01T20:09:37.929Z"
+  },
+  {
+   "id": "a-8826a517a5b5",
+   "date": "2027-01-01",
+   "crops": [
+    "cotton"
+   ],
+   "type": "policy",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMXdwS2NxMkVubTRtQ0VKaE16T0lWR2Y1RWpUZFhzU3R3bEJCTm5salZWV0hhSGVjOFZOQkpKaWdQeTE1MGprV0tENFhsS2Q1V3RobTF6OGo0OU9lUVNxTlZhbnBkaFhJcE9WWk8xNi1EWGJUdElPX1E1XzBpblI5NWZQNldjNTRvcFFnM1NidUJoT1AwTXFPNzdsOFpzY1ppV2lYX3hlX2R5WTNDMVJyVlhuSjBGaEE5Q3EtZmRQRWdhcUJMUTJFeUh3?oc=5",
+   "source_name": "Cityairnews",
+   "headline": "Duty-free cotton imports extension will boost competitiveness of Indian apparel exporters: AEPC - Cityairnews",
+   "hi": {
+    "title": "कपास आयात पर शुल्क मुक्त विस्तार से भारतीय परिधान निर्यातकों की प्रतिस्पर्धा बढ़ेगी: एईपीसी",
+    "what": "कपास आयात पर शुल्क मुक्त विस्तार से भारतीय परिधान निर्यातकों की प्रतिस्पर्धा बढ़ेगी। यह निर्णय भारतीय परिधान निर्यातकों के लिए फायदेमंद होगा।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "कपास की कीमतें कम होने से परिधान निर्यातकों को फायदा होगा, लेकिन किसानों के लिए कपास की कीमतें कम होने से नुकसान हो सकता है।"
+   },
+   "mr": {
+    "title": "कापूस आयातवर शुल्कमुक्त विस्तार यामुळे भारतीय परिधान निर्यातदारांची स्पर्धा वाढेल: एईपीसी",
+    "what": "कापूस आयातवर शुल्कमुक्त विस्तार यामुळे भारतीय परिधान निर्यातदारांची स्पर्धा वाढेल. हा निर्णय भारतीय परिधान निर्यातदारांसाठी फायदेशीर असेल.",
+    "why": "बातमीत कारण नाही",
+    "effect": "कापूसच्या किमती कमी होण्याने परिधान निर्यातदारांना फायदा होईल, परंतु शेतकऱ्यांसाठी कापूसच्या किमती कमी होण्याने नुकसान होऊ शकते."
+   },
+   "auto": true,
+   "addedAt": "2027-01-01T20:09:27.188Z"
+  },
+  {
+   "id": "a-a71aecae4386",
+   "date": "2027-01-01",
+   "crops": [
+    "cotton"
+   ],
+   "type": "policy",
+   "dir": "pos",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRjI0dmJZRmEzRGdqOTNoNFY1ZHNiV1lRUE9ZdWlmalRhaVJJZERvNVFZSzVZck1RbFRsRkFLNkpYSUt5c2xzZVBYR1BsOHZDMWRoaEpCZzQ0ZE44b3YxdWJrRGluN0RnVldwQVlvdkQ4VVZ0YWh1Z0hSRU95eTRDWlRvWFFaNUNUeVp3RE1BUmIxQVZvNkNMYU0ycVJiSTRHS2NabncwM2p3ckNwdnc0aEJFdmg1enFGNDEwZFBlaEtVVE94czRxZEp3cnctdHlXbGNtVTVIc0hKT3JtX2UxTTN30gHoAUFVX3lxTE1DUVROaF9BVno5bGt6aGdwdnFxenZxNkpUVVVqY2FRbGRLbFBOTlNfQ1lsOEtqZDJxUFI2dVN2cmp4ZGdTbmRWa19sVDgzRkdpSTJoa19NLXk2MDBKbmQzSUdmRktoSnE5eWxZdWFjS0wtU1ZlcEVQOU1vS2tYVm1IZ0w2QUlRZHk3b1Q3dEV6NEtVSnM3VmVNU3dHWHJVWEczOGl3REpXZG1LUnZseGx5ODBaaVdrWEliOFZwM0NPODNVRW5IZU1yUG5ZLVc0MF9ObHJGMWw0eDhQcWVCUmdMRVg4dElmQTE?oc=5",
+   "source_name": "The Hindu",
+   "headline": "Textile industry gets relief with extension of Customs Duty exemption for cotton - The Hindu",
+   "hi": {
+    "title": "कपास उद्योग को राहत, कपास पर कस्टम ड्यूटी छूट बढ़ाई गई",
+    "what": "कपास उद्योग को राहत मिली है क्योंकि सरकार ने कपास पर कस्टम ड्यूटी छूट को बढ़ा दिया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "कपास किसानों को इसका फायदा होगा क्योंकि कपास की आयात पर शुल्क नहीं लगेगा, जिससे कपास की कीमतें बढ़ सकती हैं।"
+   },
+   "mr": {
+    "title": "कापूस उद्योगाला राहत, कापूसवरील सीमा शुल्क सूटवळी वाढवण्यात आली",
+    "what": "कापूस उद्योगाला राहत मिळाली आहे कारण सरकारने कापूसवरील सीमा शुल्क सूटवळी वाढवण्यात आली आहे.",
+    "why": "बातमीत कारण नाही सांगितले",
+    "effect": "कापूस शेतकऱ्यांना याचा फायदा होईल कारण कापूस आयातीवर शुल्क नाही, ज्यामुळे कापूसची किंमत वाढू शकते."
+   },
+   "auto": true,
+   "addedAt": "2027-01-01T20:09:15.351Z"
+  },
+  {
+   "id": "a-fc078386a179",
+   "date": "2027-01-01",
+   "crops": [
+    "cotton"
+   ],
+   "type": "policy",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "high",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQZkQ1VXJsSEFIUC1sYzMyekNWUWNna013MUdCamQ1dlRqeVBpc1R3c21ZRlYzZnpzS09UWUxTckNCa1ZXeFZvdldidS15XzZkUUFMTWZCamJxWmstUEptSHlWYkNUZk9QYjNZWWdvT1AxWGE5MDg3SWhoRk5sbTk4cnJfdTduRVY1bDFPTzU3NDBQOTJpNEZXbG1mbEFwRERkcHFsZ2lySHdiclZ3R0RNUko2UndxU2RVLTZiZFlzX1E5Q1c3S2Z0eWs2N1A3TFVldS1JOW1td2ZESGotcm5qb1Q4N1ZFWExMT09MWjl1dW1GakFBel9JRkxua9IBggJBVV95cUxPMEEwbDdiOG5YSE9aZW1RekdRa3poM29OUUZHcEVKR1U1QmRlRWtLNGVoSVZIUFhRTHdQWGNxMHVPNFMxcmdDQnJJYzFPbGowMkkzeUljdHhGTk9fQmFDbXlMd0RCM0huRUE2UkFWNjV6ci1LWlA2SVZkYURoX2M1SXZ1NjdjLUpTQThFb2lQWlFNcHROQm9jUWc2M1Z3N0RQOGtHME92bmxPNm81Umt1SGlSUm1iV19DVi1MQk1vNF8wQ2hJcW1BeXNoUXBZYmpSNWxmNWItaWtWb0JpcDM4RElsQm9JWGxsNTMycEx2eDlxeExaUVB0MUNHZW01RWdNd2c?oc=5",
+   "source_name": "BusinessLine",
+   "headline": "India’s extension of duty-free cotton import to cap price rise, ease raw material concerns - BusinessLine",
+   "hi": {
+    "title": "कपास के आयात पर शुल्क-मुक्त अवधि बढ़ाई गई",
+    "what": "भारत ने कपास के आयात पर शुल्क-मुक्त अवधि बढ़ा दी है। इसका उद्देश्य कपास की कीमतों में वृद्धि को नियंत्रित करना और कच्चे माल की चिंताओं को कम करना है।",
+    "why": "कपास की कीमतों में वृद्धि को नियंत्रित करने और कच्चे माल की चिंताओं को कम करने के लिए",
+    "effect": "कपास की कीमतों में गिरावट आ सकती है क्योंकि आयात पर शुल्क-मुक्त अवधि बढ़ाने से बाजार में कपास की उपलब्धता बढ़ जाएगी"
+   },
+   "mr": {
+    "title": "कापूस आयातावरील सूटवाळा कालावधी वाढवण्यात आली",
+    "what": "भारताने कापूस आयातावरील सूटवाळा कालावधी वाढवला आहे. यामागे कापूसच्या किमती नियंत्रित करणे आणि कच्च्या मालाच्या चिंतांना कमी करणे हे उद्दिष्ट आहे.",
+    "why": "कापूसच्या किमती नियंत्रित करणे आणि कच्च्या मालाच्या चिंतांना कमी करणे",
+    "effect": "कापूसच्या किमती कमी होऊ शकतात कारण आयातावरील सूटवाळा कालावधी वाढवल्याने बाजारात कापूसची उपलब्धता वाढेल"
+   },
+   "auto": true,
+   "addedAt": "2027-01-01T20:09:03.956Z"
+  },
+  {
+   "id": "a-bf4055b71a47",
+   "date": "2027-01-01",
+   "crops": [
+    "cotton"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeEFOTk5xTmJBcjNSRlpMWHRhWU5nMTRZUkNlRGVpeGlDOUZqRkJyQ3YzM0cyc3RoUkhEbzBWa2twNFNKZnptV0dsOThjSXpxNVBZR3dPTnNSOTFJQnB1dHRjUFVtQU5OWVFEYWp2cWF0T2ZNVk5OYi03RXZ4NXVqbWlnZllxaVlKTVhN?oc=5",
+   "source_name": "Sarkaritel.com",
+   "headline": "Centre Extends Customs Duty Exemption On Cotton Imports Till June 30 - Sarkaritel.com",
+   "hi": {
+    "title": "केंद्र सरकार ने सूती कपास के आयात पर कस्टम ड्यूटी छूट को 30 जून तक बढ़ाया",
+    "what": "केंद्र सरकार ने सूती कपास के आयात पर कस्टम ड्यूटी छूट को 30 जून तक बढ़ाया है। यह छूट पहले से ही लागू थी, लेकिन अब इसे और समय के लिए बढ़ा दिया गया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "कपास के आयात पर कस्टम ड्यूटी छूट होने से कपास का आयात सस्ता होगा, जिससे घरेलू कपास उत्पादकों को नुकसान हो सकता है।"
+   },
+   "mr": {
+    "title": "केंद्र सरकारने कापूस आयातावर कस्टम ड्यूटी सूट ३० जूनपर्यंत वाढवली",
+    "what": "केंद्र सरकारने कापूस आयातावर कस्टम ड्यूटी सूट ३० जूनपर्यंत वाढवली आहे. ही सूट आधीपासूनच लागू होती, पण आता ती और काळासाठी वाढवण्यात आली आहे.",
+    "why": "बातमीमध्ये कारण नाही",
+    "effect": "कापूस आयातावर कस्टम ड्यूटी सूट असल्याने कापूस आयात स्वस्त होईल, ज्यामुळे देशातील कापूस उत्पादकांना नुकसान होऊ शकते."
+   },
+   "auto": true,
+   "addedAt": "2027-01-01T20:08:51.304Z"
+  },
+  {
    "id": "a-e66e4f57122a",
    "date": "2027-01-01",
    "crops": [
@@ -465,6 +620,37 @@
    },
    "auto": true,
    "addedAt": "2026-12-31T06:55:59.015Z"
+  },
+  {
+   "id": "a-a4f0e017ac26",
+   "date": "2026-12-30",
+   "crops": [
+    "rice"
+   ],
+   "type": "export",
+   "dir": "pos",
+   "when": "short",
+   "conf": "high",
+   "priority": "normal",
+   "qty": "18 MT",
+   "official": true,
+   "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbERXcmdPS0dQeXpZbU1fSUFaZTRPd21nbExiNGdXNkdRSXgzN2haeUZhbU1rdkdra1dwQVJhaDREQjdWN2NzYWZwQ3d4S0dia2NTSVZSZXYyaW5qOUJSNDQ2VXhRUHR6ajV6UlN5ZUU3Yl9RQTZyeE05Q3VXQURfTlctOUFWLXpOSVhpcl8yRDNzY21qS1pxXzFtWGc4cG5PTjZBS0dpVU9LNUxaejk3QnM2T3lFdw?oc=5",
+   "source_name": "DD News",
+   "headline": "Tripura’s organic ethnic rice gets export boost with 18 MT shipment to Austria, Netherlands - DD News",
+   "hi": {
+    "title": "त्रिपुरा के जैविक जातीय चावल को निर्यात में बढ़ावा मिला",
+    "what": "त्रिपुरा के जैविक जातीय चावल की 18 मीट्रिक टन की खेप ऑस्ट्रिया और नीदरलैंड्स को निर्यात की गई है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "चावल की कीमतें बढ़ सकती हैं क्योंकि निर्यात से देश में चावल की मात्रा कम होगी।"
+   },
+   "mr": {
+    "title": "त्रिपुराच्या जैविक जातीय तांदूळाला निर्यातीत बढती मिळाली आहे",
+    "what": "त्रिपुराच्या जैविक जातीय तांदूळाची १८ मेट्रिक टनची खेप ऑस्ट्रिया आणि नेदरलँड्सला निर्यात केली गेली आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "तांदूळाच्या किमती वाढू शकतात कारण निर्यातीमुळे देशात तांदूळाची प्रमाण कमी होईल"
+   },
+   "auto": true,
+   "addedAt": "2027-01-01T20:08:28.397Z"
   },
   {
    "id": "a-ec01ab0c0d6c",
@@ -4485,193 +4671,6 @@
    },
    "auto": true,
    "addedAt": "2026-12-20T21:48:52.129Z"
-  },
-  {
-   "id": "a-893723cc0221",
-   "date": "2026-12-20",
-   "crops": [
-    "maize"
-   ],
-   "type": "policy",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5kZEdLU2thWHlhS3ZDZDk0d0xSVm95VlM4Q19UYkFiaUo0ZTlrZ2ZtRDlWN3JiSzRES2dqX2k5OEtnZ0phNDd3SlllVHRVLTA5QTlaN1lpS3dQX0NzcGdINXFvLS00R0ZVLVhTSzJkcnA2T3FCdHVxN0Vn?oc=5",
-   "source_name": "Urban Acres",
-   "headline": "Grain-Based Ethanol Plants Face Maize Cost Squeeze - Urban Acres",
-   "hi": {
-    "title": "अनाज आधारित इथेनॉल संयंत्रों को मक्का लागत का सामना करना पड़ रहा है",
-    "what": "अनाज आधारित इथेनॉल संयंत्रों को मक्का की बढ़ती लागत का सामना करना पड़ रहा है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "मक्का की बढ़ती लागत के कारण अनाज आधारित इथेनॉल संयंत्रों को नुकसान हो सकता है, जिससे मक्का किसानों को कम भाव मिल सकता है।"
-   },
-   "mr": {
-    "title": "धान्य आधारित इथेनॉल प्लांट्सना मका व्यय दाबाचा सामना करावा लागतो",
-    "what": "धान्य आधारित इथेनॉल प्लांट्सना मका व्यय वाढत्या किमतीचा सामना करावा लागतो.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "मका व्यय वाढत्या किमतीमुळे धान्य आधारित इथेनॉल प्लांट्सना नुकसान होऊ शकते, ज्यामुळे मका शेतकऱ्यांना कमी भाव मिळू शकतो."
-   },
-   "auto": true,
-   "addedAt": "2026-12-20T21:48:34.998Z"
-  },
-  {
-   "id": "a-c15c828eebe1",
-   "date": "2026-12-20",
-   "crops": [
-    "maize"
-   ],
-   "type": "policy",
-   "dir": "neg",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOaXc0dVRBZi1KOXFVMzRHODVPbnRweVJOdHl0azl1UHpMb2pRQ2N5cHR4U1c3NjdpaFgwR2JmelpJQkJsMGo4ZmlscUxjZ2NVYVlnVlNFaGpmcHBUZHZsYjZROEdOTGxzcW92c1YxVkZobldvbFdSMHpZM3B6akYxdFppbVluYWs0STBzQnI4OWlxTlh4WGtXMldfXzl2WUZtWjFiQ0pCcW05aTM2dmNXalh3eXVIcmZmdFlBTks2NXJROGY3X2REd05BUjg3LXdFNjIzY2t1djU4MTVFc0RCYXFLcGwyTlQ4NzEtWl9uRTEtS1VmUjlvemd4TGdtUmpRbWhvcVdNQkM2UdIBjwJBVV95cUxPZ2xaNy1heGlLTWpMWWVUd0E0U21iTkFVMEJmUnZPbzEzTlZ3akN5cUkydl9WZW12WkxfTXlFeU4teXYtWmlNR0QwdGVTbjYzMTJxb3ZyUHN1UEU0MnJ6M2paSVY1ZFFHVlVCRXQwR3RPN0ZENGp5di1WUmIxUk5CcFU4YWM4NzRsZ2x3RnhWS1hZVmh6cjJzVFk5Xy1NeFROS0FqRnNfMVJQZGU1bXczLUswNDlEZmdTa0lldVBfREwtQUhuU2pYSXpkYUhnN1NwbjM2eEYySzM0dG15eHlwR1BzYnFMWU1qYW9FNXRxQ0RLeHpETnctNW9EbnNxQ1RIbTBhcmJSWmtwVHc4aDA0?oc=5",
-   "source_name": "The Times of India",
-   "headline": "Ethanol makers face shutdown risk as maize prices rise and government procurement rates fall - The Times of India",
-   "hi": {
-    "title": "मक्का की कीमतें बढ़ने से इथेनॉल उत्पादकों को बंद होने का खतरा",
-    "what": "इथेनॉल उत्पादकों को मक्का की बढ़ती कीमतों और सरकारी खरीद दरों में गिरावट के कारण बंद होने का खतरा है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "मक्का की कीमतें बढ़ने से इथेनॉल उत्पादकों को नुकसान होगा क्योंकि उनकी लागत बढ़ जाएगी और सरकारी खरीद दरें कम होने से उन्हें अपना उत्पाद बेचने में परेशानी होगी।"
-   },
-   "mr": {
-    "title": "मका दर वाढल्याने आणि सरकारी खरेदी दर कमी झाल्याने इथेनॉल उत्पादकांना बंद होण्याचा धोका",
-    "what": "मका दर वाढल्याने आणि सरकारी खरेदी दर कमी झाल्याने इथेनॉल उत्पादकांना बंद होण्याचा धोका आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "मका दर वाढल्याने इथेनॉल उत्पादकांना नुकसान होईल कारण त्यांचा खर्च वाढेल आणि सरकारी खरेदी दर कमी झाल्याने त्यांना त्यांचा उत्पादन विकण्यात अडचण येईल"
-   },
-   "auto": true,
-   "addedAt": "2026-12-20T21:48:13.405Z"
-  },
-  {
-   "id": "a-b04773ebe213",
-   "date": "2026-12-20",
-   "crops": [
-    "rice"
-   ],
-   "type": "policy",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdGJqam5TTEEyRFhGSFFJelVrQ1FxRHZEb3Z4Y2lTRGlTVEZBcGl1MnI2VG5IbWpsUjFrRUprZlgxM2hZNk0tWEJZYWVBS2xmY1ZmbWp2NUVIM19NYlJVQXhTMS1qOGN0ZnZrYWE1RUZfOV9WT3gzUDlXN1BpYlZjVw?oc=5",
-   "source_name": "Daily Times Of Bangladesh",
-   "headline": "Asian rice markets brace for possible Indian restrictions - Daily Times Of Bangladesh",
-   "hi": {
-    "title": "एशियाई चावल बाजार भारतीय प्रतिबंधों के लिए तैयार",
-    "what": "एशियाई चावल बाजार भारतीय प्रतिबंधों के लिए तैयार हो रहे हैं।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "भारत से चावल निर्यात पर संभावित प्रतिबंधों के कारण चावल की कीमतें बढ़ सकती हैं।"
-   },
-   "mr": {
-    "title": "एशियाई तांदूळ बाजार भारतीय निर्बंधांसाठी तयार",
-    "what": "एशियाई तांदूळ बाजार भारतीय निर्बंधांसाठी तयार होत आहेत.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "भारतातून तांदूळ निर्यातवर संभाव्य निर्बंधांमुळे तांदूळच्या किमती वाढू शकतात."
-   },
-   "auto": true,
-   "addedAt": "2026-12-20T21:48:02.505Z"
-  },
-  {
-   "id": "a-1c307fb66675",
-   "date": "2026-12-20",
-   "crops": [
-    "maize"
-   ],
-   "type": "policy",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8yUklvTGxqWjNiR01JbXhrVDFibGhEMFlBMlRncU8xZldMcndsc2tmV0Ywd1FhSjJiN2FHYnhLN044bjlIT3ROMFB2cmVYeHlNektTMVpqOVM5dnUwUG9KeDVIbml5d3FuTWxYT21xT1NpZ3NHNnI2STVn?oc=5",
-   "source_name": "Urban Acres",
-   "headline": "Maize Costs Pressure India’s Grain-Based Ethanol Sector - Urban Acres",
-   "hi": {
-    "title": "मक्का की लागत भारत के अनाज आधारित इथेनॉल क्षेत्र पर दबाव डाल रही है",
-    "what": "भारत में मक्का की बढ़ती लागत अनाज आधारित इथेनॉल क्षेत्र पर दबाव डाल रही है। यह बढ़ती लागत इथेनॉल उत्पादन को प्रभावित कर सकती है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "मक्का की बढ़ती लागत के कारण अनाज आधारित इथेनॉल क्षेत्र पर दबाव पड़ सकता है, जिससे मक्का किसानों को कम दाम मिल सकते हैं।"
-   },
-   "mr": {
-    "title": "मक्क्याची किंमत भारताच्या धान्य आधारित इथेनॉल क्षेत्रावर दबाव आणत आहे",
-    "what": "भारतात मक्क्याची वाढती किंमत धान्य आधारित इथेनॉल क्षेत्रावर दबाव आणत आहे. ही वाढती किंमत इथेनॉल उत्पादनाला प्रभावित करू शकते.",
-    "why": "बातमीत कारण नाही",
-    "effect": "मक्क्याची वाढती किंमत धान्य आधारित इथेनॉल क्षेत्रावर दबाव आणत आहे, ज्यामुळे मक्का शेतकऱ्यांना कमी दर मिळू शकतो."
-   },
-   "auto": true,
-   "addedAt": "2026-12-20T12:41:32.880Z"
-  },
-  {
-   "id": "a-f9401b201cdb",
-   "date": "2026-12-20",
-   "crops": [
-    "rice"
-   ],
-   "type": "export",
-   "dir": "pos",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMm1XWHlVVFE5U1NwSVVMMzZiVFZ3NmdHWm1nQ05VOG16RmtsLTZmLVpCcldOYnJXY3laa1VMaXlmY1VDT1MtMVBRVXNJR2VtVjZZenIxRmM1QTFWM2p5Yl9TT2xpSjlEWHhqLWNLZUkwQmp6blBSZVE2VTVfOFNrQnR3?oc=5",
-   "source_name": "Vietnam.vn",
-   "headline": "India plans to restrict rice exports, creating an opportunity for Vietnamese rice? - Vietnam.vn",
-   "hi": {
-    "title": "भारत चावल निर्यात पर प्रतिबंध लगाने की योजना बना रहा है, वियतनामी चावल के लिए अवसर पैदा हो सकता है",
-    "what": "भारत चावल निर्यात पर प्रतिबंध लगाने की योजना बना रहा है। यह वियतनामी चावल के लिए अवसर पैदा कर सकता है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "भारत से चावल की कमी होने पर वियतनामी चावल की मांग बढ़ सकती है, जिससे इसका भाव बढ़ सकता है क्योंकि देश में माल कम होने से भाव बढ़ने की संभावना होती है"
-   },
-   "mr": {
-    "title": "भारत तांदूळ निर्यातवर निर्बंध लागू करण्याची योजना करत आहे, व्हिएतनामी तांदूळसाठी संधी निर्माण होऊ शकते",
-    "what": "भारत तांदूळ निर्यातवर निर्बंध लागू करण्याची योजना करत आहे. हे व्हिएतनामी तांदूळसाठी संधी निर्माण करू शकते.",
-    "why": "बातमीत कारण नाही",
-    "effect": "भारतातून तांदूळची कमी झाल्यास व्हिएतनामी तांदूळची मागणी वाढू शकते, ज्यामुळे त्याची किंमत वाढू शकते कारण देशात माल कमी झाल्यास किंमत वाढण्याची शक्यता असते"
-   },
-   "auto": true,
-   "addedAt": "2026-12-20T12:41:11.566Z"
-  },
-  {
-   "id": "a-fbc6f9795a39",
-   "date": "2026-12-20",
-   "crops": [
-    "sugar",
-    "wheat"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZExzczB4S3UzTnRfZTljV0FzZzF5amlnQmg0WmRUalE0alZudmNfVlpiXzRwM0owRWM0NVJtQXpLLUtJc3p4dV9JUlUtdVp5ajZHMTVFS0VuendpYTIzTG5HOTVDb1JtMXRHb3hMSUV3SmRwQkFNS1M4YTAxLWpnX3FVaWEyeUJBR2dGcW1fcXZsVFU?oc=5",
-   "source_name": "Minute Mirror",
-   "headline": "Pakistan’s sugar exports triple as wheat imports surge - Minute Mirror",
-   "hi": {
-    "title": "पाकिस्तान के चीनी निर्यात में तीन गुना वृद्धि",
-    "what": "पाकिस्तान के चीनी निर्यात में तीन गुना वृद्धि हुई है, जबकि गेहूं के आयात में भी वृद्धि हुई है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "भारतीय किसानों के लिए चीनी का भाव गिर सकता है, क्योंकि दुनिया में चीनी की अधिक आपूर्ति हो रही है।"
-   },
-   "mr": {
-    "title": "पाकिस्तानच्या साखर निर्यातीत तिपटीने वाढ",
-    "what": "पाकिस्तानच्या साखर निर्यातीत तिपटीने वाढ झाली आहे, तर गव्हाच्या आयातीतही वाढ झाली आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "भारतीय शेतकऱ्यांसाठी साखरच्या भावात घट होऊ शकते, कारण जगात साखरचा पुरवठा वाढत आहे."
-   },
-   "auto": true,
-   "addedAt": "2026-12-20T12:40:48.262Z"
   }
  ],
  "seen": [
@@ -5439,8 +5438,16 @@
   "a-4bee96e1eb75",
   "a-fa023a8ac346",
   "a-8ba09823a285",
-  "a-d88e49752ea6"
+  "a-d88e49752ea6",
+  "a-a4f0e017ac26",
+  "a-d769fb0e43b2",
+  "a-bf4055b71a47",
+  "a-fc078386a179",
+  "a-a71aecae4386",
+  "a-8826a517a5b5",
+  "a-241080799998",
+  "a-e7ddee009cce"
  ],
- "updated": "2027-01-01T07:20:00.942Z",
+ "updated": "2027-01-01T20:09:52.102Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
