@@ -1,6 +1,223 @@
 {
  "items": [
   {
+   "id": "a-b124d2110677",
+   "date": "2027-01-02",
+   "crops": [
+    "cotton"
+   ],
+   "type": "policy",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": "30 June 2027",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxON0FYU2hzUngzWlRLTzZjRm5ka19rLUJtZU1INWFoNkc5a0puWVVFNFdTUUpGN2pkYWctdzcyTWhrY0xibng0UGlKTVZtemlVcDJvTXowWDRQMUFTYTAwV0xoOFY0WktDVW9rN01VdzdXLUhwcVRwY2c1SWxMX01ySzJZYm5HLW9iaUZsUDRSTXQyUFJqeDJCem1Fc2tTaWtKREU2ZjFQR0R4eTRtM1NmRmh5LUwzZnBuMk53TDhRNlQ5S0QzTDNoY09DYkZTbklJYXZVb05EQm1VMXhTcDlySkFsckRoQnM?oc=5",
+   "source_name": "Decode Civils",
+   "headline": "Centre extends cotton import duty exemption to 30 June 2027 - Decode Civils",
+   "hi": {
+    "title": "केंद्र सरकार ने 30 जून 2027 तक के लिए कपास आयात पर टैक्स छूट बढ़ा दी है",
+    "what": "केंद्र सरकार ने कपास आयात पर टैक्स छूट को 30 जून 2027 तक बढ़ा दिया है। यह निर्णय कपास आयातकों के लिए लाभकारी हो सकता है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "कपास की आयात बढ़ने से घरेलू बाजार में कपास की कीमतें गिर सकती हैं क्योंकि देश में कपास की अधिक उपलब्धता होगी।"
+   },
+   "mr": {
+    "title": "केंद्र सरकारने ३० जून २०२७ पर्यंत कापूस आयातवरील करातील सूट वाढवली",
+    "what": "केंद्र सरकारने कापूस आयातवरील करातील सूट ३० जून २०२७ पर्यंत वाढवली आहे. हा निर्णय कापूस आयातदारांसाठी फायदेशीर ठरू शकतो.",
+    "why": "बातमीत कारण नाही",
+    "effect": "कापूस आयात वाढल्याने देशात कापूसची अधिक उपलब्धता होणार असल्याने घरगुती बाजारात कापूसच्या किमती खाली येऊ शकतात"
+   },
+   "auto": true,
+   "addedAt": "2027-01-02T06:50:27.432Z"
+  },
+  {
+   "id": "a-748a44a205db",
+   "date": "2027-01-02",
+   "crops": [
+    "cotton"
+   ],
+   "type": "policy",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdnhpRmd3aFNLNHpseWgzcFhFVUNvdXRPVHhoY3EwdVdTS05MVjlnRTVJeENQTUNpT1d0elJVSUNLZEs3YXE4UGcxTEFwLXdwQTJLZkZkeHMydnVxZmd5b2MtQUxoejdOTmRNQkxvOTNIem1KM2FVQUlrc1ozZkFheW1saERpSmpGbi1pY2YwMDZOZEJPcjkzWHYyWlMxZTc3RndZWFdlRXAzblhkOWlDZUVNMkdBOGF2OFlrMUZzUXJCMmo4WFhjWmx1aUpaUm5ZQ1RF0gHgAUFVX3lxTE4xQndJelpMaTBtTlpxanE0RVZaVmYxVXRhZmtTWWtPY3c1NlBSNzhRZXpoYTBFUWtJSVFCVW1IR1U5YW5JQWtITU5yNjc1Y0VCbWpqaWZfOFJaVk9GTjdZMFl5VzdETnFITnlxbTdXb1ZBWE1PRlVRUi1DOUxzZ0FMU3Y2QVJBTmYyNnJFdFdBMDhtZzctSnFDSHJFQ2FMZDIzRkpzV1gyenUxVWNuVkpDNGtSbkRzdnhqNVlpckFwSGNndkR0ZmZaSms1R2ZITHdLYmJSckZ5UFJlVzBEUFJw?oc=5",
+   "source_name": "The New Indian Express",
+   "headline": "Cotton duty exemption extension a New Year gift, say Tiruppur textile mills - The New Indian Express",
+   "hi": {
+    "title": "कपास पर शुल्क छूट की अवधि बढ़ाने से टिरुपुर के कपड़ा मिलों को नए साल का तोहफा मिला",
+    "what": "कपास पर शुल्क छूट की अवधि बढ़ाई गई है। यह टिरुपुर के कपड़ा मिलों के लिए नए साल का तोहफा है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "कपास की कीमतें गिर सकती हैं क्योंकि आयात शुल्क छूट से देश में कपास की उपलब्धता बढ़ जाएगी"
+   },
+   "mr": {
+    "title": "कापूसवरील करातील सूटवधी वाढण्याच्या निर्णयाने तिरुपूरच्या कापड गिरण्यांना नववर्षाची भेट मिळाली",
+    "what": "कापूसवरील करातील सूटवधी वाढण्यात आली आहे. हा तिरुपूरच्या कापड गिरण्यांसाठी नववर्षाची भेट आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "कापूसच्या किमती कमी होऊ शकतात कारण आयात करातील सूटमुळे देशात कापूसची उपलब्धता वाढेल"
+   },
+   "auto": true,
+   "addedAt": "2027-01-02T06:50:05.842Z"
+  },
+  {
+   "id": "a-539dff8fcddb",
+   "date": "2027-01-02",
+   "crops": [
+    "cotton"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "short",
+   "conf": "medium",
+   "priority": "high",
+   "qty": "30 June",
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcTZzOWs3VVY2ZVhpOHBPVVhUaHhMR3RFb09UYllqTHJ4TWtmUzFEaGlrWm5hdXNfMFZxcjJZRndacW9TMzJodGM2MllyMldTWml1RXZHVUZBUERmdmJrVmN2bWQ3aGpDWkh2b3JicWVxQ21UejNSNWI3ODBKRk53ZVViN0RYM1BmREhnTkJ4QVl3UUFDWGdma0FXVWg2YW9DZHREYWktZTVuSk4tOTVpaQ?oc=5",
+   "source_name": "Maritime Gateway",
+   "headline": "India extends duty-free raw cotton imports to 30 June as mills face supply gap - Maritime Gateway",
+   "hi": {
+    "title": "भारत ने 30 जून तक कच्चे कपास के आयात पर शुल्क-मुक्त अवधि बढ़ा दी है",
+    "what": "भारत ने कच्चे कपास के आयात पर शुल्क-मुक्त अवधि 30 जून तक बढ़ा दी है। यह फैसला इसलिए लिया गया है क्योंकि स्पिनिंग मिलों को आपूर्ति में कमी का सामना करना पड़ रहा है।",
+    "why": "स्पिनिंग मिलों को आपूर्ति में कमी का सामना करना पड़ रहा है",
+    "effect": "कपास के दाम गिरने की संभावना है क्योंकि देश में कपास की आपूर्ति बढ़ जाएगी"
+   },
+   "mr": {
+    "title": "भारताने ३० जूनपर्यंत कच्च्या कापूस आयातावर करमुक्त कालवधी वाढवली",
+    "what": "भारताने कच्च्या कापूस आयातावर करमुक्त कालवधी ३० जूनपर्यंत वाढवली आहे. हा निर्णय स्पिनिंग मिल्ला पुरवठा कमी येत असल्याने घेतला आहे.",
+    "why": "स्पिनिंग मिल्ला पुरवठा कमी येत असल्याने",
+    "effect": "कापूसची किंमत कमी होण्याची शक्यता आहे कारण देशात कापूसचा पुरवठा वाढेल"
+   },
+   "auto": true,
+   "addedAt": "2027-01-02T06:49:54.277Z"
+  },
+  {
+   "id": "a-16dd0a339775",
+   "date": "2027-01-01",
+   "crops": [
+    "rice"
+   ],
+   "type": "policy",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPM1BrUEFHQmh5b0FjR1VGR0RnTW9yYVhRcHdrcTAzcHc1NVBSVWN5OE1LRFNrd1FWRWZlbUd5UW9EOXpmcUJ5Z2YySGwtcEt5NVQybXRCMjU2X3V5OFA2bG5QaTQ0bklIeGN6dzRnQ2M5ZFhROGFfTVhEQnFXcFRubTFKaTFMUDdjamVjd0ZKT1BwTWZlb0RWbk5HTHB3UW1QQ0c1NE13V2V4Z0szSEk5RjVJVU1lbGVjZkljYzA0T19wcEhOazlkbEdncUo0OG1PaTBOX09NQlNOUdIB4AFBVV95cUxNeWNQaDJOWG1hRHBUM1VRVk1xakROZE9RMndNYWlYbXp0SDk2b05GUW96NzFrYkU3TVE0aEZ0bTNQcW53dkZvMWJYeE5mbTh1MlphcE1HdFljWDB1dzlWcjlxWXo4a0Z1b2FrTDJBODF4R1QteV9Ya29PbWVleVlfb2VkVTFSaU1NWGhxbWswcVFIR05SdmtwT2xEemdaQnQwRHZNTWt5ZFBtVGdsYnlXWjJ3dUhrV1kza0c2c0tYbmM0TVJWWkROWTJRQWVGYUZJQmFhaER5TXRjVFNiWE5MVA?oc=5",
+   "source_name": "BusinessLine",
+   "headline": "Rice exporters urge Centre to extend RoDTEP scheme through FY28 - BusinessLine",
+   "hi": {
+    "title": "चावल निर्यातकों का केंद्र से रोडटेप योजना को वित्त वर्ष 28 तक बढ़ाने का आग्रह",
+    "what": "चावल निर्यातकों ने केंद्र सरकार से रोडटेप योजना को वित्त वर्ष 28 तक बढ़ाने का आग्रह किया है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "चावल निर्यातकों को इसका फायदा होगा और चावल का निर्यात बढ़ सकता है, जिससे किसानों को बेहतर मूल्य मिल सकता है।"
+   },
+   "mr": {
+    "title": "तांदूळ निर्यातदारांनी केंद्राला रोडटेप योजना वित्त वर्ष २८ पर्यंत वाढविण्याचे आवाहन केले",
+    "what": "तांदूळ निर्यातदारांनी केंद्र सरकारला रोडटेप योजना वित्त वर्ष २८ पर्यंत वाढविण्याचे आवाहन केले आहे.",
+    "why": "बातमीत कारण नाही सांगितले",
+    "effect": "तांदूळ निर्यातदारांना याचा फायदा होईल आणि तांदूळ निर्यात वाढू शकतो, ज्यामुळे शेतकऱ्यांना चांगले मूल्य मिळू शकते."
+   },
+   "auto": true,
+   "addedAt": "2027-01-02T06:51:22.426Z"
+  },
+  {
+   "id": "a-8e991f9dbf5a",
+   "date": "2027-01-01",
+   "crops": [
+    "rice"
+   ],
+   "type": "intl",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd0lwcVh6NGpHLTBxaU5tX3l3bm1uRlZ5SUlsTjdna3NGWFMxNHJhYWpBNVdEcGx3ZXVhdjJMODVlMTZDRmVtVTktTFdwMlBKNnFPRUlYVDFrUEFJTmVTblZzYTNBQUlQWEcwSG1jM1ZJaDkzbzNabjViNUw5cWhhQ3lpR2Rid0tO?oc=5",
+   "source_name": "Indian Rice Exporters Federation",
+   "headline": "Top Rice News: India Hits Pakistan, US Crops Face Drought - Indian Rice Exporters Federation",
+   "hi": {
+    "title": "भारत ने पाकिस्तान को पीछे छोड़ा, अमेरिकी फसलों पर सूखे का संकट",
+    "what": "भारत ने पाकिस्तान को चावल निर्यात में पीछे छोड़ दिया है और अमेरिकी फसलों पर सूखे का संकट है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "भारतीय चावल किसानों के लिए भाव बढ़ने की संभावना है क्योंकि अमेरिकी फसलों पर सूखे का संकट होने से दुनिया में चावल की कमी हो सकती है।"
+   },
+   "mr": {
+    "title": "भारताने पाकिस्तानला मागे टाकले, अमेरिकेतील पिकांवर दुष्काळाची नांदी",
+    "what": "भारताने पाकिस्तानला भात निर्यातीत मागे टाकले आहे आणि अमेरिकेतील पिकांवर दुष्काळाची नांदी आहे.",
+    "why": "बातमीत कारण नाही",
+    "effect": "भारतीय भात शेतकऱ्यांसाठी भाव वाढण्याची शक्यता आहे कारण अमेरिकेतील पिकांवर दुष्काळाची नांदी असल्याने जगातील भाताच्या कमतरतेची शक्यता आहे."
+   },
+   "auto": true,
+   "addedAt": "2027-01-02T06:50:59.769Z"
+  },
+  {
+   "id": "a-bd185dd7206a",
+   "date": "2027-01-01",
+   "crops": [
+    "cotton"
+   ],
+   "type": "import",
+   "dir": "neg",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRWRCZTFOQXhhVGRuU1JKbF9sUlFKcTNOMHpWU3FVN0dPT1ZzRzRObUF2Vy1uclNtZFBTN2Fhal91ZGo1dmg5ZUtXbTZHUWVPSDZpRV9HLXFFWDRjdFUxSzVVSUUwRW5fSFl2OUc5Wk1QN3JtTnVONTlOMHBUYl80a1pnUG5UQk52dUJBU1ZVek8xSFpHc3hoc1RwZmFPcUpfeV9OTC10V0stR1ZMNU5XbDVmbEJMckZnaGZIMXlKZFFjUC0ydDhmY2taSEV0V3N4MFlFakRkQTI3Q2vSAeABQVVfeXFMTjhQY05kYmVKTGMxZ1Y1RnZiYUdndkxkc09VSHR1TmV6R2tJcTFfLU4xbmI1NGJZR3d6UGpjU1ZwaXVrYnZjLWtMYmNBdlp1VW5mVjQ4T3JoQ1g1S3JQVlM3UW5JTVJCYzF4OExydXdwRlNVdUJVQ0gzbXlsWFVGcXZjQmxpeGU1RFBQNVQ0cXZvSWJwNk9DSmU2WG44N3JlSHpkbjE4ME1RWmRFRklXUGYzdlRwcHh0OTV0UnI1S3k1RlRMb1RPTUZNd2RBQldRdmc3N1REdk5sVWh6LWNvOS0?oc=5",
+   "source_name": "Free Press Journal",
+   "headline": "Centre Extends Customs Duty Exemption On Cotton Imports Until June 30, 2027 To Support Textile Industry - Free Press Journal",
+   "hi": {
+    "title": "केंद्र ने कपास आयात पर कस्टम ड्यूटी छूट 30 जून, 2027 तक बढ़ाई",
+    "what": "केंद्र सरकार ने कपास आयात पर कस्टम ड्यूटी छूट को 30 जून, 2027 तक बढ़ा दिया है। यह निर्णय कपास उद्योग को समर्थन देने के लिए लिया गया है।",
+    "why": "कपास उद्योग को समर्थन देने के लिए",
+    "effect": "कपास किसानों के लिए कपास की कीमतें गिर सकती हैं क्योंकि आयात पर कस्टम ड्यूटी छूट से विदेशी कपास सस्ता हो जाएगा"
+   },
+   "mr": {
+    "title": "केंद्राने कापूस आयातावर सीमा शुल्क सूट ३० जून, २०२७ पर्यंत वाढवले",
+    "what": "केंद्र सरकारने कापूस आयातावर सीमा शुल्क सूट ३० जून, २०२७ पर्यंत वाढवले आहे. हा निर्णय कापूस उद्योगाला समर्थन देण्यासाठी घेतला आहे.",
+    "why": "कापूस उद्योगाला समर्थन देण्यासाठी",
+    "effect": "कापूस शेतकऱ्यांसाठी कापूसची किंमत खाली येऊ शकते कारण आयातीवर सीमा शुल्क सूटमुळे परदेशी कापूस स्वस्त होईल"
+   },
+   "auto": true,
+   "addedAt": "2027-01-02T06:50:38.257Z"
+  },
+  {
+   "id": "a-75a50343ce26",
+   "date": "2027-01-01",
+   "crops": [
+    "cotton"
+   ],
+   "type": "policy",
+   "dir": "pos",
+   "when": "medium",
+   "conf": "medium",
+   "priority": "normal",
+   "qty": null,
+   "official": false,
+   "source": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVmJnMjE5NmdtV0dPUExfclAzem5IY296a2luM1g5UE41cUh4aVR2UGgtMDlqZDlKUDhwWWxkbVI1OEc3dWpTanVjVEhIR242blg4MUNWTFA2WmJpMjYwRDE0MFhsUW1SYnU3MVpUME5CWFVZenZXM3pYaUdrLTI5TTBwVEZtcUtSM2l1VklsYm5QTTlHQk0ySnBNNGllc0QyR01tODJCcVpCY0xvblBfQnBob2RuZWNaNHIwTTkwNGtUOU3SAcgBQVVfeXFMUDVkTFpLdnh2SUpBYVZJd29TNk5YRnpwX0FYTDRmVUJ3cVFlUXVvQmZRTWNzWlY2dGVJbHRiVDVKZHIyamViWG9CTjdXZjRHLTFINTlvLTU3bzAyMmdYRjhCaDRLRFFicXpKeUE4OTFHcmVSb2FYdEItZVlzZThYVXdnYVplQVJEbHBEWE9UR1RvalN6allvTWdhNzdLNXljQlU3SWZsRklfWERQTFlBX2pONnVZZXNzX21jaDBha1RleG1kS3FFdEY?oc=5",
+   "source_name": "The Times of India",
+   "headline": "SIMA seeks cotton import duty waiver till Dec 2027 - The Times of India",
+   "hi": {
+    "title": "सीमा ने की कॉटन आयात शुल्क माफी की मांग",
+    "what": "साउथ इंडिया मिल्स एसोसिएशन (सीमा) ने दिसंबर 2027 तक कॉटन आयात शुल्क माफी की मांग की है।",
+    "why": "ख़बर में कारण नहीं बताया गया",
+    "effect": "अगर आयात शुल्क माफी मिलती है, तो कॉटन की कीमतें बढ़ सकती हैं क्योंकि आयात शुल्क माफी से घरेलू उत्पादकों को फायदा होगा और आयात कम हो सकता है।"
+   },
+   "mr": {
+    "title": "सीमा तर्फे कापूस आयात कर माफी करण्याची मागणी",
+    "what": "दक्षिण भारतीय मिल्स असोसिएशन (सीमा) ने डिसेंबर 2027 पर्यंत कापूस आयात कर माफी करण्याची मागणी केली आहे.",
+    "why": "बातमीत कारण नाही सांगितले",
+    "effect": "आयात कर माफी मिळाल्यास, कापूसच्या किमती वाढू शकतात कारण आयात कर माफी मुळे देशांतर्गत उत्पादकांना फायदा होईल आणि आयात कमी होऊ शकते."
+   },
+   "auto": true,
+   "addedAt": "2027-01-02T06:50:16.069Z"
+  },
+  {
    "id": "a-241080799998",
    "date": "2027-01-01",
    "crops": [
@@ -4454,223 +4671,6 @@
    },
    "auto": true,
    "addedAt": "2026-12-21T15:51:25.381Z"
-  },
-  {
-   "id": "a-9c7c4297e573",
-   "date": "2026-12-21",
-   "crops": [
-    "oilseed"
-   ],
-   "type": "intl",
-   "dir": "pos",
-   "when": "short",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "RM4,350-RM4,650",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRlpfcmpVYXNTbTlhVFlUMWhEQ2M5YkJLdS1ZUzVka1VHSm9zcFF4UHBuQmJMMEEyY2Y5UDQwVlZiSnMyZVI4akYyRE85aEJHcm5LbmVRTTF3UUxvUHVyMUlQN0JPV1BhUHozX3ZycERXNVc0Q1Ffa1ZsUmtYeXEyQ1E1ZlpuVGxJSEoxTWpaNTBDcGJrSm9TRmkxajdBc2pOZlJJRnNtOTZmcXZoeldFRkpvMnkxc01CT01JSU5NM1g2MURH?oc=5",
-   "source_name": "BusinessToday Malaysia",
-   "headline": "MPOC Sees Palm Oil Prices At RM4,350-RM4,650 In January 2027 As Production Declines - BusinessToday Malaysia",
-   "hi": {
-    "title": "पाम ऑयल की कीमतें जनवरी 2027 में बढ़ सकती हैं",
-    "what": "मलेशिया में पाम ऑयल की कीमतें जनवरी 2027 में बढ़ सकती हैं क्योंकि उत्पादन में कमी आई है।",
-    "why": "उत्पादन में कमी के कारण",
-    "effect": "भारतीय तेल उत्पादक किसानों के लिए पाम ऑयल की कीमतें बढ़ने से उनकी फसल की मांग कम हो सकती है, जिससे उनकी कीमतें गिर सकती हैं।"
-   },
-   "mr": {
-    "title": "पाम ऑयलच्या किमती जानेवारी 2027 मध्ये वाढू शकतात",
-    "what": "मलेशियामध्ये पाम ऑयलच्या किमती जानेवारी 2027 मध्ये वाढू शकतात कारण उत्पादनात कमी आली आहे.",
-    "why": "उत्पादनात कमी येण्यामुळे",
-    "effect": "भारतीय तेल उत्पादक शेतकऱ्यांसाठी पाम ऑयलच्या किमती वाढल्याने त्यांच्या पिकाची मागणी कमी होऊ शकते, ज्यामुळे त्यांच्या किमती खाली येऊ शकतात."
-   },
-   "auto": true,
-   "addedAt": "2026-12-21T15:51:15.040Z"
-  },
-  {
-   "id": "a-d9acb62c5e3b",
-   "date": "2026-12-21",
-   "crops": [
-    "onion"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": "376.5%",
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVFNRblRpYWNFaXZ2RmFGcDJfV2tTd21iYXZMWmNlU0RvYUhkWDdsVFRDa3F1NS1WRnhLaDFDLWtPM3ZVNmF6NmRHcFo5SG5BYTU1aGtaVktxSVVqaU9qTXE5cENiYWdiX05uS0s4RmVXRk9QRWtZVVdzeTJ2cWNCdnZIRkloQVpYcmRiN1ZOVFhiMjY2elZtakg3NUtMOV9HdzQzX201YlJ0b0Fhb3c?oc=5",
-   "source_name": "FreshPlaza",
-   "headline": "Egypt's onion export value increases by 376.5% in September - FreshPlaza",
-   "hi": {
-    "title": "मिस्र के प्याज निर्यात मूल्य में सितंबर में 376.5% की वृद्धि",
-    "what": "मिस्र के प्याज निर्यात मूल्य में सितंबर में 376.5% की वृद्धि हुई है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "दुनिया में प्याज की अधिक आपूर्ति के कारण भारतीय किसानों के लिए प्याज का भाव गिर सकता है।"
-   },
-   "mr": {
-    "title": "इजिप्तच्या कांद्याच्या निर्यात मूल्यात सप्टेंबरमध्ये 376.5% वाढ",
-    "what": "इजिप्तच्या कांद्याच्या निर्यात मूल्यात सप्टेंबरमध्ये 376.5% वाढ झाली आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "जगात कांद्याच्या अधिक पुरवठ्यामुळे भारतीय शेतकऱ्यांसाठी कांद्याची किंमत कमी होऊ शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-12-21T15:50:47.042Z"
-  },
-  {
-   "id": "a-cf1266a3d031",
-   "date": "2026-12-21",
-   "crops": [
-    "other"
-   ],
-   "type": "policy",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNV3VCWTBUUDJQNk5TYXd2U01obE90YkhJY0VYVTlEbmJxOTV6LXc3eGRySzZmRWJCeFR4djIyenp3S09zR3UyX1Y4NlhBZm1uWGVBanhCSmdYS3J6TUdIT1RVSWtjQ3Q2TDRkQW0tVEEyVUxfNHhFOUlacjN5d1ExS1FGTkxDYVdqQU9vR0d5NndHYkFtRmVwX3doTUo4d2dPS0ZkUjVTcVRaZ1BqQUxoMG5SdHpmSFMzVVJwT09MdFlPVjJzNEtWYkMzRU1xWl9iQzg0UUVB0gHbAUFVX3lxTE9kOTJ2UThZMWlfSVVOSmtLblhTRkszUjFidE1jLW1IVkltQVdfRFFRQk43dExQa3N6OXF3TXBjVEUzTXE4dmlyUEZGUFlYS2JQZE9JRnlKTEpXUEpXRUl5NDVFdlRhNkdoQTZoMmllcjhvMFg3bDFFUS1sY3FiUWZ2bWZJYXd4MVRmOFgyZkpUalI0MTJfRWREWFowWng5aHJZZFFZVXBxd1NhNm1SSjNEVDZMaTlWbmptbU85NnZYc09nbjdfZENVdTBpMXlXNjlWQnZxRjhsMXZGRQ?oc=5",
-   "source_name": "Business Today",
-   "headline": "From Texmati to FFNS Act 2026: How India's basmati battle with the US has returned - Business Today",
-   "hi": {
-    "title": "भारत और अमेरिका के बीच बासमती की लड़ाई फिर से शुरू",
-    "what": "भारत और अमेरिका के बीच बासमती की लड़ाई फिर से शुरू हो गई है। अमेरिका ने बासमती चावल के उत्पादन के लिए एक नया कानून पारित किया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "इसका भारतीय बासमती उत्पादकों पर नकारात्मक प्रभाव पड़ सकता है, क्योंकि अमेरिकी बाजार में उनकी पहुंच कम हो सकती है।"
-   },
-   "mr": {
-    "title": "भारत व अमेरिका यांच्यामधील बासमती लढाई पुन्हा सुरू",
-    "what": "भारत व अमेरिका यांच्यामधील बासमती लढाई पुन्हा सुरू झाली आहे. अमेरिकेने बासमती तयार करण्यासाठी एक नवीन कायदा मंजूर केला आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "याचा भारतीय बासमती उत्पादकांवर नकारात्मक परिणाम होऊ शकतो, कारण अमेरिकन बाजारात त्यांची पोहोच कमी होऊ शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-12-21T05:56:46.608Z"
-  },
-  {
-   "id": "a-d73e684b4d89",
-   "date": "2026-12-21",
-   "crops": [
-    "other"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "high",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcDBLcWliaFZ2TERPNkRZWlJib0gwX0tGMko4OEE0UWxPWUZaSmcxRGZLZHhZUW9ZcXpDakYwenRiT042WmRpRkJfN2FjSWNjZG1HMnpmbHBXTnNqWU5HSDB4c3Y1WjJRYk1FZTM1cjZaejNKdzl4dXVMdlNzVEVaZDA3YVlLQWdZMHdKU1VlUU1vTTFncVZoTlBUQkwycEVxMTdyTGkyUDdIbEZIMlpRc2pjbHlsck0wLVBZUkhGRzlmNkpwTnhtZk12REtrbFNTdUY1R3R3YXBJcURvOGpsX05XZ9IB6gFBVV95cUxQa0pTSUxaSkZPbmhpY3pld2Z4R1o0aHVWcmJ3WHd0OXZGYjZ1Zm00bl9rUlBlQW1UdFJFcHY0ZGlGd0lCZU15bkNZTjVMNzJMZ0EwbmtyUmdsZFR3bW9MSFBLellPclVZalVKOHRWbWt0Q2xfVUVPdTdmcnBMQzR1elkwdFVnanIxSlJPYzU5d2ZEV3dzSkU5S2tKMk5HOEE2d0V6OUVaVWdkZWhEeXpOT3ZDdVlycDQ1X1BQNnl6WVJNX1BkMGZfR3pJbEtCWFpCUGFTSUlMVTRSNDFmeThRMG5PcVZSdk5IYUE?oc=5",
-   "source_name": "BusinessLine",
-   "headline": "New US Farm Act revives Texmati ghost, threatens India’s Basmati exports - BusinessLine",
-   "hi": {
-    "title": "नया अमेरिकी फार्म एक्ट: भारत के बासमती निर्यात पर खतरा",
-    "what": "अमेरिका के नए फार्म एक्ट ने भारत के बासमती निर्यात को खतरे में डाल दिया है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "भारत के बासमती निर्यात पर नकारात्मक प्रभाव पड़ेगा, जिससे इसकी कीमतें गिर सकती हैं।"
-   },
-   "mr": {
-    "title": "नवीन अमेरिकन शेती कायदा : भारताच्या बासमती निर्यातवर धोका",
-    "what": "अमेरिकेच्या नवीन शेती कायद्यामुळे भारताच्या बासमती निर्यातवर धोका निर्माण झाला आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "भारताच्या बासमती निर्यातवर नकारात्मक परिणाम होईल, ज्यामुळे त्याच्या किमती कमी होऊ शकतात."
-   },
-   "auto": true,
-   "addedAt": "2026-12-21T05:56:36.560Z"
-  },
-  {
-   "id": "a-f69c883977b9",
-   "date": "2026-12-21",
-   "crops": [
-    "rice"
-   ],
-   "type": "export",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON2x2OVc4dlIwVW1NNXYxTkU1d19wMDFEMnNubkstVzNpVlh4dUNrNGF1STFsMFFKVHVYNWtjck5fcFQ2eFVnWUltNDZIb2x3OF9USzI2MVpfT0JfekRrYUp2SnM1V09yWG8xV0xHUFN3TjhWRnl3SGVsN21HR1BaRVMtM3hhQi1taXJBOHRrcUFSZU54ellxb0M3UGFtdklLMkd3LTdKMW5UcC1qcjZaM21R?oc=5",
-   "source_name": "Maritime Gateway",
-   "headline": "Odisha opens rice exports to custom millers, widens scope for agricultural trade - Maritime Gateway",
-   "hi": {
-    "title": "ओडिशा ने चावल निर्यात को कस्टम मिलर्स के लिए खोला, कृषि व्यापार के अवसर बढ़े",
-    "what": "ओडिशा ने चावल निर्यात को कस्टम मिलर्स के लिए खोल दिया है, जिससे कृषि व्यापार के अवसर बढ़ गए हैं।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "चावल की कीमतें बढ़ सकती हैं क्योंकि निर्यात बढ़ने से देश में चावल की मांग बढ़ेगी और आपूर्ति कम होगी।"
-   },
-   "mr": {
-    "title": "ओडिशाने चावल निर्यात कस्टम मिलर्ससाठी उघडले, शेती व्यापाराच्या संधी वाढल्या",
-    "what": "ओडिशाने चावल निर्यात कस्टम मिलर्ससाठी उघडले आहे, ज्यामुळे शेती व्यापाराच्या संधी वाढल्या आहेत.",
-    "why": "बातमीत कारण नाही",
-    "effect": "चावलाच्या किमती वाढू शकतात कारण निर्यात वाढल्याने देशात चावलाची मागणी वाढेल आणि पुरवठा कमी होईल।"
-   },
-   "auto": true,
-   "addedAt": "2026-12-21T05:56:27.084Z"
-  },
-  {
-   "id": "a-ed7a81dcaa59",
-   "date": "2026-12-21",
-   "crops": [
-    "other"
-   ],
-   "type": "intl",
-   "dir": "neg",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWE1SX2dVdm9NRWFWU3pRYV9kU1NjbHJRZjJudV9zcHZiaDNpZVhubTlNa0VEdHhFRDhUNFRPNGN0T3NERVo4N0g0dW4taF81c1dYSXhoNVAyelJiU0dQY1hCbnliQ05WNTVuZ2cxdzlqV2ptTHkySzJCeGZJM09ValBUelpyUXdib05Pb2Q5WWdyVUplMTYtMXRwTnp5OS0tNzlrbVZJV2d1QTRa?oc=5",
-   "source_name": "The Western Producer",
-   "headline": "Canada, India trade deal includes tariff-free access for some Canadian pulses - The Western Producer",
-   "hi": {
-    "title": "कनाडा और भारत के बीच व्यापार समझौते में कुछ कनाडाई दालों के लिए शुल्क-मुक्त पहुंच शामिल है",
-    "what": "कनाडा और भारत के बीच एक व्यापार समझौता हुआ है, जिसमें कुछ कनाडाई दालों के लिए शुल्क-मुक्त पहुंच शामिल है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "इसका भारतीय दाल उत्पादकों पर नकारात्मक प्रभाव पड़ सकता है, क्योंकि कनाडाई दालों के लिए शुल्क-मुक्त पहुंच से भारतीय बाजार में प्रतिस्पर्धा बढ़ सकती है।"
-   },
-   "mr": {
-    "title": "कॅनडा आणि भारत यांच्यातील व्यापार करारात काही कॅनेडियन डाळींसाठी शुल्क-मुक्त प्रवेश समाविष्ट आहे",
-    "what": "कॅनडा आणि भारत यांच्यातील एक व्यापार करार झाला आहे, ज्यामध्ये काही कॅनेडियन डाळींसाठी शुल्क-मुक्त प्रवेश समाविष्ट आहे.",
-    "why": "बातमीमध्ये कारण नाही",
-    "effect": "याचा भारतीय डाळ उत्पादकांवर नकारात्मक परिणाम होऊ शकतो, कारण कॅनेडियन डाळींसाठी शुल्क-मुक्त प्रवेशामुळे भारतीय बाजारातील स्पर्धा वाढू शकते."
-   },
-   "auto": true,
-   "addedAt": "2026-12-21T05:56:17.063Z"
-  },
-  {
-   "id": "a-f49a31ed7839",
-   "date": "2026-12-20",
-   "crops": [
-    "soybean"
-   ],
-   "type": "intl",
-   "dir": "pos",
-   "when": "medium",
-   "conf": "medium",
-   "priority": "normal",
-   "qty": null,
-   "official": false,
-   "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUV9BdEtRNExlX0JrcFJEdkVhZVFHNXdKMEhZWDJiY1FjSzVMb0lTb1FNb3AtdVl0MHNNcFVhcEw5dVMyQkVnU0VHZkd5RnpwMktGT1hQZEJ1NlZPLTdsREczaTJqcWEzSzJzUHo1emwzMDlPOVVYSGJYNFZuY3kySkY4cmpmTHdEYmtYTmw1SkxfYmxERXluTFRZdTVtMDZWaFo0RkZURTAyNXgzdFE?oc=5",
-   "source_name": "Investify",
-   "headline": "China's November soybean imports from Brazil fall amid weak demand - Investify",
-   "hi": {
-    "title": "चीन के ब्राज़ील से सोयाबीन आयात में नवंबर में गिरावट",
-    "what": "चीन के ब्राज़ील से सोयाबीन आयात में नवंबर में गिरावट आई है। यह गिरावट कमजोर मांग के कारण हुई है।",
-    "why": "ख़बर में कारण नहीं बताया गया",
-    "effect": "भारतीय सोयाबीन किसानों के लिए दुनिया में सोयाबीन की कमी होने से भाव बढ़ने की संभावना है"
-   },
-   "mr": {
-    "title": "ब्राझीलमधून चीनच्या सोयाबीन आयातीत नोव्हेंबरमध्ये घट",
-    "what": "ब्राझीलमधून चीनच्या सोयाबीन आयातीत नोव्हेंबरमध्ये घट झाली आहे. ही घट कमजोर मागणीमुळे झाली आहे.",
-    "why": "बातमीत कारण नाही",
-    "effect": "जगात सोयाबीनच्या कमतरतेमुळे भारतीय सोयाबीन शेतकऱ्यांसाठी भाव वाढण्याची शक्यता आहे"
-   },
-   "auto": true,
-   "addedAt": "2026-12-20T21:48:52.129Z"
   }
  ],
  "seen": [
@@ -5446,8 +5446,16 @@
   "a-a71aecae4386",
   "a-8826a517a5b5",
   "a-241080799998",
-  "a-e7ddee009cce"
+  "a-e7ddee009cce",
+  "a-539dff8fcddb",
+  "a-748a44a205db",
+  "a-75a50343ce26",
+  "a-b124d2110677",
+  "a-bd185dd7206a",
+  "a-8e991f9dbf5a",
+  "a-30249701e313",
+  "a-16dd0a339775"
  ],
- "updated": "2027-01-01T20:09:52.102Z",
+ "updated": "2027-01-02T06:51:26.436Z",
  "_about": "AI se apne aap bani cards. official=true sirf sarkari website wali khabar. Baaki ki sarkari pushti baaki."
 }
